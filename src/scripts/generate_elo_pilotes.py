@@ -8,7 +8,6 @@ from collections import defaultdict
 from typing import Any
 
 import yaml
-
 from elo.csv_out import write_driver_csv, write_race_csv
 from elo.elo_math import compute_course_update
 from elo.f1db_io import (

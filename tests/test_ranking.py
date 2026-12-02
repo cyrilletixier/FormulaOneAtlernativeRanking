@@ -11,7 +11,8 @@ if SCRIPT_DIR not in sys.path:
 from elo.ranking import RaceEntry, classify_dnf, compute_rank_keys, dedupe_best_by_driver, outcome
 from elo.elo_math import expected_score, compute_course_update
 from generate_sprint import rank_drivers
-from generate_deuxieme_pilote import is_numeric_position, sort_teams
+from generate_deuxieme_pilote import is_numeric_position
+from generate_deuxieme_pilote_par_course import sort_teams
 from generate_checkpoints import compute_checkpoint_laps
 
 
@@ -32,11 +33,13 @@ class TestEloRanking(unittest.TestCase):
             RaceEntry("driver_b", "team2", "2", 58, "2", None),
             RaceEntry("driver_c", "team1", "DNF", 10, "5", "Gearbox failure"),
         ]
+        # Comme generate_elo_pilotes.py : les DNF mécaniques sont exclus en amont
+        entries = [e for e in entries if classify_dnf(e.position_raw, e.reason_retired) != "mechanical_dnf"]
         ranked = [compute_rank_keys(e) for e in entries]
         ratings = {"driver_a": 1000.0, "driver_b": 1000.0, "driver_c": 1000.0}
         rows, new_ratings = compute_course_update(ranked, ratings, k=50, scale=600)
         self.assertIn("driver_a", rows)
-        self.assertNotIn("driver_c", new_ratings)  # mechanical_dnf exclu en amont
+        self.assertNotIn("driver_c", rows)  # mechanical_dnf exclu en amont : aucune mise à jour
         self.assertGreater(new_ratings["driver_a"], 1000.0)
         self.assertLess(new_ratings["driver_b"], 1000.0)
 
