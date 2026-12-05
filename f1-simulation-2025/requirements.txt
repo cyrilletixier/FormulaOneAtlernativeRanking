@@ -1,0 +1,6 @@
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+# Optionnel, pour tourner la Monte Carlo sur GPU (CUDA):
+#   pip install cupy-cuda12x   puis  F1SIM_BACKEND=cupy python -m f1sim.season --runs 20000
+# Sans cupy, le simulateur tourne sur CPU (numpy) et fait deja ~200 runs/s.
