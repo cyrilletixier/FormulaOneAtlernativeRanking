@@ -47,7 +47,7 @@ CIRCUIT_DOC = {
     "quali_base_s": "meilleur temps qualif median observe (s).",
     "deg_per_lap_s": "degradation estimee des pneus (s/tour perdu avec l'usure).",
     "pit_loss_s": "temps perdu aux stands (duree mediane + marge de trafic).",
-    "overtake_difficulty": "1 = tres dur de doubler, 0 = facile. Calcule sur le taux reel de changements de position.",
+    "overtake_difficulty": "1 = tres dur de doubler, 0 = facile. Calcule sur le taux reel de changements de position en piste, hors tours d'arret aux stands, +0.25 si circuit urbain, plafonne a overtake_diff_cap.",
     "sc_prob_per_lap": "probabilite d'une neutralisation par tour (estimee sur les SC reelles 2025).",
     "fuel_effect_s": "effet carburant: s/tour gagnes quand le reservoir s'allege (applique en course).",
 }

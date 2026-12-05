@@ -21,6 +21,7 @@ Usage: python -m f1sim.calibrate
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -32,6 +33,7 @@ PARAMS = ROOT / "params"
 
 FUEL_PRIOR = 0.06      # s/lap gagnes quand le reservoir se vide (pente brute des stints ~ -0.048)
 ENGINE_SHARE = 0.35    # part moteur conventionnelle dans la performance voiture
+OVERTAKE_CAP = float(os.environ.get("F1SIM_OVERTAKE_CAP", "1.3"))  # plafond de overtake_difficulty
 MECHANICAL_ENGINE = ("engine", "gearbox", "hydraulics", "electronics", "exhaust",
                      "driveshaft", "transmission", "clutch", "fuel", "oil leak", "pneumatics")
 
@@ -258,10 +260,15 @@ def main():
     for _, r in races.iterrows():
         dur = pits[pits["round"] == r["round"]]["duration_s"].median()
         pit_loss[r["circuit_id"]] = float(dur) + 1.8 if pd.notna(dur) else 22.0
+    # changements de position nets des tours de stand: un pilote qui rentre ou sort
+    # des stands change de place sans depassement en piste, on ignore ces tours
     pos_changes = {}
     for rnd, grp in df.groupby("round"):
         piv = grp.pivot_table(index="lap", columns="driver_id", values="position")
-        ch = piv.diff().abs().sum(axis=1).drop(labels=[1], errors="ignore").dropna()
+        pitm = grp.assign(p=grp["is_pit_in"] + grp["is_pit_out"]).pivot_table(
+            index="lap", columns="driver_id", values="p", aggfunc="max").fillna(0)
+        diff = piv.diff().abs().mask(pitm > 0)
+        ch = diff.sum(axis=1).drop(labels=[1], errors="ignore").dropna()
         laps_n = grp["lap"].max()
         pos_changes[rnd] = float(ch.sum() / max(laps_n - 1, 1))
     rates = list(pos_changes.values())
@@ -287,7 +294,7 @@ def main():
             "deg_per_lap_s": round(float(np.clip(deg_round.get(int(r["round"]), deg_coef + FUEL_PRIOR),
                                                  0.01, 0.12)), 5),
             "pit_loss_s": round(pit_loss[cid], 2),
-            "overtake_difficulty": round(float(np.clip(1.0 - norm + type_prior, 0.05, 1.0)), 3),
+            "overtake_difficulty": round(float(np.clip(1.0 - norm + type_prior, 0.05, OVERTAKE_CAP)), 3),
             "sc_prob_per_lap": round(float(np.clip(sc_laps / max(int(r["laps"]), 1), 0.002, 0.06)), 5),
             "fuel_effect_s": FUEL_PRIOR,
         }
@@ -301,11 +308,13 @@ def main():
              "points_fastest_lap", "points_sprint", "drs_window_s", "drs_gain_s",
              "dirty_air_window_s", "dirty_air_penalty_s", "sc_delta_s", "sc_gap_compression",
              "sc_laps_min", "sc_laps_max", "overtake_base_prob", "overtake_pace_gain",
-             "min_stops", "max_stops", "stint_base", "compound_probs", "season_mean_round")
+             "min_stops", "max_stops", "stint_base", "compound_probs", "season_mean_round",
+             "overtake_diff_cap")
     extra = {k: v for k, v in old_global.items() if k not in known}
     global_params = {
         "season": 2025,
         "season_mean_round": season_mean_round,
+        "overtake_diff_cap": OVERTAKE_CAP,
         "engine_share_assumption": ENGINE_SHARE,
         "fuel_prior_s_per_lap": FUEL_PRIOR,
         "points_race": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],

@@ -82,36 +82,36 @@ Jolpica + resultats f1db). Convention: un ecart de rythme negatif = plus rapide.
 - quali_base_s: meilleur temps qualif median observe (s).
 - deg_per_lap_s: degradation estimee des pneus (s/tour perdu avec l'usure).
 - pit_loss_s: temps perdu aux stands (duree mediane + marge de trafic).
-- overtake_difficulty: 1 = tres dur de doubler, 0 = facile. Calcule sur le taux reel de changements de position.
+- overtake_difficulty: 1 = tres dur de doubler, 0 = facile. Calcule sur le taux reel de changements de position en piste, hors tours d'arret aux stands, +0.25 si circuit urbain, plafonne a overtake_diff_cap.
 - sc_prob_per_lap: probabilite d'une neutralisation par tour (estimee sur les SC reelles 2025).
 - fuel_effect_s: effet carburant: s/tour gagnes quand le reservoir s'allege (applique en course).
 
 | circuit | nom | type | base_lap_s | quali_base_s | deg/tour | pit_loss_s | overtake_diff | sc_prob/tour |
 |---|---|---|---|---|---|---|---|---|
-| austin | Americas | RACE | 100.105 | 93.16 | 0.0609 | 25.81 | 0.663 | 0.05357 |
+| austin | Americas | RACE | 100.105 | 93.16 | 0.0609 | 25.81 | 0.598 | 0.05357 |
 | bahrain | Bahrain | RACE | 98.429 | 91.237 | 0.05651 | 26.6 | 0.05 | 0.06 |
-| baku | Baku | STREET | 106.044 | 101.788 | 0.0476 | 22.47 | 1.0 | 0.06 |
-| catalunya | Catalunya | RACE | 81.07 | 72.463 | 0.1058 | 23.96 | 0.478 | 0.06 |
-| hungaroring | Hungaroring | RACE | 82.276 | 75.641 | 0.05133 | 23.34 | 0.638 | 0.01429 |
-| imola | Enzo e Dino Ferrari | RACE | 81.66 | 75.51 | 0.06052 | 32.12 | 0.531 | 0.06 |
-| interlagos | José Carlos Pace | RACE | 74.764 | 69.985 | 0.09808 | 25.29 | 0.236 | 0.06 |
-| jeddah | Jeddah | STREET | 94.397 | 88.106 | 0.03144 | 22.63 | 1.0 | 0.06 |
-| las-vegas | Las Vegas | STREET | 96.113 | 112.161 | 0.01652 | 23.44 | 0.991 | 0.06 |
-| lusail | Lusail | RACE | 86.165 | 80.348 | 0.01 | 30.74 | 0.751 | 0.06 |
-| marina-bay | Marina Bay | STREET | 97.949 | 90.048 | 0.05261 | 25.88 | 0.896 | 0.01613 |
-| melbourne | Melbourne | STREET | 91.993 | 75.98 | 0.01 | 18.02 | 1.0 | 0.06 |
-| mexico-city | Hermanos Rodríguez | RACE | 82.703 | 76.638 | 0.07605 | 24.5 | 0.684 | 0.04225 |
-| miami | Miami | STREET | 92.28 | 86.965 | 0.03182 | 24.17 | 1.0 | 0.06 |
-| monaco | Monaco | STREET | 77.264 | 71.245 | 0.03669 | 26.12 | 1.0 | 0.06 |
-| montreal | Gilles Villeneuve | STREET | 76.78 | 71.997 | 0.05748 | 25.4 | 0.804 | 0.06 |
-| monza | Monza | RACE | 83.569 | 79.439 | 0.0288 | 26.72 | 0.594 | 0.01887 |
-| shanghai | Shanghai | RACE | 97.708 | 91.564 | 0.01 | 24.52 | 0.503 | 0.01786 |
-| silverstone | Silverstone | RACE | 103.989 | 85.728 | 0.01 | 30.71 | 0.304 | 0.06 |
-| spa-francorchamps | Spa-Francorchamps | RACE | 107.431 | 101.43 | 0.01 | 25.48 | 0.613 | 0.06 |
-| spielberg | Red Bull Ring | RACE | 70.723 | 65.058 | 0.08427 | 23.48 | 0.664 | 0.04286 |
-| suzuka | Suzuka | RACE | 93.196 | 87.767 | 0.01 | 25.32 | 0.69 | 0.01887 |
-| yas-marina | Yas Marina | RACE | 89.653 | 83.016 | 0.04409 | 23.6 | 0.279 | 0.01724 |
-| zandvoort | Zandvoort | RACE | 76.085 | 69.472 | 0.05858 | 19.81 | 0.742 | 0.06 |
+| baku | Baku | STREET | 106.044 | 101.788 | 0.0476 | 22.47 | 0.998 | 0.06 |
+| catalunya | Catalunya | RACE | 81.07 | 72.463 | 0.1058 | 23.96 | 0.474 | 0.06 |
+| hungaroring | Hungaroring | RACE | 82.276 | 75.641 | 0.05133 | 23.34 | 0.613 | 0.01429 |
+| imola | Enzo e Dino Ferrari | RACE | 81.66 | 75.51 | 0.06052 | 32.12 | 0.457 | 0.06 |
+| interlagos | José Carlos Pace | RACE | 74.764 | 69.985 | 0.09808 | 25.29 | 0.187 | 0.06 |
+| jeddah | Jeddah | STREET | 94.397 | 88.106 | 0.03144 | 22.63 | 0.957 | 0.06 |
+| las-vegas | Las Vegas | STREET | 96.113 | 112.161 | 0.01652 | 23.44 | 0.979 | 0.06 |
+| lusail | Lusail | RACE | 86.165 | 80.348 | 0.01 | 30.74 | 0.812 | 0.06 |
+| marina-bay | Marina Bay | STREET | 97.949 | 90.048 | 0.05261 | 25.88 | 0.886 | 0.01613 |
+| melbourne | Melbourne | STREET | 91.993 | 75.98 | 0.01 | 18.02 | 1.126 | 0.06 |
+| mexico-city | Hermanos Rodríguez | RACE | 82.703 | 76.638 | 0.07605 | 24.5 | 0.61 | 0.04225 |
+| miami | Miami | STREET | 92.28 | 86.965 | 0.03182 | 24.17 | 1.119 | 0.06 |
+| monaco | Monaco | STREET | 77.264 | 71.245 | 0.03669 | 26.12 | 1.25 | 0.06 |
+| montreal | Gilles Villeneuve | STREET | 76.78 | 71.997 | 0.05748 | 25.4 | 0.774 | 0.06 |
+| monza | Monza | RACE | 83.569 | 79.439 | 0.0288 | 26.72 | 0.567 | 0.01887 |
+| shanghai | Shanghai | RACE | 97.708 | 91.564 | 0.01 | 24.52 | 0.474 | 0.01786 |
+| silverstone | Silverstone | RACE | 103.989 | 85.728 | 0.01 | 30.71 | 0.474 | 0.06 |
+| spa-francorchamps | Spa-Francorchamps | RACE | 107.431 | 101.43 | 0.01 | 25.48 | 0.644 | 0.06 |
+| spielberg | Red Bull Ring | RACE | 70.723 | 65.058 | 0.08427 | 23.48 | 0.66 | 0.04286 |
+| suzuka | Suzuka | RACE | 93.196 | 87.767 | 0.01 | 25.32 | 0.719 | 0.01887 |
+| yas-marina | Yas Marina | RACE | 89.653 | 83.016 | 0.04409 | 23.6 | 0.243 | 0.01724 |
+| zandvoort | Zandvoort | RACE | 76.085 | 69.472 | 0.05858 | 19.81 | 0.713 | 0.06 |
 
 ## Parametres globaux (params/global.json)
 
@@ -139,6 +139,7 @@ Jolpica + resultats f1db). Convention: un ecart de rythme negatif = plus rapide.
 |---|---|
 | season | 2025 |
 | season_mean_round | 12.824 |
+| overtake_diff_cap | 1.3 |
 | engine_share_assumption | 0.35 |
 | fuel_prior_s_per_lap | 0.06 |
 | points_race | [25, 18, 15, 12, 10, 8, 6, 4, 2, 1] |
