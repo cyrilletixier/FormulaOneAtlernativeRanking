@@ -1,0 +1,62 @@
+{
+  "alpine": {
+    "chassis_pace_s": 2.8365,
+    "engine_pace_s": 1.5273,
+    "quali_pace_s": 4.0691,
+    "dnf_rate_mechanical": 0.1042
+  },
+  "aston-martin": {
+    "chassis_pace_s": 3.0078,
+    "engine_pace_s": 1.3324,
+    "quali_pace_s": 3.8589,
+    "dnf_rate_mechanical": 0.1458
+  },
+  "ferrari": {
+    "chassis_pace_s": 2.0091,
+    "engine_pace_s": 1.4002,
+    "quali_pace_s": 3.3568,
+    "dnf_rate_mechanical": 0.125
+  },
+  "haas": {
+    "chassis_pace_s": 2.8903,
+    "engine_pace_s": 1.4002,
+    "quali_pace_s": 4.0147,
+    "dnf_rate_mechanical": 0.0417
+  },
+  "kick-sauber": {
+    "chassis_pace_s": 2.9015,
+    "engine_pace_s": 1.4002,
+    "quali_pace_s": 4.1401,
+    "dnf_rate_mechanical": 0.1458
+  },
+  "mclaren": {
+    "chassis_pace_s": 1.7047,
+    "engine_pace_s": 1.3324,
+    "quali_pace_s": 2.7446,
+    "dnf_rate_mechanical": 0.1042
+  },
+  "mercedes": {
+    "chassis_pace_s": 2.2812,
+    "engine_pace_s": 1.3324,
+    "quali_pace_s": 3.2663,
+    "dnf_rate_mechanical": 0.0833
+  },
+  "racing-bulls": {
+    "chassis_pace_s": 2.764,
+    "engine_pace_s": 1.3758,
+    "quali_pace_s": 3.5821,
+    "dnf_rate_mechanical": 0.1458
+  },
+  "red-bull": {
+    "chassis_pace_s": 2.3463,
+    "engine_pace_s": 1.3758,
+    "quali_pace_s": 3.3686,
+    "dnf_rate_mechanical": 0.0625
+  },
+  "williams": {
+    "chassis_pace_s": 2.9043,
+    "engine_pace_s": 1.3324,
+    "quali_pace_s": 3.7218,
+    "dnf_rate_mechanical": 0.1458
+  }
+}
