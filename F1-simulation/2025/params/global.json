@@ -1,0 +1,55 @@
+{
+  "season": 2025,
+  "season_mean_round": 12.824,
+  "engine_share_assumption": 0.35,
+  "fuel_prior_s_per_lap": 0.06,
+  "points_race": [
+    25,
+    18,
+    15,
+    12,
+    10,
+    8,
+    6,
+    4,
+    2,
+    1
+  ],
+  "points_fastest_lap": 1,
+  "points_sprint": [
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "drs_window_s": 1.0,
+  "drs_gain_s": 0.64,
+  "dirty_air_window_s": 1.2,
+  "dirty_air_penalty_s": 0.298,
+  "sc_delta_s": 2.5,
+  "sc_gap_compression": 0.2,
+  "sc_laps_min": 2,
+  "sc_laps_max": 4,
+  "overtake_base_prob": 0.282,
+  "overtake_pace_gain": 0.69,
+  "min_stops": 1,
+  "max_stops": 3,
+  "stint_base": {
+    "SOFT": 18,
+    "MEDIUM": 28,
+    "HARD": 38
+  },
+  "compound_probs": {
+    "SOFT": 0.25,
+    "MEDIUM": 0.45,
+    "HARD": 0.3
+  },
+  "noise_scale": 0.8,
+  "noise_scale_quali": 0.574,
+  "dnf_scale": 0.2,
+  "deg_scale": 1.117
+}
