@@ -110,14 +110,15 @@ def main():
     ].copy()
     clean["time_adj"] = clean["time_s"] + FUEL_PRIOR * clean["lap"]
     clean["round_c"] = clean["round"] - float(clean["round"].mean())
+    clean["round_c2"] = clean["round_c"] ** 2
     print(f"tours propres pour le fit: {len(clean)} / {len(df)}")
 
     # ---------- fit pace course ----------
-    # round_c en interaction avec constructor_id = courbe de developpement de chaque
-    # voiture au fil de la saison (pente en s/tour par manche, centree sur la moyenne)
-    X, names = design_matrix(clean, ["circuit_id", "driver_id"], ["tyre_age", "round_c"],
+    # round_c (lineaire) et round_c2 (quadratique) en interaction avec constructor_id =
+    # courbe de developpement de chaque voiture au fil de la saison, centree sur la moyenne
+    X, names = design_matrix(clean, ["circuit_id", "driver_id"], ["tyre_age", "round_c", "round_c2"],
                              interactions=[("driver_id", "tyre_age"), ("circuit_id", "tyre_age"),
-                                           ("constructor_id", "round_c")])
+                                           ("constructor_id", "round_c"), ("constructor_id", "round_c2")])
     y = clean["time_adj"].values
     coef = fit_ols(X, y)
     resid = y - X @ coef
@@ -126,7 +127,9 @@ def main():
     driver_deg = {n.split("*")[0][len("driver_id_"):]: float(v) for n, v in zip(names, coef)
                   if n.startswith("driver_id_") and "*" in n}
     car_dev = {n.split("*")[0][len("constructor_id_"):]: float(v) for n, v in zip(names, coef)
-               if n.startswith("constructor_id_") and "*round_c" in n}
+               if n.startswith("constructor_id_") and "*round_c" in n and "round_c2" not in n}
+    car_dev2 = {n.split("*")[0][len("constructor_id_"):]: float(v) for n, v in zip(names, coef)
+                if n.startswith("constructor_id_") and "*round_c2" in n}
     season_mean_round = round(float(clean["round"].mean()), 3)
     deg_coef = float(coef[names.index("tyre_age")])
     mean_deg = deg_coef + float(np.mean(list(driver_deg.values()))) if driver_deg else deg_coef
@@ -169,9 +172,14 @@ def main():
     # ---------- qualifs ----------
     q = quali.dropna(subset=["best_s"]).merge(
         races[["round", "circuit_id"]], on="round", how="left")
-    Xq, nq = design_matrix(q, ["circuit_id", "driver_id"], [])
+    q["round_c"] = q["round"] - float(q["round"].mean())
+    # developpement en qualif: pente propre a chaque ecurie selon la manche
+    Xq, nq = design_matrix(q, ["circuit_id", "driver_id"], ["round_c"],
+                           interactions=[("constructor_id", "round_c")])
     cq = fit_ols(Xq, q["best_s"].values)
     q_combined = extract(cq, nq, "driver_id")
+    q_dev = {n.split("*")[0][len("constructor_id_"):]: float(v) for n, v in zip(nq, cq)
+             if n.startswith("constructor_id_") and "*round_c" in n}
     seat_q = q.groupby(["constructor_id", "driver_id"]).size()
     q_car: dict[str, float] = {}
     for ctor in entrants["constructor_id"].unique():
@@ -221,6 +229,8 @@ def main():
             "engine_pace_s": round(engine_pace.get(e, 0.0), 4),
             "quali_pace_s": round(q_car.get(ctor, 0.0), 4),
             "dev_per_round_s": round(car_dev.get(ctor, 0.0), 5),
+            "dev2_per_round2_s": round(car_dev2.get(ctor, 0.0), 6),
+            "quali_dev_per_round_s": round(q_dev.get(ctor, 0.0), 5),
             "dnf_rate_mechanical": 0.0,
         }
     ret = results[results["retired"] == 1].copy()

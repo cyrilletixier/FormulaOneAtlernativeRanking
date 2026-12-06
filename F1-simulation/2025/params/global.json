@@ -28,15 +28,15 @@
     1
   ],
   "drs_window_s": 1.0,
-  "drs_gain_s": 0.64,
+  "drs_gain_s": 0.5688798674941065,
   "dirty_air_window_s": 1.2,
-  "dirty_air_penalty_s": 0.298,
+  "dirty_air_penalty_s": 0.3146418179869651,
   "sc_delta_s": 2.5,
   "sc_gap_compression": 0.2,
   "sc_laps_min": 2,
   "sc_laps_max": 4,
-  "overtake_base_prob": 0.282,
-  "overtake_pace_gain": 0.69,
+  "overtake_base_prob": 0.3085295132994651,
+  "overtake_pace_gain": 0.714302206933498,
   "min_stops": 1,
   "max_stops": 3,
   "stint_base": {
@@ -49,8 +49,13 @@
     "MEDIUM": 0.45,
     "HARD": 0.3
   },
-  "noise_scale": 0.8,
-  "noise_scale_quali": 0.574,
+  "noise_scale": 0.7999999999999998,
+  "noise_scale_quali": 0.6181076382994652,
   "dnf_scale": 0.2,
-  "deg_scale": 1.117
+  "deg_scale": 1.1083229247927664,
+  "tuned": {
+    "objective": 36.11,
+    "n_runs": 300,
+    "seconds": 99.4
+  }
 }

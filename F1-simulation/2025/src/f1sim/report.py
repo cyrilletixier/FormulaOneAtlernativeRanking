@@ -31,7 +31,9 @@ CAR_DOC = {
     "chassis_pace_s": "rythme du chassis seul (s/tour, negatif = rapide), apres retrait de la part moteur.",
     "engine_pace_s": "part moteur dans le rythme de la voiture (s/tour).",
     "quali_pace_s": "rythme qualif de la voiture (s/tour, negatif = rapide).",
-    "dev_per_round_s": "developpement en cours de saison: pente de rythme (s/tour par manche, negatif = la voiture progresse). Estimee par regression (constructor x manche centree).",
+    "dev_per_round_s": "developpement en cours de saison: pente de rythme course (s/tour par manche, negatif = la voiture progresse). Estimee par regression (constructor x manche centree).",
+    "dev2_per_round2_s": "terme quadratique de la courbe de developpement course (s/tour par manche au carre).",
+    "quali_dev_per_round_s": "pente de developpement en qualifications (s/tour par manche), appliquee a la grille de chaque manche.",
     "dnf_rate_mechanical": "taux d'abandon non-moteur attribue au chassis (accidents, etc.) / course.",
 }
 ENGINE_DOC = {
@@ -129,8 +131,10 @@ def main():
         _doc_section(CAR_DOC, list(CAR_DOC)),
         "",
         _table([[c] + [cars[c].get(k, "") for k in ["chassis_pace_s", "engine_pace_s",
-                 "quali_pace_s", "dev_per_round_s", "dnf_rate_mechanical"]] for c in sorted(cars)],
-               ["voiture", "chassis_pace_s", "engine_pace_s", "quali_pace_s", "dev/manche", "dnf_meca"]),
+                 "quali_pace_s", "dev_per_round_s", "dev2_per_round2_s", "quali_dev_per_round_s",
+                 "dnf_rate_mechanical"]] for c in sorted(cars)],
+               ["voiture", "chassis_pace_s", "engine_pace_s", "quali_pace_s", "dev/manche",
+                "dev2/manche2", "quali_dev/manche", "dnf_meca"]),
         "",
         "## Moteurs (params/engines.json)",
         "",

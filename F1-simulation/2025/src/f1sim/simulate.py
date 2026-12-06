@@ -79,12 +79,18 @@ def build_vectors(params: SimParams, driver_ids: list[str], car_of: dict[str, st
     dnf = np.array([params.drivers[d]["dnf_rate"] for d in driver_ids], dtype=float)
     car_pace = np.array([params.cars[car_of[d]]["chassis_pace_s"] + params.cars[car_of[d]]["engine_pace_s"]
                          for d in driver_ids], dtype=float)
+    car_quali = np.array([params.cars[car_of[d]]["quali_pace_s"] for d in driver_ids], dtype=float)
     if round_number is not None:
         mean_r = params.glob.get("season_mean_round", 12.5)
+        dr = float(round_number) - float(mean_r)
         car_pace = car_pace + np.array(
             [params.cars[car_of[d]].get("dev_per_round_s", 0.0) for d in driver_ids],
-            dtype=float) * (float(round_number) - float(mean_r))
-    car_quali = np.array([params.cars[car_of[d]]["quali_pace_s"] for d in driver_ids], dtype=float)
+            dtype=float) * dr + np.array(
+            [params.cars[car_of[d]].get("dev2_per_round2_s", 0.0) for d in driver_ids],
+            dtype=float) * dr * dr
+        car_quali = car_quali + np.array(
+            [params.cars[car_of[d]].get("quali_dev_per_round_s", 0.0) for d in driver_ids],
+            dtype=float) * dr
     car_dnf = np.array([params.cars[car_of[d]]["dnf_rate_mechanical"] for d in driver_ids], dtype=float)
     eng_pace = np.array([params.engines[ctor_eng[car_of[d]]]["pace_s"] for d in driver_ids], dtype=float)
     eng_dnf = np.array([params.engines[ctor_eng[car_of[d]]]["dnf_rate"] for d in driver_ids], dtype=float)

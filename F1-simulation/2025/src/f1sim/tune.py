@@ -78,7 +78,7 @@ def main():
     args = ap.parse_args()
 
     base = load_base()
-    x0 = np.array([d for _, _, _, d in KNOBS], dtype=float)
+    x0 = np.array([base.get(n, d) for n, _, _, d in KNOBS], dtype=float)
     lo = np.array([k[1] for k in KNOBS])
     hi = np.array([k[2] for k in KNOBS])
     cache: dict = {}

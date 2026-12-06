@@ -17,48 +17,50 @@ Jolpica + resultats f1db). Convention: un ecart de rythme negatif = plus rapide.
 
 | pilote | pace_race_s | pace_quali_s | consistency_s | tyre_mgmt | dnf_rate | start_skill | overtake_skill |
 |---|---|---|---|---|---|---|---|
-| Alexander Albon | 0.0997 | 0.2749 | 0.9176 | 0.4249 | 0.1667 | -0.098 | -0.3637 |
-| Carlos Sainz | -0.1039 | -0.2749 | 0.8358 | 0.8792 | 0.2083 | -0.098 | -0.3637 |
-| Charles Leclerc | -0.2314 | -0.2625 | 0.7859 | 1.4638 | 0.125 | -0.098 | 0.0757 |
-| Esteban Ocon | 0.0409 | 0.0628 | 0.8901 | 0.8896 | 0.0417 | -0.098 | -0.3637 |
-| Fernando Alonso | -0.0449 | -0.3297 | 0.8127 | 0.6374 | 0.2083 | -0.098 | -0.3637 |
-| Franco Colapinto | 0.0478 | 0.3106 | 0.9094 | 1.4307 | 0.0556 | -0.098 | -0.3637 |
-| Gabriel Bortoleto | -0.0732 | 0.0787 | 0.8414 | 1.4608 | 0.2083 | -1.1248 | 0.068 |
-| George Russell | -0.1063 | -0.3123 | 0.7655 | 0.9656 | 0.0 | -2.1891 | -0.5345 |
-| Isack Hadjar | -0.203 | -0.1779 | 0.7753 | 1.3858 | 0.125 | -0.098 | -0.3637 |
-| Jack Doohan | 0.2012 | 0.0004 | 0.6782 | 1.1056 | 0.3333 | 2.1162 | 1.1741 |
-| Andrea Kimi Antonelli | 0.1159 | 0.3123 | 0.7547 | 0.9965 | 0.1667 | -0.098 | -0.3637 |
-| Lance Stroll | 0.0429 | 0.344 | 0.8315 | 1.0165 | 0.125 | 2.3175 | 2.0128 |
-| Lando Norris | -0.0171 | -0.0316 | 0.7713 | 0.8346 | 0.125 | -0.836 | -0.9431 |
-| Lewis Hamilton | 0.2312 | 0.2625 | 0.8174 | 0.9971 | 0.125 | -0.098 | -0.3637 |
-| Liam Lawson | 0.6385 | 0.3677 | 0.8539 | 0.7288 | 0.2083 | -0.098 | -0.3637 |
-| Max Verstappen | -0.5824 | -0.5245 | 0.7403 | 0.9029 | 0.0417 | -0.098 | -0.3637 |
-| Nico Hülkenberg | 0.0721 | -0.0754 | 0.9516 | 0.9183 | 0.1667 | 1.699 | 3.3781 |
-| Oliver Bearman | -0.0424 | -0.0628 | 0.8805 | 0.931 | 0.125 | -0.098 | -0.3637 |
-| Oscar Piastri | 0.0177 | 0.0316 | 0.7687 | 0.7886 | 0.0833 | -0.6114 | -0.5035 |
-| Pierre Gasly | -0.0751 | -0.233 | 0.7369 | 1.3301 | 0.125 | -0.098 | -0.3637 |
-| Yuki Tsunoda | 0.5726 | 0.5644 | 0.8899 | 0.9122 | 0.0417 | -0.098 | -0.3637 |
+| Alexander Albon | 0.1037 | 0.2749 | 0.9144 | 0.4094 | 0.1667 | -0.098 | -0.3637 |
+| Carlos Sainz | -0.1081 | -0.2749 | 0.8348 | 0.873 | 0.2083 | -0.098 | -0.3637 |
+| Charles Leclerc | -0.2205 | -0.2625 | 0.7846 | 1.4628 | 0.125 | -0.098 | 0.0757 |
+| Esteban Ocon | 0.0413 | 0.0565 | 0.8917 | 0.8853 | 0.0417 | -0.098 | -0.3637 |
+| Fernando Alonso | -0.0422 | -0.3286 | 0.8121 | 0.6363 | 0.2083 | -0.098 | -0.3637 |
+| Franco Colapinto | 0.008 | 0.2599 | 0.9088 | 1.4056 | 0.0556 | -0.098 | -0.3637 |
+| Gabriel Bortoleto | -0.0724 | 0.0786 | 0.8389 | 1.4651 | 0.2083 | -1.1248 | 0.068 |
+| George Russell | -0.1078 | -0.3123 | 0.7641 | 0.9652 | 0.0 | -2.1891 | -0.5345 |
+| Isack Hadjar | -0.209 | -0.1938 | 0.7755 | 1.3888 | 0.125 | -0.098 | -0.3637 |
+| Jack Doohan | 0.3365 | 0.1525 | 0.6692 | 1.1387 | 0.3333 | 2.1162 | 1.1741 |
+| Andrea Kimi Antonelli | 0.1175 | 0.3123 | 0.7554 | 0.9909 | 0.1667 | -0.098 | -0.3637 |
+| Lance Stroll | 0.0403 | 0.3429 | 0.8315 | 1.0247 | 0.125 | 2.3175 | 2.0128 |
+| Lando Norris | -0.0204 | -0.0316 | 0.7694 | 0.8452 | 0.125 | -0.836 | -0.9431 |
+| Lewis Hamilton | 0.2203 | 0.2625 | 0.808 | 1.0486 | 0.125 | -0.098 | -0.3637 |
+| Liam Lawson | 0.6111 | 0.4088 | 0.8565 | 0.7245 | 0.2083 | -0.098 | -0.3637 |
+| Max Verstappen | -0.577 | -0.512 | 0.7396 | 0.8996 | 0.0417 | -0.098 | -0.3637 |
+| Nico Hülkenberg | 0.0713 | -0.0754 | 0.951 | 0.9233 | 0.1667 | 1.699 | 3.3781 |
+| Oliver Bearman | -0.0429 | -0.0565 | 0.8799 | 0.9281 | 0.125 | -0.098 | -0.3637 |
+| Oscar Piastri | 0.0211 | 0.0316 | 0.7682 | 0.781 | 0.0833 | -0.6114 | -0.5035 |
+| Pierre Gasly | -0.0663 | -0.233 | 0.725 | 1.2926 | 0.125 | -0.098 | -0.3637 |
+| Yuki Tsunoda | 0.5687 | 0.5462 | 0.8872 | 0.9115 | 0.0417 | -0.098 | -0.3637 |
 
 ## Voitures / chassis (params/cars.json)
 
 - chassis_pace_s: rythme du chassis seul (s/tour, negatif = rapide), apres retrait de la part moteur.
 - engine_pace_s: part moteur dans le rythme de la voiture (s/tour).
 - quali_pace_s: rythme qualif de la voiture (s/tour, negatif = rapide).
-- dev_per_round_s: developpement en cours de saison: pente de rythme (s/tour par manche, negatif = la voiture progresse). Estimee par regression (constructor x manche centree).
+- dev_per_round_s: developpement en cours de saison: pente de rythme course (s/tour par manche, negatif = la voiture progresse). Estimee par regression (constructor x manche centree).
+- dev2_per_round2_s: terme quadratique de la courbe de developpement course (s/tour par manche au carre).
+- quali_dev_per_round_s: pente de developpement en qualifications (s/tour par manche), appliquee a la grille de chaque manche.
 - dnf_rate_mechanical: taux d'abandon non-moteur attribue au chassis (accidents, etc.) / course.
 
-| voiture | chassis_pace_s | engine_pace_s | quali_pace_s | dev/manche | dnf_meca |
-|---|---|---|---|---|---|
-| alpine | 2.8251 | 1.5212 | 4.0691 | 0.00263 | 0.1042 |
-| aston-martin | 3.0004 | 1.3307 | 3.8589 | -0.02585 | 0.1458 |
-| ferrari | 2.0147 | 1.397 | 3.3568 | 0.00207 | 0.125 |
-| haas | 2.8899 | 1.397 | 4.0147 | -0.02236 | 0.0417 |
-| kick-sauber | 2.8784 | 1.397 | 4.1401 | -0.03491 | 0.1458 |
-| mclaren | 1.7052 | 1.3307 | 2.7446 | 0.00476 | 0.1042 |
-| mercedes | 2.2771 | 1.3307 | 3.2663 | -0.01153 | 0.0833 |
-| racing-bulls | 2.7612 | 1.3741 | 3.5821 | -0.01552 | 0.1458 |
-| red-bull | 2.3424 | 1.3741 | 3.3686 | -0.01409 | 0.0625 |
-| williams | 2.9028 | 1.3307 | 3.7218 | -0.01676 | 0.1458 |
+| voiture | chassis_pace_s | engine_pace_s | quali_pace_s | dev/manche | dev2/manche2 | quali_dev/manche | dnf_meca |
+|---|---|---|---|---|---|---|---|
+| alpine | 2.7276 | 1.4687 | 4.0646 | 0.01397 | 0.009147 | 0.03438 | 0.1042 |
+| aston-martin | 2.7943 | 1.2324 | 3.8537 | -0.0185 | 0.012275 | -0.00225 | 0.1458 |
+| ferrari | 1.7298 | 1.2786 | 3.3521 | 0.01028 | 0.014199 | 0.04398 | 0.125 |
+| haas | 2.7421 | 1.2786 | 4.0132 | -0.01512 | 0.01153 | 0.00037 | 0.0417 |
+| kick-sauber | 2.6516 | 1.2786 | 4.1357 | -0.0267 | 0.013172 | 0.01761 | 0.1458 |
+| mclaren | 1.4769 | 1.2324 | 2.7403 | 0.01233 | 0.012745 | 0.00874 | 0.1042 |
+| mercedes | 2.0989 | 1.2324 | 3.2619 | -0.00424 | 0.011739 | 0.02735 | 0.0833 |
+| racing-bulls | 2.5655 | 1.2773 | 3.5862 | -0.00797 | 0.012139 | -0.008 | 0.1458 |
+| red-bull | 2.1788 | 1.2773 | 3.3517 | -0.00702 | 0.011312 | 0.0229 | 0.0625 |
+| williams | 2.7851 | 1.2324 | 3.7172 | -0.00947 | 0.010571 | 0.03576 | 0.1458 |
 
 ## Moteurs (params/engines.json)
 
@@ -67,10 +69,10 @@ Jolpica + resultats f1db). Convention: un ecart de rythme negatif = plus rapide.
 
 | moteur | pace_s | dnf_rate |
 |---|---|---|
-| ferrari | 3.9913 | 0.0556 |
-| honda-rbpt | 3.9259 | 0.0 |
-| mercedes | 3.8021 | 0.0312 |
-| renault | 4.3462 | 0.0417 |
+| ferrari | 3.6531 | 0.0556 |
+| honda-rbpt | 3.6494 | 0.0 |
+| mercedes | 3.5212 | 0.0312 |
+| renault | 4.1962 | 0.0417 |
 
 ## Circuits (params/circuits.json)
 
@@ -146,20 +148,21 @@ Jolpica + resultats f1db). Convention: un ecart de rythme negatif = plus rapide.
 | points_fastest_lap | 1 |
 | points_sprint | [8, 7, 6, 5, 4, 3, 2, 1] |
 | drs_window_s | 1.0 |
-| drs_gain_s | 0.64 |
+| drs_gain_s | 0.5688798674941065 |
 | dirty_air_window_s | 1.2 |
-| dirty_air_penalty_s | 0.298 |
+| dirty_air_penalty_s | 0.3146418179869651 |
 | sc_delta_s | 2.5 |
 | sc_gap_compression | 0.2 |
 | sc_laps_min | 2 |
 | sc_laps_max | 4 |
-| overtake_base_prob | 0.282 |
-| overtake_pace_gain | 0.69 |
+| overtake_base_prob | 0.3085295132994651 |
+| overtake_pace_gain | 0.714302206933498 |
 | min_stops | 1 |
 | max_stops | 3 |
 | stint_base | {'SOFT': 18, 'MEDIUM': 28, 'HARD': 38} |
 | compound_probs | {'SOFT': 0.25, 'MEDIUM': 0.45, 'HARD': 0.3} |
-| noise_scale | 0.8 |
-| noise_scale_quali | 0.574 |
+| noise_scale | 0.7999999999999998 |
+| noise_scale_quali | 0.6181076382994652 |
 | dnf_scale | 0.2 |
-| deg_scale | 1.117 |
+| deg_scale | 1.1083229247927664 |
+| tuned | {'objective': 36.11, 'n_runs': 300, 'seconds': 99.4} |

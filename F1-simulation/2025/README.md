@@ -87,8 +87,9 @@ documenté en détail dans docs/PARAMETRES.md.
 
 ## Evolution des voitures en cours de saison
 
-Chaque voiture a un paramètre `dev_per_round_s` (pente de rythme en s/tour par manche,
-négatif = la voiture progresse), estimé par régression sur les temps réels 2025
-(interaction écurie x numéro de manche centré sur `season_mean_round`). La simulation
-applique cette courbe à chaque Grand Prix, donc une voiture qui a beaucoup développé
-est plus rapide en fin de saison, comme dans la réalité.
+Chaque voiture a des paramètres de développement estimés par régression sur les temps
+réels 2025 (interactions écurie x numéro de manche centré sur `season_mean_round`) :
+`dev_per_round_s` et `dev2_per_round2_s` pour la course (courbe linéaire + quadratique),
+`quali_dev_per_round_s` pour les qualifications. La simulation applique ces courbes à
+chaque Grand Prix, donc une voiture qui a beaucoup développé est plus rapide en fin de
+saison, comme dans la réalité, sur la grille comme en course.
