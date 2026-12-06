@@ -31,6 +31,9 @@ def _indent(line: str) -> int:
 
 
 def load(text: str):
+    import re
+    # le connecteur GitHub peut préfixer le contenu d'une ligne "successfully downloaded ... (SHA: ...)"
+    text = re.sub(r"successfully downloaded text file \(SHA: [0-9a-f]+\)", "", text)
     lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
     if lines and lines[0].startswith("successfully downloaded"):
         lines = lines[1:]
