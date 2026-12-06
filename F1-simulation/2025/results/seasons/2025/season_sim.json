@@ -1,0 +1,269 @@
+{
+  "simulation": {
+    "n_runs": 2000,
+    "seed": 42,
+    "backend": "numpy",
+    "seconds": 11.01,
+    "driver_points_mean": {
+      "alexander-albon": 55.4405,
+      "carlos-sainz-jr": 62.0555,
+      "charles-leclerc": 236.179,
+      "esteban-ocon": 31.712,
+      "fernando-alonso": 65.981,
+      "franco-colapinto": 16.7885,
+      "gabriel-bortoleto": 28.24,
+      "george-russell": 226.485,
+      "isack-hadjar": 71.0495,
+      "jack-doohan": 8.7615,
+      "kimi-antonelli": 133.9915,
+      "lance-stroll": 31.9625,
+      "lando-norris": 431.656,
+      "lewis-hamilton": 138.8585,
+      "liam-lawson": 27.7185,
+      "max-verstappen": 372.5155,
+      "nico-hulkenberg": 43.91,
+      "oliver-bearman": 38.0685,
+      "oscar-piastri": 444.519,
+      "pierre-gasly": 38.218,
+      "yuki-tsunoda": 39.336
+    },
+    "driver_points_std": {
+      "alexander-albon": 18.27669170692552,
+      "carlos-sainz-jr": 18.136439004115445,
+      "charles-leclerc": 29.42277959336949,
+      "esteban-ocon": 16.571634077543468,
+      "fernando-alonso": 19.058951676312105,
+      "franco-colapinto": 12.960006471834804,
+      "gabriel-bortoleto": 16.087585275609264,
+      "george-russell": 26.662028711259012,
+      "isack-hadjar": 19.54525645137459,
+      "jack-doohan": 8.380669290098494,
+      "kimi-antonelli": 23.767739222525982,
+      "lance-stroll": 17.362087828081048,
+      "lando-norris": 41.82020640790765,
+      "lewis-hamilton": 25.05610659599771,
+      "liam-lawson": 15.637143529110423,
+      "max-verstappen": 35.21381489912731,
+      "nico-hulkenberg": 18.72348525248438,
+      "oliver-bearman": 17.439375210998815,
+      "oscar-piastri": 41.825609846121786,
+      "pierre-gasly": 16.593537175659687,
+      "yuki-tsunoda": 17.976459718198132
+    },
+    "champion_prob": {
+      "alexander-albon": 0.0,
+      "carlos-sainz-jr": 0.0,
+      "charles-leclerc": 0.0,
+      "esteban-ocon": 0.0,
+      "fernando-alonso": 0.0,
+      "franco-colapinto": 0.0,
+      "gabriel-bortoleto": 0.0,
+      "george-russell": 0.0,
+      "isack-hadjar": 0.0,
+      "jack-doohan": 0.0,
+      "kimi-antonelli": 0.0,
+      "lance-stroll": 0.0,
+      "lando-norris": 0.3995,
+      "lewis-hamilton": 0.0,
+      "liam-lawson": 0.0,
+      "max-verstappen": 0.026,
+      "nico-hulkenberg": 0.0,
+      "oliver-bearman": 0.0,
+      "oscar-piastri": 0.5745,
+      "pierre-gasly": 0.0,
+      "yuki-tsunoda": 0.0
+    },
+    "constructor_points_mean": {
+      "alpine": 59.2305,
+      "aston-martin": 90.675,
+      "ferrari": 341.6755,
+      "haas": 64.862,
+      "kick-sauber": 67.328,
+      "mclaren": 807.384,
+      "mercedes": 330.0115,
+      "racing-bulls": 88.3325,
+      "red-bull": 377.7835,
+      "williams": 109.3815
+    },
+    "sim_standings": [
+      [
+        "oscar-piastri",
+        444.519
+      ],
+      [
+        "lando-norris",
+        431.656
+      ],
+      [
+        "max-verstappen",
+        372.5155
+      ],
+      [
+        "charles-leclerc",
+        236.179
+      ],
+      [
+        "george-russell",
+        226.485
+      ],
+      [
+        "lewis-hamilton",
+        138.8585
+      ],
+      [
+        "kimi-antonelli",
+        133.9915
+      ],
+      [
+        "isack-hadjar",
+        71.0495
+      ],
+      [
+        "fernando-alonso",
+        65.981
+      ],
+      [
+        "carlos-sainz-jr",
+        62.0555
+      ],
+      [
+        "alexander-albon",
+        55.4405
+      ],
+      [
+        "nico-hulkenberg",
+        43.91
+      ],
+      [
+        "yuki-tsunoda",
+        39.336
+      ],
+      [
+        "pierre-gasly",
+        38.218
+      ],
+      [
+        "oliver-bearman",
+        38.0685
+      ],
+      [
+        "lance-stroll",
+        31.9625
+      ],
+      [
+        "esteban-ocon",
+        31.712
+      ],
+      [
+        "gabriel-bortoleto",
+        28.24
+      ],
+      [
+        "liam-lawson",
+        27.7185
+      ],
+      [
+        "franco-colapinto",
+        16.7885
+      ],
+      [
+        "jack-doohan",
+        8.7615
+      ]
+    ],
+    "scenario": null
+  },
+  "validation": {
+    "points_mae": 17.03,
+    "spearman": 0.9402,
+    "top3_exact": false,
+    "top10_overlap": "9/10",
+    "ctor_points_mae": 38.11,
+    "real_vs_sim": {
+      "lando-norris": {
+        "reel": 423,
+        "sim": 431.7
+      },
+      "max-verstappen": {
+        "reel": 421,
+        "sim": 372.5
+      },
+      "oscar-piastri": {
+        "reel": 410,
+        "sim": 444.5
+      },
+      "george-russell": {
+        "reel": 319,
+        "sim": 226.5
+      },
+      "charles-leclerc": {
+        "reel": 242,
+        "sim": 236.2
+      },
+      "lewis-hamilton": {
+        "reel": 156,
+        "sim": 138.9
+      },
+      "kimi-antonelli": {
+        "reel": 150,
+        "sim": 134.0
+      },
+      "alexander-albon": {
+        "reel": 73,
+        "sim": 55.4
+      },
+      "carlos-sainz-jr": {
+        "reel": 64,
+        "sim": 62.1
+      },
+      "fernando-alonso": {
+        "reel": 56,
+        "sim": 66.0
+      },
+      "nico-hulkenberg": {
+        "reel": 51,
+        "sim": 43.9
+      },
+      "isack-hadjar": {
+        "reel": 51,
+        "sim": 71.0
+      },
+      "oliver-bearman": {
+        "reel": 41,
+        "sim": 38.1
+      },
+      "liam-lawson": {
+        "reel": 38,
+        "sim": 27.7
+      },
+      "esteban-ocon": {
+        "reel": 38,
+        "sim": 31.7
+      },
+      "lance-stroll": {
+        "reel": 33,
+        "sim": 32.0
+      },
+      "yuki-tsunoda": {
+        "reel": 33,
+        "sim": 39.3
+      },
+      "pierre-gasly": {
+        "reel": 22,
+        "sim": 38.2
+      },
+      "gabriel-bortoleto": {
+        "reel": 19,
+        "sim": 28.2
+      },
+      "franco-colapinto": {
+        "reel": 0,
+        "sim": 16.8
+      },
+      "jack-doohan": {
+        "reel": 0,
+        "sim": 8.8
+      }
+    }
+  }
+}

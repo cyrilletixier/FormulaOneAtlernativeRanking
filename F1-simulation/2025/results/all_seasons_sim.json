@@ -1,0 +1,99 @@
+{
+  "2025": {
+    "validation": {
+      "points_mae": 17.03,
+      "spearman": 0.9402,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 38.11,
+      "real_vs_sim": {
+        "lando-norris": {
+          "reel": 423,
+          "sim": 431.7
+        },
+        "max-verstappen": {
+          "reel": 421,
+          "sim": 372.5
+        },
+        "oscar-piastri": {
+          "reel": 410,
+          "sim": 444.5
+        },
+        "george-russell": {
+          "reel": 319,
+          "sim": 226.5
+        },
+        "charles-leclerc": {
+          "reel": 242,
+          "sim": 236.2
+        },
+        "lewis-hamilton": {
+          "reel": 156,
+          "sim": 138.9
+        },
+        "kimi-antonelli": {
+          "reel": 150,
+          "sim": 134.0
+        },
+        "alexander-albon": {
+          "reel": 73,
+          "sim": 55.4
+        },
+        "carlos-sainz-jr": {
+          "reel": 64,
+          "sim": 62.1
+        },
+        "fernando-alonso": {
+          "reel": 56,
+          "sim": 66.0
+        },
+        "nico-hulkenberg": {
+          "reel": 51,
+          "sim": 43.9
+        },
+        "isack-hadjar": {
+          "reel": 51,
+          "sim": 71.0
+        },
+        "oliver-bearman": {
+          "reel": 41,
+          "sim": 38.1
+        },
+        "liam-lawson": {
+          "reel": 38,
+          "sim": 27.7
+        },
+        "esteban-ocon": {
+          "reel": 38,
+          "sim": 31.7
+        },
+        "lance-stroll": {
+          "reel": 33,
+          "sim": 32.0
+        },
+        "yuki-tsunoda": {
+          "reel": 33,
+          "sim": 39.3
+        },
+        "pierre-gasly": {
+          "reel": 22,
+          "sim": 38.2
+        },
+        "gabriel-bortoleto": {
+          "reel": 19,
+          "sim": 28.2
+        },
+        "franco-colapinto": {
+          "reel": 0,
+          "sim": 16.8
+        },
+        "jack-doohan": {
+          "reel": 0,
+          "sim": 8.8
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 11.01
+  }
+}
