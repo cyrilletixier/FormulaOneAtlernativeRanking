@@ -358,15 +358,23 @@ def main():
              "overtake_diff_cap", "rain_enabled", "rain_pace_compression", "rain_noise_mult",
              "rain_sc_mult", "rain_deg_mult")
     extra = {k: v for k, v in old_global.items() if k not in known}
+    season_year = int(os.environ.get("F1SIM_SEASON", "2025"))
+    # barèmes de points selon l'époque (simulation tour par tour à partir de 1996)
+    if season_year >= 2010:
+        points_race = [25, 18, 15, 12, 10, 8, 6, 4, 2, 1]
+    else:
+        points_race = [10, 8, 6, 5, 4, 3, 2, 1]  # 1991-2009
+    points_fl = 1 if 2019 <= season_year <= 2024 else 0  # point du meilleur tour 2019-2024
+    points_sprint = [8, 7, 6, 5, 4, 3, 2, 1] if season_year >= 2021 else [0] * 8
     global_params = {
-        "season": int(os.environ.get("F1SIM_SEASON", "2025")),
+        "season": season_year,
         "season_mean_round": season_mean_round,
         "overtake_diff_cap": OVERTAKE_CAP,
         "engine_share_assumption": ENGINE_SHARE,
         "fuel_prior_s_per_lap": FUEL_PRIOR,
-        "points_race": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
-        "points_fastest_lap": 1,
-        "points_sprint": [8, 7, 6, 5, 4, 3, 2, 1],
+        "points_race": points_race,
+        "points_fastest_lap": points_fl,
+        "points_sprint": points_sprint,
         "drs_window_s": 1.0,
         "drs_gain_s": 0.45,
         "dirty_air_window_s": 1.2,
