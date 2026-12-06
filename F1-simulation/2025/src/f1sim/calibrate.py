@@ -359,7 +359,7 @@ def main():
              "rain_sc_mult", "rain_deg_mult")
     extra = {k: v for k, v in old_global.items() if k not in known}
     global_params = {
-        "season": 2025,
+        "season": int(os.environ.get("F1SIM_SEASON", "2025")),
         "season_mean_round": season_mean_round,
         "overtake_diff_cap": OVERTAKE_CAP,
         "engine_share_assumption": ENGINE_SHARE,

@@ -27,6 +27,24 @@ Sans cupy, tout tourne sur CPU en numpy (~200 runs/s, une saison de 2000 runs en
   deja inclus dans `data/raw/jolpica/`. Pour les re-telecharger:
   `python -m f1sim.fetch_data`.
 
+## Autres saisons
+
+f1db contient toutes les saisons depuis 1950 (résultats, qualifs, grilles, stands,
+abandons), et l'API Jolpica fournit les temps au tour pour n'importe quelle saison
+depuis 1996 via le même pattern `ergast/f1/{saison}/{manche}/laps.json`.
+
+Pour simuler une autre année, duplique ce dossier en sibling, ex `F1-simulation/2024/`,
+puis:
+
+```
+cd F1-simulation/2024
+export F1SIM_SEASON=2024
+python -m f1sim.fetch_data --season 2024     # temps au tour + pilotes 2024
+python run_all.py --runs 2000
+```
+
+`F1SIM_SEASON` est lu par `fetch_data`, `prepare_data` et `calibrate` (défaut 2025).
+
 ## Pipeline
 
 ```

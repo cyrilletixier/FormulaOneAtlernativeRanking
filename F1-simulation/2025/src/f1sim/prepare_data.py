@@ -99,7 +99,8 @@ def rounds_of(spec) -> set[int]:
 def main():
     PROC.mkdir(parents=True, exist_ok=True)
     data = f1db_data_dir()
-    season = data / "seasons" / "2025"
+    SEASON = os.environ.get("F1SIM_SEASON", "2025")
+    season = data / "seasons" / SEASON
     races_dir = season / "races"
 
     # ---------- races ----------
@@ -224,7 +225,9 @@ def main():
     # alias jolpica -> id f1db quand le nom ne suffit pas
     ALIASES = {"carlos-sainz": "carlos-sainz-jr", "andrea-kimi-antonelli": "kimi-antonelli"}
     drv_map = {}
-    drv_file = RAW / "jolpica" / "drivers.json"
+    drv_file = RAW / "jolpica" / f"drivers_{SEASON}.json"
+    if not drv_file.exists():
+        drv_file = RAW / "jolpica" / "drivers.json"
     if drv_file.exists():
         d = json.loads(drv_file.read_text(encoding="utf-8"))
         for dr in d["MRData"]["DriverTable"]["Drivers"]:
@@ -240,7 +243,7 @@ def main():
         pd.DataFrame(names.values()).to_csv(PROC / "drivers_names.csv", index=False)
 
     lap_rows = []
-    laps_root = RAW / "jolpica" / "laps" / "2025"
+    laps_root = RAW / "jolpica" / "laps" / SEASON
     totals = {}
     for rd_dir in sorted(laps_root.iterdir()):
         if not rd_dir.is_dir():
@@ -265,7 +268,7 @@ def main():
     laps = pd.DataFrame(lap_rows).drop_duplicates(
         subset=["round", "lap", "driver_id", "position"]).sort_values(
         ["round", "lap", "position"]).reset_index(drop=True)
-    (RAW / "jolpica" / "laps_totals_2025.json").write_text(json.dumps(totals, indent=2),
+    (RAW / "jolpica" / f"laps_totals_{SEASON}.json").write_text(json.dumps(totals, indent=2),
                                                             encoding="utf-8")
 
     # ---------- flags des tours ----------
