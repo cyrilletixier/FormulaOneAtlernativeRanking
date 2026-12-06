@@ -3,11 +3,14 @@
 Depuis la racine de F1-simulation/2025:
     python run_all_seasons.py --seasons 2023-2025 --runs 2000
     python run_all_seasons.py --seasons 1996-2026 --fetch --runs 2000
+    python run_all_seasons.py --seasons 1996-2026 --fetch --runs 2000 --tune --tune-runs 200
 
 Pour chaque saison S:
   - F1SIM_SEASON=S python -m f1sim.fetch_data --season S   (uniquement avec --fetch)
   - F1SIM_SEASON=S python -m f1sim.prepare_data
   - F1SIM_SEASON=S python -m f1sim.calibrate
+  - si --tune: les 8 knobs globaux sont remis aux valeurs neutres puis re-tunes
+    par Nelder-Mead contre le championnat reel de S (python -m f1sim.tune)
   - F1SIM_SEASON=S python -m f1sim.season --runs R --out results/seasons/S/season_sim.json
   - les params calibres sont snapshotes dans params/seasons/S/
 
@@ -34,6 +37,13 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
 from f1sim.prepare_data import rounds_of  # noqa: E402
 
+# valeurs neutres des 8 knobs tunables (avant tout tuning), d'apres f1sim/tune.py KNOBS
+NEUTRAL_KNOBS = {
+    "noise_scale": 0.35, "noise_scale_quali": 0.50, "dnf_scale": 0.50,
+    "overtake_base_prob": 0.35, "overtake_pace_gain": 0.55,
+    "drs_gain_s": 0.45, "dirty_air_penalty_s": 0.35, "deg_scale": 1.00,
+}
+
 
 def run(cmd, env=None):
     print("\n=== " + " ".join(cmd) + " ===")
@@ -46,6 +56,10 @@ def main():
     ap.add_argument("--runs", type=int, default=2000)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--fetch", action="store_true", help="telecharger les temps au tour Jolpica d'abord (reseau requis)")
+    ap.add_argument("--tune", action="store_true",
+                    help="re-tuner les 8 knobs globaux par saison (depuis valeurs neutres) contre le reel de la saison")
+    ap.add_argument("--tune-runs", type=int, default=200, help="runs Monte Carlo par evaluation du tuning")
+    ap.add_argument("--tune-maxiter", type=int, default=250, help="iterations max du Nelder-Mead par saison")
     args = ap.parse_args()
     seasons = sorted(rounds_of(args.seasons))
     py = sys.executable
@@ -57,6 +71,14 @@ def main():
             run([py, "-m", "f1sim.fetch_data", "--season", str(y)], env)
         run([py, "-m", "f1sim.prepare_data"], env)
         run([py, "-m", "f1sim.calibrate"], env)
+        if args.tune:
+            gp = ROOT / "params" / "global.json"
+            g = json.loads(gp.read_text(encoding="utf-8"))
+            g.update(NEUTRAL_KNOBS)
+            g.pop("tuned", None)
+            gp.write_text(json.dumps(g, indent=2, ensure_ascii=False), encoding="utf-8")
+            run([py, "-m", "f1sim.tune", "--runs", str(args.tune_runs),
+                 "--maxiter", str(args.tune_maxiter), "--seed", "7"], env)
         out_dir = ROOT / "results" / "seasons" / str(y)
         out_dir.mkdir(parents=True, exist_ok=True)
         run([py, "-m", "f1sim.season", "--runs", str(args.runs), "--seed", str(args.seed),
@@ -68,7 +90,8 @@ def main():
         sim = json.loads((out_dir / "season_sim.json").read_text(encoding="utf-8"))
         summary[y] = {"validation": sim["validation"],
                       "n_runs": sim["simulation"]["n_runs"],
-                      "seconds": sim["simulation"].get("seconds")}
+                      "seconds": sim["simulation"].get("seconds"),
+                      "tuned": bool(args.tune)}
     agg = ROOT / "results" / "all_seasons_sim.json"
     agg.write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
     print("\nsaison   MAE pts   spearman   top10   MAE ctor   runs   secondes")
