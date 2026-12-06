@@ -1,0 +1,16 @@
+{
+  "knobs": {
+    "noise_scale": 0.7999999999999997,
+    "noise_scale_quali": 0.7799612298756841,
+    "dnf_scale": 0.2,
+    "overtake_base_prob": 0.3184299798756839,
+    "overtake_pace_gain": 0.7147705043107266,
+    "drs_gain_s": 0.5757920528203252,
+    "dirty_air_penalty_s": 0.30401373769342904,
+    "deg_scale": 1.1133648594170809
+  },
+  "objective": 9.411000000000001,
+  "n_runs": 150,
+  "n_eval": 82,
+  "seconds": 157.3
+}

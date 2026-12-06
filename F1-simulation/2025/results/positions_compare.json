@@ -1,0 +1,38 @@
+[
+  {
+    "params": "default",
+    "points_mae": 17.27,
+    "spearman": 0.9493,
+    "top10": "9/10",
+    "ctor_mae": 38.09,
+    "race_pos_mae": 4.326,
+    "sprint_pos_mae": 4.661,
+    "quali_pos_mae": 4.276,
+    "champ_rank_mae": 1.524,
+    "race_top10": 0.702
+  },
+  {
+    "params": "tuned_all(noise=0.8)",
+    "points_mae": 17.07,
+    "spearman": 0.9493,
+    "top10": "9/10",
+    "ctor_mae": 38.02,
+    "race_pos_mae": 4.336,
+    "sprint_pos_mae": 4.694,
+    "quali_pos_mae": 4.403,
+    "champ_rank_mae": 1.524,
+    "race_top10": 0.701
+  },
+  {
+    "params": "tuned_dyn",
+    "points_mae": 17.08,
+    "spearman": 0.9493,
+    "top10": "9/10",
+    "ctor_mae": 38.13,
+    "race_pos_mae": 4.329,
+    "sprint_pos_mae": 4.665,
+    "quali_pos_mae": 4.276,
+    "champ_rank_mae": 1.524,
+    "race_top10": 0.701
+  }
+]
