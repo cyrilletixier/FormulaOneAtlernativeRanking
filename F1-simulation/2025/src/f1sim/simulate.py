@@ -92,6 +92,8 @@ def build_vectors(params: SimParams, driver_ids: list[str], car_of: dict[str, st
             [params.cars[car_of[d]].get("quali_dev_per_round_s", 0.0) for d in driver_ids],
             dtype=float) * dr
     car_dnf = np.array([params.cars[car_of[d]]["dnf_rate_mechanical"] for d in driver_ids], dtype=float)
+    pit_factor = np.array([params.cars[car_of[d]].get("pit_crew_factor", 1.0) for d in driver_ids], dtype=float)
+    strat = np.array([params.cars[car_of[d]].get("strategy_skill", 0.0) for d in driver_ids], dtype=float)
     eng_pace = np.array([params.engines[ctor_eng[car_of[d]]]["pace_s"] for d in driver_ids], dtype=float)
     eng_dnf = np.array([params.engines[ctor_eng[car_of[d]]]["dnf_rate"] for d in driver_ids], dtype=float)
     if scenario:
@@ -115,16 +117,22 @@ def build_vectors(params: SimParams, driver_ids: list[str], car_of: dict[str, st
         "pace_race": pace_race, "pace_quali": pace_quali, "cons": cons, "cons_q": cons_q,
         "tyre": tyre, "start": start, "ovk": ovk, "dnf": dnf,
         "car_pace": car_pace, "car_quali": car_quali, "car_dnf": car_dnf,
+        "pit_factor": pit_factor, "strat": strat,
         "eng_pace": eng_pace, "eng_dnf": eng_dnf,
     }
 
 
 def simulate_qualifying(xp, rng, circuit: dict, vec: dict, n_runs: int,
-                        noise_q: float = 0.6) -> np.ndarray:
+                        noise_q: float = 0.6, rain_enabled: bool = True) -> np.ndarray:
     """Grille (n_runs, n): grid[:, p] = index du pilote en position p+1."""
     n = len(vec["pace_quali"])
-    q = (circuit["quali_base_s"] + vec["car_quali"][None, :] + vec["pace_quali"][None, :]
-         + rng.standard_normal((n_runs, n)) * vec["cons_q"][None, :] * noise_q)
+    rain = (rng.random(n_runs) < circuit.get("rain_prob", 0.03)) if rain_enabled else xp.zeros(n_runs, dtype=bool)
+    pace = vec["car_quali"][None, :] + vec["pace_quali"][None, :]
+    if bool(rain.any()):
+        pace = xp.where(rain[:, None], pace * 0.7, pace)  # la pluie resserre la grille
+    q = (circuit["quali_base_s"] + pace
+         + rng.standard_normal((n_runs, n)) * vec["cons_q"][None, :] * noise_q
+         * xp.where(rain[:, None], 1.5, 1.0))
     return xp.argsort(q, axis=1)
 
 
@@ -149,8 +157,10 @@ def simulate_race(xp, rng, circuit: dict, laps: int, grid, vec: dict, params: Si
     probs = probs / probs.sum()
     compound = rng.choice(len(comps), size=(n_runs, nd), p=probs)
     stint_base = xp.array([g["stint_base"][c] for c in comps], dtype=float)
-    target = stint_base[compound] * (0.85 + 0.3 * rng.random((n_runs, nd)))
-    n_stops_plan = xp.where(rng.random((n_runs, nd)) < 0.35, 2, 1)
+    strat_c = xp.clip(vec["strat"][None, :], -2.0, 2.0)  # skill strategie de l'écurie
+    # bonne strategie = fenetre de stand plus courte (pneus plus frais) et plus souvent 2 arrets
+    target = stint_base[compound] * (0.85 + 0.3 * rng.random((n_runs, nd))) * (1.0 - 0.10 * strat_c)
+    n_stops_plan = xp.where(rng.random((n_runs, nd)) < 0.35 + 0.10 * strat_c, 2, 1)
     dnf_scale = g.get("dnf_scale", 1.0)
     noise_scale = g.get("noise_scale", 1.0)
     dnf_rate_lap = dnf_scale * (vec["dnf"] + vec["car_dnf"] + vec["eng_dnf"] * 0.5) / max(laps, 1)
@@ -163,13 +173,23 @@ def simulate_race(xp, rng, circuit: dict, laps: int, grid, vec: dict, params: Si
     sc_prob = circuit["sc_prob_per_lap"]
     base = circuit["base_lap_s"]
 
+    # --- pluie: tiree une fois par run pour toute la course ---
+    if g.get("rain_enabled", 1):
+        rain = rng.random(n_runs) < circuit.get("rain_prob", 0.03)
+    else:
+        rain = xp.zeros(n_runs, dtype=bool)
+    rain_c = xp.where(rain, g.get("rain_pace_compression", 0.55), 1.0)[:, None]   # resserre les ecarts de rythme
+    rain_n = xp.where(rain, g.get("rain_noise_mult", 1.6), 1.0)[:, None]           # plus de bruit
+    rain_sc = xp.where(rain, g.get("rain_sc_mult", 3.0), 1.0)                      # plus de SC
+    rain_deg = xp.where(rain, g.get("rain_deg_mult", 0.6), 1.0)[:, None]           # pneus pluie
+
     fl_time = xp.full((n_runs,), xp.inf)
     fl_driver = xp.zeros(n_runs, dtype=xp.int32)
 
     for lap in range(1, laps + 1):
         # --- safety car
         if lap > 1:
-            start_sc = (sc_remaining <= 0) & (rng.random(n_runs) < sc_prob)
+            start_sc = (sc_remaining <= 0) & (rng.random(n_runs) < sc_prob * rain_sc)
             dur = g["sc_laps_min"] + (rng.random(n_runs) * (g["sc_laps_max"] - g["sc_laps_min"])).astype(xp.int32)
             sc_remaining = xp.where(start_sc, dur, sc_remaining)
         sc_this = sc_remaining > 0
@@ -190,10 +210,11 @@ def simulate_race(xp, rng, circuit: dict, laps: int, grid, vec: dict, params: Si
         stops = stops + pit_now.astype(xp.int32)
 
         # --- temps au tour (colonnes indexees par pilote)
-        lt = (base + vec["car_pace"][None, :] + vec["pace_race"][None, :]
-              + deg * tyre_age * vec["tyre"][None, :]
+        pace_sum = vec["car_pace"][None, :] + vec["pace_race"][None, :]
+        lt = (base + pace_sum * rain_c
+              + deg * rain_deg * tyre_age * vec["tyre"][None, :]
               - fuel * lap
-              + rng.standard_normal((n_runs, nd)) * vec["cons"][None, :] * noise_scale)
+              + rng.standard_normal((n_runs, nd)) * vec["cons"][None, :] * noise_scale * rain_n)
         # air sale + DRS entre voisins
         if nd > 1:
             ahead_idx = order[:, :-1]          # (n, nd-1) index pilote du devant
@@ -203,8 +224,8 @@ def simulate_race(xp, rng, circuit: dict, laps: int, grid, vec: dict, params: Si
             lt_ahead = xp.take_along_axis(lt, ahead_idx, axis=1)
             dirty = gap_beh < g["dirty_air_window_s"]
             pen = g["dirty_air_penalty_s"] * (1 - xp.clip(gap_beh / g["dirty_air_window_s"], 0, 1)) * (1 + 0.6 * ovdiff)
-            pen = xp.where(dirty, pen, 0.0)
-            drs = (gap_beh < g["drs_window_s"]) & (lt_beh < lt_ahead)
+            pen = xp.where(dirty, pen * xp.where(rain[:, None], 0.5, 1.0), 0.0)  # air sale moindre sous la pluie
+            drs = (gap_beh < g["drs_window_s"]) & (lt_beh < lt_ahead) & (~rain[:, None])  # pas de DRS sous la pluie
             gain = xp.where(drs, g["drs_gain_s"], 0.0)
             add = pen - gain
             idx0 = xp.broadcast_to(rows[:, None], beh_idx.shape)
@@ -214,7 +235,8 @@ def simulate_race(xp, rng, circuit: dict, laps: int, grid, vec: dict, params: Si
         if lap == 1:
             lt = lt + xp.clip(-vec["start"][None, :] * 0.4, -1.0, 1.0) * (rng.random((n_runs, nd)) < 0.5)
         # pit stop, safety car, out-lap
-        lt = lt + pit_now * pit_loss * xp.where(sc_this[:, None], 0.7, 1.0) + pit_now * 0.5 * rng.standard_normal((n_runs, nd))
+        lt = lt + pit_now * pit_loss * vec["pit_factor"][None, :] * xp.where(sc_this[:, None], 0.7, 1.0) \
+            + pit_now * 0.5 * rng.standard_normal((n_runs, nd))
         lt = lt + sc_this[:, None] * g["sc_delta_s"]
         lt = lt + ((tyre_age == 0) & (lap > 1)) * 0.8
         lt = xp.where(alive, lt, 1e9)

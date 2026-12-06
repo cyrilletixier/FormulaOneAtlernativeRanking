@@ -250,6 +250,41 @@ def main():
                    & (~ret["reason"].str.contains("|".join(MECHANICAL_ENGINE), na=False))]
         cars[c]["dnf_rate_mechanical"] = round(float(len(mech)) / 2.0 / max(ctor_races.get(c, 1), 1), 4)
 
+    # ---------- equipe: rapidite des stands & qualite de strategie ----------
+    pits_c = pits.merge(entrants[["round", "driver_id", "constructor_id"]],
+                        on=["round", "driver_id"], how="left").dropna(subset=["duration_s"])
+    glob_med = float(pits_c["duration_s"].median())
+    crew = (pits_c.groupby("constructor_id")["duration_s"].median() / max(glob_med, 1e-9)).to_dict()
+    # strategie: ecart entre la longueur reelle des stints et la cible ideale
+    # (moyenne des stint_base ponderes par compound_probs), par ecurie
+    target_stint = (0.25 * 18 + 0.45 * 28 + 0.30 * 38)
+    cl2 = clean.copy()
+    cl2["stint"] = cl2.groupby(["round", "driver_id"])["is_pit_in"].cumsum()
+    lens = []
+    for (rnd, drv), st in cl2.groupby(["round", "driver_id"]):
+        pl = sorted(st[st["is_pit_in"] == 1]["lap"].astype(int).tolist())
+        bounds = [0] + pl + [int(st["lap"].max()) + 1]
+        for a, b in zip(bounds[:-1], bounds[1:]):
+            lens.append((drv, b - a))
+    len_df = pd.DataFrame(lens, columns=["driver_id", "len"])
+    len_df = len_df.merge(entrants.drop_duplicates("driver_id")[["driver_id", "constructor_id"]],
+                          on="driver_id", how="left")
+    regret = len_df.assign(r=lambda d: (d["len"] - target_stint).abs()).groupby("constructor_id")["r"].mean()
+    rz = (regret - regret.mean()) / (regret.std() + 1e-9)
+    for c in cars:
+        cars[c]["pit_crew_factor"] = round(float(np.clip(crew.get(c, 1.0), 0.90, 1.10)), 3)
+        cars[c]["strategy_skill"] = round(float(-rz.get(c, 0.0)), 3)  # negatif du regret, z-score
+
+    # ---------- pluie: proba par manche detectee dans les temps ----------
+    qbest = quali.dropna(subset=["best_s"]).groupby("round")["best_s"].min()
+    rmed = clean.groupby("round")["time_s"].median()
+    ratio = (rmed / qbest)
+    rain_round = ((ratio - 1.10) / 0.06).clip(0.03, 1.0)
+    print("pluie detectee (ratio course/quali -> rain_prob):")
+    for rnd in sorted(rain_round.index):
+        rd = races[races["round"] == rnd].iloc[0]
+        print(f"  R{int(rnd):02d} {rd['race_dir']:22s} ratio={float(ratio[rnd]):.3f} rain_prob={float(rain_round[rnd]):.2f}")
+
     # ---------- circuits ----------
     cl = clean.copy()
     cl["stint"] = cl.groupby(["round", "driver_id"])["is_pit_in"].cumsum()
@@ -307,6 +342,7 @@ def main():
             "overtake_difficulty": round(float(np.clip(1.0 - norm + type_prior, 0.05, OVERTAKE_CAP)), 3),
             "sc_prob_per_lap": round(float(np.clip(sc_laps / max(int(r["laps"]), 1), 0.002, 0.06)), 5),
             "fuel_effect_s": FUEL_PRIOR,
+            "rain_prob": round(float(rain_round.get(int(r["round"]), 0.03)), 3),
         }
 
     # ---------- global ----------
@@ -319,7 +355,8 @@ def main():
              "dirty_air_window_s", "dirty_air_penalty_s", "sc_delta_s", "sc_gap_compression",
              "sc_laps_min", "sc_laps_max", "overtake_base_prob", "overtake_pace_gain",
              "min_stops", "max_stops", "stint_base", "compound_probs", "season_mean_round",
-             "overtake_diff_cap")
+             "overtake_diff_cap", "rain_enabled", "rain_pace_compression", "rain_noise_mult",
+             "rain_sc_mult", "rain_deg_mult")
     extra = {k: v for k, v in old_global.items() if k not in known}
     global_params = {
         "season": 2025,
@@ -344,6 +381,11 @@ def main():
         "max_stops": 3,
         "stint_base": {"SOFT": 18, "MEDIUM": 28, "HARD": 38},
         "compound_probs": {"SOFT": 0.25, "MEDIUM": 0.45, "HARD": 0.30},
+        "rain_enabled": 1,
+        "rain_pace_compression": 0.55,  # la pluie reduit les ecarts de rythme entre voitures
+        "rain_noise_mult": 1.6,         # plus de chaos sous la pluie
+        "rain_sc_mult": 3.0,            # plus de neutralisations sous la pluie
+        "rain_deg_mult": 0.6,           # pneus pluie/inters degradent moins
     }
     global_params.update(extra)
 

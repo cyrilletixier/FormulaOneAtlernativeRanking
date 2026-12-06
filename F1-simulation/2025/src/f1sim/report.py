@@ -34,6 +34,8 @@ CAR_DOC = {
     "dev_per_round_s": "developpement en cours de saison: pente de rythme course (s/tour par manche, negatif = la voiture progresse). Estimee par regression (constructor x manche centree).",
     "dev2_per_round2_s": "terme quadratique de la courbe de developpement course (s/tour par manche au carre).",
     "quali_dev_per_round_s": "pente de developpement en qualifications (s/tour par manche), appliquee a la grille de chaque manche.",
+    "pit_crew_factor": "vitesse des mecaniciens de l'écurie: facteur applique au temps perdu au stand (1.0 = moyenne, <1 = stands plus rapides). Mediane des durees reelles / mediane globale.",
+    "strategy_skill": "qualite de strategie de l'écurie (z-score, positif = bon): oppose du regret moyen entre longueur reelle des stints et longueur cible.",
     "dnf_rate_mechanical": "taux d'abandon non-moteur attribue au chassis (accidents, etc.) / course.",
 }
 ENGINE_DOC = {
@@ -52,6 +54,7 @@ CIRCUIT_DOC = {
     "overtake_difficulty": "1 = tres dur de doubler, 0 = facile. Calcule sur le taux reel de changements de position en piste, hors tours d'arret aux stands, +0.25 si circuit urbain, plafonne a overtake_diff_cap.",
     "sc_prob_per_lap": "probabilite d'une neutralisation par tour (estimee sur les SC reelles 2025).",
     "fuel_effect_s": "effet carburant: s/tour gagnes quand le reservoir s'allege (applique en course).",
+    "rain_prob": "probabilite de pluie sur le Grand Prix, detectee dans les temps reels 2025 (ratio rythme course / meilleur temps qualif).",
 }
 GLOBAL_DOC = {
     "fuel_prior_s_per_lap": "idem fuel_effect_s, valeur globale appliquee avant calibration.",
@@ -73,6 +76,11 @@ GLOBAL_DOC = {
     "dnf_scale": "echelle appliquee aux taux d'abandon individuels (0 = aucun abandon simule).",
     "deg_scale": "echelle appliquee a la degradation de chaque circuit.",
     "season_mean_round": "manche moyenne de la saison, point central des courbes de developpement (dev_per_round_s).",
+    "rain_enabled": "1 = la pluie est simulee (sinon desactive).",
+    "rain_pace_compression": "sous la pluie, les ecarts de rythme voiture+pilote sont multiplies par cette valeur (la pluie resserre le peloton).",
+    "rain_noise_mult": "multiplicateur de bruit aleatoire sous la pluie.",
+    "rain_sc_mult": "multiplicateur de probabilite de safety car sous la pluie.",
+    "rain_deg_mult": "multiplicateur de degradation des pneus sous la pluie (pneus pluie/inters).",
 }
 
 

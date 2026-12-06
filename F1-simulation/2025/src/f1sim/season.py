@@ -75,14 +75,16 @@ def run_season(n_runs: int = 2000, seed: int = 42, backend: str | None = None,
         if int(race["sprint"]) == 1 and race["sprint_laps"] == race["sprint_laps"]:
             sprint_laps = int(race["sprint_laps"])
             sq_grid = simulate_qualifying(xp, rng, circuit, vec, n_runs,
-                                          noise_q=g.get("noise_scale_quali", 0.6))
+                                          noise_q=g.get("noise_scale_quali", 0.6),
+                                          rain_enabled=bool(g.get("rain_enabled", 1)))
             spos, spts, _ = simulate_race(xp, rng, circuit, sprint_laps, sq_grid, vec, params,
                                           n_runs, g["points_sprint"], is_sprint=True)
             for i, d in enumerate(driver_ids):
                 points[:, drv_idx[d]] += np.asarray(spts[:, i])
         # qualifs + course
         grid = simulate_qualifying(xp, rng, circuit, vec, n_runs,
-                                   noise_q=g.get("noise_scale_quali", 0.6))
+                                   noise_q=g.get("noise_scale_quali", 0.6),
+                                   rain_enabled=bool(g.get("rain_enabled", 1)))
         laps = int(race["laps"])
         pos, pts, fl = simulate_race(xp, rng, circuit, laps, grid, vec, params,
                                      n_runs, g["points_race"], is_sprint=False)

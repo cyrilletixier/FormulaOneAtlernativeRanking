@@ -10,7 +10,8 @@
     "pit_loss_s": 18.02,
     "overtake_difficulty": 1.126,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 1.0
   },
   "shanghai": {
     "name": "Shanghai",
@@ -23,7 +24,8 @@
     "pit_loss_s": 24.52,
     "overtake_difficulty": 0.474,
     "sc_prob_per_lap": 0.01786,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "suzuka": {
     "name": "Suzuka",
@@ -36,7 +38,8 @@
     "pit_loss_s": 25.32,
     "overtake_difficulty": 0.719,
     "sc_prob_per_lap": 0.01887,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "bahrain": {
     "name": "Bahrain",
@@ -49,7 +52,8 @@
     "pit_loss_s": 26.6,
     "overtake_difficulty": 0.05,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "jeddah": {
     "name": "Jeddah",
@@ -62,7 +66,8 @@
     "pit_loss_s": 22.63,
     "overtake_difficulty": 0.957,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "miami": {
     "name": "Miami",
@@ -75,7 +80,8 @@
     "pit_loss_s": 24.17,
     "overtake_difficulty": 1.119,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "imola": {
     "name": "Enzo e Dino Ferrari",
@@ -88,7 +94,8 @@
     "pit_loss_s": 32.12,
     "overtake_difficulty": 0.457,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "monaco": {
     "name": "Monaco",
@@ -101,7 +108,8 @@
     "pit_loss_s": 26.12,
     "overtake_difficulty": 1.25,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.075
   },
   "catalunya": {
     "name": "Catalunya",
@@ -114,7 +122,8 @@
     "pit_loss_s": 23.96,
     "overtake_difficulty": 0.474,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.552
   },
   "montreal": {
     "name": "Gilles Villeneuve",
@@ -127,7 +136,8 @@
     "pit_loss_s": 25.4,
     "overtake_difficulty": 0.774,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "spielberg": {
     "name": "Red Bull Ring",
@@ -140,7 +150,8 @@
     "pit_loss_s": 23.48,
     "overtake_difficulty": 0.66,
     "sc_prob_per_lap": 0.04286,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.092
   },
   "silverstone": {
     "name": "Silverstone",
@@ -153,7 +164,8 @@
     "pit_loss_s": 30.71,
     "overtake_difficulty": 0.474,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 1.0
   },
   "spa-francorchamps": {
     "name": "Spa-Francorchamps",
@@ -166,7 +178,8 @@
     "pit_loss_s": 25.48,
     "overtake_difficulty": 0.644,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "hungaroring": {
     "name": "Hungaroring",
@@ -179,7 +192,8 @@
     "pit_loss_s": 23.34,
     "overtake_difficulty": 0.613,
     "sc_prob_per_lap": 0.01429,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "zandvoort": {
     "name": "Zandvoort",
@@ -192,7 +206,8 @@
     "pit_loss_s": 19.81,
     "overtake_difficulty": 0.713,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.135
   },
   "monza": {
     "name": "Monza",
@@ -205,7 +220,8 @@
     "pit_loss_s": 26.72,
     "overtake_difficulty": 0.567,
     "sc_prob_per_lap": 0.01887,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "baku": {
     "name": "Baku",
@@ -218,7 +234,8 @@
     "pit_loss_s": 22.47,
     "overtake_difficulty": 0.998,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "marina-bay": {
     "name": "Marina Bay",
@@ -231,7 +248,8 @@
     "pit_loss_s": 25.88,
     "overtake_difficulty": 0.886,
     "sc_prob_per_lap": 0.01613,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "austin": {
     "name": "Americas",
@@ -244,7 +262,8 @@
     "pit_loss_s": 25.81,
     "overtake_difficulty": 0.598,
     "sc_prob_per_lap": 0.05357,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "mexico-city": {
     "name": "Hermanos Rodríguez",
@@ -257,7 +276,8 @@
     "pit_loss_s": 24.5,
     "overtake_difficulty": 0.61,
     "sc_prob_per_lap": 0.04225,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "interlagos": {
     "name": "José Carlos Pace",
@@ -270,7 +290,8 @@
     "pit_loss_s": 25.29,
     "overtake_difficulty": 0.187,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "las-vegas": {
     "name": "Las Vegas",
@@ -283,7 +304,8 @@
     "pit_loss_s": 23.44,
     "overtake_difficulty": 0.979,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "lusail": {
     "name": "Lusail",
@@ -296,7 +318,8 @@
     "pit_loss_s": 30.74,
     "overtake_difficulty": 0.812,
     "sc_prob_per_lap": 0.06,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   },
   "yas-marina": {
     "name": "Yas Marina",
@@ -309,6 +332,7 @@
     "pit_loss_s": 23.6,
     "overtake_difficulty": 0.243,
     "sc_prob_per_lap": 0.01724,
-    "fuel_effect_s": 0.06
+    "fuel_effect_s": 0.06,
+    "rain_prob": 0.03
   }
 }

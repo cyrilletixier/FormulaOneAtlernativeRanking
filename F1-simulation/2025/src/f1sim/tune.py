@@ -57,8 +57,8 @@ def objective(x, base, n_runs, seed, cache):
     params = SimParams.load(PARAMS)
     params.glob = g
     orig_q = S.simulate_qualifying
-    SE.simulate_qualifying = lambda xp, rng, c, v, n, noise_q=0.6: orig_q(
-        xp, rng, c, v, n, noise_q=g["noise_scale_quali"])
+    SE.simulate_qualifying = lambda xp, rng, c, v, n, noise_q=0.6, **kw: orig_q(
+        xp, rng, c, v, n, noise_q=g["noise_scale_quali"], **kw)
     try:
         r = run_season(n_runs=n_runs, seed=seed, params=params, verbose=False)
         v = validate(r)

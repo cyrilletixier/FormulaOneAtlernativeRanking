@@ -2,565 +2,6 @@
   {
     "x": {
       "noise_scale": 0.8,
-      "noise_scale_quali": 0.574,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.282,
-      "overtake_pace_gain": 0.69,
-      "drs_gain_s": 0.64,
-      "dirty_air_penalty_s": 0.298,
-      "deg_scale": 1.117
-    },
-    "obj": 36.455
-  },
-  {
-    "x": {
-      "noise_scale": 0.8,
-      "noise_scale_quali": 0.574,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.282,
-      "overtake_pace_gain": 0.69,
-      "drs_gain_s": 0.64,
-      "dirty_air_penalty_s": 0.298,
-      "deg_scale": 1.117
-    },
-    "obj": 36.455
-  },
-  {
-    "x": {
-      "noise_scale": 0.8,
-      "noise_scale_quali": 0.6539999999999999,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.282,
-      "overtake_pace_gain": 0.69,
-      "drs_gain_s": 0.64,
-      "dirty_air_penalty_s": 0.298,
-      "deg_scale": 1.117
-    },
-    "obj": 36.61
-  },
-  {
-    "x": {
-      "noise_scale": 0.8,
-      "noise_scale_quali": 0.574,
-      "dnf_scale": 0.28,
-      "overtake_base_prob": 0.282,
-      "overtake_pace_gain": 0.69,
-      "drs_gain_s": 0.64,
-      "dirty_air_penalty_s": 0.298,
-      "deg_scale": 1.117
-    },
-    "obj": 42.94
-  },
-  {
-    "x": {
-      "noise_scale": 0.8,
-      "noise_scale_quali": 0.574,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.362,
-      "overtake_pace_gain": 0.69,
-      "drs_gain_s": 0.64,
-      "dirty_air_penalty_s": 0.298,
-      "deg_scale": 1.117
-    },
-    "obj": 36.379999999999995
-  },
-  {
-    "x": {
-      "noise_scale": 0.8,
-      "noise_scale_quali": 0.574,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.282,
-      "overtake_pace_gain": 0.7699999999999999,
-      "drs_gain_s": 0.64,
-      "dirty_air_penalty_s": 0.298,
-      "deg_scale": 1.117
-    },
-    "obj": 36.61
-  },
-  {
-    "x": {
-      "noise_scale": 0.8,
-      "noise_scale_quali": 0.574,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.282,
-      "overtake_pace_gain": 0.69,
-      "drs_gain_s": 0.72,
-      "dirty_air_penalty_s": 0.298,
-      "deg_scale": 1.117
-    },
-    "obj": 36.91
-  },
-  {
-    "x": {
-      "noise_scale": 0.8,
-      "noise_scale_quali": 0.574,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.282,
-      "overtake_pace_gain": 0.69,
-      "drs_gain_s": 0.64,
-      "dirty_air_penalty_s": 0.378,
-      "deg_scale": 1.117
-    },
-    "obj": 36.29
-  },
-  {
-    "x": {
-      "noise_scale": 0.8,
-      "noise_scale_quali": 0.574,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.282,
-      "overtake_pace_gain": 0.69,
-      "drs_gain_s": 0.64,
-      "dirty_air_penalty_s": 0.298,
-      "deg_scale": 1.197
-    },
-    "obj": 36.91
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.594,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.302,
-      "overtake_pace_gain": 0.71,
-      "drs_gain_s": 0.66,
-      "dirty_air_penalty_s": 0.318,
-      "deg_scale": 1.137
-    },
-    "obj": 36.425
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5989999999999999,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.307,
-      "overtake_pace_gain": 0.7149999999999999,
-      "drs_gain_s": 0.6649999999999999,
-      "dirty_air_penalty_s": 0.323,
-      "deg_scale": 1.0419999999999998
-    },
-    "obj": 36.455
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.6052499999999997,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.31325,
-      "overtake_pace_gain": 0.72125,
-      "drs_gain_s": 0.57125,
-      "dirty_air_penalty_s": 0.32925,
-      "deg_scale": 1.10325
-    },
-    "obj": 36.275000000000006
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.6208749999999996,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.3288749999999999,
-      "overtake_pace_gain": 0.736875,
-      "drs_gain_s": 0.4968750000000002,
-      "dirty_air_penalty_s": 0.34487499999999993,
-      "deg_scale": 1.096375
-    },
-    "obj": 36.345
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.6130624999999997,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.3210625,
-      "overtake_pace_gain": 0.6290625,
-      "drs_gain_s": 0.6340625000000001,
-      "dirty_air_penalty_s": 0.3370625,
-      "deg_scale": 1.0998124999999996
-    },
-    "obj": 36.855000000000004
-  },
-  {
-    "x": {
-      "noise_scale": 0.8,
-      "noise_scale_quali": 0.5837656249999998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.291765625,
-      "overtake_pace_gain": 0.7347656249999999,
-      "drs_gain_s": 0.638515625,
-      "dirty_air_penalty_s": 0.307765625,
-      "deg_scale": 1.112703125
-    },
-    "obj": 36.519999999999996
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5155039062499998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.32350390625,
-      "overtake_pace_gain": 0.72025390625,
-      "drs_gain_s": 0.6336914062500002,
-      "dirty_air_penalty_s": 0.33950390625,
-      "deg_scale": 1.0987382812499997
-    },
-    "obj": 36.61
-  },
-  {
-    "x": {
-      "noise_scale": 0.8,
-      "noise_scale_quali": 0.6193759765624999,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.2923759765625,
-      "overtake_pace_gain": 0.6975634765625,
-      "drs_gain_s": 0.6384228515625001,
-      "dirty_air_penalty_s": 0.3083759765625,
-      "deg_scale": 1.1124345703124998
-    },
-    "obj": 36.644999999999996
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999999,
-      "noise_scale_quali": 0.5896249999999998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.297625,
-      "overtake_pace_gain": 0.705625,
-      "drs_gain_s": 0.6056250000000001,
-      "dirty_air_penalty_s": 0.35362499999999997,
-      "deg_scale": 1.110125
-    },
-    "obj": 36.879999999999995
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999999,
-      "noise_scale_quali": 0.5896249999999998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.33762499999999995,
-      "overtake_pace_gain": 0.705625,
-      "drs_gain_s": 0.6056250000000001,
-      "dirty_air_penalty_s": 0.313625,
-      "deg_scale": 1.110125
-    },
-    "obj": 36.709999999999994
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5996249999999999,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.307625,
-      "overtake_pace_gain": 0.715625,
-      "drs_gain_s": 0.6156250000000001,
-      "dirty_air_penalty_s": 0.323625,
-      "deg_scale": 1.120125
-    },
-    "obj": 36.965
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999999,
-      "noise_scale_quali": 0.5896249999999998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.297625,
-      "overtake_pace_gain": 0.705625,
-      "drs_gain_s": 0.6056250000000001,
-      "dirty_air_penalty_s": 0.313625,
-      "deg_scale": 1.110125
-    },
-    "obj": 36.495000000000005
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.6021249999999998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.310125,
-      "overtake_pace_gain": 0.7181249999999999,
-      "drs_gain_s": 0.618125,
-      "dirty_air_penalty_s": 0.326125,
-      "deg_scale": 1.072625
-    },
-    "obj": 36.66
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999999,
-      "noise_scale_quali": 0.5896249999999998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.297625,
-      "overtake_pace_gain": 0.705625,
-      "drs_gain_s": 0.6056250000000001,
-      "dirty_air_penalty_s": 0.313625,
-      "deg_scale": 1.110125
-    },
-    "obj": 36.495000000000005
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999999,
-      "noise_scale_quali": 0.5945078124999998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.3025078125,
-      "overtake_pace_gain": 0.7280078124999999,
-      "drs_gain_s": 0.6048828125000001,
-      "dirty_air_penalty_s": 0.3185078125,
-      "deg_scale": 1.1079765625
-    },
-    "obj": 36.86
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999999,
-      "noise_scale_quali": 0.6296249999999999,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.297625,
-      "overtake_pace_gain": 0.705625,
-      "drs_gain_s": 0.6056250000000001,
-      "dirty_air_penalty_s": 0.313625,
-      "deg_scale": 1.110125
-    },
-    "obj": 36.584999999999994
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5978769531249999,
-      "dnf_scale": 0.22089843750000002,
-      "overtake_base_prob": 0.305876953125,
-      "overtake_pace_gain": 0.7082519531249998,
-      "drs_gain_s": 0.5899707031250001,
-      "dirty_air_penalty_s": 0.32187695312500003,
-      "deg_scale": 1.0884941406250002
-    },
-    "obj": 37.58
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5991879882812499,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.30718798828125,
-      "overtake_pace_gain": 0.7137817382812499,
-      "drs_gain_s": 0.6092114257812501,
-      "dirty_air_penalty_s": 0.32318798828125,
-      "deg_scale": 1.11221728515625
-    },
-    "obj": 36.92
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5983139648437499,
-      "dnf_scale": 0.202548828125,
-      "overtake_base_prob": 0.30631396484375,
-      "overtake_pace_gain": 0.7100952148437498,
-      "drs_gain_s": 0.5963842773437501,
-      "dirty_air_penalty_s": 0.32231396484375,
-      "deg_scale": 1.0964018554687502
-    },
-    "obj": 36.724999999999994
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999997,
-      "noise_scale_quali": 0.6100491943359374,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.31804919433593754,
-      "overtake_pace_gain": 0.7193695068359374,
-      "drs_gain_s": 0.5976605224609377,
-      "dirty_air_penalty_s": 0.28404919433593756,
-      "deg_scale": 1.0950633544921873
-    },
-    "obj": 36.29
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999997,
-      "noise_scale_quali": 0.6090517272949216,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.31705172729492187,
-      "overtake_pace_gain": 0.6948271179199218,
-      "drs_gain_s": 0.5965971374511718,
-      "dirty_air_penalty_s": 0.3105517272949219,
-      "deg_scale": 1.0939834899902345
-    },
-    "obj": 36.870000000000005
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5981437911987303,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.3061437911987305,
-      "overtake_pace_gain": 0.7197126388549804,
-      "drs_gain_s": 0.602811393737793,
-      "dirty_air_penalty_s": 0.3165187911987305,
-      "deg_scale": 1.1044782943725586
-    },
-    "obj": 37.025
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.6076495971679685,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.31564959716796875,
-      "overtake_pace_gain": 0.7203097534179687,
-      "drs_gain_s": 0.5844552612304689,
-      "dirty_air_penalty_s": 0.3066495971679688,
-      "deg_scale": 1.0991566772460937
-    },
-    "obj": 36.56
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5974374999999998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.3054375,
-      "overtake_pace_gain": 0.7134375,
-      "drs_gain_s": 0.5884375000000001,
-      "dirty_air_penalty_s": 0.3214375,
-      "deg_scale": 1.1066875
-    },
-    "obj": 36.705
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5974374999999998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.3054375,
-      "overtake_pace_gain": 0.7134375,
-      "drs_gain_s": 0.5884375000000001,
-      "dirty_air_penalty_s": 0.3214375,
-      "deg_scale": 1.1066875
-    },
-    "obj": 36.705
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.6174374999999999,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.3054375,
-      "overtake_pace_gain": 0.7134375,
-      "drs_gain_s": 0.5884375000000001,
-      "dirty_air_penalty_s": 0.3214375,
-      "deg_scale": 1.1066875
-    },
-    "obj": 36.44
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.6036874999999997,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.3116875,
-      "overtake_pace_gain": 0.7196874999999999,
-      "drs_gain_s": 0.5946875,
-      "dirty_air_penalty_s": 0.3276875,
-      "deg_scale": 1.0879375
-    },
-    "obj": 36.68
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5974374999999998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.32543749999999994,
-      "overtake_pace_gain": 0.7134375,
-      "drs_gain_s": 0.5884375000000001,
-      "dirty_air_penalty_s": 0.3214375,
-      "deg_scale": 1.1066875
-    },
-    "obj": 36.715
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.6017819824218749,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.309781982421875,
-      "overtake_pace_gain": 0.7156726074218749,
-      "drs_gain_s": 0.5838171386718751,
-      "dirty_air_penalty_s": 0.325781982421875,
-      "deg_scale": 1.0998259277343752
-    },
-    "obj": 36.34
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.5998789062499998,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.30787890625,
-      "overtake_pace_gain": 0.72462890625,
-      "drs_gain_s": 0.5880664062500001,
-      "dirty_air_penalty_s": 0.32387890625,
-      "deg_scale": 1.1056132812500001
-    },
-    "obj": 36.855000000000004
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.6071508636474607,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.315150863647461,
-      "overtake_pace_gain": 0.7080385589599607,
-      "drs_gain_s": 0.5839235687255862,
-      "dirty_air_penalty_s": 0.319900863647461,
-      "deg_scale": 1.098616744995117
-    },
-    "obj": 36.545
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.612020610809326,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.2950206108093262,
-      "overtake_pace_gain": 0.7178802299499512,
-      "drs_gain_s": 0.5824239921569826,
-      "dirty_air_penalty_s": 0.3219581108093262,
-      "deg_scale": 1.0955248374938962
-    },
-    "obj": 36.46
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.6156663885116576,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.3124163885116577,
-      "overtake_pace_gain": 0.7189909124374387,
-      "drs_gain_s": 0.5809206151962282,
-      "dirty_air_penalty_s": 0.3220882635116577,
-      "deg_scale": 1.0927341718673707
-    },
-    "obj": 36.53
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.620223610639572,
-      "dnf_scale": 0.2,
-      "overtake_base_prob": 0.31416111063957214,
-      "overtake_pace_gain": 0.7203792655467984,
-      "drs_gain_s": 0.5790413939952851,
-      "dirty_air_penalty_s": 0.32225095438957213,
-      "deg_scale": 1.0892458398342133
-    },
-    "obj": 36.58
-  },
-  {
-    "x": {
-      "noise_scale": 0.7999999999999998,
       "noise_scale_quali": 0.6181076382994652,
       "dnf_scale": 0.2,
       "overtake_base_prob": 0.3085295132994651,
@@ -569,19 +10,604 @@
       "dirty_air_penalty_s": 0.3146418179869651,
       "deg_scale": 1.1083229247927664
     },
+    "obj": 35.965
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6181076382994652,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 35.965
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6981076382994652,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 35.86
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6181076382994652,
+      "dnf_scale": 0.28,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 42.035
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6181076382994652,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3885295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 36.005
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6181076382994652,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.794302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 36.165000000000006
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6181076382994652,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.6488798674941064,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 35.91
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6181076382994652,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3946418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 36.394999999999996
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6181076382994652,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1883229247927665
+    },
+    "obj": 35.989999999999995
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999998,
+      "noise_scale_quali": 0.638107638299465,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3285295132994651,
+      "overtake_pace_gain": 0.734302206933498,
+      "drs_gain_s": 0.5888798674941067,
+      "dirty_air_penalty_s": 0.33464181798696524,
+      "deg_scale": 1.1283229247927664
+    },
+    "obj": 35.955
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999998,
+      "noise_scale_quali": 0.6431076382994649,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.33352951329946523,
+      "overtake_pace_gain": 0.7393022069334979,
+      "drs_gain_s": 0.5938798674941068,
+      "dirty_air_penalty_s": 0.2396418179869652,
+      "deg_scale": 1.1333229247927663
+    },
+    "obj": 35.865
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999998,
+      "noise_scale_quali": 0.6493576382994648,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3397795132994652,
+      "overtake_pace_gain": 0.645552206933498,
+      "drs_gain_s": 0.6001298674941067,
+      "dirty_air_penalty_s": 0.3008918179869653,
+      "deg_scale": 1.1395729247927664
+    },
+    "obj": 36.165
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999999,
+      "noise_scale_quali": 0.6415451382994649,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.33196701329946515,
+      "overtake_pace_gain": 0.682739706933498,
+      "drs_gain_s": 0.5923173674941066,
+      "dirty_air_penalty_s": 0.3043293179869652,
+      "deg_scale": 1.1317604247927666
+    },
+    "obj": 36.08
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999999,
+      "noise_scale_quali": 0.6259201382994651,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.31634201329946515,
+      "overtake_pace_gain": 0.757114706933498,
+      "drs_gain_s": 0.5766923674941066,
+      "dirty_air_penalty_s": 0.3112043179869652,
+      "deg_scale": 1.1161354247927662
+    },
+    "obj": 36.105
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999999,
+      "noise_scale_quali": 0.637638888299465,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.32806076329946515,
+      "overtake_pace_gain": 0.7013334569334979,
+      "drs_gain_s": 0.5884111174941066,
+      "dirty_air_penalty_s": 0.3060480679869652,
+      "deg_scale": 1.1278541747927666
+    },
+    "obj": 36.18
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999999,
+      "noise_scale_quali": 0.670607638299465,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.32102951329946516,
+      "overtake_pace_gain": 0.726802206933498,
+      "drs_gain_s": 0.5813798674941066,
+      "dirty_air_penalty_s": 0.27714181798696513,
+      "deg_scale": 1.1208229247927664
+    },
+    "obj": 36.15
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6581076382994653,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.6088798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 35.980000000000004
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999999,
+      "noise_scale_quali": 0.6681076382994651,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3185295132994651,
+      "overtake_pace_gain": 0.724302206933498,
+      "drs_gain_s": 0.5788798674941066,
+      "dirty_air_penalty_s": 0.3246418179869652,
+      "deg_scale": 1.1183229247927664
+    },
+    "obj": 36.115
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6581076382994653,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 36.13
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6581076382994653,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 36.13
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6581076382994653,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1483229247927664
+    },
+    "obj": 36.21
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6581076382994653,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.34852951329946513,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 36.085
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6698263882994651,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3202482632994651,
+      "overtake_pace_gain": 0.698520956933498,
+      "drs_gain_s": 0.5805986174941065,
+      "dirty_air_penalty_s": 0.30948556798696514,
+      "deg_scale": 1.1200416747927666
+    },
+    "obj": 36.17
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999998,
+      "noise_scale_quali": 0.6766623257994651,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3270842007994651,
+      "overtake_pace_gain": 0.715981894433498,
+      "drs_gain_s": 0.5874345549941067,
+      "dirty_air_penalty_s": 0.3064777554869651,
+      "deg_scale": 1.0768776122927666
+    },
+    "obj": 36.185
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999999,
+      "noise_scale_quali": 0.6720236539244652,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3224455289244651,
+      "overtake_pace_gain": 0.7155619725584981,
+      "drs_gain_s": 0.5827958831191066,
+      "dirty_air_penalty_s": 0.3085187711119651,
+      "deg_scale": 1.0947389404177668
+    },
+    "obj": 36.07
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999998,
+      "noise_scale_quali": 0.6654928922057153,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3159147672057151,
+      "overtake_pace_gain": 0.736023398339748,
+      "drs_gain_s": 0.5762651214003567,
+      "dirty_air_penalty_s": 0.3113923062682151,
+      "deg_scale": 1.098833178699016
+    },
+    "obj": 36.025
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999999,
+      "noise_scale_quali": 0.6634329556822778,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3138548306822776,
+      "overtake_pace_gain": 0.7100474461913103,
+      "drs_gain_s": 0.574205184876919,
+      "dirty_air_penalty_s": 0.35229867833852757,
+      "deg_scale": 1.0925544921755788
+    },
     "obj": 36.11
   },
   {
     "x": {
       "noise_scale": 0.7999999999999998,
-      "noise_scale_quali": 0.625317707449198,
+      "noise_scale_quali": 0.6772642850279806,
       "dnf_scale": 0.2,
-      "overtake_base_prob": 0.30695051994919764,
-      "overtake_pace_gain": 0.711609560400247,
-      "drs_gain_s": 0.5559760512411596,
-      "dirty_air_penalty_s": 0.30811897698044766,
-      "deg_scale": 1.1185156371891494
+      "overtake_base_prob": 0.3276861600279808,
+      "overtake_pace_gain": 0.7214837560057633,
+      "drs_gain_s": 0.5880365142226223,
+      "dirty_air_penalty_s": 0.32421289342641824,
+      "deg_scale": 1.1011123840212818
     },
-    "obj": 36.315
+    "obj": 36.155
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6628967999815941,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.31331867498159405,
+      "overtake_pace_gain": 0.7160975942015644,
+      "drs_gain_s": 0.5736690291762354,
+      "dirty_air_penalty_s": 0.3170345868468284,
+      "deg_scale": 1.1065202895998953
+    },
+    "obj": 36.150000000000006
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6781076382994653,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5888798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 36.135000000000005
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999999,
+      "noise_scale_quali": 0.6818002652525903,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3122221402525901,
+      "overtake_pace_gain": 0.725162802636623,
+      "drs_gain_s": 0.5725724944472316,
+      "dirty_air_penalty_s": 0.3130170621275901,
+      "deg_scale": 1.1035780517458913
+    },
+    "obj": 36.055
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6850656461119652,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3154875211119651,
+      "overtake_pace_gain": 0.7149320897459981,
+      "drs_gain_s": 0.5758378753066065,
+      "dirty_air_penalty_s": 0.3115802945494651,
+      "deg_scale": 1.1015309326052667
+    },
+    "obj": 35.905
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6781076382994653,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3285295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 36.095
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6807702969908715,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.31119217199087135,
+      "overtake_pace_gain": 0.7121748265624042,
+      "drs_gain_s": 0.5715425261855127,
+      "dirty_air_penalty_s": 0.33347024816274634,
+      "deg_scale": 1.1004387084841727
+    },
+    "obj": 36.17
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6831076382994652,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3135295132994651,
+      "overtake_pace_gain": 0.719302206933498,
+      "drs_gain_s": 0.5738798674941066,
+      "dirty_air_penalty_s": 0.3196418179869651,
+      "deg_scale": 1.1133229247927665
+    },
+    "obj": 36.065
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6781076382994653,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 36.14
+  },
+  {
+    "x": {
+      "noise_scale": 0.8,
+      "noise_scale_quali": 0.6781076382994653,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3085295132994651,
+      "overtake_pace_gain": 0.714302206933498,
+      "drs_gain_s": 0.5688798674941065,
+      "dirty_air_penalty_s": 0.3146418179869651,
+      "deg_scale": 1.1083229247927664
+    },
+    "obj": 36.14
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999998,
+      "noise_scale_quali": 0.6843576382994654,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3147795132994652,
+      "overtake_pace_gain": 0.720552206933498,
+      "drs_gain_s": 0.5751298674941066,
+      "dirty_air_penalty_s": 0.29589181798696523,
+      "deg_scale": 1.1145729247927663
+    },
+    "obj": 35.955
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999998,
+      "noise_scale_quali": 0.6885827969908718,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.31900467199087146,
+      "overtake_pace_gain": 0.7199873265624043,
+      "drs_gain_s": 0.5793550261855127,
+      "dirty_air_penalty_s": 0.3100327481627464,
+      "deg_scale": 1.1082512084841725
+    },
+    "obj": 36.019999999999996
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999998,
+      "noise_scale_quali": 0.6912015866637233,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.321623461663723,
+      "overtake_pace_gain": 0.7214086064696309,
+      "drs_gain_s": 0.5819738158583643,
+      "dirty_air_penalty_s": 0.3088804807066917,
+      "deg_scale": 1.1082332794070242
+    },
+    "obj": 35.989999999999995
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999998,
+      "noise_scale_quali": 0.6944750737547878,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3248969487547875,
+      "overtake_pace_gain": 0.723185206353664,
+      "drs_gain_s": 0.5602473029494288,
+      "dirty_air_penalty_s": 0.3074401463866234,
+      "deg_scale": 1.1082108680605887
+    },
+    "obj": 35.87
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999996,
+      "noise_scale_quali": 0.6985669326186184,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.303988807618618,
+      "overtake_pace_gain": 0.7254059562087055,
+      "drs_gain_s": 0.5780891618132595,
+      "dirty_air_penalty_s": 0.305639728486538,
+      "deg_scale": 1.1081828538775442
+    },
+    "obj": 35.64
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999994,
+      "noise_scale_quali": 0.7087965797781948,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.29171845477819447,
+      "overtake_pace_gain": 0.7309578308463094,
+      "drs_gain_s": 0.5826938089728362,
+      "dirty_air_penalty_s": 0.30113868373632435,
+      "deg_scale": 1.1081128184199334
+    },
+    "obj": 36.055
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999996,
+      "noise_scale_quali": 0.6974317561984067,
+      "dnf_scale": 0.2045407056808471,
+      "overtake_base_prob": 0.3166036311984063,
+      "overtake_pace_gain": 0.7219318935275074,
+      "drs_gain_s": 0.5741414853930475,
+      "dirty_air_penalty_s": 0.2971392061114312,
+      "deg_scale": 1.1018978361487384
+    },
+    "obj": 36.16
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999999,
+      "noise_scale_quali": 0.6866886677742006,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.31429804277420037,
+      "overtake_pace_gain": 0.7199596285820004,
+      "drs_gain_s": 0.5739452719688418,
+      "dirty_air_penalty_s": 0.3140161650180816,
+      "deg_scale": 1.1104666526317595
+    },
+    "obj": 35.995
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999997,
+      "noise_scale_quali": 0.6999612298756841,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3184299798756839,
+      "overtake_pace_gain": 0.7147705043107266,
+      "drs_gain_s": 0.5757920528203252,
+      "dirty_air_penalty_s": 0.30401373769342904,
+      "deg_scale": 1.1133648594170809
+    },
+    "obj": 35.61
+  },
+  {
+    "x": {
+      "noise_scale": 0.7999999999999996,
+      "noise_scale_quali": 0.709041712187231,
+      "dnf_scale": 0.2,
+      "overtake_base_prob": 0.3215338996872308,
+      "overtake_pace_gain": 0.7095743551477787,
+      "drs_gain_s": 0.5774018320068721,
+      "dirty_air_penalty_s": 0.2995120754763485,
+      "deg_scale": 1.1182582632526756
+    },
+    "obj": 35.81999999999999
   }
 ]

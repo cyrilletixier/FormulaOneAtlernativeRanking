@@ -93,3 +93,16 @@ réels 2025 (interactions écurie x numéro de manche centré sur `season_mean_r
 `quali_dev_per_round_s` pour les qualifications. La simulation applique ces courbes à
 chaque Grand Prix, donc une voiture qui a beaucoup développé est plus rapide en fin de
 saison, comme dans la réalité, sur la grille comme en course.
+
+## Ecuries et pluie
+
+Chaque écurie a deux paramètres d'exécution, calibrés sur les données 2025 :
+`pit_crew_factor` (vitesse des stands, facteur sur le temps perdu au stand) et
+`strategy_skill` (qualité de stratégie, z-score basé sur l'écart entre la longueur
+réelle des stints et la longueur cible). La simulation les applique à chaque arrêt.
+
+La pluie est détectée manche par manche dans les temps réels (`rain_prob` par circuit,
+ratio rythme de course / meilleur temps de qualif). Sous la pluie : les écarts de
+rythme sont resserrés, le bruit augmente, les safety cars sont plus fréquentes, la
+dégradation des pneus diminue, l'air sale compte moins et le DRS est désactivé.
+`rain_enabled: 0` dans params/global.json désactive le module.

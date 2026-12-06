@@ -14,34 +14,34 @@ chassis en 2025 (1 moteur = 1 chassis), recoit une part conventionnelle de 0.35 
 
 ## Validation de la saison simulee (vs saison reelle 2025)
 
-- runs Monte Carlo: 2000 (9.89 s, backend numpy)
-- MAE points pilotes: 17.43
-- Spearman (points pilotes): 0.9454
+- runs Monte Carlo: 2000 (10.03 s, backend numpy)
+- MAE points pilotes: 17.27
+- Spearman (points pilotes): 0.9493
 - top 3 identique: False, top 10: 9/10
-- MAE points constructeurs: 36.65
+- MAE points constructeurs: 38.09
 
 Classement pilotes simule (points moyens) vs reel:
 
 | pilote | points reels 2025 | points simules (moyenne) |
 |---|---|---|
-| Lando Norris | 423 | 445.4 |
-| Max Verstappen | 421 | 377.3 |
-| Oscar Piastri | 410 | 450.2 |
-| George Russell | 319 | 225.7 |
-| Charles Leclerc | 242 | 242.5 |
-| Lewis Hamilton | 156 | 142.6 |
-| Andrea Kimi Antonelli | 150 | 133.7 |
-| Alexander Albon | 73 | 54.9 |
-| Carlos Sainz | 64 | 61.4 |
-| Fernando Alonso | 56 | 66.0 |
-| Nico Hülkenberg | 51 | 36.4 |
-| Isack Hadjar | 51 | 66.0 |
-| Oliver Bearman | 41 | 36.6 |
-| Liam Lawson | 38 | 25.3 |
-| Esteban Ocon | 38 | 30.7 |
-| Lance Stroll | 33 | 28.9 |
-| Yuki Tsunoda | 33 | 36.5 |
-| Pierre Gasly | 22 | 35.5 |
-| Gabriel Bortoleto | 19 | 26.0 |
-| Franco Colapinto | 0 | 16.1 |
-| Jack Doohan | 0 | 7.2 |
+| Lando Norris | 423 | 433.8 |
+| Max Verstappen | 421 | 372.9 |
+| Oscar Piastri | 410 | 444.1 |
+| George Russell | 319 | 226.5 |
+| Charles Leclerc | 242 | 234.9 |
+| Lewis Hamilton | 156 | 139.6 |
+| Andrea Kimi Antonelli | 150 | 135.0 |
+| Alexander Albon | 73 | 56.2 |
+| Carlos Sainz | 64 | 61.5 |
+| Fernando Alonso | 56 | 66.4 |
+| Nico Hülkenberg | 51 | 40.4 |
+| Isack Hadjar | 51 | 71.2 |
+| Oliver Bearman | 41 | 38.5 |
+| Liam Lawson | 38 | 27.5 |
+| Esteban Ocon | 38 | 32.3 |
+| Lance Stroll | 33 | 31.0 |
+| Yuki Tsunoda | 33 | 39.2 |
+| Pierre Gasly | 22 | 38.2 |
+| Gabriel Bortoleto | 19 | 28.3 |
+| Franco Colapinto | 0 | 17.3 |
+| Jack Doohan | 0 | 8.5 |
