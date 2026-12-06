@@ -46,6 +46,11 @@ mais les temps au tour Jolpica n'existent que depuis 1996: `python run_all_seaso
 1996 à 2026. Avant 1996 (pas de temps au tour), utiliser le backtest multi-saisons
 ci-dessous, qui ne lit que les résultats f1db.
 
+Le barème de points est choisi automatiquement selon la saison (10-8-6... jusqu'en
+2009, 25-18-... à partir de 2010, point du meilleur tour de 2019 à 2024, sprint
+8-7-... depuis 2021), donc la validation de chaque saison est comparée au vrai
+championnat avec les bons points.
+
 Pour une seule autre année à la main:
 
 ```

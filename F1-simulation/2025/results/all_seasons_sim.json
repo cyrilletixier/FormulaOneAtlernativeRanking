@@ -1,55 +1,55 @@
 {
   "2025": {
     "validation": {
-      "points_mae": 17.03,
+      "points_mae": 16.81,
       "spearman": 0.9402,
       "top3_exact": false,
       "top10_overlap": "9/10",
-      "ctor_points_mae": 38.11,
+      "ctor_points_mae": 40.07,
       "real_vs_sim": {
         "lando-norris": {
           "reel": 423,
-          "sim": 431.7
+          "sim": 425.6
         },
         "max-verstappen": {
           "reel": 421,
-          "sim": 372.5
+          "sim": 369.3
         },
         "oscar-piastri": {
           "reel": 410,
-          "sim": 444.5
+          "sim": 438.6
         },
         "george-russell": {
           "reel": 319,
-          "sim": 226.5
+          "sim": 225.6
         },
         "charles-leclerc": {
           "reel": 242,
-          "sim": 236.2
+          "sim": 234.5
         },
         "lewis-hamilton": {
           "reel": 156,
-          "sim": 138.9
+          "sim": 138.3
         },
         "kimi-antonelli": {
           "reel": 150,
-          "sim": 134.0
+          "sim": 133.7
         },
         "alexander-albon": {
           "reel": 73,
-          "sim": 55.4
+          "sim": 55.0
         },
         "carlos-sainz-jr": {
           "reel": 64,
-          "sim": 62.1
+          "sim": 61.9
         },
         "fernando-alonso": {
           "reel": 56,
-          "sim": 66.0
+          "sim": 65.9
         },
         "nico-hulkenberg": {
           "reel": 51,
-          "sim": 43.9
+          "sim": 43.7
         },
         "isack-hadjar": {
           "reel": 51,
@@ -57,7 +57,7 @@
         },
         "oliver-bearman": {
           "reel": 41,
-          "sim": 38.1
+          "sim": 38.0
         },
         "liam-lawson": {
           "reel": 38,
@@ -65,15 +65,15 @@
         },
         "esteban-ocon": {
           "reel": 38,
-          "sim": 31.7
+          "sim": 31.6
         },
         "lance-stroll": {
           "reel": 33,
-          "sim": 32.0
+          "sim": 31.9
         },
         "yuki-tsunoda": {
           "reel": 33,
-          "sim": 39.3
+          "sim": 39.2
         },
         "pierre-gasly": {
           "reel": 22,
@@ -94,6 +94,6 @@
       }
     },
     "n_runs": 2000,
-    "seconds": 11.01
+    "seconds": 10.53
   }
 }
