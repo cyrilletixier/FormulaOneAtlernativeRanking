@@ -101,38 +101,155 @@ body {
    ------------------------------------------------------------------ */
 header {
   margin-bottom: var(--space-4);
-  padding-bottom: var(--space-3);
-  border-bottom: 1px solid var(--line);
 }
 
 .header-top {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: var(--space-2);
-  margin-bottom: var(--space-3);
+  gap: var(--space-2) var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--line);
 }
 
-header h1 {
+.brand {
   font-family: var(--font-serif);
   font-weight: 600;
-  font-size: 40px;
-  line-height: 44px;
-  letter-spacing: -0.01em;
+  font-size: 28px;
+  line-height: 36px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+/* Niveau 1 : les trois familles, en bloc segmenté */
+.nav-groups,
+.segmented {
+  display: inline-flex;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 3px;
+  gap: 2px;
+  border-radius: var(--radius-lg);
+  background-color: var(--surface-200);
+}
+
+.nav-group,
+.segmented button {
+  flex: 1 0 auto;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--ink-muted);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.nav-group:hover,
+.segmented button:hover {
   color: var(--ink);
 }
 
-.header-subtitle {
+.nav-group[aria-current],
+.segmented button[aria-pressed="true"] {
+  background-color: var(--surface-100);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Niveau 2 : les classements de la famille, soulignés */
+.nav-items {
+  display: flex;
+  overflow-x: auto;
+  gap: var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav-item {
+  padding: 10px 0 8px;
+  border-bottom: 2px solid transparent;
+  color: var(--ink-muted);
   font-size: 14px;
   line-height: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-item:hover {
+  color: var(--ink);
+}
+
+.nav-item[aria-current] {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* Titre de page : la question à laquelle répond le classement */
+.page-intro {
+  margin-bottom: var(--space-4);
+}
+
+.page-title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 40px;
+}
+
+.page-question {
   color: var(--ink-muted);
 }
 
-.tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
+.page-how {
+  margin-top: var(--space-1);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.page-how summary {
+  width: fit-content;
+  color: var(--accent);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.page-how p {
+  max-width: 70ch;
+  margin-top: var(--space-2);
+  color: var(--ink-muted);
+}
+
+.back-link {
+  color: var(--accent);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.chart-caption {
+  margin-bottom: var(--space-2);
+  color: var(--ink-muted);
+  font-size: 14px;
+}
+
+.site-footer {
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line);
+  color: var(--ink-muted);
+  font-size: 13px;
+}
+
+.site-footer a {
+  color: inherit;
 }
 
 /* Boutons secondaires (contour) ; l'onglet actif est mis en avant en douceur */
@@ -168,13 +285,6 @@ header h1 {
 .navigation button:disabled {
   opacity: 0.42;
   cursor: not-allowed;
-}
-
-.tab-button.active {
-  background-color: var(--accent-soft);
-  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
-  color: var(--accent);
-  font-weight: 600;
 }
 
 .icon-btn {
@@ -418,22 +528,21 @@ td {
 }
 
 /* Colonnes verticales et étroites à partir de la 4ème colonne */
-#historique-table th:nth-child(n+4),
-#qualifications-table th:nth-child(n+4),
-#sprint-table th:nth-child(n+4),
-#deuxieme-pilote-table th:nth-child(n+4) {
+#historique-table th:nth-child(n+3),
+#qualifications-table th:nth-child(n+3),
+#sprint-table th:nth-child(n+3),
+#deuxieme-pilote-table th:nth-child(n+3) {
   writing-mode: vertical-lr;
   text-orientation: mixed;
   min-width: 28px;
-  max-width: 34px;
   padding: 8px 4px;
   vertical-align: bottom;
 }
 
-#historique-table td:nth-child(n+4),
-#qualifications-table td:nth-child(n+4),
-#sprint-table td:nth-child(n+4),
-#deuxieme-pilote-table td:nth-child(n+4) {
+#historique-table td:nth-child(n+3),
+#qualifications-table td:nth-child(n+3),
+#sprint-table td:nth-child(n+3),
+#deuxieme-pilote-table td:nth-child(n+3) {
   padding: 9px 6px;
   min-width: 28px;
 }
@@ -448,7 +557,9 @@ td {
 #sprint-table th:not(:first-child),
 #sprint-table td:not(:first-child),
 #deuxieme-pilote-table th:not(:first-child),
-#deuxieme-pilote-table td:not(:first-child) {
+#deuxieme-pilote-table td:not(:first-child),
+table.is-ranking td:not(:first-child),
+table.is-ranking th:not(:first-child) {
   text-align: right;
 }
 
@@ -477,6 +588,11 @@ tbody tr:last-child td {
   font-size: 12px;
   font-weight: 600;
   line-height: 1;
+}
+
+.rank-badge {
+  margin-right: var(--space-2);
+  color: var(--ink-muted);
 }
 
 .rank-1 {
@@ -544,6 +660,7 @@ td a.driver-link:hover {
 
 .elo-svg {
   display: block;
+  touch-action: pan-y;
   width: 100%;
   height: auto;
 }
@@ -664,13 +781,6 @@ td a.driver-link:hover {
   margin-top: var(--space-3);
 }
 
-.sprint-rules {
-  margin: var(--space-2) 0 var(--space-4);
-  font-size: 13px;
-  line-height: 20px;
-  color: var(--ink-muted);
-}
-
 /* ------------------------------------------------------------------
    Préférences d'animation & responsive
    ------------------------------------------------------------------ */
@@ -693,9 +803,26 @@ td a.driver-link:hover {
     margin-bottom: var(--space-3);
   }
 
-  header h1 {
-    font-size: 30px;
-    line-height: 36px;
+  .brand {
+    font-size: 24px;
+  }
+
+  .nav-groups {
+    display: flex;
+    width: 100%;
+  }
+
+  .nav-group {
+    padding: 6px 8px;
+  }
+
+  .nav-items {
+    gap: var(--space-3);
+  }
+
+  .page-title {
+    font-size: 28px;
+    line-height: 34px;
   }
 
   .table-container {
@@ -741,5 +868,24 @@ td a.driver-link:hover {
 @media (min-width: 769px) {
   body {
     padding: var(--space-4) var(--space-5);
+  }
+}
+
+/* Les boutons de vue défilent au lieu d'élargir la page */
+.controls-group,
+.year-selector {
+  min-width: 0;
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .year-selector:has(.segmented),
+  .segmented {
+    display: flex;
+    width: 100%;
+  }
+
+  .segmented {
+    flex-wrap: wrap;
   }
 }

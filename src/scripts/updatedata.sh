@@ -24,6 +24,7 @@ step "Génération Sprint";                     "$PYTHON" generate_sprint.py
 step "Génération Deuxième Pilote Par Course"; "$PYTHON" generate_deuxieme_pilote_par_course.py
 step "Génération Deuxième Pilote";            "$PYTHON" generate_deuxieme_pilote.py
 step "Génération ELO des pilotes";            "$PYTHON" generate_elo_pilotes.py
+step "Génération Classement ELO pilotes";     "$PYTHON" generate_elo_classement.py
 step "Génération ELO des constructeurs";      "$PYTHON" generate_elo_constructeurs.py
 step "Génération ELO par âge";                "$PYTHON" generate_elo_by_age.py
 step "Génération ELO par nombre de courses";  "$PYTHON" generate_elo_by_races.py

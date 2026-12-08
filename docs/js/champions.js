@@ -33,7 +33,14 @@ document.addEventListener('DOMContentLoaded', () => {
         const headFrag = document.createDocumentFragment();
         header.forEach(col => {
             const th = document.createElement('th');
-            th.textContent = col;
+            th.textContent = {
+                'année': 'Saison',
+                'champion pilote': 'Pilote (officiel)',
+                'champion constructeur': 'Écurie (officiel)',
+                'champion qualif': 'Qualifications',
+                'champion constructeur 2eme pilote': '2es pilotes (écurie)',
+                'champion sprint': 'Sprint',
+            }[col] || col;
             headFrag.appendChild(th);
         });
         headRow.replaceChildren(headFrag);

@@ -4,8 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
         getHistoriqueCsv,
         buildDriverNameToId,
         parseCsv,
-        createDriverCell,
-        createRankCell,
+        createNameCell,
         renderStatusRow,
         normalizeSearch,
         debounce,
@@ -42,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // En-têtes via DocumentFragment (un seul reflow)
         const headFrag = document.createDocumentFragment();
-        for (const label of ['Pilote', 'Rang', 'Points', ...visibleYears]) {
+        for (const label of ['Pilote', 'Points', ...visibleYears]) {
             const th = document.createElement('th');
             th.textContent = label;
             headFrag.appendChild(th);
@@ -59,8 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (needle && !entry.searchKey.includes(needle)) continue;
 
             const tr = document.createElement('tr');
-            tr.appendChild(createDriverCell(entry.name, driverNameToId));
-            tr.appendChild(createRankCell(entry.rank));
+            tr.appendChild(createNameCell(entry.rank, entry.name, driverNameToId));
 
             const tdPoints = document.createElement('td');
             tdPoints.className = 'points-cell';
@@ -84,7 +82,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         if (displayed === 0) {
-            renderStatusRow(tableBody, 3 + visibleYears.length, 'Aucun pilote trouvé.');
+            renderStatusRow(tableBody, 2 + visibleYears.length, 'Aucun pilote trouvé.');
         } else {
             tableBody.replaceChildren(bodyFrag);
         }

@@ -69,8 +69,8 @@ function renderMeanEloChart(container, tooltip, points, { formatAxisX, formatToo
         return;
     }
 
-    const width = 1000;
-    const height = 340;
+    const width = globalThis.F1Utils.chartWidth(container);
+    const height = 320;
     const pad = 48;
 
     const xs = points.map(p => p.x);
@@ -139,7 +139,7 @@ function renderMeanEloChart(container, tooltip, points, { formatAxisX, formatToo
     hoverDot.style.display = 'none';
     svg.appendChild(hoverDot);
 
-    svg.addEventListener('mousemove', (evt) => {
+    globalThis.F1Utils.onPointer(svg, (evt) => {
         const rect = svg.getBoundingClientRect();
         if (!rect.width) return;
         const svgX = ((evt.clientX - rect.left) / rect.width) * width;
@@ -171,12 +171,13 @@ function renderMeanEloChart(container, tooltip, points, { formatAxisX, formatToo
             const entriesPart = closest.nEntries !== null
                 ? ` (${closest.nEntries} pilote${closest.nEntries > 1 ? 's' : ''})`
                 : '';
-            tooltip.innerHTML = `${formatTooltipX(closest.x)}${entriesPart} · ELO moyen <strong>${closest.mean.toFixed(2)}</strong>`;
+            tooltip.innerHTML = `${formatTooltipX(closest.x)}${entriesPart} · ELO moyen <strong>${Math.round(closest.mean)}</strong>`;
             tooltip.classList.add('visible');
         }
     });
 
-    svg.addEventListener('mouseleave', () => {
+    svg.addEventListener('pointerleave', (evt) => {
+        if (evt.pointerType !== 'mouse') return;
         hoverLine.style.display = 'none';
         hoverDot.style.display = 'none';
         if (tooltip) tooltip.classList.remove('visible');
@@ -187,19 +188,24 @@ function renderMeanEloChart(container, tooltip, points, { formatAxisX, formatToo
 
 document.addEventListener('DOMContentLoaded', () => {
     const {
-        HIDDEN_DRIVER_RESULT_COLUMNS,
         getEloIndex,
         fetchTextCached,
+        fetchJsonCached,
         parseCsv,
-        formatEloCell,
+        formatElo,
+        createNameCell,
+        renderDataTable,
         renderStatusRow,
+        normalizeSearch,
+        debounce,
+        segmented,
+        gpName,
     } = globalThis.F1Utils;
 
     const viewSelector = document.getElementById('elo-view');
-    const ageButton = document.getElementById('elo-age-button');
-    const racesButton = document.getElementById('elo-races-button');
-    const driverSelectorWrap = document.getElementById('elo-driver-selector');
-    const driverSelector = document.getElementById('elo-driver');
+    const searchWrap = document.getElementById('elo-search-wrap');
+    const searchInput = document.getElementById('elo-search');
+    const countMeta = document.getElementById('elo-count');
     const yearSelectorWrap = document.getElementById('elo-year-selector');
     const yearSelector = document.getElementById('elo-year');
     const yearPrevBtn = document.getElementById('elo-year-prev');
@@ -210,6 +216,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const chartContainer = document.getElementById('elo-age-container');
     const chartEl = document.getElementById('elo-age-chart');
     const chartTooltip = document.getElementById('elo-age-tooltip');
+    const chartCaption = document.getElementById('elo-chart-caption');
     const tableContainer = document.getElementById('elo-table-container');
 
     const headRow = document.getElementById('elo-head-row');
@@ -220,85 +227,68 @@ document.addEventListener('DOMContentLoaded', () => {
     let initialized = false;
     let loadSeq = 0;
 
-    function setView(view) {
-        const isDriver = view === 'driver';
-        const isRace = view === 'race';
-        const isAge = view === 'age';
-        const isRaces = view === 'races';
-        const isChart = isAge || isRaces;
+    segmented(viewSelector);
 
-        driverSelectorWrap.style.display = isDriver ? '' : 'none';
+    function setView(view) {
+        const isRanking = view === 'ranking';
+        const isRace = view === 'race';
+        const isChart = view === 'age' || view === 'races';
+
+        searchWrap.style.display = isRanking ? '' : 'none';
+        countMeta.style.display = isRanking ? '' : 'none';
         yearSelectorWrap.style.display = isRace ? '' : 'none';
         raceSelectorWrap.style.display = isRace ? '' : 'none';
-        if (chartContainer) chartContainer.style.display = isChart ? '' : 'none';
-        if (tableContainer) tableContainer.style.display = isChart ? 'none' : '';
-        if (ageButton) ageButton.classList.toggle('active', isAge);
-        if (racesButton) racesButton.classList.toggle('active', isRaces);
+        chartContainer.style.display = isChart ? '' : 'none';
+        tableContainer.style.display = isChart ? 'none' : '';
+        chartCaption.textContent = view === 'age'
+            ? 'Niveau ELO moyen des pilotes selon leur âge.'
+            : 'Niveau ELO moyen des pilotes selon le nombre de courses disputées.';
     }
 
-    function renderTable(csvText, { hideDriverDetails = false } = {}) {
-        const rows = parseCsv(csvText);
-        if (!rows.length) {
-            renderStatusRow(body, 1, 'Aucune donnée disponible.');
-            return;
-        }
-
-        const header = rows[0];
-        const idxDriverId = header.indexOf('driverId');
-        const idxDriverName = header.indexOf('driverName');
-
-        const visibleCols = [];
-        for (let j = 0; j < header.length; j++) {
-            if (hideDriverDetails && HIDDEN_DRIVER_RESULT_COLUMNS.has(header[j])) {
-                continue;
-            }
-            visibleCols.push({ index: j, name: header[j] });
-        }
-
-        const headFrag = document.createDocumentFragment();
-        for (const col of visibleCols) {
-            const th = document.createElement('th');
-            th.textContent = col.name;
-            headFrag.appendChild(th);
-        }
-        headRow.replaceChildren(headFrag);
-
-        const bodyFrag = document.createDocumentFragment();
-        for (let i = 1; i < rows.length; i++) {
-            const row = rows[i];
-            if (!row.length) continue;
-            const tr = document.createElement('tr');
-            for (const col of visibleCols) {
-                const cell = row[col.index] || '';
-                const td = document.createElement('td');
-                if (col.index === idxDriverName && idxDriverId >= 0) {
-                    const driverId = row[idxDriverId];
-                    const a = document.createElement('a');
-                    a.className = 'driver-link';
-                    a.href = `driver.html?id=${encodeURIComponent(driverId)}`;
-                    a.textContent = cell;
-                    td.appendChild(a);
-                } else {
-                    td.textContent = formatEloCell(col.name, cell);
-                }
-                tr.appendChild(td);
-            }
-            bodyFrag.appendChild(tr);
-        }
-        body.replaceChildren(bodyFrag);
-    }
-
-    function loadDriver(driverId) {
+    function loadRanking() {
         const seq = ++loadSeq;
-        renderStatusRow(body, headRow.children.length || 1, 'Chargement du pilote…');
-        fetchTextCached(`data/elo/drivers/${driverId}.csv`)
-            .then(csvText => {
+        renderStatusRow(body, 1, 'Chargement du classement…');
+        fetchTextCached('data/elo/classement.csv')
+            .then(text => {
                 if (seq !== loadSeq) return;
-                renderTable(csvText, { hideDriverDetails: true });
+                const [, ...rows] = parseCsv(text);
+                body.closest('table').classList.add('is-ranking');
+                const needle = normalizeSearch(searchInput.value);
+
+                headRow.replaceChildren(
+                    ...['Pilote', 'Meilleur ELO', 'Atteint en', 'Dernier ELO', 'Courses', 'Carrière'].map(label => {
+                        const th = document.createElement('th');
+                        th.textContent = label;
+                        return th;
+                    }),
+                );
+
+                const frag = document.createDocumentFragment();
+                let displayed = 0;
+                rows.forEach(([id, name, peak, peakYear, last, races, first, end], i) => {
+                    if (needle && !normalizeSearch(name).includes(needle)) return;
+                    const tr = document.createElement('tr');
+                    tr.appendChild(createNameCell(String(i + 1), name, new Map([[name, id]])));
+                    const career = first === end ? first : `${first}–${end}`;
+                    [formatElo(peak), peakYear, formatElo(last), races, career].forEach((value, j) => {
+                        const td = document.createElement('td');
+                        if (j === 0) td.className = 'points-cell';
+                        td.textContent = value;
+                        tr.appendChild(td);
+                    });
+                    frag.appendChild(tr);
+                    displayed++;
+                });
+
+                if (displayed) body.replaceChildren(frag);
+                else renderStatusRow(body, 6, 'Aucun pilote trouvé.');
+                countMeta.textContent = needle
+                    ? `${displayed} / ${rows.length} pilotes`
+                    : `${rows.length} pilotes`;
             })
             .catch(err => {
                 if (seq !== loadSeq) return;
-                console.error('Erreur chargement pilote ELO:', err);
+                console.error('Erreur chargement classement ELO:', err);
                 renderStatusRow(body, 1, 'Erreur de chargement.');
             });
     }
@@ -306,10 +296,18 @@ document.addEventListener('DOMContentLoaded', () => {
     function loadRace(year, raceFile) {
         const seq = ++loadSeq;
         renderStatusRow(body, headRow.children.length || 1, 'Chargement de la course…');
-        fetchTextCached(`data/elo/races/${year}/${raceFile}`)
-            .then(csvText => {
+        Promise.all([
+            fetchTextCached(`data/elo/races/${year}/${raceFile}`),
+            fetchJsonCached('data/elo_constructeurs/index.json').catch(() => null),
+        ])
+            .then(([csvText, constructors]) => {
                 if (seq !== loadSeq) return;
-                renderTable(csvText);
+                const teams = new Map((constructors?.constructors || []).map(c => [c.id, c.name]));
+                renderDataTable(parseCsv(csvText), headRow, body, {
+                    hidden: ['year', 'round', 'grandPrixId'],
+                    names: { constructorId: teams },
+                    links: true,
+                });
             })
             .catch(err => {
                 if (seq !== loadSeq) return;
@@ -360,24 +358,6 @@ document.addEventListener('DOMContentLoaded', () => {
             });
     }
 
-    function populateDrivers() {
-        const drivers = indexData?.drivers ? indexData.drivers.slice() : [];
-        drivers.sort((a, b) => (a.name || '').localeCompare((b.name || ''), 'fr'));
-
-        const frag = document.createDocumentFragment();
-        for (const d of drivers) {
-            const opt = document.createElement('option');
-            opt.value = d.id;
-            opt.textContent = d.name;
-            frag.appendChild(opt);
-        }
-        driverSelector.replaceChildren(frag);
-
-        if (drivers.length && viewSelector.value === 'driver') {
-            loadDriver(drivers[0].id);
-        }
-    }
-
     function updateYearNavButtons() {
         if (!yearPrevBtn || !yearNextBtn) return;
         const idx = yearSelector.selectedIndex;
@@ -396,8 +376,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const opt = document.createElement('option');
             opt.value = r.file;
             opt.textContent = r.officialName
-                ? `${String(r.round).padStart(2, '0')} - ${r.officialName}`
-                : `${String(r.round).padStart(2, '0')} - ${r.grandPrixId || r.file}`;
+                ? `${String(r.round).padStart(2, '0')} - ${gpName(r.grandPrixId)}`
+                : `${String(r.round).padStart(2, '0')} - ${gpName(r.grandPrixId) || r.file}`;
             frag.appendChild(opt);
         }
         raceSelector.replaceChildren(frag);
@@ -438,30 +418,21 @@ document.addEventListener('DOMContentLoaded', () => {
         if (initialized) return;
         initialized = true;
         setView(viewSelector.value);
-        renderStatusRow(body, 1, 'Chargement…');
+        loadRanking();
 
         getEloIndex()
             .then(data => {
                 if (!data) throw new Error('Index ELO indisponible');
                 indexData = data;
-                populateDrivers();
                 populateYearsAndRaces();
-                if (viewSelector.value === 'age') {
-                    loadAgeCurve();
-                } else if (viewSelector.value === 'races') {
-                    loadRacesCurve();
-                }
             })
-            .catch(err => {
-                console.error('Erreur chargement index ELO:', err);
-                renderStatusRow(body, 1, 'Erreur de chargement.');
-            });
+            .catch(err => console.error('Erreur chargement index ELO:', err));
     }
 
     viewSelector.addEventListener('change', () => {
         setView(viewSelector.value);
-        if (viewSelector.value === 'driver') {
-            if (driverSelector.value) loadDriver(driverSelector.value);
+        if (viewSelector.value === 'ranking') {
+            loadRanking();
         } else if (viewSelector.value === 'age') {
             loadAgeCurve();
         } else if (viewSelector.value === 'races') {
@@ -471,23 +442,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    if (ageButton) {
-        ageButton.addEventListener('click', () => {
-            viewSelector.value = 'age';
-            viewSelector.dispatchEvent(new Event('change'));
-        });
-    }
-
-    if (racesButton) {
-        racesButton.addEventListener('click', () => {
-            viewSelector.value = 'races';
-            viewSelector.dispatchEvent(new Event('change'));
-        });
-    }
-
-    driverSelector.addEventListener('change', () => {
-        loadDriver(driverSelector.value);
-    });
+    searchInput.addEventListener('input', debounce(loadRanking, 120));
 
     yearSelector.addEventListener('change', () => {
         populateRacesForYear(yearSelector.value, viewSelector.value === 'race');

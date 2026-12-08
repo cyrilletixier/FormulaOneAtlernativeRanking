@@ -45,8 +45,8 @@ function renderConstructorChart(container, tooltip, points) {
         return;
     }
 
-    const width = 1000;
-    const height = 340;
+    const width = globalThis.F1Utils.chartWidth(container);
+    const height = 320;
     const pad = 48;
 
     const ys = points.map(p => p.elo);
@@ -133,7 +133,7 @@ function renderConstructorChart(container, tooltip, points) {
     hoverDot.style.display = 'none';
     svg.appendChild(hoverDot);
 
-    svg.addEventListener('mousemove', (evt) => {
+    globalThis.F1Utils.onPointer(svg, (evt) => {
         const rect = svg.getBoundingClientRect();
         if (!rect.width) return;
         const svgX = ((evt.clientX - rect.left) / rect.width) * width;
@@ -161,12 +161,13 @@ function renderConstructorChart(container, tooltip, points) {
         hoverDot.style.display = '';
 
         if (tooltip) {
-            tooltip.innerHTML = `${closest.year} R${closest.round} (${closest.gp}) · Pos: ${closest.positions} · ELO <strong>${closest.elo.toFixed(2)}</strong>`;
+            tooltip.innerHTML = `${closest.year} R${closest.round} (${globalThis.F1Utils.gpName(closest.gp)}) · Arrivées : ${closest.positions} · ELO <strong>${Math.round(closest.elo)}</strong>`;
             tooltip.classList.add('visible');
         }
     });
 
-    svg.addEventListener('mouseleave', () => {
+    svg.addEventListener('pointerleave', (evt) => {
+        if (evt.pointerType !== 'mouse') return;
         hoverLine.style.display = 'none';
         hoverDot.style.display = 'none';
         if (tooltip) tooltip.classList.remove('visible');
@@ -180,14 +181,16 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchJsonCached,
         fetchTextCached,
         parseCsv,
-        formatEloCell,
-        createRankCell,
+        formatElo,
+        createNameCell,
+        renderDataTable,
+        segmented,
+        gpName,
         renderStatusRow,
         normalizeSearch,
         debounce,
     } = globalThis.F1Utils;
 
-    const subtitle = document.getElementById('constructors-subtitle');
     const viewSelector = document.getElementById('c-elo-view');
     const searchWrap = document.getElementById('c-elo-search-wrap');
     const searchInput = document.getElementById('c-elo-search');
@@ -208,7 +211,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const headRow = document.getElementById('c-elo-head-row');
     const body = document.getElementById('c-elo-body');
 
-    const HIDDEN_CONSTRUCTOR_COLS = new Set(['date', 'careerRaceNumber']);
+    const syncView = segmented(document.getElementById('c-elo-view'));
 
     let indexData = null;
     let constructorsRanked = [];
@@ -229,7 +232,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function renderRanking() {
-        const headers = ['Constructeur', 'Rang', 'ELO pic', 'Année pic', 'Dernier ELO', 'Courses', 'Période'];
+        body.closest('table').classList.add('is-ranking');
+        const headers = ['Écurie', 'Meilleur ELO', 'Atteint en', 'Dernier ELO', 'Courses', 'Période'];
         const headFrag = document.createDocumentFragment();
         for (const h of headers) {
             const th = document.createElement('th');
@@ -247,7 +251,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const tr = document.createElement('tr');
 
-            const tdName = document.createElement('td');
+            const tdName = createNameCell(String(idx + 1), c.name, {});
             const link = document.createElement('a');
             link.className = 'driver-link';
             link.href = `#${encodeURIComponent(c.id)}`;
@@ -258,14 +262,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 viewSelector.value = 'constructor';
                 viewSelector.dispatchEvent(new Event('change'));
             });
-            tdName.appendChild(link);
+            tdName.lastChild.replaceWith(link);
             tr.appendChild(tdName);
-
-            tr.appendChild(createRankCell(String(idx + 1)));
 
             const tdPeak = document.createElement('td');
             tdPeak.className = 'points-cell';
-            tdPeak.textContent = Number(c.peakElo).toFixed(2);
+            tdPeak.textContent = formatElo(c.peakElo);
             tr.appendChild(tdPeak);
 
             const tdPeakYear = document.createElement('td');
@@ -273,7 +275,7 @@ document.addEventListener('DOMContentLoaded', () => {
             tr.appendChild(tdPeakYear);
 
             const tdLast = document.createElement('td');
-            tdLast.textContent = Number(c.lastElo).toFixed(2);
+            tdLast.textContent = formatElo(c.lastElo);
             tr.appendChild(tdLast);
 
             const tdRaces = document.createElement('td');
@@ -316,10 +318,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const lastYear = last.year;
 
         const items = [
-            { label: 'ELO pic', value: peak.elo.toFixed(2), sub: `${peak.year} · ${peak.gp}` },
-            { label: 'Dernier ELO', value: last.elo.toFixed(2), sub: `${last.year} · ${last.gp}` },
-            { label: 'ELO moyen', value: (sum / points.length).toFixed(2), sub: `${points.length} Grands Prix` },
-            { label: 'Période', value: firstYear === lastYear ? String(firstYear) : `${firstYear}–${lastYear}`, sub: 'Hors DNF pilote' },
+            { label: 'Meilleur niveau', value: String(Math.round(peak.elo)), sub: `${peak.year} · ${globalThis.F1Utils.gpName(peak.gp)}` },
+            { label: 'Niveau actuel ou final', value: String(Math.round(last.elo)), sub: `${last.year} · ${globalThis.F1Utils.gpName(last.gp)}` },
+            { label: 'Niveau moyen', value: String(Math.round(sum / points.length)), sub: `${points.length} Grands Prix` },
+            { label: 'Période', value: firstYear === lastYear ? String(firstYear) : `${firstYear}–${lastYear}`, sub: 'Hors abandons dus au pilote' },
         ];
 
         const frag = document.createDocumentFragment();
@@ -343,40 +345,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function renderCsvTable(csvText, hiddenCols) {
         const rows = parseCsv(csvText);
-        if (!rows.length) {
-            renderStatusRow(body, 1, 'Aucune donnée disponible.');
-            return rows;
-        }
-
-        const header = rows[0];
-        const visibleCols = [];
-        for (let j = 0; j < header.length; j++) {
-            if (!hiddenCols || !hiddenCols.has(header[j])) {
-                visibleCols.push({ index: j, name: header[j] });
-            }
-        }
-
-        const headFrag = document.createDocumentFragment();
-        for (const col of visibleCols) {
-            const th = document.createElement('th');
-            th.textContent = col.name;
-            headFrag.appendChild(th);
-        }
-        headRow.replaceChildren(headFrag);
-
-        const bodyFrag = document.createDocumentFragment();
-        for (let i = 1; i < rows.length; i++) {
-            const row = rows[i];
-            if (!row.length) continue;
-            const tr = document.createElement('tr');
-            for (const col of visibleCols) {
-                const td = document.createElement('td');
-                td.textContent = formatEloCell(col.name, row[col.index] || '');
-                tr.appendChild(td);
-            }
-            bodyFrag.appendChild(tr);
-        }
-        body.replaceChildren(bodyFrag);
+        renderDataTable(rows, headRow, body, { hidden: hiddenCols });
         return rows;
     }
 
@@ -386,7 +355,7 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchTextCached(`data/elo_constructeurs/constructors/${constructorId}.csv`)
             .then(csvText => {
                 if (seq !== loadSeq) return;
-                const rows = renderCsvTable(csvText, HIDDEN_CONSTRUCTOR_COLS);
+                const rows = renderCsvTable(csvText, []);
                 const header = rows[0] || [];
                 const idxYear = header.indexOf('year');
                 const idxRound = header.indexOf('round');
@@ -428,7 +397,7 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchTextCached(`data/elo_constructeurs/races/${year}/${raceFile}`)
             .then(csvText => {
                 if (seq !== loadSeq) return;
-                const rows = renderCsvTable(csvText, new Set(['constructorId']));
+                const rows = renderCsvTable(csvText, ['year', 'round', 'grandPrixId']);
                 countMeta.textContent = `${Math.max(0, rows.length - 1)} constructeurs`;
             })
             .catch(err => {
@@ -454,8 +423,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const opt = document.createElement('option');
             opt.value = r.file;
             opt.textContent = r.officialName
-                ? `${String(r.round).padStart(2, '0')} - ${r.officialName}`
-                : `${String(r.round).padStart(2, '0')} - ${r.grandPrixId || r.file}`;
+                ? `${String(r.round).padStart(2, '0')} - ${gpName(r.grandPrixId)}`
+                : `${String(r.round).padStart(2, '0')} - ${gpName(r.grandPrixId) || r.file}`;
             frag.appendChild(opt);
         }
         raceSelect.replaceChildren(frag);
@@ -508,10 +477,6 @@ document.addEventListener('DOMContentLoaded', () => {
     fetchJsonCached('data/elo_constructeurs/index.json')
         .then(data => {
             indexData = data;
-            if (subtitle && data.k && data.scale) {
-                subtitle.textContent = `ELO initial ${data.initialElo} · K=${data.k} · échelle ${data.scale} · hors DNF pilote`;
-            }
-
             constructorsRanked = (data.constructors || [])
                 .map(c => ({ ...c, searchKey: normalizeSearch(c.name) }))
                 .sort((a, b) => (b.peakElo || 0) - (a.peakElo || 0));
@@ -544,6 +509,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (hashId && byName.some(c => c.id === hashId)) {
                 constructorSelect.value = hashId;
                 viewSelector.value = 'constructor';
+                syncView();
                 setView('constructor');
                 loadConstructor(hashId);
             } else {

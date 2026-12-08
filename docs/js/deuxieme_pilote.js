@@ -3,7 +3,9 @@ document.addEventListener('DOMContentLoaded', () => {
         getHistoriqueCsv,
         fetchTextCached,
         parseCsv,
-        createRankCell,
+        createNameCell,
+        createEventHeader,
+        getEloIndex,
         renderStatusRow,
     } = globalThis.F1Utils;
 
@@ -38,8 +40,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const seq = ++loadSeq;
         renderStatusRow(tableBody, 3, `Chargement ${year}…`);
 
-        fetchTextCached(`data/${year}/deuxieme_pilote.csv`)
-            .then(data => {
+        Promise.all([fetchTextCached(`data/${year}/deuxieme_pilote.csv`), getEloIndex()])
+            .then(([data, eloIndex]) => {
                 if (seq !== loadSeq) return;
                 const rows = parseCsv(data);
                 if (!rows.length) {
@@ -49,11 +51,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 const header = rows[0];
                 const headFrag = document.createDocumentFragment();
-                for (const column of header) {
-                    const th = document.createElement('th');
+                const races = eloIndex?.racesByYear?.[String(year)];
+                header.forEach((column, j) => {
+                    if (j === 1) return;
+                    let th = document.createElement('th');
                     th.textContent = column;
+                    if (j >= 3) th = createEventHeader(column, races);
                     headFrag.appendChild(th);
-                }
+                });
                 tableHead.replaceChildren(headFrag);
 
                 const bodyFrag = document.createDocumentFragment();
@@ -64,9 +69,9 @@ document.addEventListener('DOMContentLoaded', () => {
                     const tr = document.createElement('tr');
                     for (let j = 0; j < header.length; j++) {
                         const cell = row[j] || '';
-                        if (j === 1) {
-                            tr.appendChild(createRankCell(cell));
-                        } else {
+                        if (j === 0) {
+                            tr.appendChild(createNameCell(row[1], cell, {}));
+                        } else if (j !== 1) {
                             const td = document.createElement('td');
                             if (j === 2) {
                                 td.className = 'points-cell';
