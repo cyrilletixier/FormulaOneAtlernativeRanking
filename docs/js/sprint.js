@@ -5,8 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchTextCached,
         buildDriverNameToId,
         parseCsv,
-        createDriverCell,
-        createRankCell,
+        createNameCell,
+        createEventHeader,
         renderStatusRow,
     } = globalThis.F1Utils;
 
@@ -19,6 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     let driverNameToId = new Map();
     let seasons = [];
+    let raceIndex = null;
     let initialized = false;
     let loadSeq = 0;
 
@@ -67,9 +68,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 const header = rows[0];
                 const headFrag = document.createDocumentFragment();
-                header.forEach(col => {
-                    const th = document.createElement('th');
+                const races = raceIndex?.racesByYear?.[String(year)];
+                header.forEach((col, j) => {
+                    if (j === 1) return;
+                    let th = document.createElement('th');
                     th.textContent = col;
+                    if (j >= 3) th = createEventHeader(col, races);
                     headFrag.appendChild(th);
                 });
                 tableHead.replaceChildren(headFrag);
@@ -83,10 +87,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     for (let j = 0; j < header.length; j++) {
                         const cell = row[j] || '';
                         if (j === 0) {
-                            tr.appendChild(createDriverCell(cell, driverNameToId));
-                        } else if (j === 1) {
-                            tr.appendChild(createRankCell(cell));
-                        } else {
+                            tr.appendChild(createNameCell(row[1], cell, driverNameToId));
+                        } else if (j !== 1) {
                             const td = document.createElement('td');
                             if (j === 2) {
                                 td.className = 'points-cell';
@@ -121,6 +123,7 @@ document.addEventListener('DOMContentLoaded', () => {
             fetchJsonCached('data/sprint/index.json'),
         ])
             .then(([eloIndex, sprintIndex]) => {
+                raceIndex = eloIndex;
                 driverNameToId = buildDriverNameToId(eloIndex);
                 seasons = sprintIndex.years || [];
 

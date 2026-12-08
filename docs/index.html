@@ -8,28 +8,21 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=20260420">
+    <link rel="stylesheet" href="css/style.css?v=20261208">
 </head>
 <body>
     <div class="container">
-        <header>
-            <div class="header-top">
-                <h1>Classements F1</h1>
-                <span class="header-subtitle">Classements alternatifs de Formule 1 (1950 – aujourd'hui)</span>
-            </div>
-            <nav class="tabs" role="tablist" aria-label="Classements">
-                <button class="tab-button active" role="tab" aria-selected="true" data-tab="historique">Classement Historique</button>
-                <button class="tab-button" role="tab" aria-selected="false" data-tab="qualifications">Qualifications</button>
-                <button class="tab-button" role="tab" aria-selected="false" data-tab="checkpoints">Moments de course</button>
-                <button class="tab-button" role="tab" aria-selected="false" data-tab="sprint">Sprint</button>
-                <button class="tab-button" role="tab" aria-selected="false" data-tab="deuxieme-pilote">2ème Pilote</button>
-                <button class="tab-button" role="tab" aria-selected="false" data-tab="elo">ELO Pilotes</button>
-                <a class="tab-button" href="elo_constructeurs.html">ELO Constructeurs ↗</a>
-                <a class="tab-button" href="champions.html">Champions ↗</a>
-            </nav>
-        </header>
+        <header id="site-header" data-page="historique"></header>
 
-        <section class="tab-content active" id="historique" role="tabpanel">
+        <section class="tab-content active" id="historique">
+            <div class="page-intro">
+                <h1 class="page-title">Points cumulés</h1>
+                <p class="page-question">Qui a le mieux terminé ses saisons, toutes époques confondues ?</p>
+                <details class="page-how">
+                    <summary>Comment c'est calculé</summary>
+                    <p>Chaque saison, la place finale au championnat du monde rapporte des points selon un même barème (25-18-15-12-10-8-6-4-2-1 pour les dix premiers). Les colonnes par année montrent ces points : 25 = champion, 0 = classé au-delà de la 10e place, « · » = non classé.</p>
+                </details>
+            </div>
             <div class="controls">
                 <div class="navigation">
                     <button id="historique-prev" type="button" aria-label="Décennie précédente">← Précédent</button>
@@ -49,7 +42,6 @@
                     <thead>
                         <tr>
                             <th>Pilote</th>
-                            <th>Rang</th>
                             <th>Points</th>
                         </tr>
                     </thead>
@@ -58,7 +50,15 @@
             </div>
         </section>
 
-        <section class="tab-content" id="qualifications" role="tabpanel" hidden>
+        <section class="tab-content" id="qualifications" hidden>
+            <div class="page-intro">
+                <h1 class="page-title">Championnat des qualifications</h1>
+                <p class="page-question">Et si seul le samedi comptait ?</p>
+                <details class="page-how">
+                    <summary>Comment c'est calculé</summary>
+                    <p>Les dix premiers de chaque séance de qualification, sprint compris, marquent 25-18-15-12-10-8-6-4-2-1. Survolez le code d'une colonne pour voir le nom du Grand Prix.</p>
+                </details>
+            </div>
             <div class="controls">
                 <div class="year-selector">
                     <label for="qualif-year">Saison</label>
@@ -76,7 +76,6 @@
                     <thead>
                         <tr>
                             <th>Pilote</th>
-                            <th>Rang</th>
                             <th>Points</th>
                         </tr>
                     </thead>
@@ -85,7 +84,15 @@
             </div>
         </section>
 
-        <section class="tab-content" id="checkpoints" role="tabpanel" hidden>
+        <section class="tab-content" id="checkpoints" hidden>
+            <div class="page-intro">
+                <h1 class="page-title">Moments de course</h1>
+                <p class="page-question">Qui mènerait le championnat si la course s'arrêtait au départ, au premier tour ou à mi-distance ?</p>
+                <details class="page-how">
+                    <summary>Comment c'est calculé</summary>
+                    <p>Chaque colonne est un championnat à part : points cumulés sur la saison (barème 25-18-15-12-10-8-6-4-2-1) selon le classement en qualification, sur la grille (pénalités incluses), à la fin du tour 1, à 10 %, 50 % et 90 % de la distance, puis à l'arrivée. Les classements tour par tour existent à partir de 1996.</p>
+                </details>
+            </div>
             <div class="controls">
                 <div class="year-selector">
                     <label for="checkpoints-year">Saison</label>
@@ -104,7 +111,6 @@
                     <thead>
                         <tr>
                             <th>Pilote</th>
-                            <th>Rang</th>
                             <th>Qualification</th>
                             <th>Grille de départ</th>
                             <th>Tour 1</th>
@@ -117,14 +123,17 @@
                     <tbody id="checkpoints-body"></tbody>
                 </table>
             </div>
-            <p class="sprint-rules">
-                Points cumulés sur la saison (barème 25-18-15-12-10-8-6-4-2-1) selon le classement à chaque instant clé :
-                Qualification, Grille de départ (pénalités incluses), fin du Tour 1, 10%, 50%, 90% de la distance courue et Arrivée.
-                Les classements tour par tour sont disponibles à partir de 1996.
-            </p>
         </section>
 
-        <section class="tab-content" id="sprint" role="tabpanel" hidden>
+        <section class="tab-content" id="sprint" hidden>
+            <div class="page-intro">
+                <h1 class="page-title">Championnat Sprint</h1>
+                <p class="page-question">Qui domine les courses courtes du samedi (depuis 2021) ?</p>
+                <details class="page-how">
+                    <summary>Comment c'est calculé</summary>
+                    <p>Seules les courses sprint comptent, avec les points réellement distribués (3-2-1 en 2021, 8 à 1 depuis 2022). En cas d'égalité, comme au classement officiel : nombre de victoires en sprint, puis de 2es places, etc.</p>
+                </details>
+            </div>
             <div class="controls">
                 <div class="year-selector">
                     <label for="sprint-year">Saison</label>
@@ -139,22 +148,23 @@
                     <thead>
                         <tr>
                             <th>Pilote</th>
-                            <th>Rang</th>
                             <th>Points</th>
                         </tr>
                     </thead>
                     <tbody id="sprint-body"></tbody>
                 </table>
             </div>
-            <p class="sprint-rules">
-                Seules les courses sprint comptent, avec les points réellement distribués
-                (3-2-1 en 2021, 8 à 1 depuis 2022). En cas d'égalité, comme au classement
-                officiel : on compare le nombre de victoires en sprint, puis de 2es places,
-                de 3es places, etc.
-            </p>
         </section>
 
-        <section class="tab-content" id="deuxieme-pilote" role="tabpanel" hidden>
+        <section class="tab-content" id="deuxieme-pilote" hidden>
+            <div class="page-intro">
+                <h1 class="page-title">Championnat des 2es pilotes</h1>
+                <p class="page-question">Quelle écurie peut le plus compter sur sa deuxième voiture ?</p>
+                <details class="page-how">
+                    <summary>Comment c'est calculé</summary>
+                    <p>À chaque Grand Prix, les écuries sont classées selon la position de leur deuxième pilote classé (celles qui n'en ont qu'un passent après). Les six premières marquent 9-6-4-3-2-1.</p>
+                </details>
+            </div>
             <div class="controls">
                 <div class="year-selector">
                     <label for="deuxieme-year">Saison</label>
@@ -168,7 +178,6 @@
                     <thead>
                         <tr>
                             <th>Équipe</th>
-                            <th>Rang</th>
                             <th>Points</th>
                         </tr>
                     </thead>
@@ -177,30 +186,29 @@
             </div>
         </section>
 
-        <section class="tab-content" id="elo" role="tabpanel" hidden>
+        <section class="tab-content" id="elo" hidden>
+            <div class="page-intro">
+                <h1 class="page-title">Niveau ELO des pilotes</h1>
+                <p class="page-question">Qui a été le plus fort face à ses adversaires du moment ?</p>
+                <details class="page-how">
+                    <summary>Comment c'est calculé</summary>
+                    <p>Chaque Grand Prix est une série de duels contre tous les autres pilotes. Tout le monde part de 1000 : battre un pilote mieux noté rapporte davantage, perdre contre un moins bien noté coûte plus cher. Les abandons mécaniques ne comptent pas (K = 50, échelle = 600).</p>
+                </details>
+            </div>
             <div class="controls">
                 <div class="controls-group">
                     <div class="year-selector">
-                        <label for="elo-view">Vue</label>
-                        <select id="elo-view">
-                            <option value="driver">Par pilote</option>
-                            <option value="race">Par course</option>
-                            <option value="age">ELO moyen / âge</option>
-                            <option value="races">ELO moyen / nb courses</option>
+                        <select id="elo-view" aria-label="Vue">
+                            <option value="ranking">Classement</option>
+                            <option value="race">Course par course</option>
+                            <option value="age">Selon l'âge</option>
+                            <option value="races">Selon l'expérience</option>
                         </select>
                     </div>
 
-                    <div class="year-selector" id="elo-age-shortcut">
-                        <button id="elo-age-button" class="tab-button" type="button">ELO par âge</button>
-                    </div>
-
-                    <div class="year-selector" id="elo-races-shortcut">
-                        <button id="elo-races-button" class="tab-button" type="button">ELO par nb courses</button>
-                    </div>
-
-                    <div class="year-selector" id="elo-driver-selector">
-                        <label for="elo-driver">Pilote</label>
-                        <select id="elo-driver"></select>
+                    <div class="search-box" id="elo-search-wrap">
+                        <label for="elo-search">Pilote</label>
+                        <input id="elo-search" class="search-input" type="search" placeholder="Filtrer par nom…" autocomplete="off">
                     </div>
 
                     <div class="year-selector" id="elo-year-selector" style="display:none">
@@ -215,14 +223,16 @@
                         <select id="elo-race"></select>
                     </div>
                 </div>
+                <span id="elo-count" class="table-meta"></span>
             </div>
 
             <div class="chart-container" id="elo-age-container" style="display:none">
+                <p class="chart-caption" id="elo-chart-caption"></p>
                 <div id="elo-age-tooltip" class="chart-tooltip" aria-live="polite"></div>
                 <div id="elo-age-chart" class="elo-chart" aria-label="Graphique ELO moyen par âge"></div>
             </div>
 
-            <div class="table-container" id="elo-table-container">
+            <div class="table-container table-sticky-first" id="elo-table-container">
                 <table id="elo-table">
                     <thead>
                         <tr id="elo-head-row">
@@ -233,15 +243,19 @@
                 </table>
             </div>
         </section>
+        <footer class="site-footer">
+            Données <a href="https://github.com/f1db/f1db">f1db</a> (tours par tour : Jolpica-F1), mises à jour chaque semaine.
+        </footer>
     </div>
 
-    <script src="js/utils.js?v=20260421" defer></script>
-    <script src="js/tabs.js?v=20260421" defer></script>
-    <script src="js/historique.js?v=20260421" defer></script>
-    <script src="js/qualifications.js?v=20260421" defer></script>
-    <script src="js/checkpoints.js?v=20260421" defer></script>
-    <script src="js/sprint.js?v=20260421" defer></script>
-    <script src="js/deuxieme_pilote.js?v=20260421" defer></script>
-    <script src="js/elo.js?v=20260421" defer></script>
+    <script src="js/utils.js?v=20261208" defer></script>
+    <script src="js/nav.js?v=20261208" defer></script>
+    <script src="js/tabs.js?v=20261208" defer></script>
+    <script src="js/historique.js?v=20261208" defer></script>
+    <script src="js/qualifications.js?v=20261208" defer></script>
+    <script src="js/checkpoints.js?v=20261208" defer></script>
+    <script src="js/sprint.js?v=20261208" defer></script>
+    <script src="js/deuxieme_pilote.js?v=20261208" defer></script>
+    <script src="js/elo.js?v=20261208" defer></script>
 </body>
 </html>

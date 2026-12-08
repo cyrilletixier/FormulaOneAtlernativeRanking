@@ -8,21 +8,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=20260420">
+    <link rel="stylesheet" href="css/style.css?v=20261208">
 </head>
 <body>
     <div class="container">
-        <header>
-            <div class="header-top">
-                <h1 id="driver-title">Pilote</h1>
-                <span id="driver-subtitle" class="header-subtitle"></span>
-            </div>
-            <nav class="tabs">
-                <a class="tab-button" href="index.html">← Retour aux classements</a>
-            </nav>
-        </header>
+        <header id="site-header" data-page="elo"></header>
 
         <section class="tab-content active">
+            <div class="page-intro">
+                <a class="back-link" href="index.html#elo">← Classement ELO des pilotes</a>
+                <h1 class="page-title" id="driver-title">Pilote</h1>
+                <p class="page-question" id="driver-subtitle"></p>
+            </div>
             <div id="driver-kpis" class="kpi-grid"></div>
 
             <div class="chart-container">
@@ -48,9 +45,13 @@
                 </div>
             </div>
         </section>
+        <footer class="site-footer">
+            Données <a href="https://github.com/f1db/f1db">f1db</a> (tours par tour : Jolpica-F1), mises à jour chaque semaine.
+        </footer>
     </div>
 
-    <script src="js/utils.js?v=20260420" defer></script>
-    <script src="js/driver.js?v=20260420" defer></script>
+    <script src="js/utils.js?v=20261208" defer></script>
+    <script src="js/nav.js?v=20261208" defer></script>
+    <script src="js/driver.js?v=20261208" defer></script>
 </body>
 </html>

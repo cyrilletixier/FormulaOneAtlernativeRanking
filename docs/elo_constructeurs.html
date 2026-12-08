@@ -8,30 +8,28 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=20260420">
+    <link rel="stylesheet" href="css/style.css?v=20261208">
 </head>
 <body>
     <div class="container">
-        <header>
-            <div class="header-top">
-                <h1>ELO Constructeurs</h1>
-                <span id="constructors-subtitle" class="header-subtitle">Comparaison des voitures contre les n−2 concurrents (hors DNF pilote)</span>
-            </div>
-            <nav class="tabs">
-                <a class="tab-button" href="index.html">← Retour aux classements</a>
-                <a class="tab-button" href="champions.html">Champions ↗</a>
-            </nav>
-        </header>
+        <header id="site-header" data-page="constructeurs"></header>
 
         <section class="tab-content active">
+            <div class="page-intro">
+                <h1 class="page-title">Niveau ELO des écuries</h1>
+                <p class="page-question">Quelle écurie a eu la voiture la plus forte face à la concurrence ?</p>
+                <details class="page-how">
+                    <summary>Comment c'est calculé</summary>
+                    <p>Tout le monde part de 1000 (K = 50, échelle = 600). À chaque Grand Prix, les voitures d'une écurie sont comparées uniquement à celles des autres écuries. Les abandons causés par le pilote (accident, collision, sortie de piste, problème physique…) sont exclus.</p>
+                </details>
+            </div>
             <div class="controls">
                 <div class="controls-group">
                     <div class="year-selector">
-                        <label for="c-elo-view">Vue</label>
-                        <select id="c-elo-view">
-                            <option value="ranking">Classement historique (pic ELO)</option>
-                            <option value="constructor">Par constructeur</option>
-                            <option value="race">Par course</option>
+                        <select id="c-elo-view" aria-label="Vue">
+                            <option value="ranking">Classement</option>
+                            <option value="constructor">Une écurie</option>
+                            <option value="race">Course par course</option>
                         </select>
                     </div>
 
@@ -41,7 +39,7 @@
                     </div>
 
                     <div class="year-selector" id="c-elo-constructor-wrap" style="display:none">
-                        <label for="c-elo-constructor">Constructeur</label>
+                        <label for="c-elo-constructor">Écurie</label>
                         <select id="c-elo-constructor"></select>
                     </div>
 
@@ -77,17 +75,14 @@
                     <tbody id="c-elo-body"></tbody>
                 </table>
             </div>
-
-            <p class="sprint-rules">
-                Méthode : ELO initial = 1000, K = 50, échelle = 600. À chaque Grand Prix,
-                les voitures d'un constructeur sont comparées uniquement aux voitures des autres
-                constructeurs (n − 2 concurrents pour une écurie à 2 voitures). Les abandons causés
-                par le pilote (accident, collision, sortie de piste, problème physique…) sont exclus.
-            </p>
         </section>
+        <footer class="site-footer">
+            Données <a href="https://github.com/f1db/f1db">f1db</a> (tours par tour : Jolpica-F1), mises à jour chaque semaine.
+        </footer>
     </div>
 
-    <script src="js/utils.js?v=20260420" defer></script>
-    <script src="js/elo_constructeurs.js?v=20260420" defer></script>
+    <script src="js/utils.js?v=20261208" defer></script>
+    <script src="js/nav.js?v=20261208" defer></script>
+    <script src="js/elo_constructeurs.js?v=20261208" defer></script>
 </body>
 </html>

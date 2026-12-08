@@ -8,21 +8,21 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?v=20260420">
+    <link rel="stylesheet" href="css/style.css?v=20261208">
 </head>
 <body>
     <div class="container">
-        <header>
-            <div class="header-top">
-                <h1>Champions</h1>
-                <span class="header-subtitle">Palmarès comparé par saison</span>
-            </div>
-            <nav class="tabs">
-                <a class="tab-button" href="index.html">← Retour aux classements</a>
-            </nav>
-        </header>
+        <header id="site-header" data-page="champions"></header>
 
         <section class="tab-content active">
+            <div class="page-intro">
+                <h1 class="page-title">Champions</h1>
+                <p class="page-question">Pour chaque saison, qui est champion selon chaque façon de compter ?</p>
+                <details class="page-how">
+                    <summary>Comment c'est calculé</summary>
+                    <p>Les deux premières colonnes reprennent les titres officiels. Les suivantes donnent le vainqueur des classements alternatifs de ce site.</p>
+                </details>
+            </div>
             <div class="controls">
                 <div class="search-box">
                     <label for="champions-search">Filtrer</label>
@@ -41,9 +41,13 @@
                 </table>
             </div>
         </section>
+        <footer class="site-footer">
+            Données <a href="https://github.com/f1db/f1db">f1db</a> (tours par tour : Jolpica-F1), mises à jour chaque semaine.
+        </footer>
     </div>
 
-    <script src="js/utils.js?v=20260420" defer></script>
-    <script src="js/champions.js?v=20260420" defer></script>
+    <script src="js/utils.js?v=20261208" defer></script>
+    <script src="js/nav.js?v=20261208" defer></script>
+    <script src="js/champions.js?v=20261208" defer></script>
 </body>
 </html>

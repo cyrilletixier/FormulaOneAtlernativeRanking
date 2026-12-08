@@ -191,8 +191,8 @@ function renderEloChart(container, tooltip, points) {
         return;
     }
 
-    const width = 1000;
-    const height = 340;
+    const width = globalThis.F1Utils.chartWidth(container);
+    const height = 320;
     const pad = 48;
     const GAP_SHADE_RACES = 2;
 
@@ -258,7 +258,7 @@ function renderEloChart(container, tooltip, points) {
     hoverDot.style.display = 'none';
     svg.appendChild(hoverDot);
 
-    svg.addEventListener('mousemove', (evt) => {
+    globalThis.F1Utils.onPointer(svg, (evt) => {
         const rect = svg.getBoundingClientRect();
         if (!rect.width) return;
         const svgX = ((evt.clientX - rect.left) / rect.width) * width;
@@ -288,12 +288,13 @@ function renderEloChart(container, tooltip, points) {
 
         if (tooltip) {
             const teamPart = closest.team ? ` · ${closest.team}` : '';
-            tooltip.innerHTML = `${closest.date} (${closest.gp})${teamPart} · ELO <strong>${closest.elo.toFixed(2)}</strong>`;
+            tooltip.innerHTML = `${closest.date} (${globalThis.F1Utils.gpName(closest.gp)})${teamPart} · ELO <strong>${Math.round(closest.elo)}</strong>`;
             tooltip.classList.add('visible');
         }
     });
 
-    svg.addEventListener('mouseleave', () => {
+    svg.addEventListener('pointerleave', (evt) => {
+        if (evt.pointerType !== 'mouse') return;
         hoverLine.style.display = 'none';
         hoverDot.style.display = 'none';
         if (tooltip) tooltip.classList.remove('visible');
@@ -373,9 +374,9 @@ function renderKpis(container, points) {
     const lastYear = last.date.slice(0, 4);
 
     const items = [
-        { label: 'ELO pic', value: peak.elo.toFixed(2), sub: `${peak.date.slice(0, 4)} · ${peak.gp}` },
-        { label: 'Dernier ELO', value: last.elo.toFixed(2), sub: last.team || last.date.slice(0, 4) },
-        { label: 'ELO moyen', value: (sum / points.length).toFixed(2), sub: `${points.length} départs` },
+        { label: 'Meilleur niveau', value: String(Math.round(peak.elo)), sub: `${peak.date.slice(0, 4)} · ${globalThis.F1Utils.gpName(peak.gp)}` },
+        { label: 'Niveau actuel ou final', value: String(Math.round(last.elo)), sub: last.team || last.date.slice(0, 4) },
+        { label: 'Niveau moyen', value: String(Math.round(sum / points.length)), sub: `${points.length} départs` },
         { label: 'Période', value: firstYear === lastYear ? firstYear : `${firstYear}–${lastYear}`, sub: `${teams.size} écurie${teams.size > 1 ? 's' : ''}` },
     ];
 
@@ -400,41 +401,6 @@ function renderKpis(container, points) {
         frag.appendChild(card);
     }
     container.appendChild(frag);
-}
-
-function renderTable(rows, headRow, body) {
-    if (!rows.length) return;
-    const { HIDDEN_DRIVER_RESULT_COLUMNS, formatEloCell } = globalThis.F1Utils;
-    const header = rows[0];
-
-    const visibleCols = [];
-    for (let j = 0; j < header.length; j++) {
-        if (!HIDDEN_DRIVER_RESULT_COLUMNS.has(header[j])) {
-            visibleCols.push({ index: j, name: header[j] });
-        }
-    }
-
-    const headFrag = document.createDocumentFragment();
-    for (const col of visibleCols) {
-        const th = document.createElement('th');
-        th.textContent = col.name;
-        headFrag.appendChild(th);
-    }
-    headRow.replaceChildren(headFrag);
-
-    const bodyFrag = document.createDocumentFragment();
-    for (let i = 1; i < rows.length; i++) {
-        const row = rows[i];
-        if (!row.length) continue;
-        const tr = document.createElement('tr');
-        for (const col of visibleCols) {
-            const td = document.createElement('td');
-            td.textContent = formatEloCell(col.name, row[col.index] || '');
-            tr.appendChild(td);
-        }
-        bodyFrag.appendChild(tr);
-    }
-    body.replaceChildren(bodyFrag);
 }
 
 async function initDriverPage() {
@@ -466,7 +432,7 @@ async function initDriverPage() {
     const driverName = findDriverName(indexData, driverId);
     document.title = `${driverName} — ELO F1`;
     title.textContent = driverName;
-    subtitle.textContent = indexData?.k ? `Historique ELO (K=${indexData.k})` : 'Historique ELO';
+    subtitle.textContent = 'Évolution de son niveau ELO, course après course. 1000 = niveau de départ.';
 
     // Réutilise les lignes déjà téléchargées (plus de double fetch au clic !)
     const parsedRows = parseCsv(csvText);
@@ -488,7 +454,7 @@ async function initDriverPage() {
             }
 
             if (!tableRendered) {
-                renderTable(parsedRows, headRow, body);
+                globalThis.F1Utils.renderDataTable(parsedRows, headRow, body);
                 tableRendered = true;
             }
             resultsPanel.hidden = false;

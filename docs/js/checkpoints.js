@@ -5,8 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchTextCached,
         buildDriverNameToId,
         parseCsv,
-        createDriverCell,
-        createRankCell,
+        createNameCell,
         renderStatusRow,
         normalizeSearch,
         debounce,
@@ -68,7 +67,8 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!currentHeader.length) return;
 
         const headFrag = document.createDocumentFragment();
-        currentHeader.forEach(col => {
+        currentHeader.forEach((col, j) => {
+            if (j === 1) return;
             const th = document.createElement('th');
             th.textContent = col;
             headFrag.appendChild(th);
@@ -86,10 +86,8 @@ document.addEventListener('DOMContentLoaded', () => {
             for (let j = 0; j < currentHeader.length; j++) {
                 const cell = entry.cells[j] || '';
                 if (j === 0) {
-                    tr.appendChild(createDriverCell(cell, driverNameToId));
-                } else if (j === 1) {
-                    tr.appendChild(createRankCell(cell));
-                } else {
+                    tr.appendChild(createNameCell(entry.cells[1], cell, driverNameToId));
+                } else if (j !== 1) {
                     const td = document.createElement('td');
                     if (cell === '') {
                         td.className = 'cell-empty';

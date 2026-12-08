@@ -11,6 +11,7 @@ if SCRIPT_DIR not in sys.path:
 from elo.ranking import RaceEntry, classify_dnf, compute_rank_keys, dedupe_best_by_driver, outcome
 from elo.elo_math import expected_score, compute_course_update
 from generate_sprint import rank_drivers
+from generate_elo_classement import summarize
 from generate_deuxieme_pilote import is_numeric_position
 from generate_deuxieme_pilote_par_course import sort_teams
 from generate_checkpoints import compute_checkpoint_laps
@@ -42,6 +43,19 @@ class TestEloRanking(unittest.TestCase):
         self.assertNotIn("driver_c", rows)  # mechanical_dnf exclu en amont : aucune mise à jour
         self.assertGreater(new_ratings["driver_a"], 1000.0)
         self.assertLess(new_ratings["driver_b"], 1000.0)
+
+
+class TestEloClassement(unittest.TestCase):
+    def test_summarize_peak_and_last(self):
+        rows = [
+            {"year": "2001", "eloAfter": "1010.5"},
+            {"year": "2002", "eloAfter": "1100"},
+            {"year": "2003", "eloAfter": "1050"},
+        ]
+        result = summarize(rows)
+        self.assertEqual((result["peakElo"], result["peakYear"]), ("1100.00", "2002"))
+        self.assertEqual((result["lastElo"], result["races"]), ("1050.00", 3))
+        self.assertIsNone(summarize([]))
 
 
 class TestSprintRanking(unittest.TestCase):

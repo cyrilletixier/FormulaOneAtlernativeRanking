@@ -5,8 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchTextCached,
         buildDriverNameToId,
         parseCsv,
-        createDriverCell,
-        createRankCell,
+        createNameCell,
+        createEventHeader,
         renderStatusRow,
         normalizeSearch,
         debounce,
@@ -48,9 +48,12 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!currentHeader.length) return;
 
         const headFrag = document.createDocumentFragment();
-        currentHeader.forEach(column => {
-            const th = document.createElement('th');
+        const races = eloIndexData?.racesByYear?.[yearSelector.value];
+        currentHeader.forEach((column, j) => {
+            if (column === 'Rang') return;
+            let th = document.createElement('th');
             th.textContent = column;
+            if (j >= 3) th = createEventHeader(column, races);
             headFrag.appendChild(th);
         });
         tableHead.replaceChildren(headFrag);
@@ -70,10 +73,8 @@ document.addEventListener('DOMContentLoaded', () => {
             for (let j = 0; j < currentHeader.length; j++) {
                 const cell = row[j] || '';
                 if (j === idxDriverName) {
-                    tr.appendChild(createDriverCell(cell, driverNameToId));
-                } else if (j === idxRank) {
-                    tr.appendChild(createRankCell(cell));
-                } else {
+                    tr.appendChild(createNameCell(row[idxRank], cell, driverNameToId));
+                } else if (j !== idxRank) {
                     const td = document.createElement('td');
                     if (j === idxPoints) {
                         td.className = 'points-cell';
