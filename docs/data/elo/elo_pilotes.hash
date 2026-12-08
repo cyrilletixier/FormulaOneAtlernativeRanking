@@ -2,8 +2,8 @@ exclude_mechanical_dnf: true
 initial_elo: 1000.0
 k: 50.0
 scale: 600.0
-script_hash: 76b44f1dc08633ff63b0bd4f8e42bfe2a66425b9c5b9cc5f3dd3a3fdfc81de13
-source_hash: 602119df8155402abde8256b3a519f625378d03c7635fb4f2f750a0bc79ef58b
+script_hash: 3bfda74b831f9f38a4421e12e0dcc71d8eeaee81e076454dc54f1998dba38388
+source_hash: 08e40f182a117f62def8fbbc37429a68f3b824b7ed39540f0d0322c4456eb70b
 years:
 - 1950
 - 1951
@@ -82,3 +82,4 @@ years:
 - 2024
 - 2025
 - 2026
+- 2027
