@@ -280,6 +280,104 @@
         };
     }
 
+    // ── Repères des graphiques ELO : changements de saison et titres mondiaux ──
+
+    const SVG_NS = 'http://www.w3.org/2000/svg';
+
+    /**
+     * Titres mondiaux lus dans champions.csv.
+     * Retourne { drivers: Map<nom, Set<année>>, constructors: Map<nom, Set<année>> }.
+     */
+    function getChampionTitles() {
+        return fetchTextCached('data/champions.csv').then((text) => {
+            const rows = parseCsv(text);
+            const header = rows[0] || [];
+            const idxYear = header.indexOf('année');
+            const idxDriver = header.indexOf('champion pilote');
+            const idxConstructor = header.indexOf('champion constructeur');
+            const drivers = new Map();
+            const constructors = new Map();
+            const add = (map, name, year) => {
+                if (!name) return;
+                if (!map.has(name)) map.set(name, new Set());
+                map.get(name).add(year);
+            };
+            for (let i = 1; i < rows.length; i++) {
+                const r = rows[i];
+                const year = String(r[idxYear] || '').trim();
+                if (!year) continue;
+                if (idxDriver >= 0) add(drivers, (r[idxDriver] || '').trim(), year);
+                if (idxConstructor >= 0) add(constructors, (r[idxConstructor] || '').trim(), year);
+            }
+            return { drivers, constructors };
+        });
+    }
+
+    /**
+     * Trace une ligne verticale légère entre la dernière course d'une saison
+     * et la première de la suivante. `points` : triés, avec `year` et `raceNo`.
+     */
+    function addSeasonLines(svg, points, xScale, pad, height) {
+        const group = document.createElementNS(SVG_NS, 'g');
+        group.setAttribute('class', 'elo-season-lines');
+        for (let i = 1; i < points.length; i++) {
+            const prev = points[i - 1];
+            const curr = points[i];
+            if (String(prev.year) === String(curr.year)) continue;
+            const x = (xScale(prev.raceNo) + xScale(curr.raceNo)) / 2;
+            const line = document.createElementNS(SVG_NS, 'line');
+            line.setAttribute('x1', x);
+            line.setAttribute('x2', x);
+            line.setAttribute('y1', pad);
+            line.setAttribute('y2', height - pad);
+            line.setAttribute('class', 'elo-season-line');
+            group.appendChild(line);
+        }
+        svg.appendChild(group);
+    }
+
+    /** Dernier point de chaque saison titrée : Map<année, point>. */
+    function titlePoints(points, titleYears) {
+        const result = new Map();
+        if (!titleYears || !titleYears.size) return result;
+        for (const p of points) {
+            const year = String(p.year);
+            if (titleYears.has(year)) result.set(year, p);
+        }
+        return result;
+    }
+
+    function starPath(cx, cy, outer, inner) {
+        let d = '';
+        for (let i = 0; i < 10; i++) {
+            const r = i % 2 === 0 ? outer : inner;
+            const a = -Math.PI / 2 + (i * Math.PI) / 5;
+            d += `${i === 0 ? 'M' : 'L'} ${(cx + r * Math.cos(a)).toFixed(2)} ${(cy + r * Math.sin(a)).toFixed(2)} `;
+        }
+        return `${d}Z`;
+    }
+
+    /**
+     * Place une petite étoile sur la courbe à la dernière course de chaque
+     * saison titrée. Retourne l'ensemble des points marqués (pour l'infobulle).
+     */
+    function addTitleStars(svg, points, titleYears, xScale, yScale, label) {
+        const marked = titlePoints(points, titleYears);
+        const group = document.createElementNS(SVG_NS, 'g');
+        group.setAttribute('class', 'elo-title-stars');
+        for (const [year, p] of marked) {
+            const star = document.createElementNS(SVG_NS, 'path');
+            star.setAttribute('d', starPath(xScale(p.raceNo), yScale(p.elo), 6.5, 2.8));
+            star.setAttribute('class', 'elo-title-star');
+            const title = document.createElementNS(SVG_NS, 'title');
+            title.textContent = `${label} ${year}`;
+            star.appendChild(title);
+            group.appendChild(star);
+        }
+        svg.appendChild(group);
+        return new Set(marked.values());
+    }
+
     global.F1Utils = {
         fetchTextCached,
         fetchJsonCached,
@@ -299,5 +397,8 @@
         renderStatusRow,
         normalizeSearch,
         debounce,
+        getChampionTitles,
+        addSeasonLines,
+        addTitleStars,
     };
 })(globalThis);

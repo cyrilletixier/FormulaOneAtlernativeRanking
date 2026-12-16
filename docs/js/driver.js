@@ -179,7 +179,7 @@ function addOffLines(svg, points, xScale, yScale) {
     svg.appendChild(offLine);
 }
 
-function renderEloChart(container, tooltip, points) {
+function renderEloChart(container, tooltip, points, titleYears) {
     container.replaceChildren();
     if (tooltip) {
         tooltip.classList.remove('visible');
@@ -220,8 +220,12 @@ function renderEloChart(container, tooltip, points) {
     addGapRects(svg, points, xScale, pad, height, GAP_SHADE_RACES);
     addTeamBands(svg, points, xScale, pad, width, height);
     addGridAndAxes(svg, pad, width, height, minY, maxY, yScale);
+    globalThis.F1Utils.addSeasonLines(svg, points, xScale, pad, height);
     addMainLine(svg, points, xScale, yScale);
     addOffLines(svg, points, xScale, yScale);
+    const titleRaces = globalThis.F1Utils.addTitleStars(
+        svg, points, titleYears, xScale, yScale, 'Champion du monde pilotes',
+    );
 
     // Libellés début / fin en bas de l'axe X
     const firstDate = points[0]?.date?.slice(0, 4) || '';
@@ -288,7 +292,8 @@ function renderEloChart(container, tooltip, points) {
 
         if (tooltip) {
             const teamPart = closest.team ? ` · ${closest.team}` : '';
-            tooltip.innerHTML = `${closest.date} (${globalThis.F1Utils.gpName(closest.gp)})${teamPart} · ELO <strong>${Math.round(closest.elo)}</strong>`;
+            const titlePart = titleRaces.has(closest) ? ` · ★ Champion du monde ${closest.year}` : '';
+            tooltip.innerHTML = `${closest.date} (${globalThis.F1Utils.gpName(closest.gp)})${teamPart} · ELO <strong>${Math.round(closest.elo)}</strong>${titlePart}`;
             tooltip.classList.add('visible');
         }
     });
@@ -310,6 +315,7 @@ function findDriverName(indexData, driverId) {
 
 function parsePointFromRow(indices, r) {
     const date = indices.idxDate >= 0 ? (r[indices.idxDate] || '') : '';
+    const year = indices.idxYear >= 0 ? (r[indices.idxYear] || '') : date.slice(0, 4);
     const round = indices.idxRound >= 0 ? (r[indices.idxRound] || '') : '';
     const gp = indices.idxGrandPrix >= 0 ? (r[indices.idxGrandPrix] || '') : '';
 
@@ -326,6 +332,7 @@ function parsePointFromRow(indices, r) {
     return {
         elo: eloAfter,
         date,
+        year,
         round,
         gp,
         team,
@@ -338,6 +345,7 @@ function buildPointsFromDriverCsv(rows) {
     const header = rows[0] || [];
     const indices = {
         idxDate: header.indexOf('date'),
+        idxYear: header.indexOf('year'),
         idxRound: header.indexOf('round'),
         idxGrandPrix: header.indexOf('grandPrixId'),
         idxEloAfter: header.indexOf('eloAfter'),
@@ -404,7 +412,7 @@ function renderKpis(container, points) {
 }
 
 async function initDriverPage() {
-    const { getEloIndex, fetchTextCached, parseCsv } = globalThis.F1Utils;
+    const { getEloIndex, fetchTextCached, parseCsv, getChampionTitles } = globalThis.F1Utils;
 
     const driverId = getQueryParam('id');
     const title = document.getElementById('driver-title');
@@ -424,9 +432,10 @@ async function initDriverPage() {
         return;
     }
 
-    const [indexData, csvText] = await Promise.all([
+    const [indexData, csvText, titles] = await Promise.all([
         getEloIndex(),
         fetchTextCached(`data/elo/drivers/${driverId}.csv`),
+        getChampionTitles().catch(() => null),
     ]);
 
     const driverName = findDriverName(indexData, driverId);
@@ -439,7 +448,7 @@ async function initDriverPage() {
     const points = buildPointsFromDriverCsv(parsedRows);
 
     renderKpis(kpiContainer, points);
-    renderEloChart(chartContainer, chartTooltip, points);
+    renderEloChart(chartContainer, chartTooltip, points, titles?.drivers.get(driverName));
 
     let tableRendered = false;
 

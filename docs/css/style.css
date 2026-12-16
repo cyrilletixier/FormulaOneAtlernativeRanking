@@ -709,6 +709,20 @@ td a.driver-link:hover {
   stroke-dasharray: 6 4;
 }
 
+.elo-season-line {
+  stroke: var(--ink-muted);
+  stroke-opacity: 0.18;
+  stroke-width: 1;
+  pointer-events: none;
+}
+
+.elo-title-star {
+  fill: #e0a526;
+  stroke: var(--surface-100);
+  stroke-width: 1;
+  stroke-linejoin: round;
+}
+
 .elo-label {
   font-family: var(--font-sans);
   font-size: 11px;
