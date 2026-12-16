@@ -40,6 +40,8 @@
 
   /* Bandes par équipe dans les graphiques : teinte propre à chaque équipe,
      saturation et clarté fixées ici pour rester dans la palette. */
+  --absence-line: #2f7fa8;
+
   --band-s: 28%;
   --band-l: 92%;
 }
@@ -63,6 +65,8 @@
     --medal-silver-ink: #c6c4be;
     --medal-bronze-bg: #2b2019;
     --medal-bronze-ink: #d4a17e;
+
+    --absence-line: #6fb3d6;
 
     --band-s: 22%;
     --band-l: 17%;
@@ -703,8 +707,8 @@ td a.driver-link:hover {
 
 .elo-off-line {
   fill: none;
-  stroke: var(--ink-muted);
-  stroke-opacity: 0.55;
+  stroke: var(--absence-line);
+  stroke-opacity: 0.85;
   stroke-width: 1.75;
   stroke-dasharray: 6 4;
 }
