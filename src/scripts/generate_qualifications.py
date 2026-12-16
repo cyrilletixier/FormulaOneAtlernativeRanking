@@ -155,7 +155,8 @@ def generate_qualifications_csv(
     driver_points: dict[str, dict[str, Any]] = defaultdict(
         lambda: {"total": 0, "events": defaultdict(int)}
     )
-    event_columns: set[str] = set()
+    # Ordre du calendrier (dossiers « NN-circuit »), sprint avant la course
+    event_columns: dict[str, None] = {}
 
     races_dir = f"{yaml_dir}/seasons/{year}/races"
     circuits = sorted(os.listdir(races_dir))
@@ -165,21 +166,21 @@ def generate_qualifications_csv(
         circuit_name = circuit.split("-", 1)[1]
         circuit_prefix = circuit_name[:3].upper()
 
-        qualifying_file = f"{circuit_dir}/qualifying-results.yml"
-        if os.path.exists(qualifying_file):
-            qualifying_data = load_yaml(qualifying_file)
-            event_id = f"{circuit_prefix}R"
-            event_columns.add(event_id)
-            process_qualifying_results(qualifying_data, config, event_id, driver_points)
-
         sprint_qualifying_file = f"{circuit_dir}/sprint-qualifying-results.yml"
         if os.path.exists(sprint_qualifying_file):
             sprint_qualifying_data = load_yaml(sprint_qualifying_file)
             event_id = f"{circuit_prefix}S"
-            event_columns.add(event_id)
+            event_columns[event_id] = None
             process_qualifying_results(
                 sprint_qualifying_data, config, event_id, driver_points
             )
+
+        qualifying_file = f"{circuit_dir}/qualifying-results.yml"
+        if os.path.exists(qualifying_file):
+            qualifying_data = load_yaml(qualifying_file)
+            event_id = f"{circuit_prefix}R"
+            event_columns[event_id] = None
+            process_qualifying_results(qualifying_data, config, event_id, driver_points)
 
     sorted_drivers = sorted(
         driver_points.items(),
@@ -187,7 +188,7 @@ def generate_qualifications_csv(
         reverse=True,
     )
 
-    sorted_event_columns = sorted(event_columns)
+    sorted_event_columns = list(event_columns)
 
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     with open(output_path, "w", newline="", encoding="utf-8") as f:
