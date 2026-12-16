@@ -68,7 +68,9 @@ python run_all.py                 # prepare + calibre + simule 2000 runs + docs 
 python run_all.py --runs 20000    # Monte Carlo plus fine
 ```
 
-Etape par etape:
+Etape par etape (les lanceurs run_all.py / run_all_seasons.py mettent src/ dans
+PYTHONPATH automatiquement; en ligne de commande directe, prefixe avec
+`set PYTHONPATH=src` sous Windows ou `export PYTHONPATH=src` sous Linux/macOS):
 
 ```
 python -m f1sim.prepare_data      # YAML/JSON bruts -> data/processed/*.csv

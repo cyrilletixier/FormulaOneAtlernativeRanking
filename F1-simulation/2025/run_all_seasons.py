@@ -66,6 +66,7 @@ def main():
     summary = {}
     for y in seasons:
         env = {**os.environ, "F1SIM_SEASON": str(y)}
+        env["PYTHONPATH"] = str(ROOT / "src") + os.pathsep + env.get("PYTHONPATH", "")
         print(f"\n########## SAISON {y} ##########")
         if args.fetch:
             run([py, "-m", "f1sim.fetch_data", "--season", str(y)], env)

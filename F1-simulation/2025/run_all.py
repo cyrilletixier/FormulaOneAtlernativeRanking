@@ -9,6 +9,7 @@ f1db est lu directement depuis le sous-module du repo voisin
 ../FormulaOneAtlernativeRanking/data/f1db (rien a telecharger).
 """
 import argparse
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -18,7 +19,9 @@ ROOT = Path(__file__).resolve().parent
 
 def run(cmd):
     print("\n=== " + " ".join(cmd) + " ===")
-    subprocess.run(cmd, cwd=ROOT, check=True)
+    env = dict(os.environ)
+    env["PYTHONPATH"] = str(ROOT / "src") + os.pathsep + env.get("PYTHONPATH", "")
+    subprocess.run(cmd, cwd=ROOT, check=True, env=env)
 
 
 def main():
