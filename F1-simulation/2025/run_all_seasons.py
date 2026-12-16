@@ -69,6 +69,14 @@ def main():
         print(f"\n########## SAISON {y} ##########")
         if args.fetch:
             run([py, "-m", "f1sim.fetch_data", "--season", str(y)], env)
+        laps_dir = ROOT / "data" / "raw" / "jolpica" / "laps" / str(y)
+        if not laps_dir.exists():
+            msg = (f"!! pas de temps au tour pour {y} (data/raw/jolpica/laps/{y} absent). "
+                   f"Saison sautee: relance avec --fetch depuis une machine avec reseau, "
+                   f"ou utilise le backtest results-only: python -m f1sim.multiseason --seasons {y}-{y}")
+            print(msg)
+            summary[y] = {"skipped": "no lap data"}
+            continue
         run([py, "-m", "f1sim.prepare_data"], env)
         run([py, "-m", "f1sim.calibrate"], env)
         if args.tune:
@@ -96,6 +104,9 @@ def main():
     agg.write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
     print("\nsaison   MAE pts   spearman   top10   MAE ctor   runs   secondes")
     for y in seasons:
+        if "skipped" in summary[y]:
+            print(f"{y}   SAUTEE ({summary[y]['skipped']})")
+            continue
         v = summary[y]["validation"]
         print(f"{y}   {v['points_mae']:8.2f}   {v['spearman']:8.3f}   {v['top10_overlap']:>5}   "
               f"{v['ctor_points_mae']:8.2f}   {summary[y]['n_runs']:5d}   {summary[y]['seconds']:7.1f}")
