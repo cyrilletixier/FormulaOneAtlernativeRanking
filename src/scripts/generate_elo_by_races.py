@@ -8,6 +8,8 @@ import sys
 from collections import defaultdict
 from dataclasses import dataclass
 
+from elo.eras import ERAS, MIN_DRIVERS, MODERN_FROM, era_of
+
 
 @dataclass(frozen=True)
 class RaceCountAgg:
@@ -27,10 +29,12 @@ def iter_driver_csv_files(drivers_csv_dir: str) -> list[tuple[str, str]]:
 def aggregate_elo_by_race_count(
     *,
     drivers_csv_dir: str,
-    min_entries: int = 1,
-) -> dict[int, RaceCountAgg]:
-    totals: dict[int, float] = defaultdict(float)
-    counts: dict[int, int] = defaultdict(int)
+    min_entries: int = MIN_DRIVERS,
+    modern_from: int = MODERN_FROM,
+) -> dict[tuple[str, int], RaceCountAgg]:
+    """ELO moyen par (époque, n-ième course) ; l'époque est celle de la course."""
+    totals: dict[tuple[str, int], float] = defaultdict(float)
+    counts: dict[tuple[str, int], int] = defaultdict(int)
 
     for _, path in iter_driver_csv_files(drivers_csv_dir):
         try:
@@ -46,33 +50,39 @@ def aggregate_elo_by_race_count(
                         sort_key = int(row.get("careerRaceNumber") or 0)
                     except Exception:
                         sort_key = 0
-                    rows.append((sort_key, elo_after))
+                    try:
+                        year = int(row.get("year") or str(row.get("date") or "")[:4])
+                    except Exception:
+                        continue
+                    rows.append((sort_key, elo_after, year))
 
             rows.sort(key=lambda item: item[0])
-            for race_index, (_, elo_after) in enumerate(rows, start=1):
-                totals[race_index] += elo_after
-                counts[race_index] += 1
+            for race_index, (_, elo_after, year) in enumerate(rows, start=1):
+                key = (era_of(year, modern_from), race_index)
+                totals[key] += elo_after
+                counts[key] += 1
         except Exception:
             continue
 
-    out: dict[int, RaceCountAgg] = {}
-    for race_index, total in totals.items():
-        c = counts.get(race_index, 0)
+    out: dict[tuple[str, int], RaceCountAgg] = {}
+    for key, total in totals.items():
+        c = counts[key]
         if c >= min_entries:
-            out[race_index] = RaceCountAgg(total=total, count=c)
+            out[key] = RaceCountAgg(total=total, count=c)
 
     return out
 
 
-def write_csv(out_file: str, agg: dict[int, RaceCountAgg]) -> None:
+def write_csv(out_file: str, agg: dict[tuple[str, int], RaceCountAgg]) -> None:
     os.makedirs(os.path.dirname(out_file), exist_ok=True)
     with open(out_file, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["raceCount", "meanElo", "nEntries"])
-        for race_count in sorted(agg.keys()):
-            a = agg[race_count]
-            mean = a.total / a.count if a.count else 0.0
-            w.writerow([race_count, f"{mean:.6f}", a.count])
+        # Une ligne par pilote et par course : nEntries = nombre de pilotes
+        w.writerow(["era", "raceCount", "meanElo", "nEntries", "nDrivers"])
+        for era in ERAS:
+            for race_count in sorted(r for e, r in agg if e == era):
+                a = agg[(era, race_count)]
+                w.writerow([era, race_count, f"{a.total / a.count:.6f}", a.count, a.count])
 
 
 def main(argv: list[str]) -> int:
@@ -92,8 +102,14 @@ def main(argv: list[str]) -> int:
     parser.add_argument(
         "--min-entries",
         type=int,
-        default=1,
-        help="Nombre minimum de pilotes ayant atteint ce nombre de courses (défaut: 1).",
+        default=MIN_DRIVERS,
+        help=f"Nombre minimum de pilotes ayant atteint ce nombre de courses (défaut: {MIN_DRIVERS}).",
+    )
+    parser.add_argument(
+        "--modern-from",
+        type=int,
+        default=MODERN_FROM,
+        help=f"Première saison de l'ère moderne (défaut: {MODERN_FROM}).",
     )
 
     args = parser.parse_args(argv)
@@ -113,6 +129,7 @@ def main(argv: list[str]) -> int:
     agg = aggregate_elo_by_race_count(
         drivers_csv_dir=drivers_csv_dir,
         min_entries=args.min_entries,
+        modern_from=args.modern_from,
     )
     write_csv(out_file, agg)
     print(f"ELO moyen par nombre de courses généré: {out_file} ({len(agg)} paliers)")

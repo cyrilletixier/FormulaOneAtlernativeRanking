@@ -11,12 +11,14 @@ from datetime import date
 from typing import Any
 
 import yaml
+from elo.eras import ERAS, MIN_DRIVERS, MODERN_FROM, era_of
 
 
 @dataclass(frozen=True)
 class AgeAgg:
     total: float
     count: int
+    drivers: int
 
 
 def parse_iso_date(value: Any) -> date | None:
@@ -73,9 +75,13 @@ def aggregate_elo_by_age(
     driver_id_to_dob: dict[str, date],
     min_age: int,
     max_age: int,
-) -> dict[int, AgeAgg]:
-    totals: dict[int, float] = defaultdict(float)
-    counts: dict[int, int] = defaultdict(int)
+    modern_from: int = MODERN_FROM,
+    min_drivers: int = MIN_DRIVERS,
+) -> dict[tuple[str, int], AgeAgg]:
+    """ELO moyen par (époque, âge) ; un point exige au moins min_drivers pilotes distincts."""
+    totals: dict[tuple[str, int], float] = defaultdict(float)
+    counts: dict[tuple[str, int], int] = defaultdict(int)
+    drivers: dict[tuple[str, int], set[str]] = defaultdict(set)
 
     for driver_id, path in iter_driver_csv_files(drivers_csv_dir):
         dob = driver_id_to_dob.get(driver_id)
@@ -99,29 +105,31 @@ def aggregate_elo_by_age(
                     if age < min_age or age > max_age:
                         continue
 
-                    totals[age] += elo_after
-                    counts[age] += 1
+                    key = (era_of(d.year, modern_from), age)
+                    totals[key] += elo_after
+                    counts[key] += 1
+                    drivers[key].add(driver_id)
         except Exception:
             continue
 
-    out: dict[int, AgeAgg] = {}
-    for age, total in totals.items():
-        c = counts.get(age, 0)
-        if c:
-            out[age] = AgeAgg(total=total, count=c)
+    out: dict[tuple[str, int], AgeAgg] = {}
+    for key, total in totals.items():
+        n_drivers = len(drivers[key])
+        if n_drivers >= min_drivers:
+            out[key] = AgeAgg(total=total, count=counts[key], drivers=n_drivers)
 
     return out
 
 
-def write_csv(out_file: str, agg: dict[int, AgeAgg]) -> None:
+def write_csv(out_file: str, agg: dict[tuple[str, int], AgeAgg]) -> None:
     os.makedirs(os.path.dirname(out_file), exist_ok=True)
     with open(out_file, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["age", "meanElo", "nEntries"])
-        for age in sorted(agg.keys()):
-            a = agg[age]
-            mean = a.total / a.count if a.count else 0.0
-            w.writerow([age, f"{mean:.6f}", a.count])
+        w.writerow(["era", "age", "meanElo", "nEntries", "nDrivers"])
+        for era in ERAS:
+            for age in sorted(a for e, a in agg if e == era):
+                a = agg[(era, age)]
+                w.writerow([era, age, f"{a.total / a.count:.6f}", a.count, a.drivers])
 
 
 def main(argv: list[str]) -> int:
@@ -155,6 +163,18 @@ def main(argv: list[str]) -> int:
         default=55,
         help="Âge maximum (défaut: 55).",
     )
+    parser.add_argument(
+        "--modern-from",
+        type=int,
+        default=MODERN_FROM,
+        help=f"Première saison de l'ère moderne (défaut: {MODERN_FROM}).",
+    )
+    parser.add_argument(
+        "--min-drivers",
+        type=int,
+        default=MIN_DRIVERS,
+        help=f"Pilotes distincts minimum pour publier un point (défaut: {MIN_DRIVERS}).",
+    )
 
     args = parser.parse_args(argv)
 
@@ -179,9 +199,11 @@ def main(argv: list[str]) -> int:
         driver_id_to_dob=driver_id_to_dob,
         min_age=args.min_age,
         max_age=args.max_age,
+        modern_from=args.modern_from,
+        min_drivers=args.min_drivers,
     )
     write_csv(out_file, agg)
-    print(f"ELO moyen par âge généré: {out_file} ({len(agg)} âges)")
+    print(f"ELO moyen par âge généré: {out_file} ({len(agg)} points)")
     return 0
 
 

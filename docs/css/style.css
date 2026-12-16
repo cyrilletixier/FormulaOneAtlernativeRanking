@@ -713,6 +713,38 @@ td a.driver-link:hover {
   stroke-dasharray: 6 4;
 }
 
+.elo-line.elo-line-alt {
+  stroke: var(--absence-line);
+}
+
+.elo-hover-dot.elo-hover-dot-alt {
+  fill: var(--absence-line);
+}
+
+.chart-legend {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  font-size: 0.8125rem;
+  color: var(--ink-muted);
+  margin-bottom: var(--space-2);
+}
+
+.chart-legend-item::before {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  height: 3px;
+  border-radius: 2px;
+  margin-right: 6px;
+  vertical-align: middle;
+  background: var(--accent);
+}
+
+.chart-legend-item.is-alt::before {
+  background: var(--absence-line);
+}
+
 .elo-season-line {
   stroke: var(--ink-muted);
   stroke-opacity: 0.18;
