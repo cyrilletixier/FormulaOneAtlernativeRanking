@@ -1,12 +1,12 @@
 """Époques utilisées pour les courbes ELO moyennes (par âge, par expérience).
 
-Pionniers : 1950-1960 (pilotes nettement plus âgés, Indy 500 au championnat).
-Ère moderne : à partir de 1961 (âge moyen stabilisé autour de 30 ans).
+Pionniers : 1950-1979.
+Ère moderne : à partir de 1980.
 """
 
 from __future__ import annotations
 
-MODERN_FROM = 1961
+MODERN_FROM = 1980
 MIN_DRIVERS = 5
 ERAS = ("pionniers", "moderne")
 
