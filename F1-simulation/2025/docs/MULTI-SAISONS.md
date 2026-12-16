@@ -55,7 +55,7 @@ Par époque: 1950-1960 8-6-4-3-2-1, 1961-1990 9-6-4-3-2-1, 1991-2009 10-8-6-5-4-
 
 ## Limites
 
-- Avant 1996 il n'y a pas de temps au tour Jolpica, mais ce module n'en a pas besoin:
+- Avant 1982 il n'y a pas de temps au tour, mais ce module n'en a pas besoin:
   il ne lit que les résultats f1db.
 - Le modèle de course est simplifié (classement par score bruité + taux d'abandon
   global 7%), pas un tour-par-tour: il prédit des classements de championnat, pas des

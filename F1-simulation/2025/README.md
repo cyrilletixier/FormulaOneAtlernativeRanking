@@ -23,9 +23,12 @@ Sans cupy, tout tourne sur CPU en numpy (~200 runs/s, une saison de 2000 runs en
   `f1-simulation-2025/`), `../FormulaOneAtlernativeRanking/data/f1db/src/data` s'il est a
   cote du clone, ou `data/raw/f1db/src/data` en copie locale. On peut aussi definir
   `F1DB_DATA`.
-- Les temps au tour (26 657 releves, saison 2025) viennent de l'API Jolpica et sont
-  deja inclus dans `data/raw/jolpica/`. Pour les re-telecharger:
-  `python -m f1sim.fetch_data`.
+- Les temps au tour de 1982 a 2026 (toutes les courses, ~890 000 tours) sont inclus dans
+  `data/raw/jolpica/laps/<saison>/`, au format de l'API Jolpica. La saison 2025 vient
+  directement de l'API (`python -m f1sim.fetch_data`) ; les autres viennent de l'export
+  TracingInsights RaceData (meme base Jolpica/Ergast, publie sur GitHub), converti par
+  `python -m f1sim.import_racedata --seasons 1982-2026`. Avant 1982, aucune source
+  publique ne fournit les temps au tour.
 
 ## Autres saisons (pipeline complet par saison)
 
@@ -41,10 +44,12 @@ la validation vs championnat réel est agrégée dans `results/all_seasons_sim.j
 affichée en tableau (MAE points, Spearman, top 10, MAE constructeurs).
 
 f1db couvre toutes les saisons depuis 1950 (résultats, qualifs, grilles, classements),
-mais les temps au tour Jolpica n'existent que depuis 1996: `python run_all_seasons.py
---seasons 1996-2026 --fetch --runs 2000` fait donc la simulation tour par tour de
-1996 à 2026. Avant 1996 (pas de temps au tour), utiliser le backtest multi-saisons
-ci-dessous, qui ne lit que les résultats f1db.
+mais les temps au tour n'existent que depuis 1982: `python run_all_seasons.py
+--seasons 1982-2026 --runs 2000` fait donc la simulation tour par tour de 1982 à 2026
+(ajouter `--racedata` pour (re)importer les tours depuis l'export RaceData). Avant 1982
+(pas de temps au tour), utiliser le backtest multi-saisons ci-dessous, qui ne lit que
+les résultats f1db. Avant 1995, f1db n'a pas les arrêts aux stands : les tours de
+stand ne sont alors repérés que par leur lenteur.
 
 Le barème de points est choisi automatiquement selon la saison (10-8-6... jusqu'en
 2009, 25-18-... à partir de 2010, point du meilleur tour de 2019 à 2024, sprint

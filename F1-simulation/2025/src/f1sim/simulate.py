@@ -94,8 +94,12 @@ def build_vectors(params: SimParams, driver_ids: list[str], car_of: dict[str, st
     car_dnf = np.array([params.cars[car_of[d]]["dnf_rate_mechanical"] for d in driver_ids], dtype=float)
     pit_factor = np.array([params.cars[car_of[d]].get("pit_crew_factor", 1.0) for d in driver_ids], dtype=float)
     strat = np.array([params.cars[car_of[d]].get("strategy_skill", 0.0) for d in driver_ids], dtype=float)
-    eng_pace = np.array([params.engines[ctor_eng[car_of[d]]]["pace_s"] for d in driver_ids], dtype=float)
-    eng_dnf = np.array([params.engines[ctor_eng[car_of[d]]]["dnf_rate"] for d in driver_ids], dtype=float)
+    # Moteur sans aucun tour calibré (ex. Coloni-Subaru 1990, jamais préqualifiée) :
+    # paramètres du moteur le plus lent de la saison
+    slowest = max(params.engines.values(), key=lambda e: e["pace_s"])
+    engine_of = {d: params.engines.get(ctor_eng[car_of[d]], slowest) for d in driver_ids}
+    eng_pace = np.array([engine_of[d]["pace_s"] for d in driver_ids], dtype=float)
+    eng_dnf = np.array([engine_of[d]["dnf_rate"] for d in driver_ids], dtype=float)
     if scenario:
         for d, delta in scenario.get("driver_delta", {}).items():
             if d in driver_ids:

@@ -7,7 +7,8 @@ sous-module du repo voisin ../FormulaOneAtlernativeRanking/data/f1db
 Usage (depuis la racine d'une annee, ex F1-simulation/2025):
     python -m f1sim.fetch_data --season 2025            # tous les temps au tour + pilotes
     python -m f1sim.fetch_data --season 2024 --rounds 1 2 3
-Les temps au tour existent dans l'API Jolpica depuis 1996.
+Les temps au tour existent dans l'API Jolpica depuis 1982. Sans accès à l'API,
+import_racedata.py fournit les mêmes données depuis l'export RaceData.
 """
 from __future__ import annotations
 

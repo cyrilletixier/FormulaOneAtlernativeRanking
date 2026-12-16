@@ -2,6 +2,8 @@
 
 Depuis la racine de F1-simulation/2025:
     python run_all_seasons.py --seasons 2023-2025 --runs 2000
+    python run_all_seasons.py --seasons 1982-2026 --runs 2000
+    python run_all_seasons.py --seasons 1982-2026 --racedata --runs 2000
     python run_all_seasons.py --seasons 1996-2026 --fetch --runs 2000
     python run_all_seasons.py --seasons 1996-2026 --fetch --runs 2000 --tune --tune-runs 200
 
@@ -18,8 +20,8 @@ La validation vs championnat reel de chaque saison est agreegee dans
 results/all_seasons_sim.json et affichee en tableau.
 
 Notes:
-  - les temps au tour Jolpica n'existent que depuis 1996 (--fetch necessite le reseau,
-    a lancer sur la machine de l'utilisateur).
+  - les temps au tour 1982-2026 sont inclus dans data/raw/jolpica/laps/ ; --racedata
+    les reimporte depuis l'export RaceData, --fetch depuis l'API Jolpica (reseau requis).
   - f1db (resultats, qualifs, grilles, stands) est lu en local depuis le sous-module
     voisin, toutes saisons 1950-2026.
   - data/processed/ et params/ sont reecrits a chaque saison (c'est le snapshot
@@ -56,6 +58,8 @@ def main():
     ap.add_argument("--runs", type=int, default=2000)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--fetch", action="store_true", help="telecharger les temps au tour Jolpica d'abord (reseau requis)")
+    ap.add_argument("--racedata", action="store_true",
+                    help="importer les temps au tour depuis l'export RaceData (1982-2026) d'abord")
     ap.add_argument("--tune", action="store_true",
                     help="re-tuner les 8 knobs globaux par saison (depuis valeurs neutres) contre le reel de la saison")
     ap.add_argument("--tune-runs", type=int, default=200, help="runs Monte Carlo par evaluation du tuning")
@@ -69,10 +73,12 @@ def main():
         print(f"\n########## SAISON {y} ##########")
         if args.fetch:
             run([py, "-m", "f1sim.fetch_data", "--season", str(y)], env)
+        elif args.racedata:
+            run([py, "-m", "f1sim.import_racedata", "--seasons", str(y)], env)
         laps_dir = ROOT / "data" / "raw" / "jolpica" / "laps" / str(y)
         if not laps_dir.exists():
             msg = (f"!! pas de temps au tour pour {y} (data/raw/jolpica/laps/{y} absent). "
-                   f"Saison sautee: relance avec --fetch depuis une machine avec reseau, "
+                   f"Saison sautee: relance avec --racedata (export RaceData) ou --fetch (API Jolpica), "
                    f"ou utilise le backtest results-only: python -m f1sim.multiseason --seasons {y}-{y}")
             print(msg)
             summary[y] = {"skipped": "no lap data"}

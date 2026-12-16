@@ -47,6 +47,14 @@ def f1db_data_dir() -> Path:
         "FormulaOneAtlernativeRanking, ou copie data/raw/f1db ici")
 
 
+def _yopt(path: Path) -> list:
+    """Fichier f1db facultatif : absent pour certaines saisons (arrêts aux stands
+    avant 1995, qualifs sprint 2021-2022...) -> liste vide."""
+    if not path.exists():
+        return []
+    return yload(path.read_text(encoding="utf-8")) or []
+
+
 def mmss_to_s(v) -> float | None:
     """'1:22.167' -> 82.167 ; '13.341' -> 13.341 ; None/vide -> None."""
     if v is None:
@@ -127,14 +135,21 @@ def main():
     entrants_yml = yload((season / "entrants.yml").read_text(encoding="utf-8")) or []
     ent_rows = []
     for e in entrants_yml:
-        ctor = e["constructorId"]
-        eng = e.get("engineManufacturerId")
-        for d in e.get("drivers") or []:
-            if d.get("testDriver"):
-                continue
-            for rnd in sorted(rounds_of(d.get("rounds"))):
-                ent_rows.append({"round": rnd, "driver_id": d["driverId"],
-                                 "constructor_id": ctor, "engine_id": eng})
+        # Un engagé peut changer de châssis ou de moteur en cours de saison
+        # (liste « constructors: », fréquente avant 1996), et un pilote seul
+        # peut être décrit directement (driverId/rounds sans liste « drivers: »).
+        for block in e.get("constructors") or [e]:
+            ctor = block["constructorId"]
+            eng = block.get("engineManufacturerId")
+            drivers_ = block.get("drivers") or (
+                [{"driverId": block["driverId"], "rounds": block.get("rounds")}]
+                if block.get("driverId") else [])
+            for d in drivers_:
+                if d.get("testDriver"):
+                    continue
+                for rnd in sorted(rounds_of(d.get("rounds"))):
+                    ent_rows.append({"round": rnd, "driver_id": d["driverId"],
+                                     "constructor_id": ctor, "engine_id": eng})
     entrants = pd.DataFrame(ent_rows)
     entrants.to_csv(PROC / "entrants.csv", index=False)
 
@@ -152,14 +167,14 @@ def main():
     for _, race in races.iterrows():
         rnd = int(race["round"])
         rd = races_dir / race["race_dir"]
-        for x in yload((rd / "qualifying-results.yml").read_text(encoding="utf-8")) or []:
+        for x in _yopt(rd / "qualifying-results.yml"):
             qs = [mmss_to_s(x.get(k)) for k in ("q1", "q2", "q3")]
             qs = [q for q in qs if q is not None]
             q_rows.append({"round": rnd, "position": x["position"], "driver_id": x["driverId"],
                            "constructor_id": x.get("constructorId"),
                            "q1_s": mmss_to_s(x.get("q1")), "q2_s": mmss_to_s(x.get("q2")),
                            "q3_s": mmss_to_s(x.get("q3")), "best_s": min(qs) if qs else None})
-        for x in yload((rd / "starting-grid-positions.yml").read_text(encoding="utf-8")) or []:
+        for x in _yopt(rd / "starting-grid-positions.yml"):
             g_rows.append({"round": rnd, "position": x["position"], "driver_id": x["driverId"],
                            "constructor_id": x.get("constructorId"),
                            "grid_position": x["position"],
@@ -175,18 +190,18 @@ def main():
                              "time": x.get("time"), "gap_s": gap_to_s(x.get("gap")),
                              "interval_s": gap_to_s(x.get("interval")),
                              "retired": 1 if reason else 0, "retired_reason": reason})
-        for x in yload((rd / "pit-stops.yml").read_text(encoding="utf-8")) or []:
+        for x in _yopt(rd / "pit-stops.yml"):
             pit_rows.append({"round": rnd, "driver_id": x["driverId"], "stop": x.get("stop"),
                              "lap": x.get("lap"), "duration_s": mmss_to_s(x.get("time"))})
-        for x in yload((rd / "fastest-laps.yml").read_text(encoding="utf-8")) or []:
+        for x in _yopt(rd / "fastest-laps.yml"):
             fl_rows.append({"round": rnd, "position": x.get("position"), "driver_id": x["driverId"],
                             "lap": x.get("lap"), "time_s": mmss_to_s(x.get("time"))})
         if int(race["sprint"]) == 1:
-            for x in yload((rd / "sprint-qualifying-results.yml").read_text(encoding="utf-8")) or []:
+            for x in _yopt(rd / "sprint-qualifying-results.yml"):
                 qs = [mmss_to_s(x.get(k)) for k in ("q1", "q2", "q3") if mmss_to_s(x.get(k))]
                 sq_rows.append({"round": rnd, "position": x["position"], "driver_id": x["driverId"],
                                 "constructor_id": x.get("constructorId"), "best_s": min(qs) if qs else None})
-            for x in yload((rd / "sprint-starting-grid-positions.yml").read_text(encoding="utf-8")) or []:
+            for x in _yopt(rd / "sprint-starting-grid-positions.yml"):
                 sg_rows.append({"round": rnd, "position": x["position"], "driver_id": x["driverId"],
                                 "grid_position": x["position"], "quali_time_s": mmss_to_s(x.get("time"))})
             for x in yload((rd / "sprint-race-results.yml").read_text(encoding="utf-8")) or []:
@@ -196,13 +211,23 @@ def main():
                                   "points": x.get("points") or 0, "gap_s": gap_to_s(x.get("gap")),
                                   "retired": 1 if reason else 0, "retired_reason": reason})
 
+    # Pilotes ayant couru mais marqués « pilote d'essai » dans entrants.yml
+    # (ex. Yamamoto et Klien chez HRT en 2010) : on les reprend des résultats.
+    known = set(zip(entrants["round"], entrants["driver_id"])) if len(entrants) else set()
+    extra = [{"round": r["round"], "driver_id": r["driver_id"],
+              "constructor_id": r["constructor_id"], "engine_id": r["engine_id"]}
+             for r in res_rows if (r["round"], r["driver_id"]) not in known]
+    if extra:
+        entrants = pd.concat([entrants, pd.DataFrame(extra)], ignore_index=True)
+        entrants.to_csv(PROC / "entrants.csv", index=False)
+
     pd.DataFrame(q_rows).to_csv(PROC / "qualifying.csv", index=False)
     pd.DataFrame(g_rows).to_csv(PROC / "grid.csv", index=False)
     pd.DataFrame(res_rows).to_csv(PROC / "results.csv", index=False)
-    pd.DataFrame(pit_rows).to_csv(PROC / "pitstops.csv", index=False)
-    pd.DataFrame(fl_rows).to_csv(PROC / "fastest_laps.csv", index=False)
-    pd.DataFrame(sq_rows).to_csv(PROC / "sprint_qualifying.csv", index=False)
-    pd.DataFrame(sg_rows).to_csv(PROC / "sprint_grid.csv", index=False)
+    pd.DataFrame(pit_rows, columns=["round", "driver_id", "stop", "lap", "duration_s"]).to_csv(PROC / "pitstops.csv", index=False)
+    pd.DataFrame(fl_rows, columns=["round", "position", "driver_id", "lap", "time_s"]).to_csv(PROC / "fastest_laps.csv", index=False)
+    pd.DataFrame(sq_rows, columns=["round", "position", "driver_id", "constructor_id", "best_s"]).to_csv(PROC / "sprint_qualifying.csv", index=False)
+    pd.DataFrame(sg_rows, columns=["round", "position", "driver_id", "grid_position", "quali_time_s"]).to_csv(PROC / "sprint_grid.csv", index=False)
     pd.DataFrame(sres_rows).to_csv(PROC / "sprint_results.csv", index=False)
 
     # ---------- classements reels ----------
@@ -223,7 +248,16 @@ def main():
         return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
 
     # alias jolpica -> id f1db quand le nom ne suffit pas
-    ALIASES = {"carlos-sainz": "carlos-sainz-jr", "andrea-kimi-antonelli": "kimi-antonelli"}
+    ALIASES = {
+        "carlos-sainz": "carlos-sainz-jr",
+        "andrea-kimi-antonelli": "kimi-antonelli",
+        # saisons importées depuis RaceData (1982-2026)
+        "jerome-d'ambrosio": "jerome-dambrosio",
+        "jyrki-jarvilehto": "jj-lehto",
+        "massimiliano-papis": "max-papis",
+        "nelson-piquet-jr.": "nelson-piquet-jr",
+        "alessandro-zanardi": "alex-zanardi",
+    }
     drv_map = {}
     drv_file = RAW / "jolpica" / f"drivers_{SEASON}.json"
     if not drv_file.exists():
