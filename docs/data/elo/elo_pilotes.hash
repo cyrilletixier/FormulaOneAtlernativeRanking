@@ -1,8 +1,13 @@
-exclude_mechanical_dnf: true
+absence_decay_per_year: 0.15
+absence_min_days: 240
 initial_elo: 1000.0
 k: 50.0
+mechanical_dnf_weight: 0.25
+mechanical_dnf_weight_by_laps: false
+return_k_boost: 4.0
+return_k_races: 12
 scale: 600.0
-script_hash: 3bfda74b831f9f38a4421e12e0dcc71d8eeaee81e076454dc54f1998dba38388
+script_hash: 52c61b5a1505ad513a335ada2e29590b5d14361b646d8ec50ab132e0c955e2c1
 source_hash: 0a6b56f4ecaca2097f1c7219e905b795a553f7ae5dbd04ecb1e327d6c8dc0f43
 years:
 - 1950

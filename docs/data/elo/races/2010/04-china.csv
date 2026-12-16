@@ -1,22 +1,25 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,jenson-button,Jenson Button,mclaren,1,56,5,0,1,1294.42328,1312.76117,18.337891,1.0,0.633242,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,lewis-hamilton,Lewis Hamilton,mclaren,2,56,6,0,2,1316.12111,1331.046108,14.924998,0.95,0.6515,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,nico-rosberg,Nico Rosberg,mercedes,3,56,4,0,3,1216.318869,1233.060895,16.742025,0.9,0.565159,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,fernando-alonso,Fernando Alonso,ferrari,4,56,3,0,4,1346.437783,1355.117652,8.67987,0.85,0.676403,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,robert-kubica,Robert Kubica,renault,5,56,8,0,5,1241.974937,1252.581773,10.606835,0.8,0.587863,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,sebastian-vettel,Sebastian Vettel,red-bull,6,56,1,0,6,1308.434581,1313.68102,5.246439,0.75,0.645071,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,vitaly-petrov,Vitaly Petrov,renault,7,56,14,0,7,992.81043,1009.507816,16.697386,0.7,0.366052,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,mark-webber,Mark Webber,red-bull,8,56,2,0,8,1266.391986,1268.432687,2.040701,0.65,0.609186,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,felipe-massa,Felipe Massa,ferrari,9,56,7,0,9,1385.370617,1380.010165,-5.360452,0.6,0.707209,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,michael-schumacher,Michael Schumacher,mercedes,10,56,9,0,10,1515.630061,1503.18724,-12.442821,0.55,0.798856,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,adrian-sutil,Adrian Sutil,force-india,11,56,10,0,11,858.311934,870.373487,12.061553,0.5,0.258769,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,rubens-barrichello,Rubens Barrichello,williams,12,56,11,0,12,1244.29963,1237.304311,-6.995319,0.45,0.589906,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,jaime-alguersuari,Jaime Alguersuari,toro-rosso,13,56,12,0,13,960.987508,964.024512,3.037004,0.4,0.33926,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,heikki-kovalainen,Heikki Kovalainen,lotus-racing,14,55,21,0,14,1130.236791,1123.350576,-6.886215,0.35,0.487724,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,nico-hulkenberg,Nico Hülkenberg,williams,15,55,16,0,15,989.762328,986.589584,-3.172743,0.3,0.363455,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,bruno-senna,Bruno Senna,hrt,16,54,23,0,16,991.624268,985.87223,-5.752038,0.25,0.365041,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,karun-chandhok,Karun Chandhok,hrt,17,52,PL,0,17,973.805705,966.307565,-7.49814,0.2,0.349963,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,kamui-kobayashi,Kamui Kobayashi,sauber,DNF,0,15,1,18,1009.118558,995.115996,-14.002562,0.1,0.380051,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,sebastien-buemi,Sébastien Buemi,toro-rosso,DNF,0,13,1,19,944.553864,933.267456,-11.286408,0.1,0.325728,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,DNF,0,18,1,20,936.82385,925.851799,-10.97205,0.1,0.319441,50.0,21
-2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,timo-glock,Timo Glock,virgin,DNS,,19,2,21,1121.815448,1097.809495,-24.005953,0.0,0.480119,50.0,21
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,jenson-button,Jenson Button,mclaren,1,56,5,0,1,1303.390353,1320.905185,17.514832,1.0,0.649703,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,lewis-hamilton,Lewis Hamilton,mclaren,2,56,6,0,2,1320.530869,1334.910948,14.380079,0.951807,0.664206,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,nico-rosberg,Nico Rosberg,mercedes,3,56,4,0,3,1227.490208,1243.521129,16.030921,0.903614,0.582996,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,fernando-alonso,Fernando Alonso,ferrari,4,56,3,0,4,1348.619629,1357.01964,8.400011,0.855422,0.687421,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,robert-kubica,Robert Kubica,renault,5,56,8,0,5,1247.005891,1257.343432,10.337541,0.807229,0.600478,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,sebastian-vettel,Sebastian Vettel,red-bull,6,56,1,0,6,1300.963541,1306.533802,5.570261,0.759036,0.647631,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,vitaly-petrov,Vitaly Petrov,renault,7,56,14,0,7,986.448519,1003.770073,17.321555,0.710843,0.364412,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,mark-webber,Mark Webber,red-bull,8,56,2,0,8,1267.840324,1270.027282,2.186957,0.662651,0.618911,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,felipe-massa,Felipe Massa,ferrari,9,56,7,0,9,1385.359178,1380.249744,-5.109434,0.614458,0.716647,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,michael-schumacher,Michael Schumacher,mercedes,10,56,9,0,10,1275.920778,1266.215764,-9.705014,0.566265,0.625988,162.5,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,adrian-sutil,Adrian Sutil,force-india,11,56,10,0,11,871.845774,884.201814,12.35604,0.518072,0.270951,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,rubens-barrichello,Rubens Barrichello,williams,12,56,11,0,12,1254.487097,1247.624747,-6.86235,0.46988,0.607127,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,jaime-alguersuari,Jaime Alguersuari,toro-rosso,13,56,12,0,13,963.275272,967.131184,3.855911,0.421687,0.344569,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,heikki-kovalainen,Heikki Kovalainen,lotus-racing,14,55,21,0,14,1142.28102,1135.699664,-6.581356,0.373494,0.505121,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,nico-hulkenberg,Nico Hülkenberg,williams,15,55,16,0,15,992.994607,990.755155,-2.239452,0.325301,0.37009,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,bruno-senna,Bruno Senna,hrt,16,54,23,0,16,988.565059,984.10824,-4.456819,0.277108,0.366245,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,karun-chandhok,Karun Chandhok,hrt,17,52,PL,0,17,977.453322,971.066071,-6.387251,0.228916,0.356661,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,jarno-trulli,Jarno Trulli,lotus-racing,DNF,26,20,1,18,1087.53911,1084.450805,-3.088306,0.209302,0.456367,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,lucas-di-grassi,Lucas di Grassi,virgin,DNF,8,22,1,19,993.996635,991.774273,-2.222362,0.197674,0.375463,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,pedro-de-la-rosa,Pedro de la Rosa,sauber,DNF,7,17,1,20,1017.115957,1008.625044,-8.490913,0.186047,0.395054,162.5,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,kamui-kobayashi,Kamui Kobayashi,sauber,DNF,0,15,1,21,1002.668812,988.561306,-14.107506,0.096386,0.378536,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,sebastien-buemi,Sébastien Buemi,toro-rosso,DNF,0,13,1,22,951.726315,939.803639,-11.922676,0.096386,0.334839,50.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,DNF,0,18,1,23,993.180352,965.793726,-27.386626,0.096386,0.370252,100.0,24
+2010,4,2010-04-18,china,2010 Formula 1 Chinese Grand Prix,824,timo-glock,Timo Glock,virgin,DNS,,19,2,24,1145.366095,1119.967941,-25.398154,0.0,0.507963,50.0,24

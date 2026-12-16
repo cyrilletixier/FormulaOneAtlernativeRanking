@@ -1,21 +1,30 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,nelson-piquet,Nelson Piquet,brabham,1,70,4,0,1,1212.572341,1230.060695,17.488354,1.0,0.650233,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,riccardo-patrese,Riccardo Patrese,brabham,2,70,8,0,2,1128.122771,1146.826122,18.703351,0.947368,0.573301,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,john-watson,John Watson,mclaren,3,70,6,0,3,1337.096011,1344.246308,7.150297,0.894737,0.751731,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,elio-de-angelis,Elio de Angelis,lotus,4,69,10,0,4,1200.301447,1210.437789,10.136341,0.842105,0.639378,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,marc-surer,Marc Surer,arrows,5,69,16,0,5,1069.464836,1083.051397,13.586561,0.789474,0.517742,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,6,68,9,0,6,1033.338249,1046.018651,12.680402,0.736842,0.483234,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,derek-daly,Derek Daly,williams,7,68,13,0,7,991.374425,1003.419179,12.044754,0.684211,0.443315,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,mauro-baldi,Mauro Baldi,arrows,8,68,17,0,8,945.006177,956.589491,11.583315,0.631579,0.399913,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,didier-pironi,Didier Pironi,ferrari,9,67,1,0,9,1223.341831,1219.30668,-4.035151,0.578947,0.65965,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,eddie-cheever,Eddie Cheever,ligier,10,66,12,0,10,1057.837078,1058.820869,0.983791,0.526316,0.50664,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,jochen-mass,Jochen Mass,march,11,66,22,0,11,1066.264066,1064.213897,-2.050169,0.473684,0.514688,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,brian-henton,Brian Henton,tyrrell,NC,59,26,1,12,860.460779,865.292906,4.832128,0.421053,0.32441,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,rene-arnoux,René Arnoux,renault,DNF,28,2,1,13,1139.388811,1128.618629,-10.770182,0.368421,0.583825,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,DNF,1,5,1,14,1068.743286,1057.364276,-11.379011,0.289474,0.517054,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,nigel-mansell,Nigel Mansell,lotus,DNF,1,14,1,15,1102.93964,1089.934447,-13.005193,0.289474,0.549578,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,geoff-lees,Geoff Lees,theodore,DNF,0,25,1,16,912.355363,903.061645,-9.293718,0.184211,0.370085,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,riccardo-paletti,Riccardo Paletti,osella,DNF,0,23,1,17,926.430795,916.498627,-9.932168,0.184211,0.382854,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,chico-serra,Chico Serra,fittipaldi,DNQ,,,2,18,904.510381,888.990326,-15.520054,0.052632,0.363033,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,emilio-de-villota,Emilio de Villota,march,DNQ,,,2,19,883.489006,868.901376,-14.587631,0.052632,0.344384,50.0,20
-1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNQ,,,2,20,971.885492,953.269473,-18.616018,0.052632,0.424952,50.0,20
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,nelson-piquet,Nelson Piquet,brabham,1,70,4,0,1,1217.597744,1234.832625,17.234881,1.0,0.655302,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,riccardo-patrese,Riccardo Patrese,brabham,2,70,8,0,2,1131.818769,1150.529518,18.710748,0.952941,0.578726,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,john-watson,John Watson,mclaren,3,70,6,0,3,1332.515973,1340.431074,7.915101,0.905882,0.74758,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,elio-de-angelis,Elio de Angelis,lotus,4,69,10,0,4,1208.581718,1219.147536,10.565819,0.858824,0.647507,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,marc-surer,Marc Surer,arrows,5,69,16,0,5,1082.006849,1095.971099,13.96425,0.811765,0.53248,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,6,68,9,0,6,1032.650736,1046.577445,13.926709,0.764706,0.486172,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,derek-daly,Derek Daly,williams,7,68,13,0,7,1006.702012,1019.491287,12.789275,0.717647,0.461862,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,mauro-baldi,Mauro Baldi,arrows,8,68,17,0,8,945.689303,958.945022,13.255719,0.670588,0.405474,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,didier-pironi,Didier Pironi,ferrari,9,67,1,0,9,1221.189988,1219.447025,-1.742963,0.623529,0.658389,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,eddie-cheever,Eddie Cheever,ligier,10,66,12,0,10,1012.083685,1017.562512,5.478827,0.576471,0.466894,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,jochen-mass,Jochen Mass,march,11,66,22,0,11,1107.061613,1103.757425,-3.304188,0.529412,0.555845,125.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,brian-henton,Brian Henton,tyrrell,NC,59,26,1,12,783.927761,794.615643,10.687882,0.482353,0.268595,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,keke-rosberg,Keke Rosberg,williams,DNF,52,7,1,13,1050.022593,1049.424429,-0.598164,0.454545,0.502399,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,raul-boesel,Raul Boesel,march,DNF,47,21,1,14,997.121322,996.97954,-0.141782,0.443182,0.454524,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,michele-alboreto,Michele Alboreto,tyrrell,DNF,41,15,1,15,1076.245043,1075.065743,-1.179301,0.431818,0.526162,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,alain-prost,Alain Prost,renault,DNF,30,3,1,16,1178.796442,1176.337681,-2.458761,0.420455,0.617155,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,rene-arnoux,René Arnoux,renault,DNF,28,2,1,17,1140.021405,1130.120782,-9.900622,0.388235,0.586248,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,eliseo-salazar,Eliseo Salazar,ats-wheels,DNF,20,24,1,18,960.976914,960.244853,-0.732061,0.363636,0.422201,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,niki-lauda,Niki Lauda,mclaren,DNF,17,11,1,19,1182.841499,1174.455261,-8.386238,0.352273,0.620632,125.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,jacques-laffite,Jacques Laffite,ligier,DNF,8,19,1,20,1342.759109,1337.690624,-5.068485,0.340909,0.746388,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,roberto-guerrero,Roberto Guerrero,ensign,DNF,2,20,1,21,950.982599,949.934928,-1.047671,0.329545,0.413359,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,DNF,1,5,1,22,1071.849686,1059.230748,-12.618938,0.270588,0.522967,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,nigel-mansell,Nigel Mansell,lotus,DNF,1,14,1,23,1094.744065,1081.054516,-13.689549,0.270588,0.544379,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,geoff-lees,Geoff Lees,theodore,DNF,0,25,1,24,867.174187,834.075964,-33.098223,0.170588,0.336079,200.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,jean-pierre-jarier,Jean-Pierre Jarier,osella,DNF,0,18,1,25,1090.59562,1086.129261,-4.466359,0.181818,0.539127,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,riccardo-paletti,Riccardo Paletti,osella,DNF,0,23,1,26,920.379409,909.777851,-10.601559,0.170588,0.382619,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,chico-serra,Chico Serra,fittipaldi,DNQ,,,2,27,907.161345,890.971714,-16.189631,0.047059,0.370851,50.0,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,emilio-de-villota,Emilio de Villota,march,DNQ,,,2,28,821.941528,781.081597,-40.859931,0.047059,0.298505,162.5,29
+1982,8,1982-06-13,canada,Grand Prix Labatt du Canada 1982,365,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNQ,,,2,29,945.191817,904.921079,-40.270738,0.047059,0.405021,112.5,29

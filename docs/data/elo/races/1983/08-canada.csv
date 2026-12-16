@@ -1,15 +1,29 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,rene-arnoux,René Arnoux,ferrari,1,70,1,0,1,1182.676617,1203.642072,20.965455,1.0,0.580691,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,eddie-cheever,Eddie Cheever,renault,2,70,6,0,2,1100.819529,1121.885736,21.066207,0.923077,0.501753,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,patrick-tambay,Patrick Tambay,ferrari,3,70,4,0,3,1164.513414,1178.653836,14.140422,0.846154,0.563345,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,keke-rosberg,Keke Rosberg,williams,4,70,9,0,4,1184.319454,1193.668372,9.348917,0.769231,0.582252,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,alain-prost,Alain Prost,renault,5,69,2,0,5,1276.330704,1277.600166,1.269461,0.692308,0.666918,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,john-watson,John Watson,mclaren,6,69,20,0,6,1276.237166,1273.664605,-2.572561,0.615385,0.666836,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,thierry-boutsen,Thierry Boutsen,arrows,7,69,15,0,7,1007.988007,1014.29496,6.306953,0.538462,0.412322,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,michele-alboreto,Michele Alboreto,tyrrell,8,68,17,0,8,1122.783822,1119.707034,-3.076788,0.461538,0.523074,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,manfred-winkelhock,Manfred Winkelhock,ats-wheels,9,67,7,0,9,919.39247,922.0703,2.67783,0.384615,0.331059,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,mauro-baldi,Mauro Baldi,alfa-romeo,10,67,26,0,10,971.949349,968.405427,-3.543922,0.307692,0.378571,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,niki-lauda,Niki Lauda,mclaren,DNF,11,19,1,11,1296.131623,1273.459011,-22.672613,0.230769,0.684221,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,danny-sullivan,Danny Sullivan,tyrrell,DSQ,68,22,2,12,1026.243894,1012.451466,-13.792428,0.153846,0.429695,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,jacques-villeneuve-sr,"Jacques Villeneuve, Sr.",ram,DNQ,,,2,13,968.468457,951.623744,-16.844713,0.038462,0.375356,50.0,14
-1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,14,888.024072,874.751851,-13.272221,0.038462,0.303906,50.0,14
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,rene-arnoux,René Arnoux,ferrari,1,70,1,0,1,1175.767187,1196.188354,20.421167,1.0,0.591577,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,eddie-cheever,Eddie Cheever,renault,2,70,6,0,2,1062.025322,1084.756046,22.730724,0.939394,0.484779,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,patrick-tambay,Patrick Tambay,ferrari,3,70,4,0,3,1221.248226,1233.543276,12.29505,0.878788,0.632887,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,keke-rosberg,Keke Rosberg,williams,4,70,9,0,4,1196.853665,1207.218283,10.364617,0.818182,0.610889,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,alain-prost,Alain Prost,renault,5,69,2,0,5,1277.199755,1280.999241,3.799485,0.757576,0.681586,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,john-watson,John Watson,mclaren,6,69,20,0,6,1266.627102,1267.845826,1.218724,0.69697,0.672595,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,thierry-boutsen,Thierry Boutsen,arrows,7,69,15,0,7,1007.708296,1017.83566,10.127364,0.636364,0.433816,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,michele-alboreto,Michele Alboreto,tyrrell,8,68,17,0,8,1131.245909,1132.527955,1.282046,0.575758,0.550117,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,manfred-winkelhock,Manfred Winkelhock,ats-wheels,9,67,7,0,9,894.964304,904.080212,9.115908,0.515152,0.332833,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,mauro-baldi,Mauro Baldi,alfa-romeo,10,67,26,0,10,986.258133,988.28635,2.028217,0.454545,0.413981,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,riccardo-patrese,Riccardo Patrese,brabham,DNF,56,5,1,11,1103.409648,1102.127598,-1.28205,0.42029,0.522854,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,derek-warwick,Derek Warwick,toleman,DNF,47,12,1,12,890.338157,891.206371,0.868213,0.405797,0.33634,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,bruno-giacomelli,Bruno Giacomelli,toleman,DNF,43,10,1,13,1047.601736,1046.497103,-1.104633,0.384058,0.472429,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,nigel-mansell,Nigel Mansell,lotus,DNF,43,18,1,14,1071.902348,1070.523488,-1.37886,0.384058,0.494367,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,DNF,42,8,1,15,1018.544389,1017.493983,-1.050405,0.362319,0.446351,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,jacques-laffite,Jacques Laffite,williams,DNF,37,13,1,16,1326.028561,1321.476342,-4.55222,0.347826,0.712004,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,raul-boesel,Raul Boesel,ligier,DNF,32,24,1,17,962.999146,962.198169,-0.800977,0.333333,0.397412,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,roberto-guerrero,Roberto Guerrero,theodore,DNF,27,21,1,18,891.74973,891.516666,-0.233064,0.318841,0.337486,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,corrado-fabi,Corrado Fabi,osella,DNF,26,25,1,19,933.858155,933.00701,-0.851145,0.304348,0.372439,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,johnny-cecotto,Johnny Cecotto,theodore,DNF,17,23,1,20,1005.174331,1003.366993,-1.807338,0.289855,0.434442,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,nelson-piquet,Nelson Piquet,brabham,DNF,15,3,1,21,1285.318049,1280.257272,-5.060776,0.275362,0.680224,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,niki-lauda,Niki Lauda,mclaren,DNF,11,19,1,22,1184.388281,1165.776781,-18.611501,0.227273,0.599503,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,elio-de-angelis,Elio de Angelis,lotus,DNF,1,11,1,23,1188.041715,1183.007646,-5.034069,0.195652,0.598378,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,marc-surer,Marc Surer,arrows,DNF,1,14,1,24,1135.596096,1131.143716,-4.45238,0.195652,0.551843,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,jean-pierre-jarier,Jean-Pierre Jarier,ligier,DNF,0,16,1,25,998.703533,995.518646,-3.184887,0.173913,0.428704,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,danny-sullivan,Danny Sullivan,tyrrell,DSQ,68,22,2,26,1027.10407,1010.568768,-16.535302,0.121212,0.451918,50.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,jacques-villeneuve-sr,"Jacques Villeneuve, Sr.",ram,DNQ,,,2,27,975.284047,900.559899,-74.724148,0.030303,0.403924,200.0,28
+1983,8,1983-06-12,canada,Grand Prix Labatt du Canada 1983,381,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,28,712.762972,694.153985,-18.608987,0.030303,0.195716,112.5,28

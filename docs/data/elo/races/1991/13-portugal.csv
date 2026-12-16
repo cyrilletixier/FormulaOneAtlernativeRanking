@@ -1,27 +1,35 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,riccardo-patrese,Riccardo Patrese,williams,1,71,1,0,1,1359.623281,1372.989616,13.366335,1.0,0.732673,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,ayrton-senna,Ayrton Senna,mclaren,2,71,3,0,2,1528.081576,1534.194778,6.113202,0.96,0.837736,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,jean-alesi,Jean Alesi,ferrari,3,71,6,0,3,1184.530298,1200.897335,16.367037,0.92,0.592659,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,pierluigi-martini,Pierluigi Martini,minardi,4,71,8,0,4,1085.45681,1104.222176,18.765366,0.88,0.504693,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,nelson-piquet,Nelson Piquet,benetton,5,71,11,0,5,1407.503713,1411.214133,3.71042,0.84,0.765792,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,michael-schumacher,Michael Schumacher,benetton,6,71,10,0,6,1021.126819,1038.790051,17.663233,0.8,0.446735,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,mauricio-gugelmin,Maurício Gugelmin,leyton-house,7,70,7,0,7,1065.202248,1078.880878,13.678631,0.76,0.486427,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,andrea-de-cesaris,Andrea de Cesaris,jordan,8,70,14,0,8,1130.479438,1139.22549,8.746053,0.72,0.545079,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,gianni-morbidelli,Gianni Morbidelli,minardi,9,70,13,0,9,1038.848083,1049.714752,10.866669,0.68,0.462667,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,roberto-moreno,Roberto Moreno,jordan,10,70,16,0,10,1011.531292,1021.624464,10.093172,0.64,0.438137,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,erik-comas,Érik Comas,ligier,11,70,23,0,11,1004.225332,1012.645026,8.419695,0.6,0.431606,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,martin-brundle,Martin Brundle,brabham,12,69,19,0,12,1065.625381,1069.284924,3.659544,0.56,0.486809,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,satoru-nakajima,Satoru Nakajima,tyrrell,13,68,21,0,13,1076.476378,1077.646524,1.170147,0.52,0.496597,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,mika-hakkinen,Mika Häkkinen,lotus,14,68,26,0,14,1029.476928,1030.765177,1.288249,0.48,0.454235,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,michele-alboreto,Michele Alboreto,footwork,15,68,24,0,15,998.300117,998.984023,0.683906,0.44,0.426322,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,thierry-boutsen,Thierry Boutsen,ligier,16,68,20,0,16,1304.273213,1289.704722,-14.568491,0.4,0.69137,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,ivan-capelli,Ivan Capelli,leyton-house,17,64,9,0,17,1113.05454,1104.579412,-8.475128,0.36,0.529503,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,alex-caffi,Alex Caffi,footwork,DNPQ,,,1,18,959.200636,952.610663,-6.589973,0.26,0.391799,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,fabrizio-barbazza,Fabrizio Barbazza,ags,DNPQ,,,1,19,882.148901,878.82917,-3.319731,0.26,0.326395,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,olivier-grouillard,Olivier Grouillard,fondmetal,DNPQ,,,1,20,877.752914,874.612924,-3.13999,0.26,0.3228,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,pedro-chaves,Pedro Chaves,coloni,DNPQ,,,1,21,911.794183,907.241427,-4.552756,0.26,0.351055,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,nigel-mansell,Nigel Mansell,williams,DSQ,51,4,2,22,1405.413767,1375.193828,-30.219939,0.16,0.764399,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,eric-bernard,Éric Bernard,lola,DNQ,,,2,23,1122.786743,1098.876092,-23.910651,0.06,0.538213,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,eric-van-de-poele,Eric van de Poele,modena,DNQ,,,2,24,894.461094,880.633572,-13.827522,0.06,0.33655,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,gabriele-tarquini,Gabriele Tarquini,ags,DNQ,,,2,25,788.516835,778.822789,-9.694046,0.06,0.253881,50.0,26
-1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,nicola-larini,Nicola Larini,modena,DNQ,,,2,26,952.398817,936.105384,-16.293433,0.06,0.385869,50.0,26
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,riccardo-patrese,Riccardo Patrese,williams,1,71,1,0,1,1345.273994,1359.062338,13.788344,1.0,0.724233,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,ayrton-senna,Ayrton Senna,mclaren,2,71,3,0,2,1510.679407,1517.337657,6.658251,0.962963,0.829798,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,jean-alesi,Jean Alesi,ferrari,3,71,6,0,3,1183.59294,1200.182969,16.590029,0.925926,0.594125,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,pierluigi-martini,Pierluigi Martini,minardi,4,71,8,0,4,1100.077043,1118.510079,18.433036,0.888889,0.520228,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,nelson-piquet,Nelson Piquet,benetton,5,71,11,0,5,1384.377791,1389.37198,4.994189,0.851852,0.751968,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,michael-schumacher,Michael Schumacher,benetton,6,71,10,0,6,1019.999125,1038.331835,18.33271,0.814815,0.448161,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,mauricio-gugelmin,Maurício Gugelmin,leyton-house,7,70,7,0,7,1065.96615,1080.378951,14.412801,0.777778,0.489522,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,andrea-de-cesaris,Andrea de Cesaris,jordan,8,70,14,0,8,1120.418876,1130.533345,10.11447,0.740741,0.538451,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,gianni-morbidelli,Gianni Morbidelli,minardi,9,70,13,0,9,1040.201567,1052.07127,11.869703,0.703704,0.46631,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,roberto-moreno,Roberto Moreno,jordan,10,70,16,0,10,978.999915,991.7505,12.750585,0.666667,0.411655,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,erik-comas,Érik Comas,ligier,11,70,23,0,11,1011.401315,1020.85969,9.458375,0.62963,0.440462,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,martin-brundle,Martin Brundle,brabham,12,69,19,0,12,1082.610995,1087.014656,4.403661,0.592593,0.504519,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,satoru-nakajima,Satoru Nakajima,tyrrell,13,68,21,0,13,1079.911942,1082.585289,2.673347,0.555556,0.502089,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,mika-hakkinen,Mika Häkkinen,lotus,14,68,26,0,14,1035.499024,1038.320996,2.821971,0.518519,0.462079,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,michele-alboreto,Michele Alboreto,footwork,15,68,24,0,15,974.429859,978.122715,3.692856,0.481481,0.407624,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,thierry-boutsen,Thierry Boutsen,ligier,16,68,20,0,16,1297.207189,1285.03147,-12.175719,0.444444,0.687959,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,ivan-capelli,Ivan Capelli,leyton-house,17,64,9,0,17,1091.445085,1086.191956,-5.253129,0.407407,0.51247,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,stefano-modena,Stefano Modena,tyrrell,DNF,56,12,1,18,1100.480932,1098.822845,-1.658087,0.387387,0.520034,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,aguri-suzuki,Aguri Suzuki,lola,DNF,40,25,1,19,953.177739,953.007316,-0.170423,0.378378,0.392012,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,alain-prost,Alain Prost,ferrari,DNF,39,5,1,20,1498.168423,1492.608294,-5.560129,0.369369,0.81418,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,gerhard-berger,Gerhard Berger,mclaren,DNF,37,2,1,21,1358.307919,1353.720606,-4.587313,0.36036,0.727345,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,emanuele-pirro,Emanuele Pirro,dallara,DNF,18,17,1,22,1083.709483,1081.784379,-1.925103,0.351351,0.50536,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,jj-lehto,JJ Lehto,dallara,DNF,14,18,1,23,976.426423,975.557787,-0.868636,0.342342,0.411833,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,mark-blundell,Mark Blundell,brabham,DNF,12,15,1,24,1029.732764,1028.173668,-1.559096,0.333333,0.458061,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,johnny-herbert,Johnny Herbert,lotus,DNF,1,22,1,25,1063.225823,1058.639273,-4.58655,0.324324,0.487402,112.5,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,alex-caffi,Alex Caffi,footwork,DNPQ,,,1,26,957.537601,949.934046,-7.603555,0.240741,0.392812,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,fabrizio-barbazza,Fabrizio Barbazza,ags,DNPQ,,,1,27,874.890976,870.780964,-4.110012,0.240741,0.322941,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,olivier-grouillard,Olivier Grouillard,fondmetal,DNPQ,,,1,28,880.463538,876.126203,-4.337335,0.240741,0.327487,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,pedro-chaves,Pedro Chaves,coloni,DNPQ,,,1,29,898.716103,893.624986,-5.091117,0.240741,0.342563,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,nigel-mansell,Nigel Mansell,williams,DSQ,51,4,2,30,1377.857736,1347.892194,-29.965541,0.148148,0.747459,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,eric-bernard,Éric Bernard,lola,DNQ,,,2,31,1109.286852,1085.640099,-23.646753,0.055556,0.528491,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,eric-van-de-poele,Eric van de Poele,modena,DNQ,,,2,32,885.636233,871.827429,-13.808804,0.055556,0.331732,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,gabriele-tarquini,Gabriele Tarquini,ags,DNQ,,,2,33,770.20456,760.820938,-9.383622,0.055556,0.243228,50.0,34
+1991,13,1991-09-22,portugal,Grande Prémio de Portugal 1991,513,nicola-larini,Nicola Larini,modena,DNQ,,,2,34,954.749734,938.008449,-16.741285,0.055556,0.390381,50.0,34

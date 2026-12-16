@@ -1,24 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,alain-prost,Alain Prost,mclaren,1,31,1,0,1,1360.163672,1373.144337,12.980665,1.0,0.740387,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,ayrton-senna,Ayrton Senna,toleman,2,31,13,0,2,1006.14538,1032.488737,26.343357,0.954545,0.427678,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,rene-arnoux,René Arnoux,ferrari,3,31,3,0,3,1302.500606,1313.184405,10.683799,0.909091,0.695415,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,keke-rosberg,Keke Rosberg,williams,4,31,10,0,4,1211.7864,1224.06978,12.28338,0.863636,0.617969,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,elio-de-angelis,Elio de Angelis,lotus,5,31,11,0,5,1229.353461,1238.587214,9.233753,0.818182,0.633507,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,michele-alboreto,Michele Alboreto,ferrari,6,30,4,0,6,1119.464543,1131.428929,11.964386,0.772727,0.53344,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,piercarlo-ghinzani,Piercarlo Ghinzani,osella,7,30,19,0,7,850.128129,871.889416,21.761287,0.727273,0.292047,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,jacques-laffite,Jacques Laffite,williams,8,30,16,0,8,1249.434716,1250.976747,1.542031,0.681818,0.650978,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,niki-lauda,Niki Lauda,mclaren,DNF,23,8,1,9,1277.379649,1275.462199,-1.91745,0.636364,0.674713,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,22,12,1,10,906.250277,918.869006,12.618729,0.590909,0.338535,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,nigel-mansell,Nigel Mansell,lotus,DNF,15,2,1,11,1095.716082,1097.42723,1.711148,0.545455,0.511232,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,johnny-cecotto,Johnny Cecotto,toleman,DNF,1,18,1,12,947.234251,953.51995,6.285699,0.5,0.374286,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,andrea-de-cesaris,Andrea de Cesaris,ligier,DNF,0,7,1,13,1086.225005,1081.562601,-4.662404,0.409091,0.502339,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,derek-warwick,Derek Warwick,renault,DNF,0,5,1,14,1030.880581,1028.8058,-2.074781,0.409091,0.450587,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,patrick-tambay,Patrick Tambay,renault,DNF,0,6,1,15,1200.921247,1190.963255,-9.957992,0.409091,0.608251,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,eddie-cheever,Eddie Cheever,alfa-romeo,DNQ,,,2,16,1168.243623,1149.541149,-18.702475,0.204545,0.578595,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,jonathan-palmer,Jonathan Palmer,ram,DNQ,,,2,17,990.997316,980.536125,-10.461191,0.204545,0.413769,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,marc-surer,Marc Surer,arrows,DNQ,,,2,18,1063.846772,1050.005539,-13.841233,0.204545,0.48137,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,mauro-baldi,Mauro Baldi,spirit,DNQ,,,2,19,1010.497007,999.139658,-11.357349,0.204545,0.431692,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,philippe-alliot,Philippe Alliot,ram,DNQ,,,2,20,986.254158,976.009602,-10.244556,0.204545,0.409437,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,thierry-boutsen,Thierry Boutsen,arrows,DNQ,,,2,21,1026.948215,1014.828938,-12.119276,0.204545,0.446931,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,martin-brundle,Martin Brundle,tyrrell,DSQ,,,2,22,911.948763,895.913998,-16.034764,0.022727,0.343423,50.0,23
-1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,stefan-bellof,Stefan Bellof,tyrrell,DSQ,,,2,23,911.948763,895.913998,-16.034764,0.022727,0.343423,50.0,23
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,alain-prost,Alain Prost,mclaren,1,31,1,0,1,1344.121198,1357.325837,13.204639,1.0,0.735907,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,ayrton-senna,Ayrton Senna,toleman,2,31,13,0,2,1005.045989,1031.063399,26.01741,0.956522,0.436174,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,rene-arnoux,René Arnoux,ferrari,3,31,3,0,3,1286.896443,1298.005873,11.10943,0.913043,0.690855,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,keke-rosberg,Keke Rosberg,williams,4,31,10,0,4,1220.280987,1232.045813,11.764826,0.869565,0.634269,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,elio-de-angelis,Elio de Angelis,lotus,5,31,11,0,5,1199.753608,1210.25322,10.499612,0.826087,0.616095,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,michele-alboreto,Michele Alboreto,ferrari,6,30,4,0,6,1117.022205,1129.129891,12.107686,0.782609,0.540455,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,piercarlo-ghinzani,Piercarlo Ghinzani,osella,7,30,19,0,7,719.03341,745.698888,26.665478,0.73913,0.205821,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,jacques-laffite,Jacques Laffite,williams,8,30,16,0,8,1195.449101,1199.61937,4.170268,0.695652,0.612247,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,24,14,1,9,1145.158818,1146.393152,1.234334,0.663158,0.564411,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,niki-lauda,Niki Lauda,mclaren,DNF,23,8,1,10,1178.984887,1181.178992,2.194105,0.641304,0.597422,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,22,12,1,11,882.231461,895.743294,13.511833,0.597826,0.327589,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,nigel-mansell,Nigel Mansell,lotus,DNF,15,2,1,12,1098.032094,1099.611609,1.579515,0.554348,0.522758,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,nelson-piquet,Nelson Piquet,brabham,DNF,14,9,1,13,1283.264632,1281.31928,-1.945352,0.526316,0.681944,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,francois-hesnault,François Hesnault,ligier,DNF,12,17,1,14,969.612291,970.973794,1.361503,0.515789,0.406869,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,corrado-fabi,Corrado Fabi,brabham,DNF,9,15,1,15,904.058379,905.987687,1.929309,0.505263,0.350918,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,johnny-cecotto,Johnny Cecotto,toleman,DNF,1,18,1,16,950.087544,954.685296,4.597752,0.478261,0.386306,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,andrea-de-cesaris,Andrea de Cesaris,ligier,DNF,0,7,1,17,1094.806501,1088.38442,-6.422081,0.391304,0.519746,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,derek-warwick,Derek Warwick,renault,DNF,0,5,1,18,1038.407327,1034.618671,-3.788655,0.391304,0.467077,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,patrick-tambay,Patrick Tambay,renault,DNF,0,6,1,19,1234.1432,1221.390272,-12.752929,0.391304,0.646363,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,eddie-cheever,Eddie Cheever,alfa-romeo,DNQ,,,2,20,1131.268536,1113.367206,-17.90133,0.195652,0.553679,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,jonathan-palmer,Jonathan Palmer,ram,DNQ,,,2,21,1008.650772,996.458616,-12.192156,0.195652,0.439495,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,marc-surer,Marc Surer,arrows,DNQ,,,2,22,1099.655782,1083.224741,-16.431042,0.195652,0.524273,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,mauro-baldi,Mauro Baldi,spirit,DNQ,,,2,23,1021.331565,1008.553308,-12.778257,0.195652,0.451217,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,philippe-alliot,Philippe Alliot,ram,DNQ,,,2,24,978.429056,967.620622,-10.808434,0.195652,0.411821,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,thierry-boutsen,Thierry Boutsen,arrows,DNQ,,,2,25,1051.66826,1037.47896,-14.1893,0.195652,0.479438,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,martin-brundle,Martin Brundle,tyrrell,DSQ,,,2,26,908.610395,892.19925,-16.411145,0.021739,0.349962,50.0,27
+1984,6,1984-06-03,monaco,Grand Prix de Monaco 1984,394,stefan-bellof,Stefan Bellof,tyrrell,DSQ,,,2,27,908.610395,892.19925,-16.411145,0.021739,0.349962,50.0,27

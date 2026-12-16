@@ -1,16 +1,24 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,alberto-ascari,Alberto Ascari,ferrari,1,65,2,0,1,1267.873381,1282.75948,14.886099,1.0,0.702278,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,nino-farina,Nino Farina,ferrari,2,65,3,0,2,1205.299014,1219.394395,14.09538,0.928571,0.646664,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,mike-hawthorn,Mike Hawthorn,ferrari,3,65,7,0,3,1109.887035,1124.975103,15.088068,0.857143,0.555381,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,felice-bonetto,Felice Bonetto,maserati,4,,,0,4,1062.38487,1074.469641,12.084771,0.75,0.508305,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,juan-manuel-fangio,Juan Manuel Fangio,maserati,4,64,1,0,5,1187.1245,1193.135237,6.010737,0.75,0.629785,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,hermann-lang,Hermann Lang,maserati,5,62,11,0,6,1000.0,1009.826274,9.826274,0.642857,0.446332,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,luigi-villoresi,Luigi Villoresi,ferrari,6,62,6,0,7,1111.167626,1111.906972,0.739346,0.571429,0.556642,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,ken-wharton,Ken Wharton,cooper,7,62,9,0,8,975.554879,979.439001,3.884122,0.5,0.422318,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,max-de-terra,Max de Terra,ferrari,8,51,19,0,9,1000.0,999.111988,-0.888012,0.428571,0.446332,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,albert-scherrer,Albert Scherrer,hwm,9,49,18,0,10,1000.0,995.540559,-4.459441,0.357143,0.446332,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,jacques-swaters,Jacques Swaters,ferrari,DNF,0,13,1,11,979.811018,970.987017,-8.824002,0.25,0.42648,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,louis-rosier,Louis Rosier,ferrari,DNF,0,14,1,12,986.677161,977.516525,-9.160636,0.25,0.433213,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,elie-bayol,Élie Bayol,osca,DNS,,,2,13,1000.0,981.254845,-18.745155,0.071429,0.446332,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,fred-wacker,Fred Wacker,gordini,DNS,,,2,14,972.452379,955.059361,-17.393018,0.071429,0.419289,50.0,15
-1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,louis-chiron,Louis Chiron,osca,DNS,,,2,15,967.350367,950.205833,-17.144534,0.071429,0.414319,50.0,15
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,alberto-ascari,Alberto Ascari,ferrari,1,65,2,0,1,1362.668176,1375.057089,12.388913,1.0,0.752222,50.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,nino-farina,Nino Farina,ferrari,2,65,3,0,2,1286.492294,1298.740942,12.248648,0.9375,0.692527,50.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,mike-hawthorn,Mike Hawthorn,ferrari,3,65,7,0,3,1126.983959,1143.216643,16.232683,0.875,0.550346,50.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,felice-bonetto,Felice Bonetto,maserati,4,,,0,4,1167.112576,1188.886922,21.774346,0.78125,0.5877,112.5,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,juan-manuel-fangio,Juan Manuel Fangio,maserati,4,64,1,0,5,1289.75584,1300.51022,10.75438,0.78125,0.695215,125.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,hermann-lang,Hermann Lang,maserati,5,62,11,0,6,1000.0,1012.861402,12.861402,0.6875,0.430272,50.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,luigi-villoresi,Luigi Villoresi,ferrari,6,62,6,0,7,1273.777373,1268.082213,-5.69516,0.625,0.681952,100.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,ken-wharton,Ken Wharton,cooper,7,62,9,0,8,952.715919,981.319202,28.603282,0.5625,0.38648,162.5,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,max-de-terra,Max de Terra,ferrari,8,51,19,0,9,995.816575,1010.54549,14.728916,0.5,0.426355,200.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,albert-scherrer,Albert Scherrer,hwm,9,49,18,0,10,1000.0,1000.361402,0.361402,0.4375,0.430272,50.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,chico-landi,Chico Landi,maserati,DNF,54,20,1,11,1018.800769,1016.436082,-2.364687,0.402985,0.450279,200.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,DNF,48,8,1,12,1125.501287,1120.045905,-5.455382,0.38806,0.546762,137.5,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,onofre-marimon,Onofre Marimón,maserati,DNF,46,5,1,13,1057.529336,1053.322894,-4.206442,0.373134,0.485306,150.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,maurice-trintignant,Maurice Trintignant,gordini,DNF,43,4,1,14,949.52061,949.138495,-0.382116,0.358209,0.388778,50.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,jean-behra,Jean Behra,gordini,DNF,37,12,1,15,1009.954792,1008.716825,-1.237966,0.343284,0.442321,50.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,lance-macklin,Lance Macklin,hwm,DNF,29,15,1,16,926.796896,925.266648,-1.530248,0.328358,0.369165,150.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,peter-hirt,Peter Hirt,ferrari,DNF,17,17,1,17,948.59495,944.867957,-3.726993,0.313433,0.387973,200.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,paul-frere,Paul Frère,hwm,DNF,1,16,1,18,991.1251,985.17395,-5.95115,0.298507,0.425465,187.5,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,jacques-swaters,Jacques Swaters,ferrari,DNF,0,13,1,19,975.995907,942.894603,-33.101304,0.21875,0.4079,175.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,louis-rosier,Louis Rosier,ferrari,DNF,0,14,1,20,1039.359004,1005.17184,-34.187164,0.21875,0.467384,137.5,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,elie-bayol,Élie Bayol,osca,DNS,,,2,21,981.592551,915.856338,-65.736212,0.0625,0.413093,187.5,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,fred-wacker,Fred Wacker,gordini,DNS,,,2,22,978.562528,961.173536,-17.388992,0.0625,0.41028,50.0,23
+1953,8,1953-08-23,switzerland,Grosser Preis der Schweiz 1953,31,louis-chiron,Louis Chiron,osca,DNS,,,2,23,853.724924,812.180755,-41.544169,0.0625,0.299895,175.0,23

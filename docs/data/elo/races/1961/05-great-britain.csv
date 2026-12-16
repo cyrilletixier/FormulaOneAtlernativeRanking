@@ -1,21 +1,31 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,wolfgang-von-trips,Wolfgang von Trips,ferrari,1,75,4,0,1,1107.832619,1129.230622,21.398003,1.0,0.57204,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,phil-hill,Phil Hill,ferrari,2,75,1,0,2,1155.551515,1172.040271,16.488756,0.947368,0.617593,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,richie-ginther,Richie Ginther,ferrari,3,75,2,0,3,1053.216122,1072.024222,18.808101,0.894737,0.518575,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,jack-brabham,Jack Brabham,cooper,4,75,9,0,4,1195.154891,1204.555627,9.400736,0.842105,0.654091,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,jo-bonnier,Jo Bonnier,porsche,5,75,3,0,5,1024.041063,1039.025611,14.984549,0.789474,0.489783,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,roy-salvadori,Roy Salvadori,cooper,6,75,13,0,6,1025.392215,1037.678509,12.286295,0.736842,0.491116,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,dan-gurney,Dan Gurney,porsche,7,74,12,0,7,1088.76306,1095.299315,6.536255,0.684211,0.553485,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,bruce-mclaren,Bruce McLaren,cooper,8,74,14,0,8,1181.266563,1180.772994,-0.493569,0.631579,0.64145,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,tony-brooks,Tony Brooks,brm,9,73,6,0,9,1083.589988,1085.116006,1.526018,0.578947,0.548427,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,innes-ireland,Innes Ireland,lotus,10,72,7,0,10,1067.764206,1067.434996,-0.32921,0.526316,0.5329,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,masten-gregory,Masten Gregory,cooper,11,71,16,0,11,977.654344,979.129295,1.474951,0.473684,0.444185,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,lorenzo-bandini,Lorenzo Bandini,cooper,12,71,21,0,12,1000.0,997.748088,-2.251912,0.421053,0.466091,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,tony-maggs,Tony Maggs,lotus,13,69,24,0,13,1000.0,995.116509,-4.883491,0.368421,0.466091,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,ian-burgess,Ian Burgess,lotus,14,69,25,0,14,928.071358,924.043368,-4.027991,0.315789,0.396349,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,keith-greene,Keith Greene,gilby,15,69,23,0,15,982.163178,972.891445,-9.271733,0.263158,0.448593,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,16,69,18,0,16,931.556352,922.099408,-9.456944,0.210526,0.399665,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,wolfgang-seidel,Wolfgang Seidel,lotus,17,58,22,0,17,913.633482,902.393067,-11.240415,0.157895,0.382703,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,giancarlo-baghetti,Giancarlo Baghetti,ferrari,DNF,27,19,1,18,1026.328526,1006.989666,-19.33886,0.105263,0.49204,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,henry-taylor,Henry Taylor,lotus,DNF,5,17,1,19,962.209287,943.383411,-18.825877,0.052632,0.429149,50.0,20
-1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,jack-fairman,Jack Fairman,ferguson,DSQ,56,20,2,20,989.392182,966.608519,-22.783662,0.0,0.455673,50.0,20
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,wolfgang-von-trips,Wolfgang von Trips,ferrari,1,75,4,0,1,1162.080077,1180.996063,18.915986,1.0,0.62168,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,phil-hill,Phil Hill,ferrari,2,75,1,0,2,1180.262141,1196.029855,15.767713,0.953488,0.638134,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,richie-ginther,Richie Ginther,ferrari,3,75,2,0,3,1142.847011,1188.292516,45.445505,0.906977,0.604007,150.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,jack-brabham,Jack Brabham,cooper,4,75,9,0,4,1212.580912,1222.270188,9.689276,0.860465,0.66668,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,jo-bonnier,Jo Bonnier,porsche,5,75,3,0,5,1032.233136,1047.98278,15.749644,0.813953,0.498961,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,roy-salvadori,Roy Salvadori,cooper,6,75,13,0,6,1075.735681,1087.071813,11.336132,0.767442,0.540719,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,dan-gurney,Dan Gurney,porsche,7,74,12,0,7,1095.448274,1105.53701,10.088736,0.72093,0.55951,62.5,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,bruce-mclaren,Bruce McLaren,cooper,8,74,14,0,8,1183.932627,1185.582406,1.649779,0.674419,0.641423,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,tony-brooks,Tony Brooks,brm,9,73,6,0,9,1138.856538,1140.236461,1.379923,0.627907,0.600309,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,innes-ireland,Innes Ireland,lotus,10,72,7,0,10,1074.074637,1076.187876,2.113239,0.581395,0.539131,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,masten-gregory,Masten Gregory,cooper,11,71,16,0,11,936.897891,955.898157,19.000266,0.534884,0.408215,150.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,lorenzo-bandini,Lorenzo Bandini,cooper,12,71,21,0,12,998.177237,999.282981,1.105744,0.488372,0.466257,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,tony-maggs,Tony Maggs,lotus,13,69,24,0,13,1000.0,998.69286,-1.30714,0.44186,0.468003,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,ian-burgess,Ian Burgess,lotus,14,69,25,0,14,836.497443,845.160391,8.662949,0.395349,0.318345,112.5,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,keith-greene,Keith Greene,gilby,15,69,23,0,15,970.596761,952.374523,-18.222238,0.348837,0.439948,200.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,16,69,18,0,16,922.479861,907.448334,-15.031526,0.302326,0.394827,162.5,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,wolfgang-seidel,Wolfgang Seidel,lotus,17,58,22,0,17,802.261285,796.295555,-5.965729,0.255814,0.289904,175.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,jim-clark,Jim Clark,lotus,DNF,62,8,1,18,1055.87795,1052.315428,-3.562522,0.235955,0.520957,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,lucien-bianchi,Lucien Bianchi,lotus,DNF,45,30,1,19,925.601439,918.433422,-7.168017,0.224719,0.401163,162.5,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,stirling-moss,Stirling Moss,lotus,DNF,44,5,1,20,1257.224236,1251.173894,-6.050342,0.213483,0.69751,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,graham-hill,Graham Hill,brm,DNF,43,11,1,21,984.487797,981.33153,-3.156267,0.202247,0.454749,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,giancarlo-baghetti,Giancarlo Baghetti,ferrari,DNF,27,19,1,22,1026.405306,1009.87701,-16.528295,0.162791,0.493357,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,tony-marsh,Tony Marsh,lotus,DNF,25,27,1,23,934.882476,922.534382,-12.348094,0.146067,0.409493,187.5,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,john-surtees,John Surtees,cooper,DNF,23,10,1,24,1008.086229,1003.814444,-4.271785,0.134831,0.476574,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,tim-parnell,Tim Parnell,lotus,DNF,12,29,1,25,986.85754,970.190609,-16.666931,0.123596,0.456934,200.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,gerry-ashmore,Gerry Ashmore,lotus,DNF,7,26,1,26,1000.0,995.470747,-4.529253,0.106742,0.469082,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,jackie-lewis,Jackie Lewis,cooper,DNF,7,15,1,27,1001.547722,997.000554,-4.547167,0.106742,0.470515,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,henry-taylor,Henry Taylor,lotus,DNF,5,17,1,28,935.678029,900.784217,-34.893812,0.05814,0.407078,100.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,massimo-natili,Massimo Natili,cooper,DNF,0,28,1,29,1000.0,994.698275,-5.301725,0.044944,0.469082,50.0,30
+1961,5,1961-07-15,great-britain,1961 RAC British Grand Prix,99,jack-fairman,Jack Fairman,ferguson,DSQ,56,20,2,30,979.604778,889.901824,-89.702953,0.0,0.448515,200.0,30

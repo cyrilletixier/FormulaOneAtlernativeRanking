@@ -1,11 +1,26 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,ayrton-senna,Ayrton Senna,lotus,1,72,1,0,1,1197.778433,1220.340168,22.561735,1.0,0.548765,50.0,10
-1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,nigel-mansell,Nigel Mansell,williams,2,72,3,0,2,1154.787808,1173.905836,19.118028,0.888889,0.506528,50.0,10
-1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,alain-prost,Alain Prost,mclaren,3,72,4,0,3,1425.56174,1426.754284,1.192544,0.777778,0.753927,50.0,10
-1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,keke-rosberg,Keke Rosberg,mclaren,4,71,5,0,4,1276.744288,1278.848627,2.104339,0.666667,0.62458,50.0,10
-1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,teo-fabi,Teo Fabi,benetton,5,71,9,0,5,938.931145,951.622997,12.691852,0.555556,0.301719,50.0,10
-1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,gerhard-berger,Gerhard Berger,benetton,6,71,7,0,6,1003.642414,1007.857579,4.215165,0.444444,0.360141,50.0,10
-1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,thierry-boutsen,Thierry Boutsen,arrows,7,68,19,0,7,1084.183797,1078.993926,-5.189871,0.333333,0.437131,50.0,10
-1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,patrick-tambay,Patrick Tambay,lola,8,66,18,0,8,1110.954867,1098.898394,-12.056473,0.222222,0.463352,50.0,10
-1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,alan-jones,Alan Jones,lola,DNF,0,17,1,9,1325.343188,1294.661026,-30.682162,0.055556,0.669199,50.0,10
-1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,jonathan-palmer,Jonathan Palmer,zakspeed,DNF,0,16,1,10,975.927654,961.972497,-13.955157,0.055556,0.334659,50.0,10
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,ayrton-senna,Ayrton Senna,lotus,1,72,1,0,1,1186.127869,1207.708892,21.581023,1.0,0.56838,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,nigel-mansell,Nigel Mansell,williams,2,72,3,0,2,1151.637542,1170.968803,19.33126,0.921569,0.534943,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,alain-prost,Alain Prost,mclaren,3,72,4,0,3,1403.44267,1407.65849,4.215819,0.843137,0.758821,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,keke-rosberg,Keke Rosberg,mclaren,4,71,5,0,4,1242.637453,1249.776425,7.138972,0.764706,0.621926,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,teo-fabi,Teo Fabi,benetton,5,71,9,0,5,1024.603949,1038.35233,13.74838,0.686275,0.411307,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,gerhard-berger,Gerhard Berger,benetton,6,71,7,0,6,1039.217887,1048.343883,9.125996,0.607843,0.425323,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,thierry-boutsen,Thierry Boutsen,arrows,7,68,19,0,7,1113.601033,1115.183938,1.582905,0.529412,0.497754,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,patrick-tambay,Patrick Tambay,lola,8,66,18,0,8,1126.92547,1123.934518,-2.990952,0.45098,0.510799,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,johnny-dumfries,Johnny Dumfries,lotus,DNF,52,10,1,9,1001.204612,1001.35634,0.151728,0.407407,0.395269,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,martin-brundle,Martin Brundle,tyrrell,DNF,41,12,1,10,1017.46281,1017.201375,-0.261435,0.388889,0.409804,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,jacques-laffite,Jacques Laffite,ligier,DNF,40,8,1,11,1202.711269,1200.095875,-2.615393,0.37037,0.579602,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,marc-surer,Marc Surer,arrows,DNF,39,22,1,12,1086.797723,1085.166306,-1.631417,0.342593,0.473106,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,nelson-piquet,Nelson Piquet,williams,DNF,39,2,1,13,1261.4123,1257.800938,-3.611362,0.342593,0.631502,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,elio-de-angelis,Elio de Angelis,brabham,DNF,29,15,1,14,1254.656173,1250.655006,-4.001167,0.305556,0.625649,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,rene-arnoux,René Arnoux,ligier,DNF,29,6,1,15,1275.095015,1259.265922,-15.829093,0.305556,0.643243,187.5,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,michele-alboreto,Michele Alboreto,ferrari,DNF,22,13,1,16,1263.322269,1258.76438,-4.557889,0.268519,0.63315,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,philippe-streiff,Philippe Streiff,tyrrell,DNF,22,20,1,17,1117.738408,1110.451331,-7.287077,0.268519,0.501705,125.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,christian-danner,Christian Danner,osella,DNF,14,23,1,18,994.52804,992.670461,-1.857579,0.240741,0.389347,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,stefan-johansson,Stefan Johansson,ferrari,DNF,11,11,1,19,1067.060906,1064.152078,-2.908828,0.222222,0.454928,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNF,10,21,1,20,762.136327,762.061151,-0.075176,0.203704,0.209718,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,riccardo-patrese,Riccardo Patrese,brabham,DNF,8,14,1,21,1057.072008,1053.814753,-3.257254,0.185185,0.445766,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,andrea-de-cesaris,Andrea de Cesaris,minardi,DNF,1,24,1,22,1014.887812,1011.8775,-3.010312,0.166667,0.407492,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,alan-jones,Alan Jones,lola,DNF,0,17,1,23,1012.832853,964.559434,-48.273419,0.04902,0.400099,137.5,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,alessandro-nannini,Alessandro Nannini,minardi,DNF,0,25,1,24,996.88618,992.919163,-3.967017,0.074074,0.391435,50.0,25
+1986,2,1986-04-13,spain,Gran Premio Tio Pepe de España 1986,422,jonathan-palmer,Jonathan Palmer,zakspeed,DNF,0,16,1,25,961.441689,946.280047,-15.161642,0.04902,0.352252,50.0,25

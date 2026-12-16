@@ -1,14 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,jackie-stewart,Jackie Stewart,tyrrell,1,78,1,0,1,1441.967517,1452.420769,10.453252,1.0,0.790935,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,emerson-fittipaldi,Emerson Fittipaldi,lotus,2,78,5,0,2,1290.512184,1302.706856,12.194673,0.916667,0.672773,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,ronnie-peterson,Ronnie Peterson,lotus,3,77,2,0,3,1110.271382,1126.646473,16.375091,0.833333,0.505832,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,francois-cevert,François Cevert,tyrrell,4,77,4,0,4,1146.324595,1156.801529,10.476934,0.75,0.540461,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,peter-revson,Peter Revson,mclaren,5,76,15,0,5,1067.951648,1078.032411,10.080764,0.666667,0.465051,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,denny-hulme,Denny Hulme,mclaren,6,76,3,0,6,1313.485383,1308.03513,-5.450254,0.583333,0.692338,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,andrea-de-adamich,Andrea de Adamich,brabham,7,75,25,0,7,920.213503,928.835309,8.621805,0.5,0.327564,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,mike-hailwood,Mike Hailwood,surtees,8,75,13,0,8,995.701044,996.719731,1.018687,0.416667,0.396293,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,james-hunt,James Hunt,march,9,73,18,0,9,1000.0,996.650506,-3.349494,0.333333,0.400323,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,jackie-oliver,Jackie Oliver,shadow,10,72,22,0,10,927.356428,923.162774,-4.193653,0.25,0.333873,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,wilson-fittipaldi,Wilson Fittipaldi,brabham,11,71,9,0,11,1025.018225,1012.153561,-12.864664,0.166667,0.42396,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,DNF,39,11,1,12,1122.726732,1101.002298,-21.724434,0.083333,0.517822,50.0,13
-1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,george-follmer,George Follmer,shadow,DNS,,,2,13,1034.276142,1012.637434,-21.638709,0.0,0.432774,50.0,13
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,jackie-stewart,Jackie Stewart,tyrrell,1,78,1,0,1,1410.360455,1421.942446,11.581991,1.0,0.76836,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,emerson-fittipaldi,Emerson Fittipaldi,lotus,2,78,5,0,2,1295.920069,1308.689228,12.769159,0.934426,0.679043,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,ronnie-peterson,Ronnie Peterson,lotus,3,77,2,0,3,1124.803617,1142.025648,17.222031,0.868852,0.524412,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,francois-cevert,François Cevert,tyrrell,4,77,4,0,4,1174.238287,1185.866285,11.627998,0.803279,0.570719,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,peter-revson,Peter Revson,mclaren,5,76,15,0,5,1204.82686,1211.767841,6.940981,0.737705,0.598885,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,denny-hulme,Denny Hulme,mclaren,6,76,3,0,6,1331.035497,1329.243057,-1.79244,0.672131,0.70798,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,andrea-de-adamich,Andrea de Adamich,brabham,7,75,25,0,7,894.002127,908.661986,14.659859,0.606557,0.31336,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,mike-hailwood,Mike Hailwood,surtees,8,75,13,0,8,1035.679394,1040.71149,5.032096,0.540984,0.440342,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,james-hunt,James Hunt,march,9,73,18,0,9,1000.0,1003.411203,3.411203,0.47541,0.407186,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,jackie-oliver,Jackie Oliver,shadow,10,72,22,0,10,870.674636,888.046851,17.372214,0.409836,0.294021,150.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,wilson-fittipaldi,Wilson Fittipaldi,brabham,11,71,9,0,11,1020.600149,1016.500026,-4.100123,0.344262,0.426265,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,jean-pierre-jarier,Jean-Pierre Jarier,march,DNF,67,14,1,12,954.547313,952.30843,-2.238883,0.3125,0.372204,150.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,graham-hill,Graham Hill,shadow,DNF,62,24,1,13,1126.566575,1123.716863,-2.849712,0.296875,0.524852,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,arturo-merzario,Arturo Merzario,ferrari,DNF,58,16,1,14,1049.392354,1047.215469,-2.176885,0.28125,0.455401,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,carlos-reutemann,Carlos Reutemann,brabham,DNF,46,19,1,15,1012.647156,1010.683982,-1.963174,0.265625,0.422679,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,jacky-ickx,Jacky Ickx,ferrari,DNF,44,7,1,16,1218.862283,1214.407252,-4.455031,0.25,0.606402,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,howden-ganley,Howden Ganley,iso-marlboro,DNF,41,10,1,17,992.246308,990.116706,-2.129602,0.234375,0.404743,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,DNF,39,11,1,18,1137.996321,1120.170863,-17.825458,0.180328,0.536837,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,carlos-pace,Carlos Pace,surtees,DNF,31,17,1,19,979.909424,976.839888,-3.069535,0.148438,0.394,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,david-purley,David Purley,march,DNF,31,23,1,20,1000.0,996.711263,-3.288737,0.148438,0.411536,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,nanni-galli,Nanni Galli,iso-marlboro,DNF,30,21,1,21,836.446466,833.107602,-3.338864,0.125,0.277634,87.5,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,niki-lauda,Niki Lauda,brm,DNF,24,6,1,22,985.848114,982.225787,-3.622327,0.109375,0.399161,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,chris-amon,Chris Amon,tecno,DNF,22,12,1,23,1181.309407,1175.31067,-5.998737,0.09375,0.573649,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,clay-regazzoni,Clay Regazzoni,brm,DNF,15,8,1,24,1098.010595,1092.747873,-5.262722,0.078125,0.499143,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,mike-beuttler,Mike Beuttler,march,DNF,3,20,1,25,957.404064,953.502343,-3.90172,0.0625,0.374638,50.0,26
+1973,6,1973-06-03,monaco,Grand Prix de Monaco 1973,226,george-follmer,George Follmer,shadow,DNS,,,2,26,1033.410627,1011.499699,-21.910929,0.0,0.438219,50.0,26

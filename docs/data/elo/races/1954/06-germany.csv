@@ -1,16 +1,24 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,juan-manuel-fangio,Juan Manuel Fangio,mercedes,1,22,1,0,1,1266.013621,1280.876205,14.862584,1.0,0.702748,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,jose-froilan-gonzalez,José Froilán González,ferrari,2,22,5,0,2,1183.403612,1196.641807,13.238195,0.892857,0.628093,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,mike-hawthorn,Mike Hawthorn,ferrari,2,,,0,3,1132.070868,1147.780211,15.709343,0.892857,0.57867,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,maurice-trintignant,Maurice Trintignant,ferrari,3,22,7,0,4,1051.857356,1066.196091,14.338735,0.785714,0.49894,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,karl-kling,Karl Kling,mercedes,4,22,23,0,5,1029.841013,1041.710362,11.86935,0.714286,0.476899,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,sergio-mantovani,Sergio Mantovani,maserati,5,22,15,0,6,967.59807,978.981177,11.383107,0.642857,0.415195,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,piero-taruffi,Piero Taruffi,ferrari,6,21,13,0,7,1096.155704,1097.5671,1.411396,0.571429,0.543201,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,harry-schell,Harry Schell,maserati,7,21,14,0,8,985.842346,989.185895,3.34355,0.5,0.433129,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,louis-rosier,Louis Rosier,ferrari,8,21,18,0,9,961.526308,962.491609,0.965301,0.428571,0.409265,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,robert-manzon,Robert Manzon,ferrari,9,20,12,0,10,1034.452479,1028.234019,-6.21846,0.357143,0.481512,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,jean-behra,Jean Behra,gordini,10,20,9,0,11,981.25187,974.107515,-7.144355,0.285714,0.428601,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,hermann-lang,Hermann Lang,mercedes,DNF,10,11,1,12,1009.826274,997.694586,-12.131687,0.214286,0.456919,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,ken-wharton,Ken Wharton,maserati,DNS,,22,2,13,969.889412,952.588937,-17.300475,0.071429,0.417438,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,luigi-villoresi,Luigi Villoresi,maserati,DNS,,10,2,14,1115.858273,1091.293337,-24.564936,0.071429,0.562727,50.0,15
-1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,onofre-marimon,Onofre Marimón,maserati,DNS,,8,2,15,1019.596177,999.83453,-19.761647,0.071429,0.466662,50.0,15
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,juan-manuel-fangio,Juan Manuel Fangio,mercedes,1,22,1,0,1,1400.258996,1411.14081,10.881815,1.0,0.782364,50.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,jose-froilan-gonzalez,José Froilán González,ferrari,2,22,5,0,2,1342.843877,1355.264847,12.42097,0.90625,0.740637,75.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,mike-hawthorn,Mike Hawthorn,ferrari,2,,,0,3,1150.015063,1166.612898,16.597835,0.90625,0.574293,50.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,maurice-trintignant,Maurice Trintignant,ferrari,3,22,7,0,4,1029.53535,1047.207132,17.671782,0.8125,0.459064,50.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,karl-kling,Karl Kling,mercedes,4,22,23,0,5,1035.714234,1049.964639,14.250405,0.75,0.464992,50.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,sergio-mantovani,Sergio Mantovani,maserati,5,22,15,0,6,888.187914,951.045329,62.857415,0.6875,0.328315,175.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,piero-taruffi,Piero Taruffi,ferrari,6,21,13,0,7,1142.588467,1154.128418,11.539951,0.625,0.5673,200.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,harry-schell,Harry Schell,maserati,7,21,14,0,8,969.463466,977.485691,8.022225,0.5625,0.402055,50.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,louis-rosier,Louis Rosier,ferrari,8,21,18,0,9,962.095028,969.956836,7.861809,0.5,0.395176,75.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,robert-manzon,Robert Manzon,ferrari,9,20,12,0,10,1094.078858,1079.449384,-14.629474,0.4375,0.521097,175.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,jean-behra,Jean Behra,gordini,10,20,9,0,11,994.786565,992.240822,-2.545742,0.375,0.425915,50.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,birabongse-bhanudej,Birabongse Bhanudej,maserati,DNF,18,19,1,12,1020.55966,1017.824603,-2.735058,0.343284,0.452686,100.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,hermann-lang,Hermann Lang,mercedes,DNF,10,11,1,13,1011.04096,982.141063,-28.899897,0.296875,0.441374,200.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,clemar-bucci,Clemar Bucci,gordini,DNF,8,16,1,14,985.875233,983.875427,-1.999806,0.261194,0.421178,50.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,theo-helfrich,Theo Helfrich,klenk,DNF,8,21,1,15,996.380616,987.906512,-8.474104,0.261194,0.430676,200.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,hans-herrmann,Hans Herrmann,mercedes,DNF,7,4,1,16,996.499751,987.500777,-8.998974,0.238806,0.430784,187.5,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,paul-frere,Paul Frère,gordini,DNF,4,6,1,17,973.623623,965.473716,-8.149907,0.223881,0.410164,175.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,roberto-mieres,Roberto Mieres,maserati,DNF,2,17,1,18,1016.022988,1013.028143,-2.994845,0.208955,0.448543,50.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,stirling-moss,Stirling Moss,maserati,DNF,1,3,1,19,1058.468469,1045.631231,-12.837238,0.19403,0.487452,175.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,andre-pilette,André Pilette,gordini,DNF,0,20,1,20,1019.406129,1007.483052,-11.923077,0.179104,0.451632,175.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,ken-wharton,Ken Wharton,maserati,DNS,,22,2,21,989.743031,926.981238,-62.761792,0.0625,0.421139,175.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,luigi-villoresi,Luigi Villoresi,maserati,DNS,,10,2,22,1214.732212,1114.75031,-99.981903,0.0625,0.633825,175.0,23
+1954,6,1954-08-01,germany,Grosser Preis von Deutschland 1954,38,onofre-marimon,Onofre Marimón,maserati,DNS,,8,2,23,1035.353132,1005.192235,-30.160897,0.0625,0.464645,75.0,23

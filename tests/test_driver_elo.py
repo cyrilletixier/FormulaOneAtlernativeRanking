@@ -55,6 +55,17 @@ class TestDriverElo(unittest.TestCase):
         step2 = step_race(state, [entry("a", "1"), entry("b", "2")], "2020-01-15", params)
         self.assertAlmostEqual(step2.k_by_driver["a"], 75.0)
 
+    def test_retired_driver_stays_frozen(self):
+        params = replace(DriverEloParams(), absence_min_days=240, absence_decay_per_year=0.5,
+                         return_k_boost=2.0, return_k_races=2)
+        state = DriverEloState(ratings={"a": 1400.0, "b": 1000.0})
+        step_race(state, [entry("a", "1"), entry("b", "2")], "2018-01-01", params)
+        r_a = state.ratings["a"]
+        # « a » ne revient jamais : ses courses suivantes n'existent pas
+        for day in ("2020-01-01", "2022-01-01"):
+            step_race(state, [entry("b", "1"), entry("c", "2")], day, params)
+        self.assertEqual(state.ratings["a"], r_a)
+
 
 if __name__ == "__main__":
     unittest.main()

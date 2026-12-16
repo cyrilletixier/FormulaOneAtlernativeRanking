@@ -1,15 +1,21 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,jose-froilan-gonzalez,José Froilán González,ferrari,1,90,1,0,1,1020.888649,1044.801144,23.912495,1.0,0.52175,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,2,90,2,0,2,1085.20507,1102.001518,16.796448,0.923077,0.587148,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,luigi-villoresi,Luigi Villoresi,ferrari,3,88,5,0,3,997.653299,1015.067907,17.414608,0.846154,0.497862,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,felice-bonetto,Felice Bonetto,alfa-romeo,4,87,7,0,4,983.874892,998.151737,14.276844,0.769231,0.483694,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,reg-parnell,Reg Parnell,brm,5,85,20,0,5,1021.500712,1029.997166,8.496454,0.692308,0.522379,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,consalvo-sanesi,Consalvo Sanesi,alfa-romeo,6,84,6,0,6,995.182978,1001.18617,6.003192,0.615385,0.495321,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,peter-walker,Peter Walker,brm,7,84,19,0,7,1000.0,1001.909301,1.909301,0.538462,0.500276,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,brian-shawe-taylor,Brian Shawe-Taylor,era,8,84,12,0,8,988.461538,987.11803,-1.343508,0.461538,0.488409,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,peter-whitehead,Peter Whitehead,ferrari,9,83,8,0,9,957.62973,954.021241,-3.608489,0.384615,0.456785,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,louis-rosier,Louis Rosier,talbot-lago,10,83,9,0,10,1024.193527,1013.320987,-10.872539,0.307692,0.525143,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,bob-gerard,Bob Gerard,era,11,82,10,0,11,1016.711228,1002.376748,-14.334481,0.230769,0.517459,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,duncan-hamilton,Duncan Hamilton,talbot-lago,12,81,11,0,12,1000.0,982.678531,-17.321469,0.153846,0.500276,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,johnny-claes,Johnny Claes,talbot-lago,13,80,14,0,13,926.317474,908.914996,-17.402478,0.076923,0.424973,50.0,14
-1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,joe-kelly,Joe Kelly,alta,NC,75,18,1,14,978.846154,954.919775,-23.926379,0.0,0.478528,50.0,14
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,jose-froilan-gonzalez,José Froilán González,ferrari,1,90,1,0,1,1044.75504,1125.934941,81.179901,1.0,0.536115,175.0,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,2,90,2,0,2,1124.994416,1176.264956,51.270541,0.931034,0.615523,162.5,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,luigi-villoresi,Luigi Villoresi,ferrari,3,88,5,0,3,1025.923821,1081.979757,56.055936,0.862069,0.517109,162.5,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,felice-bonetto,Felice Bonetto,alfa-romeo,4,87,7,0,4,983.477742,1047.261607,63.783865,0.793103,0.474184,200.0,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,reg-parnell,Reg Parnell,brm,5,85,20,0,5,1044.054463,1079.441113,35.386651,0.724138,0.535409,187.5,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,consalvo-sanesi,Consalvo Sanesi,alfa-romeo,6,84,6,0,6,991.081416,1019.243793,28.162377,0.655172,0.481865,162.5,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,peter-walker,Peter Walker,brm,7,84,19,0,7,995.63906,1015.585761,19.946702,0.586207,0.486473,200.0,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,brian-shawe-taylor,Brian Shawe-Taylor,era,8,84,12,0,8,994.916208,1001.216001,6.299793,0.517241,0.485742,200.0,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,peter-whitehead,Peter Whitehead,ferrari,9,83,8,0,9,912.010254,919.948252,7.937997,0.448276,0.402916,175.0,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,louis-rosier,Louis Rosier,talbot-lago,10,83,9,0,10,1045.2201,1019.663251,-25.556849,0.37931,0.536583,162.5,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,bob-gerard,Bob Gerard,era,11,82,10,0,11,1016.411596,976.982647,-39.42895,0.310345,0.50749,200.0,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,duncan-hamilton,Duncan Hamilton,talbot-lago,12,81,11,0,12,1000.0,987.524752,-12.475248,0.241379,0.490884,50.0,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,johnny-claes,Johnny Claes,talbot-lago,13,80,14,0,13,884.716747,851.558862,-33.157885,0.172414,0.376462,162.5,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,nino-farina,Nino Farina,alfa-romeo,DNF,75,3,1,14,1179.577231,1158.812581,-20.76465,0.147541,0.658671,162.5,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,joe-kelly,Joe Kelly,alta,NC,75,18,1,15,987.45998,909.060172,-78.399809,0.086207,0.478206,200.0,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,alberto-ascari,Alberto Ascari,ferrari,DNF,56,4,1,16,1171.346902,1147.544323,-23.80258,0.065574,0.651483,162.5,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,philip-fotheringham-parker,Philip Fotheringham-Parker,maserati,DNF,46,16,1,17,1000.0,994.473097,-5.526903,0.04918,0.491333,50.0,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,david-murray,David Murray,maserati,DNF,45,15,1,18,995.305419,972.603872,-22.701547,0.032787,0.486818,200.0,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,louis-chiron,Louis Chiron,talbot-lago,DNF,41,13,1,19,1014.983747,995.10373,-19.880017,0.016393,0.505748,162.5,20
+1951,5,1951-07-14,great-britain,1951 RAC British Grand Prix,12,john-james,John James,maserati,DNF,23,17,1,20,1000.0,993.858343,-6.141657,0.0,0.491333,50.0,20

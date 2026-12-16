@@ -1,22 +1,33 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,john-watson,John Watson,mclaren,1,70,10,0,1,1308.404662,1323.575992,15.17133,1.0,0.696573,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,keke-rosberg,Keke Rosberg,williams,2,70,3,0,2,984.292463,1011.411258,27.118795,0.95,0.407624,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,eddie-cheever,Eddie Cheever,ligier,3,69,14,0,3,1010.381611,1033.817772,23.436161,0.9,0.431277,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,elio-de-angelis,Elio de Angelis,lotus,4,68,11,0,4,1179.481288,1192.659528,13.17824,0.85,0.586435,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,nelson-piquet,Nelson Piquet,brabham,5,67,8,0,5,1233.332199,1241.633255,8.301056,0.8,0.633979,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,chico-serra,Chico Serra,fittipaldi,6,67,23,0,6,872.02578,893.992108,21.966328,0.75,0.310673,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,marc-surer,Marc Surer,arrows,7,66,22,0,7,1042.215805,1054.19277,11.976965,0.7,0.460461,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,raul-boesel,Raul Boesel,march,8,66,24,0,8,1005.925052,1017.064223,11.139171,0.65,0.427217,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,jacques-laffite,Jacques Laffite,ligier,9,66,17,0,9,1377.385507,1369.925432,-7.460075,0.6,0.749202,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,derek-daly,Derek Daly,williams,DNF,60,13,1,10,945.314726,954.168012,8.853286,0.55,0.372934,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,alain-prost,Alain Prost,renault,DNF,59,1,1,11,1182.330857,1177.881164,-4.449693,0.5,0.588994,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,riccardo-patrese,Riccardo Patrese,brabham,DNF,52,9,1,12,1125.78853,1121.409458,-4.379072,0.45,0.537581,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,DNF,0,15,1,13,1079.654582,1073.653419,-6.001162,0.375,0.495023,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,eliseo-salazar,Eliseo Salazar,ats-wheels,DNF,0,18,1,14,952.892584,952.662243,-0.230341,0.375,0.379607,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,emilio-de-villota,Emilio de Villota,march,DNPQ,,,1,15,901.35249,898.350119,-3.002371,0.275,0.335047,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,riccardo-paletti,Riccardo Paletti,osella,DNPQ,,,1,16,955.38903,950.048372,-5.340657,0.275,0.381813,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,niki-lauda,Niki Lauda,mclaren,DSQ,70,4,2,17,1383.414733,1355.737222,-27.677511,0.2,0.75355,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,jan-lammers,Jan Lammers,theodore,DNQ,,,2,18,845.685831,837.461546,-8.224285,0.125,0.289486,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,roberto-guerrero,Roberto Guerrero,ensign,DNQ,,,2,19,988.689775,974.360287,-14.329487,0.125,0.41159,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,didier-pironi,Didier Pironi,ferrari,DNS,,,2,20,1225.100934,1195.009229,-30.091705,0.025,0.626834,50.0,21
-1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,gilles-villeneuve,Gilles Villeneuve,ferrari,DNS,,,2,21,1221.965059,1192.010087,-29.954972,0.025,0.624099,50.0,21
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,john-watson,John Watson,mclaren,1,70,10,0,1,1307.158328,1321.828724,14.670396,1.0,0.706592,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,keke-rosberg,Keke Rosberg,williams,2,70,3,0,2,999.694174,1025.879454,26.185281,0.956044,0.432338,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,eddie-cheever,Eddie Cheever,ligier,3,69,14,0,3,959.787787,985.586616,25.798829,0.912088,0.396111,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,elio-de-angelis,Elio de Angelis,lotus,4,68,11,0,4,1189.854012,1202.89207,13.038058,0.868132,0.607371,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,nelson-piquet,Nelson Piquet,brabham,5,67,8,0,5,1240.652223,1249.271901,8.619678,0.824176,0.651782,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,chico-serra,Chico Serra,fittipaldi,6,67,23,0,6,874.556323,897.456827,22.900504,0.78022,0.32221,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,marc-surer,Marc Surer,arrows,7,66,22,0,7,1052.76891,1065.512165,12.743254,0.736264,0.481399,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,raul-boesel,Raul Boesel,march,8,66,24,0,8,1006.616695,1019.297405,12.68071,0.692308,0.438693,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,jacques-laffite,Jacques Laffite,ligier,9,66,17,0,9,1347.758704,1343.285958,-4.472746,0.648352,0.737807,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,derek-daly,Derek Daly,williams,DNF,60,13,1,10,959.328488,969.488584,10.160096,0.598901,0.395699,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,jochen-mass,Jochen Mass,march,DNF,60,25,1,11,1150.022846,1151.104451,1.081605,0.595745,0.569121,162.5,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,alain-prost,Alain Prost,renault,DNF,59,1,1,12,1178.590645,1176.198888,-2.391757,0.549451,0.597286,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,riccardo-patrese,Riccardo Patrese,brabham,DNF,52,9,1,13,1127.011229,1124.771522,-2.239707,0.505495,0.550289,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,mauro-baldi,Mauro Baldi,arrows,DNF,51,26,1,14,973.919947,974.756994,0.837046,0.478723,0.41176,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,jean-pierre-jarier,Jean-Pierre Jarier,osella,DNF,37,16,1,15,1118.848823,1117.932469,-0.916354,0.468085,0.541393,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,DNF,34,6,1,16,1013.695459,1013.826572,0.131113,0.457447,0.446958,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,brian-henton,Brian Henton,tyrrell,DNF,33,20,1,17,736.918417,739.665606,2.747189,0.446809,0.227033,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,derek-warwick,Derek Warwick,toleman,DNF,29,19,1,18,841.847701,843.457508,1.609807,0.430851,0.302067,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,michele-alboreto,Michele Alboreto,tyrrell,DNF,29,5,1,19,1074.899887,1074.011554,-0.888334,0.430851,0.501918,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,teo-fabi,Teo Fabi,toleman,DNF,13,21,1,20,944.473242,944.832037,0.358795,0.414894,0.38619,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,nigel-mansell,Nigel Mansell,lotus,DNF,9,7,1,21,1079.778416,1078.502728,-1.275689,0.404255,0.50631,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,rene-arnoux,René Arnoux,renault,DNF,7,2,1,22,1146.195777,1144.0443,-2.151478,0.393617,0.565735,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,DNF,0,15,1,23,1086.746314,1077.854714,-8.8916,0.335165,0.512997,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,eliseo-salazar,Eliseo Salazar,ats-wheels,DNF,0,18,1,24,965.591383,962.283143,-3.30824,0.335165,0.40133,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,0,12,1,25,967.925648,965.447266,-2.478382,0.340426,0.406516,150.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,emilio-de-villota,Emilio de Villota,march,DNPQ,,,1,26,889.460286,870.870938,-18.589348,0.241758,0.334705,200.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,riccardo-paletti,Riccardo Paletti,osella,DNPQ,,,1,27,952.204901,944.826668,-7.378233,0.241758,0.389323,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,niki-lauda,Niki Lauda,mclaren,DSQ,70,4,2,28,1291.457196,1207.246765,-84.210431,0.175824,0.694042,162.5,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,jan-lammers,Jan Lammers,theodore,DNQ,,,2,29,886.48646,842.025376,-44.461085,0.10989,0.332196,200.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,roberto-guerrero,Roberto Guerrero,ensign,DNQ,,,2,30,988.491781,972.881612,-15.610169,0.10989,0.422093,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,didier-pironi,Didier Pironi,ferrari,DNS,,,2,31,1222.694836,1191.978626,-30.71621,0.021978,0.636302,50.0,32
+1982,5,1982-05-09,belgium,1982 Belgian Grand Prix,362,gilles-villeneuve,Gilles Villeneuve,ferrari,DNS,,,2,32,1207.964996,1177.892951,-30.072044,0.021978,0.623419,50.0,32

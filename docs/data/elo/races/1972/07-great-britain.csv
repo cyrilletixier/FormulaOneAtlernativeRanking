@@ -1,20 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,emerson-fittipaldi,Emerson Fittipaldi,lotus,1,76,2,0,1,1166.522859,1186.523658,20.000799,1.0,0.599984,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,jackie-stewart,Jackie Stewart,tyrrell,2,76,4,0,2,1410.382464,1417.779522,7.397059,0.944444,0.796503,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,peter-revson,Peter Revson,mclaren,3,76,3,0,3,988.45427,1011.381556,22.927286,0.888889,0.430343,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,chris-amon,Chris Amon,matra,4,75,17,0,4,1126.593769,1140.130424,13.536655,0.833333,0.5626,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,denny-hulme,Denny Hulme,mclaren,5,75,11,0,5,1279.898251,1283.811545,3.913294,0.777778,0.699512,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,arturo-merzario,Arturo Merzario,ferrari,6,75,9,0,6,1000.0,1014.044814,14.044814,0.722222,0.441326,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,ronnie-peterson,Ronnie Peterson,march,7,74,8,0,7,1136.651089,1141.379646,4.728557,0.666667,0.572096,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,carlos-reutemann,Carlos Reutemann,brabham,8,73,10,0,8,1001.421146,1009.84265,8.421504,0.611111,0.442681,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,niki-lauda,Niki Lauda,march,9,73,19,0,9,992.217422,998.29933,6.081908,0.555556,0.433917,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,rolf-stommelen,Rolf Stommelen,eifelland,10,71,25,0,10,975.040215,979.157666,4.117451,0.5,0.417651,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,11,70,6,0,11,1123.512275,1117.750403,-5.761872,0.444444,0.559682,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,wilson-fittipaldi,Wilson Fittipaldi,brabham,12,69,22,0,12,1028.993512,1024.983945,-4.009567,0.388889,0.46908,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,mike-beuttler,Mike Beuttler,march,13,69,23,0,13,941.705231,939.046225,-2.659006,0.333333,0.386513,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,francois-cevert,François Cevert,tyrrell,DNF,60,12,1,14,1114.670657,1100.995195,-13.675462,0.277778,0.551287,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,graham-hill,Graham Hill,brabham,DNF,47,21,1,15,1122.0326,1105.229754,-16.802846,0.222222,0.558279,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,nanni-galli,Nanni Galli,tecno,DNF,9,18,1,16,918.315474,908.394025,-9.92145,0.166667,0.365096,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,henri-pescarolo,Henri Pescarolo,politoys,DNF,7,26,1,17,959.635373,945.031802,-14.603571,0.111111,0.403183,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,andrea-de-adamich,Andrea de Adamich,surtees,DNF,3,20,1,18,922.547332,906.878077,-15.669255,0.055556,0.368941,50.0,19
-1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,francois-migault,François Migault,connew,DNS,,,2,19,1000.0,977.933703,-22.066297,0.0,0.441326,50.0,19
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,emerson-fittipaldi,Emerson Fittipaldi,lotus,1,76,2,0,1,1179.96226,1199.753962,19.791703,1.0,0.604166,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,jackie-stewart,Jackie Stewart,tyrrell,2,76,4,0,2,1373.513935,1382.80934,9.295404,0.95,0.764092,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,peter-revson,Peter Revson,mclaren,3,76,3,0,3,1113.418631,1162.628593,49.209962,0.9,0.542109,137.5,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,chris-amon,Chris Amon,matra,4,75,17,0,4,1175.693176,1188.180474,12.487298,0.85,0.600254,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,denny-hulme,Denny Hulme,mclaren,5,75,11,0,5,1288.867271,1293.917669,5.050398,0.8,0.698992,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,arturo-merzario,Arturo Merzario,ferrari,6,75,9,0,6,1000.0,1015.779011,15.779011,0.75,0.43442,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,ronnie-peterson,Ronnie Peterson,march,7,74,8,0,7,1158.498371,1164.279031,5.78066,0.7,0.584387,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,carlos-reutemann,Carlos Reutemann,brabham,8,73,10,0,8,1005.215732,1015.749318,10.533587,0.65,0.439328,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,niki-lauda,Niki Lauda,march,9,73,19,0,9,992.554075,1001.182528,8.628453,0.6,0.427431,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,rolf-stommelen,Rolf Stommelen,eifelland,10,71,25,0,10,998.755458,1004.592954,5.837496,0.55,0.43325,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,11,70,6,0,11,1154.04076,1150.028436,-4.012324,0.5,0.580246,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,wilson-fittipaldi,Wilson Fittipaldi,brabham,12,69,22,0,12,1028.979396,1028.389252,-0.590144,0.45,0.461803,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,mike-beuttler,Mike Beuttler,march,13,69,23,0,13,940.045547,941.097885,1.052338,0.4,0.378953,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,tim-schenken,Tim Schenken,surtees,DNF,64,5,1,14,996.204549,995.456302,-0.748247,0.373494,0.433354,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,francois-cevert,François Cevert,tyrrell,DNF,60,12,1,15,1138.481687,1127.070758,-11.410929,0.3375,0.565719,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,david-walker,David Walker,lotus,DNF,59,15,1,16,974.736594,973.476855,-1.259739,0.313253,0.414032,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,jacky-ickx,Jacky Ickx,ferrari,DNF,49,1,1,17,1278.474916,1273.695652,-4.779264,0.301205,0.683546,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,graham-hill,Graham Hill,brabham,DNF,47,21,1,18,1123.424075,1108.971037,-14.453037,0.2625,0.551561,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,carlos-pace,Carlos Pace,march,DNF,39,13,1,19,1012.074683,1009.489769,-2.584914,0.240964,0.447757,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,jackie-oliver,Jackie Oliver,brm,DNF,36,14,1,20,941.178825,933.408632,-7.770193,0.228916,0.38432,200.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,mike-hailwood,Mike Hailwood,surtees,DNF,31,7,1,21,1065.458036,1057.589405,-7.868631,0.216867,0.496641,112.5,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,dave-charlton,Dave Charlton,lotus,DNF,21,24,1,22,839.178054,835.926903,-3.251151,0.204819,0.299398,137.5,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,nanni-galli,Nanni Galli,tecno,DNF,9,18,1,23,877.043214,848.881454,-28.161759,0.1625,0.323424,175.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,henri-pescarolo,Henri Pescarolo,politoys,DNF,7,26,1,24,1032.285627,1014.663561,-17.622067,0.1125,0.464941,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,peter-gethin,Peter Gethin,brm,DNF,5,16,1,25,958.998356,955.203003,-3.795353,0.096386,0.400014,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,andrea-de-adamich,Andrea de Adamich,surtees,DNF,3,20,1,26,878.738886,864.995289,-13.743597,0.05,0.324872,50.0,27
+1972,7,1972-07-15,great-britain,1972 John Player British Grand Prix,215,francois-migault,François Migault,connew,DNS,,,2,27,1000.0,978.279011,-21.720989,0.0,0.43442,50.0,27

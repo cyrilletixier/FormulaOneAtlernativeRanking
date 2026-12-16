@@ -1,20 +1,24 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,jochen-rindt,Jochen Rindt,lotus,1,38,6,0,1,1168.188422,1188.669581,20.481158,1.0,0.590377,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,chris-amon,Chris Amon,march,2,38,3,0,2,1073.041556,1095.23139,22.189834,0.944444,0.500648,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,jack-brabham,Jack Brabham,brabham,3,38,5,0,3,1232.297821,1244.330303,12.032482,0.888889,0.648239,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,denny-hulme,Denny Hulme,mclaren,4,38,7,0,4,1256.815766,1265.00782,8.192054,0.833333,0.669492,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,henri-pescarolo,Henri Pescarolo,matra,5,38,8,0,5,1020.976014,1037.310683,16.334669,0.777778,0.451084,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,dan-gurney,Dan Gurney,mclaren,6,38,17,0,6,1262.462345,1264.858096,2.395751,0.722222,0.674307,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,rolf-stommelen,Rolf Stommelen,brabham,7,38,14,0,7,982.311707,994.910109,12.598402,0.666667,0.414699,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,john-miles,John Miles,lotus,8,38,18,0,8,984.232125,993.96311,9.730985,0.611111,0.416491,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,jackie-stewart,Jackie Stewart,march,9,38,4,0,9,1346.235036,1336.924565,-9.310471,0.555556,0.741765,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,graham-hill,Graham Hill,lotus,10,37,20,0,10,1249.120024,1240.975983,-8.144041,0.5,0.662881,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,francois-cevert,François Cevert,march,11,37,13,0,11,1000.0,1000.658524,0.658524,0.444444,0.431274,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,george-eaton,George Eaton,brm,12,36,19,0,12,976.664095,975.636694,-1.027402,0.388889,0.409437,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,13,35,2,0,13,1095.113616,1085.696514,-9.417101,0.333333,0.521675,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,ignazio-giunti,Ignazio Giunti,ferrari,14,35,11,0,14,1010.167793,1002.013744,-8.15405,0.277778,0.440859,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,andrea-de-adamich,Andrea de Adamich,mclaren,NC,29,15,1,15,943.744198,935.899028,-7.84517,0.222222,0.379126,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,jo-siffert,Jo Siffert,march,DNF,23,16,1,16,976.595207,964.459898,-12.135309,0.166667,0.409373,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,alex-soler-roig,Alex Soler-Roig,lotus,DNQ,,,2,17,967.763685,950.482537,-17.281148,0.055556,0.401179,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,pete-lovely,Pete Lovely,lotus,DNQ,,,2,18,964.344171,947.22108,-17.12309,0.055556,0.398017,50.0,19
-1970,6,1970-07-05,france,Grand Prix de France 1970,190,silvio-moser,Silvio Moser,bellasi,DNQ,,,2,19,898.907081,884.731005,-14.176076,0.055556,0.339077,50.0,19
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,jochen-rindt,Jochen Rindt,lotus,1,38,6,0,1,1152.592992,1174.090261,21.497269,1.0,0.570055,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,chris-amon,Chris Amon,march,2,38,3,0,2,1152.373859,1171.249724,18.875865,0.947368,0.569851,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,jack-brabham,Jack Brabham,brabham,3,38,5,0,3,1230.56021,1243.259126,12.698916,0.894737,0.640759,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,denny-hulme,Denny Hulme,mclaren,4,38,7,0,4,1301.034769,1308.112142,7.077372,0.842105,0.700558,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,henri-pescarolo,Henri Pescarolo,matra,5,38,8,0,5,1158.166532,1184.947821,26.781289,0.789474,0.575223,125.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,dan-gurney,Dan Gurney,mclaren,6,38,17,0,6,1129.884561,1165.129559,35.244998,0.736842,0.548869,187.5,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,rolf-stommelen,Rolf Stommelen,brabham,7,38,14,0,7,989.456558,1002.820611,13.364053,0.684211,0.416929,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,john-miles,John Miles,lotus,8,38,18,0,8,983.662954,994.662606,10.999652,0.631579,0.411586,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,jackie-stewart,Jackie Stewart,march,9,38,4,0,9,1337.231093,1329.713675,-7.517419,0.578947,0.729296,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,graham-hill,Graham Hill,lotus,10,37,20,0,10,1255.162176,1248.370035,-6.792141,0.526316,0.662159,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,francois-cevert,François Cevert,march,11,37,13,0,11,997.421158,1006.680394,9.259236,0.473684,0.424302,187.5,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,george-eaton,George Eaton,brm,12,36,19,0,12,969.272446,970.405577,1.13313,0.421053,0.39839,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,13,35,2,0,13,1156.661357,1146.390966,-10.270391,0.368421,0.573829,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,ignazio-giunti,Ignazio Giunti,ferrari,14,35,11,0,14,1015.758058,1009.478715,-6.279343,0.315789,0.441376,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,andrea-de-adamich,Andrea de Adamich,mclaren,NC,29,15,1,15,863.780743,856.775152,-7.005591,0.263158,0.306269,162.5,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,jo-siffert,Jo Siffert,march,DNF,23,16,1,16,1043.814421,1030.955148,-12.859272,0.210526,0.467712,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,ronnie-peterson,Ronnie Peterson,march,DNF,17,9,1,17,1009.249896,1006.151336,-3.09856,0.189873,0.437758,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,jacky-ickx,Jacky Ickx,ferrari,DNF,16,1,1,18,1213.664954,1208.117639,-5.547315,0.177215,0.621,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,pedro-rodriguez,Pedro Rodríguez,brm,DNF,6,10,1,19,1164.574952,1159.406073,-5.168879,0.164557,0.578067,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,jackie-oliver,Jackie Oliver,brm,DNF,5,12,1,20,941.866186,939.034829,-2.831357,0.151899,0.378407,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,alex-soler-roig,Alex Soler-Roig,lotus,DNQ,,,2,21,969.611712,952.308302,-17.30341,0.052632,0.3987,50.0,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,pete-lovely,Pete Lovely,lotus,DNQ,,,2,22,935.859285,876.681815,-59.17747,0.052632,0.368245,187.5,23
+1970,6,1970-07-05,france,Grand Prix de France 1970,190,silvio-moser,Silvio Moser,bellasi,DNQ,,,2,23,846.222518,801.353111,-44.869407,0.052632,0.291935,187.5,23

@@ -1,23 +1,35 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,ayrton-senna,Ayrton Senna,mclaren,1,44,1,0,1,1512.943115,1521.295385,8.35227,1.0,0.832955,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,gerhard-berger,Gerhard Berger,mclaren,2,44,4,0,2,1359.596817,1370.383915,10.787098,0.952381,0.736639,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,nelson-piquet,Nelson Piquet,benetton,3,44,6,0,3,1397.818764,1404.903579,7.084815,0.904762,0.763066,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,roberto-moreno,Roberto Moreno,benetton,4,44,8,0,4,994.703273,1016.116087,21.412814,0.857143,0.428887,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,riccardo-patrese,Riccardo Patrese,williams,5,44,17,0,5,1355.845184,1359.623281,3.778097,0.809524,0.733962,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,mark-blundell,Mark Blundell,brabham,6,44,13,0,6,1000.183142,1016.589579,16.406437,0.761905,0.433776,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,johnny-herbert,Johnny Herbert,lotus,7,44,21,0,7,1006.753099,1020.484946,13.731847,0.714286,0.439649,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,emanuele-pirro,Emanuele Pirro,dallara,8,43,25,0,8,1070.132375,1078.634745,8.50237,0.666667,0.496619,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,martin-brundle,Martin Brundle,brabham,9,43,16,0,9,1055.901063,1062.66297,6.761907,0.619048,0.483809,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,olivier-grouillard,Olivier Grouillard,fondmetal,10,43,23,0,10,865.059083,877.752914,12.693831,0.571429,0.317552,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,thierry-boutsen,Thierry Boutsen,ligier,11,43,18,0,11,1333.503493,1323.807996,-9.695497,0.52381,0.717719,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,pierluigi-martini,Pierluigi Martini,minardi,12,42,9,0,12,1093.540751,1091.467856,-2.072896,0.47619,0.517648,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,andrea-de-cesaris,Andrea de Cesaris,jordan,13,41,11,0,13,1124.28076,1118.454573,-5.826186,0.428571,0.545095,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,satoru-nakajima,Satoru Nakajima,tyrrell,DNF,7,22,1,14,1082.830564,1076.476378,-6.354186,0.380952,0.508036,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,fabrizio-barbazza,Fabrizio Barbazza,ags,DNPQ,,,1,15,891.859982,887.972348,-3.887633,0.261905,0.339657,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,gabriele-tarquini,Gabriele Tarquini,ags,DNPQ,,,1,16,790.467588,790.58595,0.118363,0.261905,0.259538,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,michele-alboreto,Michele Alboreto,footwork,DNPQ,,,1,17,1027.165668,1017.363191,-9.802477,0.261905,0.457954,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,pedro-chaves,Pedro Chaves,coloni,DNPQ,,,1,18,924.154677,918.898772,-5.255905,0.261905,0.367023,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,aguri-suzuki,Aguri Suzuki,lola,DNQ,,,2,19,994.367054,976.509139,-17.857915,0.071429,0.428587,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,alex-caffi,Alex Caffi,footwork,DNQ,,,2,20,985.904168,968.422867,-17.481301,0.071429,0.421055,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,eric-van-de-poele,Eric van de Poele,modena,DNQ,,,2,21,923.592859,908.837252,-14.755607,0.071429,0.366541,50.0,22
-1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,nicola-larini,Nicola Larini,modena,DNQ,,,2,22,966.899577,950.25933,-16.640246,0.071429,0.404233,50.0,22
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,ayrton-senna,Ayrton Senna,mclaren,1,44,1,0,1,1494.748407,1503.577117,8.82871,1.0,0.823426,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,gerhard-berger,Gerhard Berger,mclaren,2,44,4,0,2,1338.086124,1349.90938,11.823257,0.958333,0.721868,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,nelson-piquet,Nelson Piquet,benetton,3,44,6,0,3,1372.145773,1380.666511,8.520739,0.916667,0.746252,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,roberto-moreno,Roberto Moreno,benetton,4,44,8,0,4,959.668732,983.500974,23.832243,0.875,0.398355,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,riccardo-patrese,Riccardo Patrese,williams,5,44,17,0,5,1343.836096,1349.199258,5.363162,0.833333,0.72607,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,mark-blundell,Mark Blundell,brabham,6,44,13,0,6,1004.286169,1021.974778,17.688609,0.791667,0.437894,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,johnny-herbert,Johnny Herbert,lotus,7,44,21,0,7,1026.727123,1063.225823,36.4987,0.75,0.45801,125.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,emanuele-pirro,Emanuele Pirro,dallara,8,43,25,0,8,1063.860387,1074.705074,10.844687,0.708333,0.49144,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,martin-brundle,Martin Brundle,brabham,9,43,16,0,9,1065.266959,1078.313965,13.047006,0.666667,0.492707,75.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,olivier-grouillard,Olivier Grouillard,fondmetal,10,43,23,0,10,863.713182,879.107093,15.393911,0.625,0.317122,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,thierry-boutsen,Thierry Boutsen,ligier,11,43,18,0,11,1324.219204,1317.806093,-6.413111,0.583333,0.711596,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,pierluigi-martini,Pierluigi Martini,minardi,12,42,9,0,12,1107.801663,1108.339058,0.537395,0.541667,0.530919,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,andrea-de-cesaris,Andrea de Cesaris,jordan,13,41,11,0,13,1109.073958,1107.471123,-1.602834,0.5,0.532057,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,jj-lehto,JJ Lehto,dallara,DNF,33,14,1,14,975.498548,976.182857,0.684308,0.469697,0.414952,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,stefano-modena,Stefano Modena,tyrrell,DNF,33,10,1,15,1102.4025,1101.707524,-0.694976,0.469697,0.525295,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,jean-alesi,Jean Alesi,ferrari,DNF,30,5,1,16,1187.62084,1185.826747,-1.794093,0.454545,0.598073,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,gianni-morbidelli,Gianni Morbidelli,minardi,DNF,29,19,1,17,1027.468029,1027.274479,-0.19355,0.444444,0.459928,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,erik-comas,Érik Comas,ligier,DNF,25,26,1,18,1001.000613,1000.905147,-0.095466,0.429293,0.43693,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,mika-hakkinen,Mika Häkkinen,lotus,DNF,25,24,1,19,1032.216811,1031.78212,-0.434691,0.429293,0.464068,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,nigel-mansell,Nigel Mansell,williams,DNF,22,3,1,20,1368.604812,1364.57674,-4.028072,0.414141,0.736387,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,eric-bernard,Éric Bernard,lola,DNF,21,20,1,21,1112.680374,1111.053244,-1.62713,0.40404,0.534211,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,ivan-capelli,Ivan Capelli,leyton-house,DNF,13,12,1,22,1080.433334,1079.030486,-1.402847,0.393939,0.506167,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,satoru-nakajima,Satoru Nakajima,tyrrell,DNF,7,22,1,23,1088.705891,1081.245207,-7.460684,0.364583,0.513797,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,alain-prost,Alain Prost,ferrari,DNF,2,2,1,24,1498.462698,1492.560202,-5.902496,0.343434,0.815634,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,mauricio-gugelmin,Maurício Gugelmin,leyton-house,DNF,1,15,1,25,1067.581902,1065.5617,-2.020201,0.333333,0.494949,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,michael-schumacher,Michael Schumacher,jordan,DNF,0,7,1,26,1000.0,998.589604,-1.410396,0.323232,0.436064,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,fabrizio-barbazza,Fabrizio Barbazza,ags,DNPQ,,,1,27,886.686005,881.346774,-5.339232,0.229167,0.335951,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,gabriele-tarquini,Gabriele Tarquini,ags,DNPQ,,,1,28,773.450301,772.505122,-0.945179,0.229167,0.24807,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,michele-alboreto,Michele Alboreto,footwork,DNPQ,,,1,29,1003.246879,992.856928,-10.389952,0.229167,0.436966,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,pedro-chaves,Pedro Chaves,coloni,DNPQ,,,1,30,912.62631,906.198498,-6.427812,0.229167,0.357723,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,aguri-suzuki,Aguri Suzuki,lola,DNQ,,,2,31,988.702623,970.627553,-18.075069,0.0625,0.424001,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,alex-caffi,Alex Caffi,footwork,DNQ,,,2,32,985.586749,967.6501,-17.936649,0.0625,0.421233,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,eric-van-de-poele,Eric van de Poele,modena,DNQ,,,2,33,914.929424,900.070434,-14.85899,0.0625,0.35968,50.0,34
+1991,11,1991-08-25,belgium,1991 Belgian Grand Prix,511,nicola-larini,Nicola Larini,modena,DNQ,,,2,34,968.248835,951.079001,-17.169834,0.0625,0.405897,50.0,34

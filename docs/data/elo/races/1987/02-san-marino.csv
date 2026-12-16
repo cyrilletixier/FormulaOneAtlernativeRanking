@@ -1,17 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,nigel-mansell,Nigel Mansell,williams,1,59,2,0,1,1326.826465,1341.651209,14.824743,1.0,0.703505,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,ayrton-senna,Ayrton Senna,lotus,2,59,1,0,2,1300.817496,1313.385404,12.567908,0.933333,0.681975,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,michele-alboreto,Michele Alboreto,ferrari,3,59,6,0,3,1245.837031,1257.452669,11.615638,0.866667,0.634354,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,stefan-johansson,Stefan Johansson,mclaren,4,59,8,0,4,1146.510691,1159.365103,12.854412,0.8,0.542912,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,martin-brundle,Martin Brundle,zakspeed,5,57,15,0,5,977.375041,994.864485,17.489444,0.733333,0.383544,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,satoru-nakajima,Satoru Nakajima,lotus,6,57,12,0,6,1008.672247,1021.383475,12.711227,0.666667,0.412442,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,christian-danner,Christian Danner,zakspeed,7,57,18,0,7,994.377057,1004.418266,10.041209,0.6,0.399176,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,philippe-streiff,Philippe Streiff,tyrrell,8,57,21,0,8,1026.504443,1031.714903,5.21046,0.533333,0.429124,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,riccardo-patrese,Riccardo Patrese,brabham,9,57,7,0,9,1085.969312,1085.030795,-0.938517,0.466667,0.485437,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,philippe-alliot,Philippe Alliot,lola,10,56,22,0,10,912.583264,916.290179,3.706915,0.4,0.325862,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,derek-warwick,Derek Warwick,arrows,11,55,10,0,11,1019.897185,1015.417477,-4.479708,0.333333,0.422927,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,alex-caffi,Alex Caffi,osella,12,54,20,0,12,995.276358,988.609328,-6.66703,0.266667,0.400007,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,pascal-fabre,Pascal Fabre,ags,13,53,25,0,13,990.815104,981.020751,-9.794353,0.2,0.395887,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,andrea-de-cesaris,Andrea de Cesaris,brabham,DNF,39,14,1,14,993.505448,980.253594,-13.251854,0.133333,0.39837,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,nelson-piquet,Nelson Piquet,williams,DNS,,,2,15,1393.197672,1357.109606,-36.088066,0.033333,0.755095,50.0,16
-1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,rene-arnoux,René Arnoux,ligier,DNS,,13,2,16,1240.260826,1210.458398,-29.802429,0.033333,0.629382,50.0,16
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,nigel-mansell,Nigel Mansell,williams,1,59,2,0,1,1313.314455,1328.237681,14.923226,1.0,0.701535,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,ayrton-senna,Ayrton Senna,lotus,2,59,1,0,2,1259.398028,1273.76969,14.371662,0.943662,0.656229,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,michele-alboreto,Michele Alboreto,ferrari,3,59,6,0,3,1210.210118,1223.94531,13.735192,0.887324,0.61262,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,stefan-johansson,Stefan Johansson,mclaren,4,59,8,0,4,1163.807635,1176.858919,13.051285,0.830986,0.56996,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,martin-brundle,Martin Brundle,zakspeed,5,57,15,0,5,1052.917107,1068.393185,15.476078,0.774648,0.465126,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,satoru-nakajima,Satoru Nakajima,lotus,6,57,12,0,6,1010.950682,1025.586432,14.635751,0.71831,0.425595,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,christian-danner,Christian Danner,zakspeed,7,57,18,0,7,991.538494,1004.260482,12.721988,0.661972,0.407532,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,philippe-streiff,Philippe Streiff,tyrrell,8,57,21,0,8,1086.039108,1091.492382,5.453275,0.605634,0.496568,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,riccardo-patrese,Riccardo Patrese,brabham,9,57,7,0,9,1040.97228,1045.745862,4.773582,0.549296,0.453824,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,philippe-alliot,Philippe Alliot,lola,10,56,22,0,10,972.38961,983.982782,11.593172,0.492958,0.389907,112.5,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,derek-warwick,Derek Warwick,arrows,11,55,10,0,11,1013.832614,1014.249059,0.416445,0.43662,0.428291,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,alex-caffi,Alex Caffi,osella,12,54,20,0,12,997.336163,995.704854,-1.631308,0.380282,0.412908,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,pascal-fabre,Pascal Fabre,ags,13,53,25,0,13,995.325682,990.970778,-4.354904,0.323944,0.411042,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,teo-fabi,Teo Fabi,benetton,DNF,51,4,1,14,1009.21668,1007.59469,-1.62199,0.297297,0.427057,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,eddie-cheever,Eddie Cheever,arrows,DNF,48,9,1,15,969.455451,963.75884,-5.69661,0.27027,0.391798,187.5,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,jonathan-palmer,Jonathan Palmer,tyrrell,DNF,48,24,1,16,971.647697,970.104581,-1.543116,0.27027,0.39372,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,thierry-boutsen,Thierry Boutsen,benetton,DNF,48,11,1,17,1112.729541,1109.595232,-3.134309,0.27027,0.521015,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,andrea-de-cesaris,Andrea de Cesaris,brabham,DNF,39,14,1,18,968.329567,959.583015,-8.746552,0.211268,0.386199,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,adrian-campos,Adrián Campos,minardi,DNF,30,17,1,19,982.825682,980.146027,-2.679655,0.189189,0.403562,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,gabriele-tarquini,Gabriele Tarquini,osella,DNF,26,26,1,20,1000.0,996.960773,-3.039227,0.175676,0.418814,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,alessandro-nannini,Alessandro Nannini,minardi,DNF,25,16,1,21,910.863213,908.619109,-2.244104,0.162162,0.34169,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,ivan-capelli,Ivan Capelli,march,DNF,18,23,1,22,917.376249,909.313056,-8.063193,0.148649,0.347127,162.5,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,gerhard-berger,Gerhard Berger,ferrari,DNF,16,5,1,23,1097.20364,1092.556797,-4.646843,0.135135,0.506883,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,alain-prost,Alain Prost,mclaren,DNF,14,3,1,24,1448.338791,1440.004316,-8.334475,0.121622,0.78838,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,piercarlo-ghinzani,Piercarlo Ghinzani,ligier,DNF,7,19,1,25,741.119351,739.774224,-1.345127,0.108108,0.215718,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,nelson-piquet,Nelson Piquet,williams,DNS,,,2,26,1364.821071,1329.133905,-35.687166,0.028169,0.741912,50.0,27
+1987,2,1987-05-03,san-marino,Gran Premio di San Marino 1987,438,rene-arnoux,René Arnoux,ligier,DNS,,13,2,27,1234.812572,1204.487419,-30.325153,0.028169,0.634672,50.0,27

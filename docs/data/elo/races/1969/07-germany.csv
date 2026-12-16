@@ -1,21 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jacky-ickx,Jacky Ickx,brabham,1,14,1,0,1,1107.222337,1129.622855,22.400518,1.0,0.55199,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jackie-stewart,Jackie Stewart,matra,2,14,2,0,2,1315.810514,1326.391802,10.581288,0.947368,0.735743,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,bruce-mclaren,Bruce McLaren,mclaren,3,14,8,0,3,1176.676961,1190.548785,13.871824,0.894737,0.6173,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,graham-hill,Graham Hill,lotus,4,14,9,0,4,1307.11308,1312.769806,5.656726,0.842105,0.728971,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,henri-pescarolo,Henri Pescarolo,matra,5,14,17,0,5,969.396421,987.918027,18.521607,0.789474,0.419042,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,richard-attwood,Richard Attwood,brabham,6,13,20,0,6,1000.273121,1014.684869,14.411748,0.736842,0.448607,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,kurt-ahrens-jr,"Kurt Ahrens, Jr.",brabham,7,13,19,0,7,996.772129,1008.72079,11.948661,0.684211,0.445237,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,rolf-stommelen,Rolf Stommelen,lotus,8,13,21,0,8,1000.0,1009.161741,9.161741,0.631579,0.448344,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,peter-westbury,Peter Westbury,brabham,9,13,18,0,9,1000.0,1006.530162,6.530162,0.578947,0.448344,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,xavier-perrot,Xavier Perrot,brabham,10,13,22,0,10,1000.0,1003.898583,3.898583,0.526316,0.448344,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jo-siffert,Jo Siffert,lotus,11,12,4,0,11,1011.435547,1012.151051,0.715504,0.473684,0.459374,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,12,12,10,0,12,1012.701184,1010.723973,-1.977211,0.421053,0.460597,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,piers-courage,Piers Courage,brabham,DNF,1,7,1,13,1015.239224,1010.507784,-4.73144,0.368421,0.46305,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,mario-andretti,Mario Andretti,lotus,DNF,0,12,1,14,978.804437,971.87765,-6.926788,0.289474,0.428009,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,vic-elford,Vic Elford,mclaren,DNF,0,6,1,15,979.713811,972.743578,-6.970233,0.289474,0.428878,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,dieter-quester,Dieter Quester,bmw,DNS,,,2,16,1000.0,982.845951,-17.154049,0.105263,0.448344,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,gerhard-mitter,Gerhard Mitter,bmw,DNS,,,2,17,999.389673,982.265008,-17.124664,0.105263,0.447756,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,hans-herrmann,Hans Herrmann,lotus,DNS,,,2,18,983.103079,966.760243,-16.342836,0.105263,0.43212,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,hubert-hahne,Hubert Hahne,bmw,DNS,,,2,19,1010.200032,992.554147,-17.645885,0.105263,0.458181,50.0,20
-1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,john-surtees,John Surtees,brm,DNS,,11,2,20,1249.418414,1220.593159,-28.825255,0.105263,0.681768,50.0,20
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jacky-ickx,Jacky Ickx,brabham,1,14,1,0,1,1195.140234,1214.240743,19.100508,1.0,0.61799,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jackie-stewart,Jackie Stewart,matra,2,14,2,0,2,1310.15039,1321.851147,11.700757,0.95122,0.717204,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,bruce-mclaren,Bruce McLaren,mclaren,3,14,8,0,3,1184.518888,1199.229769,14.710881,0.902439,0.608221,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,graham-hill,Graham Hill,lotus,4,14,9,0,4,1292.368387,1299.912628,7.544241,0.853659,0.702774,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,henri-pescarolo,Henri Pescarolo,matra,5,14,17,0,5,981.039191,1059.221595,78.182404,0.804878,0.413966,200.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,richard-attwood,Richard Attwood,brabham,6,13,20,0,6,1107.004472,1148.467776,41.463303,0.756098,0.53496,187.5,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,kurt-ahrens-jr,"Kurt Ahrens, Jr.",brabham,7,13,19,0,7,987.519205,1044.964441,57.445236,0.707317,0.420091,200.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,rolf-stommelen,Rolf Stommelen,lotus,8,13,21,0,8,1000.0,1011.329626,11.329626,0.658537,0.431944,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,peter-westbury,Peter Westbury,brabham,9,13,18,0,9,1000.0,1008.890602,8.890602,0.609756,0.431944,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,xavier-perrot,Xavier Perrot,brabham,10,13,22,0,10,1000.0,1006.451578,6.451578,0.560976,0.431944,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jo-siffert,Jo Siffert,lotus,11,12,4,0,11,1082.417501,1082.463767,0.046266,0.512195,0.51127,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,12,12,10,0,12,1081.867664,1079.501447,-2.366217,0.463415,0.510739,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,denny-hulme,Denny Hulme,mclaren,DNF,11,5,1,13,1287.518851,1284.23951,-3.279341,0.429412,0.691759,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jackie-oliver,Jackie Oliver,brm,DNF,11,13,1,14,936.355498,937.01165,0.656153,0.429412,0.37692,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jochen-rindt,Jochen Rindt,lotus,DNF,10,3,1,15,1062.491036,1061.484318,-1.006718,0.411765,0.492302,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,francois-cevert,François Cevert,tecno,DNF,9,16,1,16,1000.0,999.570675,-0.429325,0.4,0.434346,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,johnny-servoz-gavin,Johnny Servoz-Gavin,matra,DNF,6,15,1,17,1033.306072,1029.461146,-3.844925,0.388235,0.465134,200.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,jo-bonnier,Jo Bonnier,lotus,DNF,4,14,1,18,1000.838489,998.089457,-2.749032,0.376471,0.435117,187.5,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,piers-courage,Piers Courage,brabham,DNF,1,7,1,19,1069.29926,1061.442488,-7.856771,0.341463,0.498599,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,mario-andretti,Mario Andretti,lotus,DNF,0,12,1,20,973.622094,966.687594,-6.9345,0.268293,0.406983,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,vic-elford,Vic Elford,mclaren,DNF,0,6,1,21,1011.693164,1002.952404,-8.74076,0.268293,0.443108,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,dieter-quester,Dieter Quester,bmw,DNS,,,2,22,1000.0,983.280846,-16.719154,0.097561,0.431944,50.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,gerhard-mitter,Gerhard Mitter,bmw,DNS,,,2,23,950.297329,892.76211,-57.535219,0.097561,0.385237,200.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,hans-herrmann,Hans Herrmann,lotus,DNS,,,2,24,1004.307313,936.609445,-67.697868,0.097561,0.43605,200.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,hubert-hahne,Hubert Hahne,bmw,DNS,,,2,25,1013.914584,944.379913,-69.534671,0.097561,0.445234,200.0,26
+1969,7,1969-08-03,germany,Grosser Preis von Deutschland 1969,180,john-surtees,John Surtees,brm,DNS,,11,2,26,1227.112964,1199.648088,-27.464875,0.097561,0.646858,50.0,26

@@ -1,22 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,alain-prost,Alain Prost,mclaren,1,78,1,0,1,1437.991565,1448.984313,10.992748,1.0,0.780145,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,keke-rosberg,Keke Rosberg,mclaren,2,78,9,0,2,1274.037516,1288.81228,14.774763,0.95,0.654505,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,ayrton-senna,Ayrton Senna,lotus,3,78,3,0,3,1220.340168,1234.947885,14.607717,0.9,0.607846,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,nigel-mansell,Nigel Mansell,williams,4,78,2,0,4,1173.905836,1188.103421,14.197585,0.85,0.566048,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,rene-arnoux,René Arnoux,ligier,5,77,12,0,5,1288.877809,1295.527761,6.649952,0.8,0.667001,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,jacques-laffite,Jacques Laffite,ligier,6,77,7,0,6,1248.494467,1254.365835,5.871369,0.75,0.632573,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,nelson-piquet,Nelson Piquet,williams,7,77,11,0,7,1309.142132,1309.954814,0.812682,0.7,0.683746,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,thierry-boutsen,Thierry Boutsen,arrows,8,75,14,0,8,1072.716615,1081.581039,8.864425,0.65,0.472712,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,marc-surer,Marc Surer,arrows,9,75,17,0,9,1059.901517,1066.857869,6.956353,0.6,0.460873,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,stefan-johansson,Stefan Johansson,ferrari,10,75,15,0,10,1062.424843,1066.764756,4.339913,0.55,0.463202,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,philippe-streiff,Philippe Streiff,tyrrell,11,74,13,0,11,1021.799844,1025.504289,3.704444,0.5,0.425911,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,jonathan-palmer,Jonathan Palmer,zakspeed,12,74,19,0,12,961.972497,965.858423,3.885926,0.45,0.372281,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,martin-brundle,Martin Brundle,tyrrell,DNF,67,10,1,13,912.60399,914.862742,2.258751,0.375,0.329825,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,patrick-tambay,Patrick Tambay,lola,DNF,67,8,1,14,1098.898394,1092.800731,-6.097662,0.375,0.496953,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,alan-jones,Alan Jones,lola,DNF,2,18,1,15,1294.661026,1276.070108,-18.590918,0.3,0.671818,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,alessandro-nannini,Alessandro Nannini,minardi,DNQ,,,2,16,980.889756,967.688699,-13.201058,0.125,0.389021,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,andrea-de-cesaris,Andrea de Cesaris,minardi,DNQ,,,2,17,1018.716017,1003.810874,-14.905143,0.125,0.423103,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,christian-danner,Christian Danner,osella,DNQ,,,2,18,1000.0,985.942554,-14.057446,0.125,0.406149,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,huub-rothengatter,Huub Rothengatter,zakspeed,DNQ,,,2,19,924.599572,913.851585,-10.747987,0.125,0.33996,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,johnny-dumfries,Johnny Dumfries,lotus,DNQ,,,2,20,990.861582,977.214915,-13.646667,0.125,0.397933,50.0,21
-1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,21,822.768397,816.09865,-6.669747,0.125,0.258395,50.0,21
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,alain-prost,Alain Prost,mclaren,1,78,1,0,1,1419.512351,1430.564389,11.052038,1.0,0.778959,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,keke-rosberg,Keke Rosberg,mclaren,2,78,9,0,2,1252.866503,1268.06484,15.198337,0.952941,0.648974,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,ayrton-senna,Ayrton Senna,lotus,3,78,3,0,3,1202.198193,1217.287016,15.088824,0.905882,0.604106,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,nigel-mansell,Nigel Mansell,williams,4,78,2,0,4,1165.531923,1179.942281,14.410358,0.858824,0.570616,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,rene-arnoux,René Arnoux,ligier,5,77,12,0,5,1245.156943,1272.699265,27.542321,0.811765,0.642273,162.5,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,jacques-laffite,Jacques Laffite,ligier,6,77,7,0,6,1194.897739,1203.258226,8.360487,0.764706,0.597496,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,nelson-piquet,Nelson Piquet,williams,7,77,11,0,7,1272.06279,1274.673298,2.610508,0.717647,0.665437,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,thierry-boutsen,Thierry Boutsen,arrows,8,75,14,0,8,1117.004066,1124.260814,7.256748,0.670588,0.525453,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,marc-surer,Marc Surer,arrows,9,75,17,0,9,1080.756436,1087.361051,6.604616,0.623529,0.491437,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,stefan-johansson,Stefan Johansson,ferrari,10,75,15,0,10,1079.993272,1084.280771,4.287499,0.576471,0.490721,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,philippe-streiff,Philippe Streiff,tyrrell,11,74,13,0,11,1104.638562,1106.193822,1.55526,0.529412,0.513859,100.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,jonathan-palmer,Jonathan Palmer,zakspeed,12,74,19,0,12,945.082768,950.860418,5.77765,0.482353,0.3668,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,martin-brundle,Martin Brundle,tyrrell,DNF,67,10,1,13,1019.911722,1018.769439,-1.142283,0.411765,0.43461,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,patrick-tambay,Patrick Tambay,lola,DNF,67,8,1,14,1118.468505,1112.715494,-5.753012,0.411765,0.526825,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,gerhard-berger,Gerhard Berger,benetton,DNF,42,5,1,15,1068.794946,1067.32932,-1.465626,0.363636,0.480886,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,michele-alboreto,Michele Alboreto,ferrari,DNF,38,4,1,16,1255.19318,1251.452571,-3.740609,0.346591,0.64584,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,riccardo-patrese,Riccardo Patrese,brabham,DNF,38,6,1,17,1062.463509,1060.856482,-1.607026,0.346591,0.475153,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,elio-de-angelis,Elio de Angelis,brabham,DNF,31,20,1,18,1245.125869,1241.277723,-3.848145,0.329545,0.637397,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,teo-fabi,Teo Fabi,benetton,DNF,17,16,1,19,1036.367952,1034.700239,-1.667713,0.318182,0.451599,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,alan-jones,Alan Jones,lola,DNF,2,18,1,20,959.940868,948.956886,-10.983982,0.282353,0.379988,112.5,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,alessandro-nannini,Alessandro Nannini,minardi,DNQ,,,2,21,973.696498,959.962097,-13.7344,0.117647,0.392335,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,andrea-de-cesaris,Andrea de Cesaris,minardi,DNQ,,,2,22,1009.282312,993.924925,-15.357386,0.117647,0.424795,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,christian-danner,Christian Danner,osella,DNQ,,,2,23,990.743305,976.235698,-14.507607,0.117647,0.407799,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,huub-rothengatter,Huub Rothengatter,zakspeed,DNQ,,,2,24,926.948477,906.535948,-20.412529,0.117647,0.350933,87.5,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,johnny-dumfries,Johnny Dumfries,lotus,DNQ,,,2,25,997.855707,983.023097,-14.83261,0.117647,0.414299,50.0,26
+1986,4,1986-05-11,monaco,Grand Prix de Monaco 1986,424,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,26,763.502061,758.240442,-5.261619,0.117647,0.222879,50.0,26

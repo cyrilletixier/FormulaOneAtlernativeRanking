@@ -1,19 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,bruce-mclaren,Bruce McLaren,cooper,1,80,13,0,1,1074.492323,1098.041158,23.548835,1.0,0.529023,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,cliff-allison,Cliff Allison,ferrari,2,80,7,0,2,1006.701175,1030.67211,23.970935,0.941176,0.461758,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,maurice-trintignant,Maurice Trintignant,cooper,3,80,8,0,3,1109.527493,1123.998335,14.470842,0.852941,0.563524,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,stirling-moss,Stirling Moss,cooper,3,,,0,4,1270.012257,1277.122586,7.11033,0.852941,0.710735,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,carlos-menditeguy,Carlos Menditéguy,cooper,4,80,12,0,5,989.145731,1005.159296,16.013566,0.764706,0.444435,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,wolfgang-von-trips,Wolfgang von Trips,ferrari,5,79,5,0,6,995.098219,1007.877454,12.779235,0.705882,0.450298,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,innes-ireland,Innes Ireland,lotus,6,79,2,0,7,1011.095159,1020.142762,9.047603,0.647059,0.466107,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,jo-bonnier,Jo Bonnier,brm,7,79,4,0,8,985.439589,992.81183,7.372241,0.588235,0.44079,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,phil-hill,Phil Hill,ferrari,8,77,6,0,9,1076.229417,1076.162872,-0.066545,0.529412,0.530743,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,alberto-rodriguez-larreta,Alberto Rodriguez Larreta,lotus,9,77,15,0,10,1000.0,1000.772691,0.772691,0.470588,0.455134,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,jose-froilan-gonzalez,José Froilán González,ferrari,10,77,11,0,11,1224.85301,1211.851056,-13.001954,0.411765,0.671804,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,roberto-bonomi,Roberto Bonomi,cooper,11,76,17,0,12,1000.0,994.890338,-5.109662,0.352941,0.455134,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,masten-gregory,Masten Gregory,behra-porsche,12,76,16,0,13,1082.077675,1069.957263,-12.120412,0.294118,0.536526,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,gino-munaron,Gino Munaron,maserati,13,72,19,0,14,1000.0,989.007985,-10.992015,0.235294,0.455134,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,nasif-estefano,Nasif Estéfano,maserati,14,70,20,0,15,1000.0,986.066809,-13.933191,0.176471,0.455134,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,alan-stacey,Alan Stacey,lotus,DNF,24,14,1,16,1008.413178,991.122945,-17.290233,0.117647,0.463452,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,ettore-chimeri,Ettore Chimeri,maserati,DNF,23,21,1,17,1000.0,980.184456,-19.815544,0.058824,0.455134,50.0,18
-1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,antonio-creus,Antonio Creus,maserati,DNF,16,22,1,18,1000.0,977.243279,-22.756721,0.0,0.455134,50.0,18
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,bruce-mclaren,Bruce McLaren,cooper,1,80,13,0,1,1074.087491,1097.624669,23.537178,1.0,0.529256,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,cliff-allison,Cliff Allison,ferrari,2,80,7,0,2,1016.308563,1039.934945,23.626381,0.944444,0.471917,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,maurice-trintignant,Maurice Trintignant,cooper,3,80,8,0,3,1119.620165,1133.975615,14.35545,0.861111,0.574002,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,stirling-moss,Stirling Moss,cooper,3,,,0,4,1262.080636,1269.904057,7.823421,0.861111,0.704643,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,carlos-menditeguy,Carlos Menditéguy,cooper,4,80,12,0,5,989.122661,1055.665001,66.54234,0.777778,0.445066,200.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,wolfgang-von-trips,Wolfgang von Trips,ferrari,5,79,5,0,6,983.481425,1029.419914,45.938489,0.722222,0.439524,162.5,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,innes-ireland,Innes Ireland,lotus,6,79,2,0,7,1004.592661,1014.909952,10.317291,0.666667,0.460321,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,jo-bonnier,Jo Bonnier,brm,7,79,4,0,8,990.634107,998.862011,8.227904,0.611111,0.446553,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,phil-hill,Phil Hill,ferrari,8,77,6,0,9,1091.993507,1092.424204,0.430697,0.555556,0.546942,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,alberto-rodriguez-larreta,Alberto Rodriguez Larreta,lotus,9,77,15,0,10,1000.0,1002.21078,2.21078,0.5,0.455784,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,jose-froilan-gonzalez,José Froilán González,ferrari,10,77,11,0,11,1148.570085,1117.072258,-31.497827,0.444444,0.601934,200.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,roberto-bonomi,Roberto Bonomi,cooper,11,76,17,0,12,1000.0,996.655224,-3.344776,0.388889,0.455784,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,masten-gregory,Masten Gregory,behra-porsche,12,76,16,0,13,1124.791756,1106.364661,-18.427095,0.333333,0.579028,75.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,gino-munaron,Gino Munaron,maserati,13,72,19,0,14,1000.0,991.099668,-8.900332,0.277778,0.455784,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,nasif-estefano,Nasif Estéfano,maserati,14,70,20,0,15,1000.0,988.321891,-11.678109,0.222222,0.455784,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,harry-schell,Harry Schell,cooper,DNF,63,9,1,16,1094.254692,1089.914676,-4.340016,0.2,0.547201,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,jack-brabham,Jack Brabham,cooper,DNF,42,10,1,17,1124.856746,1119.990987,-4.865759,0.186667,0.575927,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,graham-hill,Graham Hill,brm,DNF,37,3,1,18,950.884067,947.907293,-2.976775,0.173333,0.411475,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,alan-stacey,Alan Stacey,lotus,DNF,24,14,1,19,1024.174477,962.099022,-62.075455,0.125,0.479717,175.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,ettore-chimeri,Ettore Chimeri,maserati,DNF,23,21,1,20,1000.0,980.683002,-19.316998,0.069444,0.455784,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,antonio-creus,Antonio Creus,maserati,DNF,16,22,1,21,1000.0,977.905224,-22.094776,0.013889,0.455784,50.0,22
+1960,1,1960-02-07,argentina,Gran Premio de Argentina 1960,85,giorgio-scarlatti,Giorgio Scarlatti,maserati,DNF,10,18,1,22,952.680721,935.896901,-16.783821,0.0,0.41314,162.5,22

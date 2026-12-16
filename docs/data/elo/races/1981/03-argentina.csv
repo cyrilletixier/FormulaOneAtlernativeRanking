@@ -1,19 +1,30 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,nelson-piquet,Nelson Piquet,brabham,1,53,1,0,1,1198.349401,1217.428218,19.078817,1.0,0.618424,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,carlos-reutemann,Carlos Reutemann,williams,2,53,4,0,2,1412.283607,1419.998438,7.714831,0.941176,0.78688,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,alain-prost,Alain Prost,renault,3,53,2,0,3,1021.010554,1042.446481,21.435927,0.882353,0.453634,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,alan-jones,Alan Jones,williams,4,53,3,0,4,1408.101744,1410.074067,1.972323,0.823529,0.784083,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,rene-arnoux,René Arnoux,renault,5,53,5,0,5,1143.752106,1153.545077,9.792971,0.764706,0.568846,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,elio-de-angelis,Elio de Angelis,lotus,6,52,10,0,6,1072.162696,1082.363507,10.200811,0.705882,0.501866,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,riccardo-patrese,Riccardo Patrese,arrows,7,52,9,0,7,1105.5694,1111.257436,5.688037,0.647059,0.533298,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,mario-andretti,Mario Andretti,alfa-romeo,8,52,17,0,8,1259.643395,1255.480786,-4.162609,0.588235,0.671487,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,siegfried-stohr,Siegfried Stohr,arrows,9,52,19,0,9,982.368865,987.963304,5.594439,0.529412,0.417523,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,10,51,22,0,10,1024.43089,1025.117764,0.686874,0.470588,0.456851,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,andrea-de-cesaris,Andrea de Cesaris,mclaren,11,51,18,0,11,979.901256,979.727727,-0.173529,0.411765,0.415235,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,jan-lammers,Jan Lammers,ats-wheels,12,51,23,0,12,854.338914,856.781877,2.442963,0.352941,0.304082,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,ricardo-zunino,Ricardo Zunino,tyrrell,13,51,24,0,13,1014.742828,1007.061358,-7.68147,0.294118,0.447747,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,beppe-gabbiani,Beppe Gabbiani,osella,DNQ,,,2,14,951.612727,938.033973,-13.578754,0.117647,0.389222,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,derek-daly,Derek Daly,march,DNQ,,,2,15,955.374856,941.624366,-13.75049,0.117647,0.392657,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,eliseo-salazar,Eliseo Salazar,march,DNQ,,,2,16,967.190294,952.897868,-14.292426,0.117647,0.403496,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,jean-pierre-jabouille,Jean-Pierre Jabouille,ligier,DNQ,,,2,17,1018.391127,1001.714838,-16.676289,0.117647,0.451173,50.0,18
-1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,miguel-angel-guerra,Miguel Ángel Guerra,osella,DNQ,,,2,18,967.190294,952.897868,-14.292426,0.117647,0.403496,50.0,18
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,nelson-piquet,Nelson Piquet,brabham,1,53,1,0,1,1211.411845,1230.184273,18.772428,1.0,0.624551,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,carlos-reutemann,Carlos Reutemann,williams,2,53,4,0,2,1404.863439,1413.470592,8.607153,0.949367,0.777224,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,alain-prost,Alain Prost,renault,3,53,2,0,3,1028.515448,1050.67681,22.161363,0.898734,0.455507,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,alan-jones,Alan Jones,williams,4,53,3,0,4,1407.214868,1410.678976,3.464108,0.848101,0.778819,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,rene-arnoux,René Arnoux,renault,5,53,5,0,5,1154.681515,1165.885226,11.203711,0.797468,0.573394,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,elio-de-angelis,Elio de Angelis,lotus,6,52,10,0,6,1084.510996,1096.448674,11.937677,0.746835,0.508082,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,riccardo-patrese,Riccardo Patrese,arrows,7,52,9,0,7,1115.627242,1123.576336,7.949093,0.696203,0.537221,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,mario-andretti,Mario Andretti,alfa-romeo,8,52,17,0,8,1217.766262,1218.537419,0.771156,0.64557,0.630146,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,siegfried-stohr,Siegfried Stohr,arrows,9,52,19,0,9,982.772046,991.868226,9.09618,0.594937,0.413013,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,10,51,22,0,10,1029.48846,1033.882768,4.394308,0.544304,0.456418,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,andrea-de-cesaris,Andrea de Cesaris,mclaren,11,51,18,0,11,976.72601,981.03661,4.3106,0.493671,0.407459,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,jan-lammers,Jan Lammers,ats-wheels,12,51,23,0,12,871.654235,878.06398,6.409745,0.443038,0.314843,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,ricardo-zunino,Ricardo Zunino,tyrrell,13,51,24,0,13,1039.73066,1025.928789,-13.801872,0.392405,0.466015,187.5,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,gilles-villeneuve,Gilles Villeneuve,ferrari,DNF,40,7,1,14,1255.041713,1251.410322,-3.631391,0.365854,0.656365,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,john-watson,John Watson,mclaren,DNF,36,11,1,15,1208.348546,1204.975738,-3.372809,0.347561,0.617386,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,patrick-tambay,Patrick Tambay,theodore,DNF,36,14,1,16,1137.328215,1128.239903,-9.088312,0.347561,0.555294,175.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,hector-rebaque,Héctor Rebaque,brabham,DNF,32,6,1,17,1047.88169,1044.701944,-3.179746,0.329268,0.474628,87.5,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,chico-serra,Chico Serra,fittipaldi,DNF,28,20,1,18,1007.122215,1005.611848,-1.510367,0.317073,0.437903,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,jacques-laffite,Jacques Laffite,ligier,DNF,19,21,1,19,1322.69797,1317.642084,-5.055886,0.304878,0.709349,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,marc-surer,Marc Surer,ensign,DNF,14,16,1,20,1012.486924,1010.611542,-1.875382,0.292683,0.442713,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,keke-rosberg,Keke Rosberg,fittipaldi,DNF,4,8,1,21,1032.051833,1029.803875,-2.247958,0.280488,0.460324,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,didier-pironi,Didier Pironi,ferrari,DNF,3,12,1,22,1218.217418,1213.672775,-4.544644,0.262195,0.625767,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,nigel-mansell,Nigel Mansell,lotus,DNF,3,15,1,23,988.974114,986.980279,-1.993835,0.262195,0.421702,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,eddie-cheever,Eddie Cheever,tyrrell,DNF,1,13,1,24,857.361682,856.533103,-0.828579,0.243902,0.310189,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,beppe-gabbiani,Beppe Gabbiani,osella,DNQ,,,2,25,921.173776,876.344398,-44.829378,0.101266,0.357434,175.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,derek-daly,Derek Daly,march,DNQ,,,2,26,973.986295,958.802186,-15.18411,0.101266,0.404948,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,eliseo-salazar,Eliseo Salazar,march,DNQ,,,2,27,967.421169,952.537094,-14.884074,0.101266,0.398947,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,jean-pierre-jabouille,Jean-Pierre Jabouille,ligier,DNQ,,,2,28,1014.181604,997.139027,-17.042577,0.101266,0.442117,50.0,29
+1981,3,1981-04-12,argentina,Gran Premio de Argentina 1981,345,miguel-angel-guerra,Miguel Ángel Guerra,osella,DNQ,,,2,29,967.421169,952.537094,-14.884074,0.101266,0.398947,50.0,29

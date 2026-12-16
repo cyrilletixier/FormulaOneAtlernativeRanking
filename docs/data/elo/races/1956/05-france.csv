@@ -1,15 +1,21 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,peter-collins,Peter Collins,ferrari,1,61,3,0,1,960.519618,989.2104,28.690782,1.0,0.426184,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,eugenio-castellotti,Eugenio Castellotti,ferrari,2,61,2,0,2,1055.681249,1075.795621,20.114372,0.923077,0.520789,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,jean-behra,Jean Behra,maserati,3,61,7,0,3,1043.382905,1060.263698,16.880793,0.846154,0.508538,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,juan-manuel-fangio,Juan Manuel Fangio,ferrari,4,61,1,0,4,1379.917802,1378.246726,-1.671076,0.769231,0.802652,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,cesare-perdisa,Cesare Perdisa,maserati,5,59,13,0,5,1025.125125,1033.301288,8.176162,0.653846,0.490323,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,stirling-moss,Stirling Moss,maserati,5,,,0,6,1103.086357,1107.396954,4.310597,0.653846,0.567634,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,louis-rosier,Louis Rosier,maserati,6,58,12,0,7,935.514475,942.349506,6.835031,0.538462,0.401761,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,paco-godia,Paco Godia,maserati,7,57,17,0,8,972.105923,973.302765,1.196843,0.461538,0.437602,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,hermano-da-silva-ramos,Hermano da Silva Ramos,gordini,8,57,14,0,9,1008.368195,1003.918555,-4.449641,0.384615,0.473608,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,robert-manzon,Robert Manzon,gordini,9,56,15,0,10,999.174246,991.336334,-7.837912,0.307692,0.464451,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,harry-schell,Harry Schell,vanwall,10,,,0,11,960.071698,948.399877,-11.671821,0.192308,0.425744,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,mike-hawthorn,Mike Hawthorn,vanwall,10,56,6,0,12,1099.071551,1080.5019,-18.569651,0.192308,0.563701,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,andre-pilette,André Pilette,gordini,11,55,19,0,13,986.385651,967.644795,-18.740855,0.076923,0.45174,50.0,14
-1956,5,1956-07-01,france,Grand Prix de France 1956,53,colin-chapman,Colin Chapman,vanwall,DNS,,5,2,14,1000.0,976.736377,-23.263623,0.0,0.465272,50.0,14
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,peter-collins,Peter Collins,ferrari,1,61,3,0,1,1030.462753,1102.11712,71.654367,1.0,0.478877,137.5,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,eugenio-castellotti,Eugenio Castellotti,ferrari,2,61,2,0,2,1051.50347,1073.078659,21.575189,0.931034,0.499531,50.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,jean-behra,Jean Behra,maserati,3,61,7,0,3,1056.906469,1074.768316,17.861846,0.862069,0.504832,50.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,juan-manuel-fangio,Juan Manuel Fangio,ferrari,4,61,1,0,4,1466.791568,1464.401785,-2.389783,0.793103,0.840899,50.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,cesare-perdisa,Cesare Perdisa,maserati,5,59,13,0,5,1073.989038,1103.404102,29.415064,0.689655,0.521569,175.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,stirling-moss,Stirling Moss,maserati,5,,,0,6,1152.133755,1156.772612,4.638858,0.689655,0.596878,50.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,louis-rosier,Louis Rosier,maserati,6,58,12,0,7,940.036522,974.155335,34.118813,0.586207,0.391242,175.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,paco-godia,Paco Godia,maserati,7,57,17,0,8,942.704933,965.85488,23.149947,0.517241,0.393775,187.5,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,hermano-da-silva-ramos,Hermano da Silva Ramos,gordini,8,57,14,0,9,1040.461426,1032.883466,-7.577959,0.448276,0.488692,187.5,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,robert-manzon,Robert Manzon,gordini,9,56,15,0,10,949.136586,945.276424,-3.860162,0.37931,0.399898,187.5,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,harry-schell,Harry Schell,vanwall,10,,,0,11,972.422199,946.80282,-25.619378,0.275862,0.422259,175.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,mike-hawthorn,Mike Hawthorn,vanwall,10,56,6,0,12,1115.81613,1101.497915,-14.318215,0.275862,0.562226,50.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,andre-pilette,André Pilette,gordini,11,55,19,0,13,1025.586528,972.792621,-52.793907,0.172414,0.474093,175.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,andre-simon,André Simon,maserati,DNF,41,20,1,14,983.975563,969.516552,-14.459011,0.147541,0.436721,200.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,piero-taruffi,Piero Taruffi,maserati,DNF,40,16,1,15,1129.2461,1107.231841,-22.014259,0.131148,0.571433,200.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,olivier-gendebien,Olivier Gendebien,ferrari,DNF,38,11,1,16,1000.158388,995.946542,-4.211846,0.114754,0.451702,50.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,luigi-villoresi,Luigi Villoresi,maserati,DNF,23,10,1,17,1048.21558,1029.553479,-18.662101,0.098361,0.496485,187.5,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,alfonso-de-portago,Alfonso de Portago,ferrari,DNF,20,9,1,18,1000.0,995.380155,-4.619845,0.081967,0.451555,50.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,maurice-trintignant,Maurice Trintignant,bugatti,DNF,18,18,1,19,1053.599011,1034.526843,-19.072168,0.065574,0.501509,175.0,20
+1956,5,1956-07-01,france,Grand Prix de France 1956,53,colin-chapman,Colin Chapman,vanwall,DNS,,5,2,20,1000.0,977.547549,-22.452451,0.0,0.449049,50.0,20

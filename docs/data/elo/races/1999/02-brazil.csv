@@ -1,13 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,mika-hakkinen,Mika Häkkinen,mclaren,1,72,1,0,1,1380.913153,1394.936969,14.023816,1.0,0.719524,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,michael-schumacher,Michael Schumacher,ferrari,2,72,4,0,2,1453.218814,1459.928079,6.709265,0.909091,0.774906,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,3,71,8,0,3,1222.145845,1234.064119,11.918274,0.818182,0.579816,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,ralf-schumacher,Ralf Schumacher,williams,4,71,11,0,4,1117.448158,1129.809626,12.361468,0.727273,0.480043,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,eddie-irvine,Eddie Irvine,ferrari,5,71,6,0,5,1277.876286,1278.137561,0.261275,0.636364,0.631138,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,olivier-panis,Olivier Panis,prost,6,71,12,0,6,1050.670887,1057.123695,6.452807,0.545455,0.416398,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,alexander-wurz,Alexander Wurz,benetton,7,70,9,0,7,1088.477607,1088.589896,0.112289,0.454545,0.4523,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,toranosuke-takagi,Toranosuke Takagi,arrows,8,69,19,0,8,950.96175,952.875601,1.91385,0.363636,0.325359,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,marc-gene,Marc Gené,minardi,9,69,20,0,9,994.657853,990.073488,-4.584365,0.272727,0.364415,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,pedro-diniz,Pedro Diniz,sauber,DNF,42,15,1,10,955.470674,948.095795,-7.374879,0.181818,0.329316,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,damon-hill,Damon Hill,jordan,DNF,10,7,1,11,1198.454494,1175.125188,-23.329306,0.090909,0.557495,50.0,12
-1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,ricardo-zonta,Ricardo Zonta,bar,DNQ,,,2,12,1000.0,981.535505,-18.464495,0.0,0.36929,50.0,12
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,mika-hakkinen,Mika Häkkinen,mclaren,1,72,1,0,1,1340.805893,1355.844195,15.038302,1.0,0.699234,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,michael-schumacher,Michael Schumacher,ferrari,2,72,4,0,2,1430.797107,1438.638506,7.841399,0.925926,0.769098,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,3,71,8,0,3,1215.985679,1229.1265,13.140822,0.851852,0.589035,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,ralf-schumacher,Ralf Schumacher,williams,4,71,11,0,4,1099.356833,1114.322896,14.966063,0.777778,0.478457,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,eddie-irvine,Eddie Irvine,ferrari,5,71,6,0,5,1268.130588,1271.485897,3.355309,0.703704,0.636598,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,olivier-panis,Olivier Panis,prost,6,71,12,0,6,1048.084024,1058.079925,9.995901,0.62963,0.429712,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,alexander-wurz,Alexander Wurz,benetton,7,70,9,0,7,1089.791237,1094.102934,4.311697,0.555556,0.469322,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,toranosuke-takagi,Toranosuke Takagi,arrows,8,69,19,0,8,957.207611,963.972106,6.764494,0.481481,0.346192,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,marc-gene,Marc Gené,minardi,9,69,20,0,9,996.486386,997.773899,1.287514,0.407407,0.381657,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,pedro-de-la-rosa,Pedro de la Rosa,arrows,DNF,52,18,1,10,1012.275859,1011.860194,-0.415665,0.368421,0.401674,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,jacques-villeneuve,Jacques Villeneuve,bar,DNF,49,21,1,11,1260.084929,1256.688739,-3.396189,0.350877,0.622572,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,alex-zanardi,Alex Zanardi,williams,DNF,43,16,1,12,926.528097,926.737066,0.208969,0.333333,0.328875,187.5,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,pedro-diniz,Pedro Diniz,sauber,DNF,42,15,1,13,934.528527,931.64041,-2.888117,0.268519,0.326281,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,rubens-barrichello,Rubens Barrichello,stewart,DNF,42,3,1,14,1038.095195,1036.297695,-1.7975,0.280702,0.424502,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,giancarlo-fisichella,Giancarlo Fisichella,benetton,DNF,38,5,1,15,1157.001126,1153.205217,-3.795909,0.22807,0.531743,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,stephane-sarrazin,Stéphane Sarrazin,minardi,DNF,31,17,1,16,1000.0,997.74481,-2.25519,0.210526,0.390941,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,jean-alesi,Jean Alesi,sauber,DNF,27,14,1,17,1221.379344,1216.428054,-4.951291,0.192982,0.589086,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,david-coulthard,David Coulthard,mclaren,DNF,22,2,1,18,1294.19974,1288.252502,-5.947238,0.175439,0.651218,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,jarno-trulli,Jarno Trulli,prost,DNF,21,13,1,19,975.634898,972.984658,-2.65024,0.157895,0.369914,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,johnny-herbert,Johnny Herbert,stewart,DNF,15,10,1,20,1038.536711,1034.979913,-3.556798,0.140351,0.424895,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,damon-hill,Damon Hill,jordan,DNF,10,7,1,21,1183.568898,1159.338425,-24.230473,0.074074,0.558684,50.0,22
+1999,2,1999-04-11,brazil,Grande Prêmio Marlboro do Brasil 1999,632,ricardo-zonta,Ricardo Zonta,bar,DNQ,,,2,22,1000.728017,981.450417,-19.277599,0.0,0.385552,50.0,22

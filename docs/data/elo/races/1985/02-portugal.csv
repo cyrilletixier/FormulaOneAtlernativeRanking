@@ -1,18 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,ayrton-senna,Ayrton Senna,lotus,1,67,1,0,1,1077.486849,1102.101872,24.615023,1.0,0.5077,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,michele-alboreto,Michele Alboreto,ferrari,2,67,5,0,2,1221.111575,1236.033155,14.921581,0.9375,0.639068,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,patrick-tambay,Patrick Tambay,renault,3,66,12,0,3,1182.990783,1196.480154,13.489371,0.875,0.605213,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,elio-de-angelis,Elio de Angelis,lotus,4,66,4,0,4,1303.742022,1308.951576,5.209554,0.8125,0.708309,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,nigel-mansell,Nigel Mansell,williams,5,65,9,0,5,1127.630535,1137.403924,9.773389,0.75,0.554532,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,stefan-bellof,Stefan Bellof,tyrrell,6,65,21,0,6,814.567332,835.235194,20.667862,0.6875,0.274143,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,derek-warwick,Derek Warwick,renault,7,65,6,0,7,1036.104399,1043.910731,7.806332,0.625,0.468873,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,stefan-johansson,Stefan Johansson,ferrari,8,62,11,0,8,941.192648,950.248075,9.055427,0.5625,0.381391,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,piercarlo-ghinzani,Piercarlo Ghinzani,osella,9,61,26,0,9,905.781797,913.282045,7.500248,0.5,0.349995,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,manfred-winkelhock,Manfred Winkelhock,ram,NC,50,15,1,10,895.004213,899.84776,4.843547,0.4375,0.340629,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,alain-prost,Alain Prost,mclaren,DNF,30,2,1,11,1418.986274,1398.101321,-20.884953,0.375,0.792699,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,mauro-baldi,Mauro Baldi,spirit,DNF,19,24,1,12,994.458252,988.580499,-5.877752,0.3125,0.430055,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,keke-rosberg,Keke Rosberg,williams,DNF,16,3,1,13,1216.080065,1196.847087,-19.232978,0.25,0.63466,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,gerhard-berger,Gerhard Berger,arrows,DNF,12,17,1,14,982.195619,969.0716,-13.124019,0.15625,0.41873,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,pierluigi-martini,Pierluigi Martini,minardi,DNF,12,25,1,15,980.800763,967.740954,-13.059809,0.15625,0.417446,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,4,13,1,16,1155.571313,1129.681521,-25.889792,0.0625,0.580296,50.0,17
-1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,philippe-alliot,Philippe Alliot,ram,DNF,3,20,1,17,957.641794,937.828764,-19.81303,0.0,0.396261,50.0,17
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,ayrton-senna,Ayrton Senna,lotus,1,67,1,0,1,1059.456018,1084.468537,25.012518,1.0,0.49975,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,michele-alboreto,Michele Alboreto,ferrari,2,67,5,0,2,1212.271638,1227.586338,15.3147,0.945205,0.638911,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,patrick-tambay,Patrick Tambay,renault,3,66,12,0,3,1204.789563,1217.690931,12.901368,0.890411,0.632384,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,elio-de-angelis,Elio de Angelis,lotus,4,66,4,0,4,1268.516948,1275.973188,7.45624,0.835616,0.686492,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,nigel-mansell,Nigel Mansell,williams,5,65,9,0,5,1119.812683,1131.06398,11.251297,0.780822,0.555796,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,stefan-bellof,Stefan Bellof,tyrrell,6,65,21,0,6,808.287444,830.660124,22.37268,0.726027,0.278574,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,derek-warwick,Derek Warwick,renault,7,65,6,0,7,1044.297966,1053.578706,9.28074,0.671233,0.485618,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,stefan-johansson,Stefan Johansson,ferrari,8,62,11,0,8,914.574645,939.499503,24.924858,0.616438,0.36719,100.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,piercarlo-ghinzani,Piercarlo Ghinzani,osella,9,61,26,0,9,810.22979,824.307324,14.077534,0.561644,0.280093,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,manfred-winkelhock,Manfred Winkelhock,ram,NC,50,15,1,10,888.881577,896.982029,8.100452,0.506849,0.34484,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,niki-lauda,Niki Lauda,mclaren,DNF,49,7,1,11,1298.099451,1295.245285,-2.854167,0.473684,0.702018,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,eddie-cheever,Eddie Cheever,alfa-romeo,DNF,36,14,1,12,1042.454052,1042.153941,-0.300111,0.460526,0.484535,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,alain-prost,Alain Prost,mclaren,DNF,30,2,1,13,1396.937747,1379.026198,-17.91155,0.424658,0.782889,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,andrea-de-cesaris,Andrea de Cesaris,ligier,DNF,29,8,1,14,1061.500276,1060.164609,-1.335667,0.394737,0.50159,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,nelson-piquet,Nelson Piquet,brabham,DNF,28,10,1,15,1300.697265,1296.584942,-4.112323,0.375,0.703986,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,thierry-boutsen,Thierry Boutsen,arrows,DNF,28,16,1,16,1041.431049,1040.073305,-1.357745,0.375,0.48362,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,martin-brundle,Martin Brundle,tyrrell,DNF,20,22,1,17,918.050311,917.107664,-0.942647,0.355263,0.375373,187.5,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,mauro-baldi,Mauro Baldi,spirit,DNF,19,24,1,18,1004.433481,997.758244,-6.675237,0.315068,0.448573,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,keke-rosberg,Keke Rosberg,williams,DNF,16,3,1,19,1187.229825,1169.398325,-17.8315,0.260274,0.616904,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,jacques-laffite,Jacques Laffite,ligier,DNF,15,18,1,20,1179.759704,1175.14644,-4.613264,0.236842,0.605903,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,gerhard-berger,Gerhard Berger,arrows,DNF,12,17,1,21,990.676037,977.101485,-13.574552,0.164384,0.435875,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,pierluigi-martini,Pierluigi Martini,minardi,DNF,12,25,1,22,977.458509,964.490849,-12.96766,0.164384,0.423737,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,4,13,1,23,1128.910046,1104.811368,-24.098678,0.082192,0.564165,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,francois-hesnault,François Hesnault,brabham,DNF,3,19,1,24,955.610217,951.008198,-4.602019,0.039474,0.407635,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,philippe-alliot,Philippe Alliot,ram,DNF,3,20,1,25,955.696101,936.527641,-19.168461,0.020548,0.403917,50.0,26
+1985,2,1985-04-21,portugal,Grande Prémio de Portugal 1985,406,jonathan-palmer,Jonathan Palmer,zakspeed,DNF,2,23,1,26,996.925721,991.376475,-5.549246,0.0,0.44394,50.0,26

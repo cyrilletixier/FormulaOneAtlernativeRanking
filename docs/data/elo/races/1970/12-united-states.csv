@@ -1,18 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,emerson-fittipaldi,Emerson Fittipaldi,lotus,1,108,3,0,1,980.457007,1008.899069,28.442062,1.0,0.431159,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,pedro-rodriguez,Pedro Rodríguez,brm,2,108,4,0,2,1115.319212,1134.044064,18.724852,0.9375,0.563003,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,reine-wisell,Reine Wisell,lotus,3,108,9,0,3,1000.0,1021.242431,21.242431,0.875,0.450151,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,jacky-ickx,Jacky Ickx,ferrari,4,107,1,0,4,1202.438735,1210.811783,8.373048,0.8125,0.645039,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,chris-amon,Chris Amon,march,5,107,5,0,5,1123.172009,1132.142582,8.970573,0.75,0.570589,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,derek-bell,Derek Bell,surtees,6,107,13,0,6,1000.0,1011.867431,11.867431,0.6875,0.450151,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,denny-hulme,Denny Hulme,mclaren,7,106,11,0,7,1285.747114,1281.136954,-4.610159,0.625,0.717203,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,henri-pescarolo,Henri Pescarolo,matra,8,105,12,0,8,1016.336141,1021.155184,4.819043,0.5625,0.466119,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,jo-siffert,Jo Siffert,march,9,105,23,0,9,965.996263,970.135858,4.139595,0.5,0.417208,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,jack-brabham,Jack Brabham,brabham,10,105,16,0,10,1221.516572,1210.281301,-11.235271,0.4375,0.662205,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,ronnie-peterson,Ronnie Peterson,march,11,104,15,0,11,975.465569,972.898954,-2.566615,0.375,0.426332,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,rolf-stommelen,Rolf Stommelen,brabham,12,104,19,0,12,1024.990141,1016.885062,-8.105079,0.3125,0.474602,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,clay-regazzoni,Clay Regazzoni,ferrari,13,101,6,0,13,1104.23391,1089.121392,-15.112518,0.25,0.55225,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,peter-gethin,Peter Gethin,mclaren,14,100,21,0,14,1001.372659,988.173142,-13.199517,0.1875,0.45149,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,andrea-de-adamich,Andrea de Adamich,mclaren,DNQ,,,2,15,913.850702,898.579309,-15.271393,0.0625,0.367928,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,pete-lovely,Pete Lovely,lotus,DNQ,,,2,16,945.941516,929.164336,-16.77718,0.0625,0.398044,50.0,17
-1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,peter-westbury,Peter Westbury,brm,DNQ,,,2,17,1006.530162,986.82886,-19.701302,0.0625,0.456526,50.0,17
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,emerson-fittipaldi,Emerson Fittipaldi,lotus,1,108,3,0,1,992.809332,1021.458178,28.648846,1.0,0.427023,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,pedro-rodriguez,Pedro Rodríguez,brm,2,108,4,0,2,1168.058804,1185.674504,17.6157,0.945946,0.593632,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,reine-wisell,Reine Wisell,lotus,3,108,9,0,3,1000.0,1022.904067,22.904067,0.891892,0.433811,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,jacky-ickx,Jacky Ickx,ferrari,4,107,1,0,4,1251.354773,1259.822177,8.467405,0.837838,0.66849,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,chris-amon,Chris Amon,march,5,107,5,0,5,1194.65192,1202.935717,8.283797,0.783784,0.618108,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,derek-bell,Derek Bell,surtees,6,107,13,0,6,965.158669,1026.76679,61.608121,0.72973,0.401153,187.5,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,denny-hulme,Denny Hulme,mclaren,7,106,11,0,7,1315.618419,1313.311799,-2.30662,0.675676,0.721808,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,henri-pescarolo,Henri Pescarolo,matra,8,105,12,0,8,1126.881447,1130.214689,3.333242,0.621622,0.554957,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,jo-siffert,Jo Siffert,march,9,105,23,0,9,1027.415149,1032.80058,5.385431,0.567568,0.459859,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,jack-brabham,Jack Brabham,brabham,10,105,16,0,10,1219.493306,1213.143259,-6.350047,0.513514,0.640514,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,ronnie-peterson,Ronnie Peterson,march,11,104,15,0,11,997.19891,998.613685,1.414775,0.459459,0.431164,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,rolf-stommelen,Rolf Stommelen,brabham,12,104,19,0,12,1033.272093,1030.269802,-3.00229,0.405405,0.465451,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,clay-regazzoni,Clay Regazzoni,ferrari,13,101,6,0,13,1109.74624,1100.380666,-9.365573,0.351351,0.538663,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,peter-gethin,Peter Gethin,mclaren,14,100,21,0,14,1010.94479,1003.60063,-7.34416,0.297297,0.44418,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,jackie-stewart,Jackie Stewart,tyrrell,DNF,82,2,1,15,1315.255893,1309.753865,-5.502028,0.272727,0.71289,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,graham-hill,Graham Hill,lotus,DNF,72,10,1,16,1200.088954,1195.60748,-4.481475,0.25974,0.618258,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,francois-cevert,François Cevert,march,DNF,62,17,1,17,1075.024029,1067.754246,-7.269783,0.246753,0.505234,112.5,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,tim-schenken,Tim Schenken,de-tomaso,DNF,61,20,1,18,991.582127,989.144765,-2.437362,0.233766,0.428755,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,jo-bonnier,Jo Bonnier,mclaren,DNF,50,24,1,19,967.134574,958.416362,-8.718212,0.220779,0.406768,187.5,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,DNF,27,18,1,20,1159.486007,1154.804509,-4.681498,0.207792,0.582312,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,gus-hutchison,Gus Hutchison,brabham,DNF,21,22,1,21,1000.0,996.980198,-3.019802,0.194805,0.436389,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,jackie-oliver,Jackie Oliver,brm,DNF,14,7,1,22,942.774179,940.232019,-2.54216,0.181818,0.385191,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,george-eaton,George Eaton,brm,DNF,10,14,1,23,968.583345,965.592958,-2.990388,0.168831,0.408062,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,john-surtees,John Surtees,surtees,DNF,6,8,1,24,1172.699646,1167.221196,-5.478449,0.155844,0.59412,50.0,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,andrea-de-adamich,Andrea de Adamich,mclaren,DNQ,,,2,25,845.944857,824.764546,-21.180312,0.054054,0.296115,87.5,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,pete-lovely,Pete Lovely,lotus,DNQ,,,2,26,902.091135,854.972457,-47.118678,0.054054,0.344015,162.5,27
+1970,12,1970-10-04,united-states,1970 United States Grand Prix,196,peter-westbury,Peter Westbury,brm,DNQ,,,2,27,1007.352203,930.008654,-77.343549,0.054054,0.440772,200.0,27

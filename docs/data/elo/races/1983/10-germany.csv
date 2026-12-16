@@ -1,18 +1,30 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,rene-arnoux,René Arnoux,ferrari,1,45,2,0,1,1213.687649,1234.09095,20.403301,1.0,0.591934,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,2,45,3,0,2,1026.517728,1052.600906,26.083178,0.9375,0.415836,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,riccardo-patrese,Riccardo Patrese,brabham,3,45,8,0,3,1124.874226,1143.19527,18.321045,0.875,0.508579,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,alain-prost,Alain Prost,renault,4,45,5,0,4,1294.85785,1302.257041,7.39919,0.8125,0.664516,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,john-watson,John Watson,mclaren,5,44,23,0,5,1270.040759,1275.398149,5.35739,0.75,0.642852,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,jacques-laffite,Jacques Laffite,williams,6,44,15,0,6,1350.364859,1349.195812,-1.169047,0.6875,0.710881,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,marc-surer,Marc Surer,arrows,7,44,20,0,7,1092.888599,1100.227008,7.338409,0.625,0.478232,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,jean-pierre-jarier,Jean-Pierre Jarier,ligier,8,44,19,0,8,1004.558154,1012.904375,8.34622,0.5625,0.395576,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,thierry-boutsen,Thierry Boutsen,arrows,9,44,14,0,9,1006.90886,1012.022267,5.113407,0.5,0.397732,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,keke-rosberg,Keke Rosberg,williams,10,44,12,0,10,1188.384787,1181.836698,-6.548089,0.4375,0.568462,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,johnny-cecotto,Johnny Cecotto,theodore,11,44,22,0,11,983.754957,983.672863,-0.082094,0.375,0.376642,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,danny-sullivan,Danny Sullivan,tyrrell,12,43,21,0,12,1007.781953,1003.480275,-4.301678,0.3125,0.398534,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,nelson-piquet,Nelson Piquet,brabham,13,42,4,0,13,1309.528242,1288.174971,-21.353271,0.25,0.677065,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,niki-lauda,Niki Lauda,mclaren,DSQ,38,18,2,14,1277.738858,1254.632458,-23.1064,0.1875,0.649628,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,corrado-fabi,Corrado Fabi,osella,DNQ,,,2,15,925.564685,912.420031,-13.144654,0.0625,0.325393,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,kenny-acheson,Kenny Acheson,ram,DNQ,,,2,16,982.744335,967.082869,-15.661466,0.0625,0.375729,50.0,17
-1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNQ,,,2,17,922.0703,909.074859,-12.995441,0.0625,0.322409,50.0,17
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,rene-arnoux,René Arnoux,ferrari,1,45,2,0,1,1207.036664,1226.711268,19.674604,1.0,0.606508,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,2,45,3,0,2,1029.651683,1054.989581,25.337898,0.947368,0.44061,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,riccardo-patrese,Riccardo Patrese,brabham,3,45,8,0,3,1098.066477,1117.553348,19.486871,0.894737,0.504999,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,alain-prost,Alain Prost,renault,4,45,5,0,4,1297.504282,1305.332996,7.828714,0.842105,0.685531,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,john-watson,John Watson,mclaren,5,44,23,0,5,1266.090569,1272.620473,6.529904,0.789474,0.658876,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,jacques-laffite,Jacques Laffite,williams,6,44,15,0,6,1310.419049,1312.450708,2.031659,0.736842,0.696209,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,marc-surer,Marc Surer,arrows,7,44,20,0,7,1116.781248,1124.858668,8.077419,0.684211,0.522662,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,jean-pierre-jarier,Jean-Pierre Jarier,ligier,8,44,19,0,8,1003.983963,1014.723846,10.739883,0.631579,0.416781,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,thierry-boutsen,Thierry Boutsen,arrows,9,44,14,0,9,1013.506922,1021.174825,7.667903,0.578947,0.425589,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,keke-rosberg,Keke Rosberg,williams,10,44,12,0,10,1203.445929,1199.599519,-3.846409,0.526316,0.603244,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,johnny-cecotto,Johnny Cecotto,theodore,11,44,22,0,11,985.001148,988.717337,3.71619,0.473684,0.39936,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,danny-sullivan,Danny Sullivan,tyrrell,12,43,21,0,12,1008.929485,1008.914603,-0.014882,0.421053,0.42135,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,nelson-piquet,Nelson Piquet,brabham,13,42,4,0,13,1294.440929,1278.713311,-15.727618,0.368421,0.682973,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,eddie-cheever,Eddie Cheever,renault,DNF,38,6,1,14,1080.537929,1078.699035,-1.838893,0.341772,0.488884,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNF,34,26,1,15,694.637028,697.740705,3.103677,0.329114,0.187232,87.5,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,raul-boesel,Raul Boesel,ligier,DNF,27,25,1,16,960.132633,959.319086,-0.813546,0.316456,0.381539,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,mauro-baldi,Mauro Baldi,alfa-romeo,DNF,24,7,1,17,1004.141253,1002.687707,-1.453546,0.303797,0.420081,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,bruno-giacomelli,Bruno Giacomelli,toleman,DNF,19,10,1,18,1042.714076,1040.670528,-2.043548,0.291139,0.454623,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,derek-warwick,Derek Warwick,toleman,DNF,17,9,1,19,889.599162,889.046881,-0.552282,0.278481,0.322664,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,patrick-tambay,Patrick Tambay,ferrari,DNF,11,1,1,20,1247.409809,1242.68864,-4.721169,0.259494,0.637187,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,stefan-johansson,Stefan Johansson,spirit,DNF,11,13,1,21,969.435631,963.337358,-6.098273,0.259494,0.38959,187.5,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,elio-de-angelis,Elio de Angelis,lotus,DNF,10,11,1,22,1177.463843,1173.265258,-4.198584,0.240506,0.576393,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,michele-alboreto,Michele Alboreto,tyrrell,DNF,4,16,1,23,1127.512149,1123.71618,-3.795969,0.227848,0.531526,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,nigel-mansell,Nigel Mansell,lotus,DNF,1,17,1,24,1089.609496,1086.085305,-3.524192,0.21519,0.497125,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,roberto-guerrero,Roberto Guerrero,theodore,DNF,0,24,1,25,890.436236,888.926172,-1.510064,0.202532,0.323337,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,niki-lauda,Niki Lauda,mclaren,DSQ,38,18,2,26,1175.675828,1154.682789,-20.993039,0.157895,0.577756,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,corrado-fabi,Corrado Fabi,osella,DNQ,,,2,27,917.802757,903.453636,-14.349121,0.052632,0.339614,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,kenny-acheson,Kenny Acheson,ram,DNQ,,,2,28,981.789044,964.598994,-17.19005,0.052632,0.396433,50.0,29
+1983,10,1983-08-07,germany,Grosser Preis von Deutschland 1983,383,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNQ,,,2,29,902.768605,889.062536,-13.706069,0.052632,0.326753,50.0,29

@@ -1,10 +1,17 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,graham-hill,Graham Hill,lotus,1,80,4,0,1,1345.273033,1358.597905,13.324872,1.0,0.733503,50.0,9
-1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,piers-courage,Piers Courage,brabham,2,80,9,0,2,983.400304,1007.946445,24.546141,0.875,0.384077,50.0,9
-1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,jo-siffert,Jo Siffert,lotus,3,80,5,0,3,993.348417,1011.158612,17.810195,0.75,0.393796,50.0,9
-1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,richard-attwood,Richard Attwood,lotus,4,80,10,0,4,988.474457,1000.273121,11.798664,0.625,0.389027,50.0,9
-1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,bruce-mclaren,Bruce McLaren,mclaren,5,79,11,0,5,1163.477143,1160.259905,-3.217238,0.5,0.564345,50.0,9
-1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,denny-hulme,Denny Hulme,mclaren,6,78,12,0,6,1258.187983,1244.134906,-14.053077,0.375,0.656062,50.0,9
-1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,vic-elford,Vic Elford,cooper,7,74,16,0,7,990.674557,983.615666,-7.058891,0.25,0.391178,50.0,9
-1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,jack-brabham,Jack Brabham,brabham,DNF,9,8,1,8,1214.763167,1190.27523,-24.487937,0.125,0.614759,50.0,9
-1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,jackie-oliver,Jackie Oliver,brm,DNF,0,13,1,9,972.243712,953.580983,-18.662729,0.0,0.373255,50.0,9
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,graham-hill,Graham Hill,lotus,1,80,4,0,1,1309.863769,1325.952263,16.088494,1.0,0.67823,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,piers-courage,Piers Courage,brabham,2,80,9,0,2,1046.102186,1069.943724,23.841538,0.897436,0.420605,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,jo-siffert,Jo Siffert,lotus,3,80,5,0,3,1060.756486,1078.74633,17.989844,0.794872,0.435075,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,richard-attwood,Richard Attwood,lotus,4,80,10,0,4,1054.275789,1107.004472,52.728683,0.692308,0.428664,200.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,bruce-mclaren,Bruce McLaren,mclaren,5,79,11,0,5,1166.41921,1168.870618,2.451408,0.589744,0.540715,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,denny-hulme,Denny Hulme,mclaren,6,78,12,0,6,1321.500684,1311.427016,-10.073668,0.487179,0.688653,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,vic-elford,Vic Elford,cooper,7,74,16,0,7,1003.897604,1004.149751,0.252147,0.384615,0.379572,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,jacky-ickx,Jacky Ickx,brabham,DNF,48,7,1,8,1161.478337,1158.979653,-2.498684,0.333333,0.533228,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,jackie-stewart,Jackie Stewart,matra,DNF,22,1,1,9,1259.228867,1255.323215,-3.905652,0.309524,0.621976,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,DNF,20,3,1,10,1076.696995,1074.588219,-2.108776,0.285714,0.454416,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,chris-amon,Chris Amon,ferrari,DNF,16,2,1,11,1142.912536,1139.736595,-3.175941,0.261905,0.51598,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,pedro-rodriguez,Pedro Rodríguez,brm,DNF,15,14,1,12,1144.584535,1140.942722,-3.641812,0.22619,0.517535,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,silvio-moser,Silvio Moser,brabham,DNF,15,15,1,13,885.169876,882.057788,-3.112088,0.22619,0.288432,200.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,jack-brabham,Jack Brabham,brabham,DNF,9,8,1,14,1201.360574,1178.361656,-22.998918,0.115385,0.575363,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,john-surtees,John Surtees,brm,DNF,9,6,1,15,1259.268153,1253.278736,-5.989417,0.142857,0.622011,50.0,16
+1969,3,1969-05-18,monaco,Grand Prix de Monaco 1969,176,jackie-oliver,Jackie Oliver,brm,DNF,0,13,1,16,960.480795,943.545953,-16.934842,0.0,0.338697,50.0,16

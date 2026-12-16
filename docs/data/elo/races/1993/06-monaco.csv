@@ -1,19 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,ayrton-senna,Ayrton Senna,mclaren,1,78,3,0,1,1550.983569,1559.170502,8.186933,1.0,0.836261,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,damon-hill,Damon Hill,williams,2,78,4,0,2,966.813178,995.169707,28.356529,0.941176,0.374046,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,jean-alesi,Jean Alesi,ferrari,3,78,5,0,3,1226.237605,1240.025699,13.788094,0.882353,0.606591,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,alain-prost,Alain Prost,williams,4,77,1,0,4,1556.738724,1555.948792,-0.789932,0.823529,0.839328,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,christian-fittipaldi,Christian Fittipaldi,minardi,5,76,17,0,5,1028.072587,1044.867753,16.795166,0.764706,0.428803,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,martin-brundle,Martin Brundle,ligier,6,76,13,0,6,1201.475799,1207.512343,6.036545,0.705882,0.585151,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,alex-zanardi,Alex Zanardi,lotus,7,76,20,0,7,998.743225,1010.976652,12.233426,0.647059,0.40239,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,michael-andretti,Michael Andretti,mclaren,8,76,9,0,8,976.207948,986.503118,10.29517,0.588235,0.382332,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,rubens-barrichello,Rubens Barrichello,jordan,9,76,16,0,9,991.993234,998.645952,6.652718,0.529412,0.396357,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,andrea-de-cesaris,Andrea de Cesaris,tyrrell,10,76,19,0,10,1153.684039,1150.072777,-3.611262,0.470588,0.542813,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,fabrizio-barbazza,Fabrizio Barbazza,minardi,11,75,25,0,11,897.085967,901.954109,4.868142,0.411765,0.314402,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,philippe-alliot,Philippe Alliot,larrousse,12,75,15,0,12,1027.103122,1023.35392,-3.749202,0.352941,0.427925,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,karl-wendlinger,Karl Wendlinger,sauber,13,74,8,0,13,1009.526563,1003.629114,-5.897448,0.294118,0.412067,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,gerhard-berger,Gerhard Berger,ferrari,14,70,7,0,14,1409.964589,1384.237828,-25.726761,0.235294,0.749829,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,aguri-suzuki,Aguri Suzuki,footwork,DNF,46,18,1,15,992.98089,981.942475,-11.038415,0.176471,0.397239,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,jj-lehto,JJ Lehto,sauber,DNF,23,11,1,16,1069.685812,1052.236681,-17.449131,0.117647,0.46663,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,mark-blundell,Mark Blundell,ligier,DNF,3,21,1,17,1041.696654,1022.58003,-19.116624,0.058824,0.441156,50.0,18
-1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,luca-badoer,Luca Badoer,lola,DNQ,,,2,18,992.353531,972.519584,-19.833946,0.0,0.396679,50.0,18
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,ayrton-senna,Ayrton Senna,mclaren,1,78,3,0,1,1507.658834,1516.916213,9.257379,1.0,0.814852,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,damon-hill,Damon Hill,williams,2,78,4,0,2,965.963144,995.046507,29.083363,0.947368,0.365701,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,jean-alesi,Jean Alesi,ferrari,3,78,5,0,3,1200.447979,1216.163878,15.715899,0.894737,0.580419,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,alain-prost,Alain Prost,williams,4,77,1,0,4,1483.57731,1489.339839,5.762529,0.842105,0.800196,137.5,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,christian-fittipaldi,Christian Fittipaldi,minardi,5,76,17,0,5,1037.801184,1055.744569,17.943385,0.789474,0.430606,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,martin-brundle,Martin Brundle,ligier,6,76,13,0,6,1206.430957,1213.983642,7.552685,0.736842,0.585788,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,alex-zanardi,Alex Zanardi,lotus,7,76,20,0,7,979.565029,1010.208779,30.643751,0.684211,0.377773,100.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,michael-andretti,Michael Andretti,mclaren,8,76,9,0,8,978.659959,991.390605,12.730646,0.631579,0.376966,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,rubens-barrichello,Rubens Barrichello,jordan,9,76,16,0,9,996.52046,1005.818741,9.29828,0.578947,0.392982,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,andrea-de-cesaris,Andrea de Cesaris,tyrrell,10,76,19,0,10,1131.274358,1131.730659,0.456301,0.526316,0.51719,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,fabrizio-barbazza,Fabrizio Barbazza,minardi,11,75,25,0,11,967.352354,982.031274,14.67892,0.473684,0.366928,137.5,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,philippe-alliot,Philippe Alliot,larrousse,12,75,15,0,12,1091.701492,1083.529497,-8.171995,0.421053,0.480485,137.5,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,karl-wendlinger,Karl Wendlinger,sauber,13,74,8,0,13,1010.795504,1008.921188,-1.874316,0.368421,0.405907,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,gerhard-berger,Gerhard Berger,ferrari,14,70,7,0,14,1367.302391,1347.099695,-20.202695,0.315789,0.719843,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,johnny-herbert,Johnny Herbert,lotus,DNF,61,14,1,15,1086.275356,1083.959853,-2.315503,0.291139,0.476379,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,riccardo-patrese,Riccardo Patrese,benetton,DNF,53,6,1,16,1361.795199,1356.432859,-5.36234,0.278481,0.707468,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,erik-comas,Érik Comas,larrousse,DNF,51,10,1,17,1077.812442,1075.274938,-2.537503,0.265823,0.468823,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,aguri-suzuki,Aguri Suzuki,footwork,DNF,46,18,1,18,1003.426394,994.649499,-8.776894,0.223684,0.399222,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,derek-warwick,Derek Warwick,footwork,DNF,43,12,1,19,1117.248766,1106.884436,-10.36433,0.202532,0.504039,137.5,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,michael-schumacher,Michael Schumacher,benetton,DNF,32,2,1,20,1259.197613,1253.731792,-5.465822,0.189873,0.627139,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,ukyo-katayama,Ukyo Katayama,tyrrell,DNF,31,22,1,21,955.825435,953.512814,-2.312622,0.177215,0.362225,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,michele-alboreto,Michele Alboreto,lola,DNF,28,24,1,22,1064.813362,1061.154945,-3.658416,0.164557,0.45723,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,jj-lehto,JJ Lehto,sauber,DNF,23,11,1,23,1089.006264,1071.028184,-17.97808,0.118421,0.477983,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,thierry-boutsen,Thierry Boutsen,jordan,DNF,12,23,1,24,1177.846635,1172.141325,-5.70531,0.101266,0.557691,50.0,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,mark-blundell,Mark Blundell,ligier,DNF,3,21,1,25,1085.26911,1027.260425,-58.008685,0.052632,0.474513,137.5,26
+1993,6,1993-05-23,monaco,Grand Prix de Monaco 1993,538,luca-badoer,Luca Badoer,lola,DNQ,,,2,26,994.106997,974.566653,-19.540344,0.0,0.390807,50.0,26

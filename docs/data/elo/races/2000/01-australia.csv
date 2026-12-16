@@ -1,12 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,michael-schumacher,Michael Schumacher,ferrari,1,58,3,0,1,1437.088362,1448.297633,11.209272,1.0,0.775815,50.0,11
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,rubens-barrichello,Rubens Barrichello,ferrari,2,58,4,0,2,1141.950371,1161.179042,19.22867,0.9,0.515427,50.0,11
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,ralf-schumacher,Ralf Schumacher,williams,3,58,11,0,3,1186.01811,1198.108083,12.089973,0.8,0.558201,50.0,11
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,jacques-villeneuve,Jacques Villeneuve,bar,4,58,8,0,4,1163.722126,1171.89082,8.168694,0.7,0.536626,50.0,11
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,giancarlo-fisichella,Giancarlo Fisichella,benetton,5,58,9,0,5,1089.538549,1096.327977,6.789429,0.6,0.464211,50.0,11
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,ricardo-zonta,Ricardo Zonta,bar,6,58,16,0,6,959.59129,967.552838,7.961548,0.5,0.340769,50.0,11
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,alexander-wurz,Alexander Wurz,benetton,7,58,14,0,7,1048.50234,1047.284266,-1.218075,0.4,0.424361,50.0,11
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,marc-gene,Marc Gené,minardi,8,57,18,0,8,949.487697,947.906113,-1.581584,0.3,0.331632,50.0,11
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,nick-heidfeld,Nick Heidfeld,prost,9,56,15,0,9,1000.0,991.093254,-8.906746,0.2,0.378135,50.0,11
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,eddie-irvine,Eddie Irvine,jaguar,DNF,6,7,1,10,1382.412836,1350.719762,-31.693074,0.1,0.733861,50.0,11
-2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,mika-salo,Mika Salo,sauber,DSQ,58,10,2,11,1065.655812,1043.607705,-22.048107,0.0,0.440962,50.0,11
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,michael-schumacher,Michael Schumacher,ferrari,1,58,3,0,1,1420.434236,1432.109553,11.675318,1.0,0.766494,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,rubens-barrichello,Rubens Barrichello,ferrari,2,58,4,0,2,1119.497471,1140.377982,20.88051,0.921569,0.503958,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,ralf-schumacher,Ralf Schumacher,williams,3,58,11,0,3,1183.323543,1197.242073,13.91853,0.843137,0.564767,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,jacques-villeneuve,Jacques Villeneuve,bar,4,58,8,0,4,1136.980569,1149.180397,12.199828,0.764706,0.520709,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,giancarlo-fisichella,Giancarlo Fisichella,benetton,5,58,9,0,5,1100.045752,1110.09481,10.049058,0.686275,0.485293,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,ricardo-zonta,Ricardo Zonta,bar,6,58,16,0,6,958.91072,971.662998,12.752278,0.607843,0.352798,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,alexander-wurz,Alexander Wurz,benetton,7,58,14,0,7,1061.140782,1065.209509,4.068726,0.529412,0.448037,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,marc-gene,Marc Gené,minardi,8,57,18,0,8,962.383483,967.136141,4.752658,0.45098,0.355927,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,nick-heidfeld,Nick Heidfeld,prost,9,56,15,0,9,1000.0,999.108215,-0.891785,0.372549,0.390385,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,jenson-button,Jenson Button,williams,DNF,46,21,1,10,1000.0,999.210736,-0.789264,0.333333,0.396474,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,pedro-diniz,Pedro Diniz,sauber,DNF,41,19,1,11,904.230891,904.219314,-0.011576,0.314815,0.315741,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,gaston-mazzacane,Gastón Mazzacane,minardi,DNF,40,22,1,12,1000.0,998.747773,-1.252227,0.296296,0.396474,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,DNF,39,5,1,13,1303.330894,1298.506063,-4.82483,0.277778,0.663764,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,jarno-trulli,Jarno Trulli,jordan,DNF,35,6,1,14,1004.093274,1002.333167,-1.760106,0.259259,0.400068,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,jean-alesi,Jean Alesi,prost,DNF,27,PL,1,15,1136.394097,1132.915496,-3.478601,0.240741,0.519029,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,mika-hakkinen,Mika Häkkinen,mclaren,DNF,18,1,1,16,1393.508598,1387.126665,-6.381933,0.222222,0.732777,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,jos-verstappen,Jos Verstappen,arrows,DNF,16,13,1,17,939.36841,932.327791,-7.04062,0.203704,0.344516,200.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,david-coulthard,David Coulthard,mclaren,DNF,11,2,1,18,1322.459889,1316.286147,-6.173742,0.185185,0.679085,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,eddie-irvine,Eddie Irvine,jaguar,DNF,6,7,1,19,1377.124621,1345.823629,-31.300992,0.107843,0.733863,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,pedro-de-la-rosa,Pedro de la Rosa,arrows,DNF,6,12,1,20,948.465954,945.684565,-2.78139,0.12963,0.352141,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,johnny-herbert,Johnny Herbert,jaguar,DNF,1,20,1,21,1076.846351,1071.95849,-4.887861,0.074074,0.465103,50.0,22
+2000,1,2000-03-12,australia,2000 Qantas Australian Grand Prix,647,mika-salo,Mika Salo,sauber,DSQ,58,10,2,22,1052.633032,1030.63657,-21.996462,0.0,0.439929,50.0,22

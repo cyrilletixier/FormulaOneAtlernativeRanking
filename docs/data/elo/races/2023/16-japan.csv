@@ -1,16 +1,21 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,max-verstappen,Max Verstappen,red-bull,1,53,1,0,1,1784.372682,1790.705659,6.332977,1.0,0.87334,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,lando-norris,Lando Norris,mclaren,2,53,3,0,2,1327.784427,1345.666883,17.882455,0.928571,0.570922,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,oscar-piastri,Oscar Piastri,mclaren,3,53,2,0,3,1066.607205,1091.771423,25.164218,0.857143,0.353858,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,charles-leclerc,Charles Leclerc,ferrari,4,53,4,0,4,1493.037037,1497.338604,4.301567,0.785714,0.699683,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,lewis-hamilton,Lewis Hamilton,mercedes,5,53,7,0,5,1650.498412,1646.043977,-4.454434,0.714286,0.803374,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,6,53,6,0,6,1431.960612,1431.402647,-0.557965,0.642857,0.654016,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,george-russell,George Russell,mercedes,7,53,8,0,7,1337.971817,1337.579583,-0.392235,0.571429,0.579273,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,fernando-alonso,Fernando Alonso,aston-martin,8,53,10,0,8,1374.231941,1368.799627,-5.432314,0.5,0.608646,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,esteban-ocon,Esteban Ocon,alpine,9,53,14,0,9,1250.977677,1247.056648,-3.921029,0.428571,0.506992,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,pierre-gasly,Pierre Gasly,alpine,10,53,12,0,10,1162.945399,1159.151974,-3.793426,0.357143,0.433011,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,liam-lawson,Liam Lawson,alphatauri,11,52,11,0,11,1015.845927,1014.43577,-1.410157,0.285714,0.313917,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,yuki-tsunoda,Yuki Tsunoda,alphatauri,12,52,9,0,12,956.504761,953.744999,-2.759762,0.214286,0.269481,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,guanyu-zhou,Guanyu Zhou,alfa-romeo,13,52,19,0,13,975.938633,968.894872,-7.04376,0.142857,0.283732,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,nico-hulkenberg,Nico Hülkenberg,haas,14,52,18,0,14,1021.276595,1008.942356,-12.334239,0.071429,0.318113,50.0,15
-2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,kevin-magnussen,Kevin Magnussen,haas,15,52,15,0,15,902.548514,890.966618,-11.581896,0.0,0.231638,50.0,15
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,max-verstappen,Max Verstappen,red-bull,1,53,1,0,1,1759.85347,1766.216447,6.362977,1.0,0.87274,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,lando-norris,Lando Norris,mclaren,2,53,3,0,2,1313.970653,1331.675153,17.704501,0.934426,0.580336,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,oscar-piastri,Oscar Piastri,mclaren,3,53,2,0,3,1059.245042,1084.297538,25.052496,0.868852,0.367803,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,charles-leclerc,Charles Leclerc,ferrari,4,53,4,0,4,1458.982446,1464.483761,5.501314,0.803279,0.693252,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,lewis-hamilton,Lewis Hamilton,mercedes,5,53,7,0,5,1636.662767,1633.071397,-3.591371,0.737705,0.809532,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,carlos-sainz-jr,Carlos Sainz Jr.,ferrari,6,53,6,0,6,1412.430374,1413.114739,0.684366,0.672131,0.658444,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,george-russell,George Russell,mercedes,7,53,8,0,7,1318.671809,1319.790794,1.118985,0.606557,0.584178,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,fernando-alonso,Fernando Alonso,aston-martin,8,53,10,0,8,1358.366658,1354.605371,-3.761287,0.540984,0.616209,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,esteban-ocon,Esteban Ocon,alpine,9,53,14,0,9,1218.784249,1217.501835,-1.282415,0.47541,0.501058,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,pierre-gasly,Pierre Gasly,alpine,10,53,12,0,10,1149.025959,1147.405873,-1.620086,0.409836,0.442238,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,liam-lawson,Liam Lawson,alphatauri,11,52,11,0,11,1015.585618,1016.157177,0.571559,0.344262,0.332831,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,yuki-tsunoda,Yuki Tsunoda,alphatauri,12,52,9,0,12,949.438653,949.263519,-0.175134,0.278689,0.282191,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,guanyu-zhou,Guanyu Zhou,alfa-romeo,13,52,19,0,13,968.224813,964.06834,-4.156473,0.213115,0.296244,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,nico-hulkenberg,Nico Hülkenberg,haas,14,52,18,0,14,941.577902,935.135161,-6.442741,0.147541,0.276396,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,kevin-magnussen,Kevin Magnussen,haas,15,52,15,0,15,909.372347,900.810336,-8.56201,0.081967,0.253207,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,alexander-albon,Alexander Albon,williams,DNF,26,13,1,16,1065.785381,1061.82821,-3.957171,0.0625,0.379074,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,logan-sargeant,Logan Sargeant,williams,DNF,22,20,1,17,929.015293,926.124321,-2.890972,0.046875,0.278153,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,lance-stroll,Lance Stroll,aston-martin,DNF,20,17,1,18,1105.652476,1100.913478,-4.738998,0.03125,0.41037,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,sergio-perez,Sergio Pérez,red-bull,DNF,15,5,1,19,1528.488823,1519.550035,-8.938788,0.015625,0.730728,50.0,20
+2023,16,2023-09-24,japan,Formula 1 Lenovo Japanese Grand Prix 2023,1095,valtteri-bottas,Valtteri Bottas,alfa-romeo,DNF,7,16,1,20,1152.253456,1146.659298,-5.594158,0.0,0.447533,50.0,20

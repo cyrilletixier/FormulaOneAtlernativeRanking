@@ -1,11 +1,15 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,1,35,2,0,1,1025.122933,1049.324105,24.201172,1.0,0.515977,50.0,10
-1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,luigi-fagioli,Luigi Fagioli,alfa-romeo,2,35,3,0,2,1032.293192,1050.557642,18.26445,0.888889,0.5236,50.0,10
-1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,louis-rosier,Louis Rosier,talbot-lago,3,35,8,0,3,1017.740858,1031.223657,13.4828,0.777778,0.508122,50.0,10
-1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,nino-farina,Nino Farina,alfa-romeo,4,35,1,0,4,1039.921973,1046.670262,6.748289,0.666667,0.531701,50.0,10
-1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,alberto-ascari,Alberto Ascari,ferrari,5,34,7,0,5,1022.345155,1024.471858,2.126703,0.555556,0.513021,50.0,10
-1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,luigi-villoresi,Luigi Villoresi,ferrari,6,33,4,0,6,1000.0,997.76034,-2.23966,0.444444,0.489238,50.0,10
-1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,pierre-levegh,Pierre Levegh,talbot-lago,7,33,10,0,7,1000.0,992.204785,-7.795215,0.333333,0.489238,50.0,10
-1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,johnny-claes,Johnny Claes,talbot-lago,8,32,14,0,8,980.142129,967.846663,-12.295466,0.222222,0.468132,50.0,10
-1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,geoffrey-crossley,Geoffrey Crossley,alta,9,30,12,0,9,1000.0,981.093674,-18.906326,0.111111,0.489238,50.0,10
-1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,toni-branca,Toni Branca,maserati,10,29,11,0,10,983.536968,959.950221,-23.586747,0.0,0.471735,50.0,10
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,1,35,2,0,1,1018.358565,1042.857565,24.499,1.0,0.51002,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,luigi-fagioli,Luigi Fagioli,alfa-romeo,2,35,3,0,2,1032.778765,1051.518476,18.739712,0.9,0.525206,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,louis-rosier,Louis Rosier,talbot-lago,3,35,8,0,3,1020.147555,1034.552292,14.404736,0.8,0.511905,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,nino-farina,Nino Farina,alfa-romeo,4,35,1,0,4,1039.505064,1047.891192,8.386129,0.7,0.532277,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,alberto-ascari,Alberto Ascari,ferrari,5,34,7,0,5,1016.833968,1021.413309,4.579341,0.6,0.508413,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,luigi-villoresi,Luigi Villoresi,ferrari,6,33,4,0,6,996.627749,997.272047,0.644298,0.5,0.487114,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,pierre-levegh,Pierre Levegh,talbot-lago,7,33,10,0,7,1000.0,995.466614,-4.533386,0.4,0.490668,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,johnny-claes,Johnny Claes,talbot-lago,8,32,14,0,8,989.726966,980.734685,-8.992281,0.3,0.479846,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,geoffrey-crossley,Geoffrey Crossley,alta,9,30,12,0,9,995.507812,981.211109,-14.296703,0.2,0.485934,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,toni-branca,Toni Branca,maserati,10,29,11,0,10,987.476067,968.602257,-18.873811,0.1,0.477476,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,eugene-chaboud,Eugène Chaboud,talbot-lago,DNF,22,13,1,11,1000.0,994.730608,-5.269392,0.069767,0.491319,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,raymond-sommer,Raymond Sommer,talbot-lago,DNF,20,5,1,12,1012.38732,1006.67539,-5.71193,0.046512,0.503466,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,philippe-etancelin,Philippe Étancelin,talbot-lago,DNF,15,6,1,13,999.806269,993.957856,-5.848413,0.023256,0.491129,50.0,14
+1950,5,1950-06-18,belgium,1950 Belgian Grand Prix,5,yves-giraud-cabantous,Yves Giraud-Cabantous,talbot-lago,DNF,2,9,1,14,989.593882,983.579864,-6.014018,0.0,0.481121,50.0,14

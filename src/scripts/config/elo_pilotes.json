@@ -6,12 +6,12 @@
     "ALL"
   ],
   "exclude_mechanical_dnf": true,
-  "mechanical_dnf_weight": 0.0,
+  "mechanical_dnf_weight": 0.25,
   "mechanical_dnf_weight_by_laps": false,
-  "absence_min_days": 0,
-  "absence_decay_per_year": 0.0,
-  "return_k_boost": 1.0,
-  "return_k_races": 0,
+  "absence_min_days": 240,
+  "absence_decay_per_year": 0.15,
+  "return_k_boost": 4.0,
+  "return_k_races": 12,
   "bottom_tier_statuses": [
     "DSQ",
     "DNS",

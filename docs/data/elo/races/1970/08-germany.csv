@@ -1,14 +1,26 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,jochen-rindt,Jochen Rindt,lotus,1,50,2,0,1,1207.829477,1224.886926,17.057449,1.0,0.658851,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,jacky-ickx,Jacky Ickx,ferrari,2,50,1,0,2,1148.803645,1164.436871,15.633225,0.916667,0.604002,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,denny-hulme,Denny Hulme,mclaren,3,50,16,0,3,1273.572176,1279.435701,5.863525,0.833333,0.716063,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,emerson-fittipaldi,Emerson Fittipaldi,lotus,4,50,13,0,4,1003.335429,1017.757542,14.422112,0.75,0.461558,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,rolf-stommelen,Rolf Stommelen,brabham,5,49,11,0,5,977.063919,988.60911,11.545191,0.666667,0.435763,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,henri-pescarolo,Henri Pescarolo,matra,6,49,5,0,6,1024.536685,1029.578919,5.042235,0.583333,0.482489,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,francois-cevert,François Cevert,march,7,49,14,0,7,1007.533392,1009.248575,1.715183,0.5,0.465696,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,jo-siffert,Jo Siffert,march,8,47,4,0,8,964.459898,964.11956,-0.340338,0.416667,0.423473,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,john-surtees,John Surtees,surtees,9,46,15,0,9,1208.241771,1191.947254,-16.294517,0.333333,0.659224,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,andrea-de-adamich,Andrea de Adamich,mclaren,DNQ,,,2,10,920.864489,908.034628,-12.829861,0.125,0.381597,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,brian-redman,Brian Redman,de-tomaso,DNQ,,,2,11,953.097119,938.724327,-14.372792,0.125,0.412456,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,hubert-hahne,Hubert Hahne,march,DNQ,,,2,12,992.554147,976.256769,-16.297378,0.125,0.450948,50.0,13
-1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,silvio-moser,Silvio Moser,bellasi,DNQ,,,2,13,884.731005,873.586972,-11.144033,0.125,0.347881,50.0,13
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,jochen-rindt,Jochen Rindt,lotus,1,50,2,0,1,1194.844839,1213.420733,18.575894,1.0,0.628482,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,jacky-ickx,Jacky Ickx,ferrari,2,50,1,0,2,1202.650409,1217.543329,14.892919,0.933333,0.635475,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,denny-hulme,Denny Hulme,mclaren,3,50,16,0,3,1316.876197,1323.632843,6.756646,0.866667,0.731534,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,emerson-fittipaldi,Emerson Fittipaldi,lotus,4,50,13,0,4,1007.808014,1025.146062,17.338049,0.8,0.453239,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,rolf-stommelen,Rolf Stommelen,brabham,5,49,11,0,5,984.738896,999.827872,15.088976,0.733333,0.431554,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,henri-pescarolo,Henri Pescarolo,matra,6,49,5,0,6,1148.690461,1156.726465,8.036004,0.666667,0.586307,100.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,francois-cevert,François Cevert,march,7,49,14,0,7,1043.517975,1061.869201,18.351227,0.6,0.487069,162.5,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,jo-siffert,Jo Siffert,march,8,47,4,0,8,1028.034875,1031.082816,3.047941,0.533333,0.472375,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,john-surtees,John Surtees,surtees,9,46,15,0,9,1180.669825,1173.219571,-7.450254,0.466667,0.615672,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,graham-hill,Graham Hill,lotus,DNF,37,20,1,10,1250.593112,1247.589125,-3.003987,0.428571,0.66889,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,chris-amon,Chris Amon,march,DNF,34,6,1,11,1180.015802,1177.554563,-2.461239,0.412698,0.609598,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,clay-regazzoni,Clay Regazzoni,ferrari,DNF,30,3,1,12,1039.938334,1038.843061,-1.095273,0.396825,0.484447,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,john-miles,John Miles,lotus,DNF,24,10,1,13,991.969847,991.215904,-0.753944,0.380952,0.441268,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,jackie-stewart,Jackie Stewart,march,DNF,20,7,1,14,1324.98762,1320.469755,-4.517865,0.365079,0.726509,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,mario-andretti,Mario Andretti,march,DNF,15,9,1,15,981.324412,980.292342,-1.032071,0.349206,0.431772,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,ronnie-peterson,Ronnie Peterson,march,DNF,11,19,1,16,1010.640602,1009.082113,-1.558489,0.333333,0.458012,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,pedro-rodriguez,Pedro Rodríguez,brm,DNF,7,8,1,17,1149.788178,1146.46686,-3.321318,0.31746,0.583166,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,jackie-oliver,Jackie Oliver,brm,DNF,5,18,1,18,938.7635,937.604397,-1.159104,0.301587,0.394316,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,jack-brabham,Jack Brabham,brabham,DNF,4,12,1,19,1257.829366,1252.867384,-4.961982,0.277778,0.674736,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,DNF,4,21,1,20,1142.516803,1138.779816,-3.736988,0.277778,0.576737,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,peter-gethin,Peter Gethin,mclaren,DNF,3,17,1,21,991.267323,988.933927,-2.333396,0.253968,0.44064,50.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,andrea-de-adamich,Andrea de Adamich,mclaren,DNQ,,,2,22,821.940634,796.095605,-25.845029,0.1,0.287964,137.5,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,brian-redman,Brian Redman,de-tomaso,DNQ,,,2,23,915.889969,865.575606,-50.314363,0.1,0.368343,187.5,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,hubert-hahne,Hubert Hahne,march,DNQ,,,2,24,952.696624,892.336814,-60.35981,0.1,0.401799,200.0,25
+1970,8,1970-08-02,germany,Grosser Preis von Deutschland 1970,192,silvio-moser,Silvio Moser,bellasi,DNQ,,,2,25,801.353111,771.333758,-30.019353,0.1,0.271539,175.0,25

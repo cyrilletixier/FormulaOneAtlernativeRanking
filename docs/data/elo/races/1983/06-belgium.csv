@@ -1,19 +1,29 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,alain-prost,Alain Prost,renault,1,40,1,0,1,1268.087521,1285.165611,17.078089,1.0,0.658438,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,patrick-tambay,Patrick Tambay,ferrari,2,40,2,0,2,1144.789104,1164.513414,19.72431,0.941176,0.54669,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,eddie-cheever,Eddie Cheever,renault,3,40,8,0,3,1081.033437,1100.819529,19.786092,0.882353,0.486631,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,nelson-piquet,Nelson Piquet,brabham,4,40,4,0,4,1282.830844,1290.453543,7.6227,0.823529,0.671075,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,keke-rosberg,Keke Rosberg,williams,5,40,9,0,5,1155.99402,1166.370938,10.376919,0.764706,0.557168,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,jacques-laffite,Jacques Laffite,williams,6,40,11,0,6,1368.859624,1367.131021,-1.728604,0.705882,0.740454,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,derek-warwick,Derek Warwick,toleman,7,40,22,0,7,874.265794,891.57732,17.311526,0.647059,0.300828,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,bruno-giacomelli,Bruno Giacomelli,toleman,8,40,16,0,8,1029.236159,1036.74882,7.512661,0.588235,0.437982,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,elio-de-angelis,Elio de Angelis,lotus,9,39,13,0,9,1213.671021,1209.628686,-4.042335,0.529412,0.610258,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,johnny-cecotto,Johnny Cecotto,theodore,10,39,25,0,10,997.98165,1001.059081,3.077431,0.470588,0.40904,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,marc-surer,Marc Surer,arrows,11,39,10,0,11,1128.096842,1122.134141,-5.962701,0.411765,0.531019,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,danny-sullivan,Danny Sullivan,tyrrell,12,39,23,0,12,1030.557562,1026.243894,-4.313667,0.352941,0.439215,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,raul-boesel,Raul Boesel,ligier,13,39,26,0,13,961.025047,956.956833,-4.068214,0.294118,0.375482,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,michele-alboreto,Michele Alboreto,tyrrell,14,38,17,0,14,1112.050433,1098.019983,-14.030449,0.235294,0.515903,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,jean-pierre-jarier,Jean-Pierre Jarier,ligier,DNF,8,21,1,15,1011.775048,998.040014,-13.735034,0.147059,0.421759,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,john-watson,John Watson,mclaren,DNF,8,20,1,16,1293.038062,1266.40565,-26.632413,0.147059,0.679707,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,eliseo-salazar,Eliseo Salazar,ram,DNQ,,,2,17,865.56058,852.344583,-13.215997,0.029412,0.293732,50.0,18
-1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,18,902.784385,888.024072,-14.760314,0.029412,0.324618,50.0,18
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,alain-prost,Alain Prost,renault,1,40,1,0,1,1265.111461,1281.785723,16.674262,1.0,0.666515,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,patrick-tambay,Patrick Tambay,ferrari,2,40,2,0,2,1211.972629,1228.393199,16.420569,0.948718,0.620307,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,eddie-cheever,Eddie Cheever,renault,3,40,8,0,3,1045.587768,1067.108881,21.521112,0.897436,0.467014,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,nelson-piquet,Nelson Piquet,brabham,4,40,4,0,4,1269.167862,1277.978226,8.810363,0.846154,0.669947,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,keke-rosberg,Keke Rosberg,williams,5,40,9,0,5,1168.556142,1179.24298,10.686838,0.794872,0.581135,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,jacques-laffite,Jacques Laffite,williams,6,40,11,0,6,1321.987655,1323.507757,1.520102,0.74359,0.713188,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,derek-warwick,Derek Warwick,toleman,7,40,22,0,7,874.035402,892.903301,18.8679,0.692308,0.31495,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,bruno-giacomelli,Bruno Giacomelli,toleman,8,40,16,0,8,1035.030737,1044.221012,9.190275,0.641026,0.45722,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,elio-de-angelis,Elio de Angelis,lotus,9,39,13,0,9,1195.061461,1194.289833,-0.771628,0.589744,0.605176,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,johnny-cecotto,Johnny Cecotto,theodore,10,39,25,0,10,1001.791258,1007.384007,5.59275,0.538462,0.426607,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,marc-surer,Marc Surer,arrows,11,39,10,0,11,1146.439771,1142.757344,-3.682427,0.487179,0.560828,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,danny-sullivan,Danny Sullivan,tyrrell,12,39,23,0,12,1030.974925,1030.096538,-0.878386,0.435897,0.453465,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,raul-boesel,Raul Boesel,ligier,13,39,26,0,13,958.741256,958.586962,-0.154294,0.384615,0.387701,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,michele-alboreto,Michele Alboreto,tyrrell,14,38,17,0,14,1117.351716,1107.324482,-10.027234,0.333333,0.533878,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,niki-lauda,Niki Lauda,mclaren,DNF,33,15,1,15,1191.365651,1187.747746,-3.617905,0.308642,0.598074,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,nigel-mansell,Nigel Mansell,lotus,DNF,30,19,1,16,1062.80822,1060.466123,-2.342098,0.296296,0.483664,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,DNF,25,3,1,17,1023.136727,1021.083437,-2.05329,0.283951,0.448214,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,roberto-guerrero,Roberto Guerrero,theodore,DNF,23,14,1,18,894.892485,894.056197,-0.836288,0.271605,0.338508,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,rene-arnoux,René Arnoux,ferrari,DNF,22,5,1,19,1184.436546,1180.276749,-4.159797,0.259259,0.592043,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,corrado-fabi,Corrado Fabi,osella,DNF,19,24,1,20,954.476139,952.70999,-1.766149,0.246914,0.388206,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,18,7,1,21,905.73841,904.328677,-1.409733,0.234568,0.347347,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,jean-pierre-jarier,Jean-Pierre Jarier,ligier,DNF,8,21,1,22,1015.162829,1001.552451,-13.610378,0.166667,0.438874,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,john-watson,John Watson,mclaren,DNF,8,20,1,23,1281.037619,1255.375841,-25.661778,0.166667,0.679902,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,thierry-boutsen,Thierry Boutsen,arrows,DNF,4,18,1,24,1000.0,996.196363,-3.803637,0.123457,0.427748,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,mauro-baldi,Mauro Baldi,alfa-romeo,DNF,3,12,1,25,993.006104,989.124946,-3.881158,0.111111,0.421604,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,riccardo-patrese,Riccardo Patrese,brabham,DNF,0,6,1,26,1113.907691,1108.52303,-5.384661,0.098765,0.529538,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,eliseo-salazar,Eliseo Salazar,ram,DNQ,,,2,27,876.508399,861.941206,-14.567193,0.025641,0.316985,50.0,28
+1983,6,1983-05-22,belgium,1983 Belgian Grand Prix,379,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,28,743.016572,716.75144,-26.265132,0.025641,0.21666,137.5,28

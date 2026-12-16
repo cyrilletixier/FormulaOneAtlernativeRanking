@@ -1,18 +1,29 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,alain-prost,Alain Prost,mclaren,1,60,2,0,1,1352.508133,1364.766912,12.258779,1.0,0.754824,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,rene-arnoux,René Arnoux,ferrari,2,60,6,0,2,1283.676762,1295.515466,11.838704,0.9375,0.700726,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,elio-de-angelis,Elio de Angelis,lotus,3,59,11,0,3,1210.24589,1222.12751,11.88162,0.875,0.637368,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,derek-warwick,Derek Warwick,renault,4,59,4,0,4,1024.201549,1041.735663,17.534114,0.8125,0.461818,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,thierry-boutsen,Thierry Boutsen,arrows,5,59,20,0,5,1013.430726,1028.355285,14.924559,0.75,0.451509,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,andrea-de-cesaris,Andrea de Cesaris,ligier,6,58,12,0,6,1078.803334,1087.463841,8.660506,0.6875,0.51429,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,eddie-cheever,Eddie Cheever,alfa-romeo,7,58,8,0,7,1166.882538,1168.243623,1.361085,0.625,0.597778,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,mauro-baldi,Mauro Baldi,spirit,8,58,22,0,8,1004.522296,1010.497007,5.974711,0.5625,0.443006,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,jonathan-palmer,Jonathan Palmer,ram,9,57,23,0,9,993.452338,996.828553,3.376215,0.5,0.432476,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,johnny-cecotto,Johnny Cecotto,toleman,NC,52,19,1,10,944.697575,947.234251,2.536676,0.4375,0.386766,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,nigel-mansell,Nigel Mansell,lotus,DNF,2,18,1,11,1082.98353,1075.818301,-7.165229,0.375,0.518305,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,francois-hesnault,François Hesnault,ligier,DNF,0,17,1,12,992.676692,985.152214,-7.524478,0.28125,0.43174,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,patrick-tambay,Patrick Tambay,renault,DNF,0,14,1,13,1200.465181,1183.099706,-17.365475,0.28125,0.628559,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,ayrton-senna,Ayrton Senna,toleman,DNQ,,,2,14,1021.284011,1006.14538,-15.138632,0.15625,0.459023,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,15,854.039679,846.53548,-7.504199,0.15625,0.306334,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,martin-brundle,Martin Brundle,tyrrell,DSQ,,,2,16,945.750661,927.926184,-17.824477,0.03125,0.38774,50.0,17
-1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,stefan-bellof,Stefan Bellof,tyrrell,DSQ,,,2,17,945.750661,927.926184,-17.824477,0.03125,0.38774,50.0,17
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,alain-prost,Alain Prost,mclaren,1,60,2,0,1,1333.385253,1346.426901,13.041648,1.0,0.739167,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,rene-arnoux,René Arnoux,ferrari,2,60,6,0,2,1265.606233,1278.690544,13.084311,0.946667,0.68498,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,elio-de-angelis,Elio de Angelis,lotus,3,59,11,0,3,1175.926598,1190.273219,14.346621,0.893333,0.606401,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,derek-warwick,Derek Warwick,renault,4,59,4,0,4,1027.616362,1046.247601,18.631239,0.84,0.467375,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,thierry-boutsen,Thierry Boutsen,arrows,5,59,20,0,5,1035.72167,1051.303578,15.581908,0.786667,0.475029,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,andrea-de-cesaris,Andrea de Cesaris,ligier,6,58,12,0,6,1083.170856,1093.840637,10.669781,0.733333,0.519938,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,eddie-cheever,Eddie Cheever,alfa-romeo,7,58,8,0,7,1129.011399,1134.857535,5.846135,0.68,0.563077,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,mauro-baldi,Mauro Baldi,spirit,8,58,22,0,8,1013.953779,1022.561792,8.608013,0.626667,0.454506,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,jonathan-palmer,Jonathan Palmer,ram,9,57,23,0,9,1005.28525,1011.633526,6.348275,0.573333,0.446368,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,philippe-alliot,Philippe Alliot,ram,DNF,53,21,1,10,980.301324,981.706818,1.405494,0.538462,0.426022,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,johnny-cecotto,Johnny Cecotto,toleman,NC,52,19,1,11,946.69891,952.422548,5.723639,0.506667,0.392194,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,nelson-piquet,Nelson Piquet,brabham,DNF,48,1,1,12,1292.492188,1289.60256,-2.889629,0.467949,0.699119,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,teo-fabi,Teo Fabi,brabham,DNF,48,9,1,13,911.199156,915.351291,4.152135,0.467949,0.365742,162.5,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,jo-gartner,Jo Gartner,osella,DNF,46,24,1,14,1000.0,1000.063089,0.063089,0.448718,0.443671,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,marc-surer,Marc Surer,arrows,DNF,40,16,1,15,1114.978089,1113.57668,-1.401409,0.435897,0.54801,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,31,7,1,16,883.31748,884.326099,1.008619,0.423077,0.342387,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,michele-alboreto,Michele Alboreto,ferrari,DNF,23,13,1,17,1122.892582,1121.081444,-1.811138,0.410256,0.555147,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,niki-lauda,Niki Lauda,mclaren,DNF,15,5,1,18,1160.004592,1157.618862,-2.385729,0.397436,0.588294,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,jacques-laffite,Jacques Laffite,williams,DNF,11,15,1,19,1196.875225,1193.926527,-2.948698,0.384615,0.620511,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,6,10,1,20,1152.475835,1149.853022,-2.622813,0.371795,0.58162,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,keke-rosberg,Keke Rosberg,williams,DNF,2,3,1,21,1218.30637,1214.487854,-3.818516,0.333333,0.638815,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,nigel-mansell,Nigel Mansell,lotus,DNF,2,18,1,22,1088.041203,1078.147402,-9.893801,0.326667,0.524543,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,francois-hesnault,François Hesnault,ligier,DNF,0,17,1,23,994.837607,985.007996,-9.829612,0.24,0.436592,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,patrick-tambay,Patrick Tambay,renault,DNF,0,14,1,24,1239.252656,1218.122351,-21.130304,0.24,0.662606,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,ayrton-senna,Ayrton Senna,toleman,DNQ,,,2,25,1024.21448,1007.672804,-16.541676,0.133333,0.464167,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,26,710.805524,707.256704,-3.548819,0.133333,0.20431,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,martin-brundle,Martin Brundle,tyrrell,DSQ,,,2,27,943.356076,925.231435,-18.124641,0.026667,0.389159,50.0,28
+1984,4,1984-05-06,san-marino,Gran Premio di San Marino 1984,392,stefan-bellof,Stefan Bellof,tyrrell,DSQ,,,2,28,943.356076,925.231435,-18.124641,0.026667,0.389159,50.0,28

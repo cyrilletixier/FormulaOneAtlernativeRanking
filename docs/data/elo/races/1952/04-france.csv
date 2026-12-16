@@ -1,14 +1,22 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,alberto-ascari,Alberto Ascari,ferrari,1,77,1,0,1,1119.171825,1138.760734,19.588909,1.0,0.608222,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,nino-farina,Nino Farina,ferrari,2,76,2,0,2,1126.879327,1141.922022,15.042694,0.916667,0.615813,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,piero-taruffi,Piero Taruffi,ferrari,3,75,3,0,3,1036.42054,1051.859966,15.439426,0.833333,0.524545,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,robert-manzon,Robert Manzon,gordini,4,74,5,0,4,1015.955698,1028.280386,12.324687,0.75,0.503506,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,maurice-trintignant,Maurice Trintignant,gordini,5,72,6,0,5,967.357418,978.010143,10.652725,0.666667,0.453612,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,peter-collins,Peter Collins,hwm,6,70,8,0,6,1000.0,1004.812088,4.812088,0.583333,0.487092,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,jean-behra,Jean Behra,gordini,7,70,4,0,7,993.260504,994.252342,0.991838,0.5,0.480163,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,philippe-etancelin,Philippe Étancelin,maserati,8,70,18,0,8,988.366797,985.443321,-2.923476,0.416667,0.475136,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,lance-macklin,Lance Macklin,hwm,9,70,14,0,9,996.124339,988.635672,-7.488668,0.333333,0.483107,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,yves-giraud-cabantous,Yves Giraud-Cabantous,hwm,10,68,10,0,10,927.336925,919.183782,-8.153143,0.25,0.413063,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,peter-hirt,Peter Hirt,ferrari,11,,,0,11,991.797226,974.114241,-17.682985,0.125,0.47866,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,rudi-fischer,Rudi Fischer,ferrari,11,66,17,0,12,1002.818421,984.568906,-18.249515,0.125,0.48999,50.0,13
-1952,4,1952-07-06,france,Grand Prix de France 1952,19,franco-comotti,Franco Comotti,ferrari,12,63,16,0,13,1000.0,975.645421,-24.354579,0.0,0.487092,50.0,13
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,alberto-ascari,Alberto Ascari,ferrari,1,77,1,0,1,1222.100062,1249.288349,27.188288,1.0,0.689277,87.5,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,nino-farina,Nino Farina,ferrari,2,76,2,0,2,1219.662445,1240.787173,21.124728,0.928571,0.687146,87.5,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,piero-taruffi,Piero Taruffi,ferrari,3,75,3,0,3,1096.30061,1128.376145,32.075535,0.857143,0.572027,112.5,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,robert-manzon,Robert Manzon,gordini,4,74,5,0,4,1046.371864,1079.246176,32.874312,0.785714,0.52272,125.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,maurice-trintignant,Maurice Trintignant,gordini,5,72,6,0,5,883.180223,931.48701,48.306787,0.714286,0.362964,137.5,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,peter-collins,Peter Collins,hwm,6,70,8,0,6,990.896221,999.665145,8.768924,0.642857,0.467479,50.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,jean-behra,Jean Behra,gordini,7,70,4,0,7,998.622928,1003.436284,4.813355,0.571429,0.475161,50.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,philippe-etancelin,Philippe Étancelin,maserati,8,70,18,0,8,966.719496,978.013258,11.293763,0.5,0.443531,200.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,lance-macklin,Lance Macklin,hwm,9,70,14,0,9,996.018718,993.818745,-2.199973,0.428571,0.472571,50.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,yves-giraud-cabantous,Yves Giraud-Cabantous,hwm,10,68,10,0,10,927.322833,917.751328,-9.571505,0.357143,0.405,200.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,peter-hirt,Peter Hirt,ferrari,11,,,0,11,998.056635,955.944502,-42.112133,0.25,0.474598,187.5,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,rudi-fischer,Rudi Fischer,ferrari,11,66,17,0,12,1076.797608,1020.009678,-56.78793,0.25,0.552869,187.5,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,franco-comotti,Franco Comotti,ferrari,12,63,16,0,13,997.220403,931.038602,-66.181801,0.142857,0.473766,200.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,birabongse-bhanudej,Birabongse Bhanudej,gordini,DNF,56,7,1,14,995.504888,981.089655,-14.415233,0.118644,0.473481,162.5,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,mike-hawthorn,Mike Hawthorn,cooper,DNF,51,15,1,15,1017.667884,1012.758714,-4.909171,0.101695,0.494429,50.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,DNF,34,12,1,16,1036.784774,1023.417189,-13.367585,0.084746,0.512508,125.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,peter-whitehead,Peter Whitehead,alta,DNF,26,13,1,17,925.481876,908.464653,-17.017223,0.067797,0.408141,200.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,louis-rosier,Louis Rosier,ferrari,DNF,17,9,1,18,985.848361,976.802461,-9.0459,0.050847,0.464374,87.5,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,johnny-claes,Johnny Claes,simca-gordini,DNF,15,20,1,19,874.267806,866.063911,-8.203895,0.033898,0.362054,100.0,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,harry-schell,Harry Schell,maserati,DNF,7,11,1,20,950.230963,930.821849,-19.409114,0.016949,0.43101,187.5,21
+1952,4,1952-07-06,france,Grand Prix de France 1952,19,piero-carini,Piero Carini,ferrari,DNF,2,19,1,21,1000.0,994.028437,-5.971563,0.0,0.477725,50.0,21

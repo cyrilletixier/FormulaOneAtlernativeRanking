@@ -1,15 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,michele-alboreto,Michele Alboreto,ferrari,1,67,8,0,1,1294.704466,1311.443876,16.73941,1.0,0.665212,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,alain-prost,Alain Prost,mclaren,2,67,3,0,2,1374.164914,1383.793004,9.62809,0.923077,0.730515,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,jacques-laffite,Jacques Laffite,ligier,3,67,13,0,3,1249.823453,1260.839444,11.015991,0.846154,0.625834,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,thierry-boutsen,Thierry Boutsen,arrows,4,67,15,0,4,1060.127242,1076.116235,15.988993,0.769231,0.449451,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,niki-lauda,Niki Lauda,mclaren,5,67,12,0,5,1357.775873,1356.512796,-1.263077,0.692308,0.717569,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,nigel-mansell,Nigel Mansell,williams,6,67,10,0,6,1116.698199,1122.335295,5.637096,0.615385,0.502643,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,gerhard-berger,Gerhard Berger,arrows,7,66,17,0,7,964.685019,973.502902,8.817883,0.538462,0.362104,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,stefan-bellof,Stefan Bellof,tyrrell,8,66,19,0,8,870.255961,879.229628,8.973668,0.461538,0.282065,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,stefan-johansson,Stefan Johansson,ferrari,9,66,2,0,9,1023.725405,1022.175401,-1.550004,0.384615,0.415615,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,martin-brundle,Martin Brundle,tyrrell,10,63,26,0,10,905.239173,905.085841,-0.153331,0.307692,0.310759,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,pierluigi-martini,Pierluigi Martini,minardi,11,62,27,0,11,928.323347,923.344815,-4.978532,0.230769,0.33034,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,keke-rosberg,Keke Rosberg,williams,12,61,4,0,12,1248.104977,1224.582447,-23.52253,0.153846,0.624297,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,patrick-tambay,Patrick Tambay,renault,DNF,19,16,1,13,1154.67015,1131.59852,-23.07163,0.076923,0.538356,50.0,14
-1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,andrea-de-cesaris,Andrea de Cesaris,ligier,DNS,,14,2,14,1055.623478,1033.361452,-22.262026,0.0,0.445241,50.0,14
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,michele-alboreto,Michele Alboreto,ferrari,1,67,8,0,1,1276.709595,1293.481195,16.7716,1.0,0.664568,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,alain-prost,Alain Prost,mclaren,2,67,3,0,2,1359.650655,1369.928407,10.277751,0.938462,0.732907,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,jacques-laffite,Jacques Laffite,ligier,3,67,13,0,3,1186.306876,1201.001118,14.694242,0.876923,0.583038,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,thierry-boutsen,Thierry Boutsen,arrows,4,67,15,0,4,1086.788428,1103.118374,16.329946,0.815385,0.488786,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,niki-lauda,Niki Lauda,mclaren,5,67,12,0,5,1269.976374,1274.732906,4.756532,0.753846,0.658716,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,nigel-mansell,Nigel Mansell,williams,6,67,10,0,6,1112.147673,1121.114442,8.966769,0.692308,0.512972,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,gerhard-berger,Gerhard Berger,arrows,7,66,17,0,7,974.766675,987.12239,12.355714,0.630769,0.383655,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,stefan-bellof,Stefan Bellof,tyrrell,8,66,19,0,8,872.783615,886.497611,13.713997,0.569231,0.294951,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,stefan-johansson,Stefan Johansson,ferrari,9,66,2,0,9,1030.513604,1034.129041,3.615437,0.507692,0.435384,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,martin-brundle,Martin Brundle,tyrrell,10,63,26,0,10,1008.373845,1011.524545,3.1507,0.446154,0.414647,100.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,pierluigi-martini,Pierluigi Martini,minardi,11,62,27,0,11,924.003239,926.317299,2.31406,0.384615,0.338334,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,keke-rosberg,Keke Rosberg,williams,12,61,4,0,12,1217.570919,1203.130684,-14.440235,0.323077,0.611882,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,eddie-cheever,Eddie Cheever,alfa-romeo,DNF,45,18,1,13,1038.164204,1036.276574,-1.88763,0.294118,0.445128,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,elio-de-angelis,Elio de Angelis,lotus,DNF,40,7,1,14,1297.879263,1292.939015,-4.940248,0.279412,0.674632,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,huub-rothengatter,Huub Rothengatter,osella,DNF,32,25,1,15,981.914664,975.398246,-6.516419,0.264706,0.395034,200.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,teo-fabi,Teo Fabi,toleman,DNF,29,1,1,16,1051.512885,1048.922888,-2.589997,0.25,0.4572,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,ayrton-senna,Ayrton Senna,lotus,DNF,27,5,1,17,1071.886647,1068.8815,-3.005146,0.235294,0.475706,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,derek-warwick,Derek Warwick,renault,DNF,25,20,1,18,1072.151152,1068.959173,-3.191979,0.220588,0.475947,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,nelson-piquet,Nelson Piquet,brabham,DNF,23,6,1,19,1274.974188,1269.349348,-5.62484,0.205882,0.65587,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,patrick-tambay,Patrick Tambay,renault,DNF,19,16,1,20,1172.456414,1151.643993,-20.812421,0.153846,0.570095,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,marc-surer,Marc Surer,brabham,DNF,15,11,1,21,1072.250152,1067.954105,-4.296046,0.132353,0.476037,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,francois-hesnault,François Hesnault,renault,DNF,8,23,1,22,934.427601,931.194962,-3.232638,0.095588,0.354199,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,manfred-winkelhock,Manfred Winkelhock,ram,DNF,8,22,1,23,873.505754,870.893559,-2.612195,0.095588,0.304564,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,philippe-alliot,Philippe Alliot,ram,DNF,8,21,1,24,893.472113,890.661417,-2.810696,0.095588,0.320444,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,8,9,1,25,1096.021766,1090.995383,-5.026383,0.095588,0.497699,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,jonathan-palmer,Jonathan Palmer,zakspeed,DNF,7,24,1,26,972.417059,968.318083,-4.098976,0.058824,0.386742,50.0,27
+1985,9,1985-08-04,germany,Grosser Preis von Deutschland 1985,413,andrea-de-cesaris,Andrea de Cesaris,ligier,DNS,,14,2,27,1058.620714,1035.522277,-23.098437,0.0,0.461969,50.0,27

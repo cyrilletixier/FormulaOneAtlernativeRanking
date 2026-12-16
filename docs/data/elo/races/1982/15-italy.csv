@@ -1,21 +1,31 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,rene-arnoux,René Arnoux,renault,1,52,6,0,1,1124.238887,1144.270068,20.031181,1.0,0.599376,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,patrick-tambay,Patrick Tambay,ferrari,2,52,3,0,2,1098.3939,1117.001137,18.607237,0.947368,0.575224,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,mario-andretti,Mario Andretti,ferrari,3,52,1,0,3,1249.801262,1259.076203,9.274941,0.894737,0.709238,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,john-watson,John Watson,mclaren,4,52,12,0,4,1287.821681,1292.963902,5.142222,0.842105,0.739261,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,michele-alboreto,Michele Alboreto,tyrrell,5,51,11,0,5,1104.32068,1114.754625,10.433945,0.789474,0.580795,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,eddie-cheever,Eddie Cheever,ligier,6,51,14,0,6,1030.222194,1041.553931,11.331737,0.736842,0.510207,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,nigel-mansell,Nigel Mansell,lotus,7,51,23,0,7,1096.891945,1102.412017,5.520072,0.684211,0.573809,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,keke-rosberg,Keke Rosberg,williams,8,50,7,0,8,1134.752394,1135.877035,1.12464,0.631579,0.609086,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,eliseo-salazar,Eliseo Salazar,ats-wheels,9,50,25,0,9,904.386131,913.805119,9.418988,0.578947,0.390568,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,10,50,9,0,10,1029.322578,1030.171244,0.848666,0.526316,0.509342,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,chico-serra,Chico Serra,fittipaldi,11,49,26,0,11,886.437454,891.417344,4.97989,0.473684,0.374086,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,mauro-baldi,Mauro Baldi,arrows,12,49,24,0,12,971.973163,970.31264,-1.660522,0.421053,0.454263,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,roberto-guerrero,Roberto Guerrero,ensign,NC,40,18,1,13,932.97647,930.535274,-2.441196,0.368421,0.417245,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,brian-henton,Brian Henton,tyrrell,DNF,0,20,1,14,917.809319,910.81554,-6.993779,0.263158,0.403033,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,derek-daly,Derek Daly,williams,DNF,0,13,1,15,1044.794165,1031.741863,-13.052302,0.263158,0.524204,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,derek-warwick,Derek Warwick,toleman,DNF,0,16,1,16,849.348874,845.465343,-3.883531,0.263158,0.340829,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNQ,,,2,17,951.545584,933.753032,-17.792552,0.078947,0.434798,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,raul-boesel,Raul Boesel,march,DNQ,,,2,18,942.325787,924.969971,-17.355816,0.078947,0.426064,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,rupert-keegan,Rupert Keegan,march,DNQ,,,2,19,882.915574,868.318945,-14.596629,0.078947,0.37088,50.0,20
-1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,tommy-byrne,Tommy Byrne,theodore,DNQ,,,2,20,975.557199,956.620006,-18.937192,0.078947,0.457691,50.0,20
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,rene-arnoux,René Arnoux,renault,1,52,6,0,1,1126.827246,1147.376956,20.54971,1.0,0.589006,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,patrick-tambay,Patrick Tambay,ferrari,2,52,3,0,2,1195.636425,1233.498114,37.861689,0.953488,0.650595,125.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,mario-andretti,Mario Andretti,ferrari,3,52,1,0,3,1214.685865,1226.685626,11.999761,0.906977,0.666982,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,john-watson,John Watson,mclaren,4,52,12,0,4,1284.363218,1291.194925,6.831707,0.860465,0.723831,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,michele-alboreto,Michele Alboreto,tyrrell,5,51,11,0,5,1112.261939,1124.180449,11.918511,0.813953,0.575583,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,eddie-cheever,Eddie Cheever,ligier,6,51,14,0,6,991.910962,1007.160643,15.249681,0.767442,0.462448,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,nigel-mansell,Nigel Mansell,lotus,7,51,23,0,7,1091.659371,1099.884341,8.22497,0.72093,0.556431,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,keke-rosberg,Keke Rosberg,williams,8,50,7,0,8,1147.735672,1151.05324,3.317568,0.674419,0.608067,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,eliseo-salazar,Eliseo Salazar,ats-wheels,9,50,25,0,9,917.482837,929.209429,11.726592,0.627907,0.393375,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,10,50,9,0,10,1028.365921,1032.593031,4.22711,0.581395,0.496853,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,chico-serra,Chico Serra,fittipaldi,11,49,26,0,11,889.486656,897.82267,8.336014,0.534884,0.368163,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,mauro-baldi,Mauro Baldi,arrows,12,49,24,0,12,975.640646,977.700877,2.060231,0.488372,0.447167,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,roberto-guerrero,Roberto Guerrero,ensign,NC,40,18,1,13,928.085488,930.025709,1.94022,0.44186,0.403056,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,elio-de-angelis,Elio de Angelis,lotus,DNF,34,17,1,14,1242.936343,1239.580216,-3.356127,0.41573,0.684221,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,DNF,32,8,1,15,1077.790457,1076.071826,-1.718631,0.404494,0.541985,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,marc-surer,Marc Surer,arrows,DNF,28,19,1,16,1099.50884,1097.404577,-2.104264,0.393258,0.5616,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,alain-prost,Alain Prost,renault,DNF,27,5,1,17,1211.708377,1208.247419,-3.460958,0.382022,0.658899,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,niki-lauda,Niki Lauda,mclaren,DNF,22,10,1,18,1219.47732,1215.796092,-3.681228,0.370787,0.665285,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,jean-pierre-jarier,Jean-Pierre Jarier,osella,DNF,10,15,1,19,1039.504868,1037.66012,-1.844748,0.359551,0.50713,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,nelson-piquet,Nelson Piquet,brabham,DNF,7,2,1,20,1237.937266,1233.78832,-4.148946,0.348315,0.68023,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,riccardo-patrese,Riccardo Patrese,brabham,DNF,6,4,1,21,1128.08433,1124.958814,-3.125517,0.337079,0.58712,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,jacques-laffite,Jacques Laffite,ligier,DNF,5,21,1,22,1314.417902,1309.261433,-5.156469,0.325843,0.73836,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,teo-fabi,Teo Fabi,toleman,DNF,2,22,1,23,901.575728,900.720028,-0.8557,0.314607,0.383063,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,brian-henton,Brian Henton,tyrrell,DNF,0,20,1,24,867.952908,862.122342,-5.830567,0.232558,0.349169,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,derek-daly,Derek Daly,williams,DNF,0,13,1,25,1058.062585,1043.445767,-14.616818,0.232558,0.524895,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,derek-warwick,Derek Warwick,toleman,DNF,0,16,1,26,851.595877,846.473581,-5.122296,0.232558,0.335004,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNQ,,,2,27,910.766964,894.891397,-15.875567,0.069767,0.387279,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,raul-boesel,Raul Boesel,march,DNQ,,,2,28,937.764932,920.65582,-17.109112,0.069767,0.41195,50.0,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,rupert-keegan,Rupert Keegan,march,DNQ,,,2,29,860.861424,816.4613,-44.400124,0.069767,0.342999,162.5,30
+1982,15,1982-09-12,italy,Gran Premio d'Italia 1982,372,tommy-byrne,Tommy Byrne,theodore,DNQ,,,2,30,974.803995,955.973183,-18.830812,0.069767,0.446384,50.0,30

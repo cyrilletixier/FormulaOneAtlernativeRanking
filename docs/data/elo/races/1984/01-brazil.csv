@@ -1,13 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,alain-prost,Alain Prost,mclaren,1,61,4,0,1,1329.424251,1343.446813,14.022563,1.0,0.719549,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,keke-rosberg,Keke Rosberg,williams,2,61,9,0,2,1181.704429,1197.958192,16.253763,0.909091,0.584016,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,elio-de-angelis,Elio de Angelis,lotus,3,61,1,0,3,1197.418777,1208.363506,10.944729,0.818182,0.599287,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,eddie-cheever,Eddie Cheever,alfa-romeo,4,60,12,0,4,1158.584531,1166.882538,8.298007,0.727273,0.561313,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,patrick-tambay,Patrick Tambay,renault,5,59,8,0,5,1200.851916,1202.539908,1.687992,0.636364,0.602604,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,thierry-boutsen,Thierry Boutsen,arrows,6,59,19,0,6,1007.596362,1014.302296,6.705934,0.545455,0.411336,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,marc-surer,Marc Surer,arrows,7,59,22,0,7,1088.996137,1087.123203,-1.872934,0.454545,0.492004,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,jonathan-palmer,Jonathan Palmer,ram,8,58,24,0,8,998.237668,996.307879,-1.92979,0.363636,0.402232,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,nigel-mansell,Nigel Mansell,lotus,DNF,35,5,1,9,1094.207908,1082.98353,-11.224378,0.272727,0.497215,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,manfred-winkelhock,Manfred Winkelhock,ats-wheels,EX,,,1,10,913.287359,906.250277,-7.037082,0.181818,0.32256,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,martin-brundle,Martin Brundle,tyrrell,DSQ,,,2,11,1000.0,982.075598,-17.924402,0.045455,0.403943,50.0,12
-1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,stefan-bellof,Stefan Bellof,tyrrell,DSQ,,,2,12,1000.0,982.075598,-17.924402,0.045455,0.403943,50.0,12
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,alain-prost,Alain Prost,mclaren,1,61,4,0,1,1315.444203,1329.904522,14.460319,1.0,0.710794,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,keke-rosberg,Keke Rosberg,williams,2,61,9,0,2,1196.252779,1212.608266,16.355486,0.932203,0.605094,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,elio-de-angelis,Elio de Angelis,lotus,3,61,1,0,3,1149.082302,1164.287748,15.205445,0.864407,0.560298,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,eddie-cheever,Eddie Cheever,alfa-romeo,4,60,12,0,4,1124.317931,1137.328127,13.010196,0.79661,0.536406,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,patrick-tambay,Patrick Tambay,renault,5,59,8,0,5,1239.290411,1243.494284,4.203873,0.728814,0.644736,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,thierry-boutsen,Thierry Boutsen,arrows,6,59,19,0,6,1024.554681,1035.621137,11.066455,0.661017,0.439688,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,marc-surer,Marc Surer,arrows,7,59,22,0,7,1112.716876,1116.119886,3.40301,0.59322,0.52516,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,jonathan-palmer,Jonathan Palmer,ram,8,58,24,0,8,1000.713708,1006.139534,5.425825,0.525424,0.416907,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,derek-warwick,Derek Warwick,renault,DNF,51,3,1,9,977.648866,978.694501,1.045635,0.483871,0.40022,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,andrea-de-cesaris,Andrea de Cesaris,ligier,DNF,42,14,1,10,1078.057751,1077.755965,-0.301786,0.467742,0.491885,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,41,11,1,11,1146.428669,1145.136918,-1.291751,0.451613,0.554953,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,niki-lauda,Niki Lauda,mclaren,DNF,38,6,1,12,1143.83744,1142.373731,-1.463708,0.435484,0.552581,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,nigel-mansell,Nigel Mansell,lotus,DNF,35,5,1,13,1101.082185,1094.88071,-6.201474,0.389831,0.51386,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,nelson-piquet,Nelson Piquet,brabham,DNF,32,7,1,14,1311.346191,1306.963871,-4.38232,0.346774,0.69736,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,teo-fabi,Teo Fabi,brabham,DNF,32,15,1,15,914.208562,914.291257,0.082694,0.346774,0.34512,200.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,rene-arnoux,René Arnoux,ferrari,DNF,30,10,1,16,1264.006887,1259.804908,-4.201979,0.322581,0.658739,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNF,28,20,1,17,713.599918,714.952566,1.352649,0.306452,0.19824,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,francois-hesnault,François Hesnault,ligier,DNF,25,18,1,18,1000.0,998.375497,-1.624503,0.290323,0.420283,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,philippe-alliot,Philippe Alliot,ram,DNF,24,23,1,19,1000.0,998.173884,-1.826116,0.274194,0.420283,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,johnny-cecotto,Johnny Cecotto,toleman,DNF,18,17,1,20,953.035526,951.530299,-1.505227,0.258065,0.378483,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,jacques-laffite,Jacques Laffite,williams,DNF,15,13,1,21,1209.937731,1205.310108,-4.627623,0.241935,0.612145,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,michele-alboreto,Michele Alboreto,ferrari,DNF,14,2,1,22,1112.037424,1108.318565,-3.718859,0.225806,0.523315,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,mauro-baldi,Mauro Baldi,spirit,DNF,12,21,1,23,1009.722493,1006.979829,-2.742664,0.209677,0.429091,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,ayrton-senna,Ayrton Senna,toleman,DNF,8,16,1,24,1000.0,997.16582,-2.83418,0.193548,0.420283,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,manfred-winkelhock,Manfred Winkelhock,ats-wheels,EX,,,1,25,893.253001,884.087638,-9.165363,0.135593,0.3189,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,martin-brundle,Martin Brundle,tyrrell,DSQ,,,2,26,1000.0,980.883445,-19.116555,0.033898,0.416229,50.0,27
+1984,1,1984-03-25,brazil,Grande Prêmio do Brasil 1984,389,stefan-bellof,Stefan Bellof,tyrrell,DSQ,,,2,27,1000.0,980.883445,-19.116555,0.033898,0.416229,50.0,27

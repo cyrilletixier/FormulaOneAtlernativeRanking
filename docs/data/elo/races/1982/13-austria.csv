@@ -1,19 +1,30 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,elio-de-angelis,Elio de Angelis,lotus,1,53,7,0,1,1220.9899,1238.778846,17.788946,1.0,0.644221,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,keke-rosberg,Keke Rosberg,williams,2,53,6,0,2,1090.115054,1111.036217,20.921163,0.941176,0.522753,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,jacques-laffite,Jacques Laffite,ligier,3,52,14,0,3,1354.027498,1360.489744,6.462246,0.882353,0.753108,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,patrick-tambay,Patrick Tambay,ferrari,4,52,4,0,4,1111.330529,1125.358217,14.027688,0.823529,0.542976,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,niki-lauda,Niki Lauda,mclaren,5,52,10,0,5,1319.458553,1321.358214,1.899661,0.764706,0.726713,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,mauro-baldi,Mauro Baldi,arrows,6,52,23,0,6,972.656796,987.404645,14.747849,0.705882,0.410925,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,chico-serra,Chico Serra,fittipaldi,7,51,20,0,7,881.951213,897.860388,15.909175,0.647059,0.328875,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,alain-prost,Alain Prost,renault,8,48,3,0,8,1201.0404,1199.132944,-1.907456,0.588235,0.626384,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,tommy-byrne,Tommy Byrne,theodore,DNF,28,26,1,9,985.858101,991.163059,5.304958,0.529412,0.423313,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,15,25,1,10,947.390039,951.545584,4.155545,0.470588,0.387477,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,roberto-guerrero,Roberto Guerrero,ensign,DNF,6,16,1,11,931.01301,932.97647,1.963459,0.411765,0.372496,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,michele-alboreto,Michele Alboreto,tyrrell,DNF,1,8,1,12,1103.984859,1094.83261,-9.152248,0.352941,0.535986,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,DNF,0,11,1,13,1035.734802,1023.964734,-11.770068,0.235294,0.470695,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,DNF,0,13,1,14,1086.925352,1072.704825,-14.220527,0.235294,0.519705,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,derek-daly,Derek Daly,williams,DNF,0,9,1,15,1050.03445,1037.580118,-12.454332,0.235294,0.484381,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,eliseo-salazar,Eliseo Salazar,ats-wheels,DNQ,,,2,16,918.679863,903.553948,-15.125916,0.058824,0.361342,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,jean-pierre-jarier,Jean-Pierre Jarier,osella,DNQ,,,2,17,1056.065761,1034.499044,-21.566717,0.058824,0.490158,50.0,18
-1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,raul-boesel,Raul Boesel,march,DNQ,,,2,18,959.309213,942.325787,-16.983426,0.058824,0.398492,50.0,18
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,elio-de-angelis,Elio de Angelis,lotus,1,53,7,0,1,1218.800046,1236.626682,17.826636,1.0,0.643467,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,keke-rosberg,Keke Rosberg,williams,2,53,6,0,2,1104.421026,1124.975106,20.55408,0.949367,0.538285,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,jacques-laffite,Jacques Laffite,ligier,3,52,14,0,3,1311.087192,1319.98345,8.896258,0.898734,0.720809,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,patrick-tambay,Patrick Tambay,ferrari,4,52,4,0,4,1266.30935,1290.870111,24.56076,0.848101,0.684363,150.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,niki-lauda,Niki Lauda,mclaren,5,52,10,0,5,1193.933116,1204.944747,11.011631,0.797468,0.621282,62.5,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,mauro-baldi,Mauro Baldi,arrows,6,52,23,0,6,975.578459,992.096675,16.518216,0.746835,0.416471,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,chico-serra,Chico Serra,fittipaldi,7,51,20,0,7,883.795605,901.908606,18.113001,0.696203,0.333943,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,alain-prost,Alain Prost,renault,8,48,3,0,8,1193.180416,1194.428727,1.248311,0.64557,0.620603,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,john-watson,John Watson,mclaren,DNF,44,18,1,9,1297.655335,1296.497017,-1.158319,0.609756,0.702422,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,brian-henton,Brian Henton,tyrrell,DNF,32,19,1,10,852.17204,855.713881,3.541841,0.597561,0.314214,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,nelson-piquet,Nelson Piquet,brabham,DNF,31,1,1,11,1227.395338,1226.64374,-0.751598,0.585366,0.645494,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,marc-surer,Marc Surer,arrows,DNF,28,21,1,12,1107.645411,1107.757402,0.111991,0.54878,0.539821,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,tommy-byrne,Tommy Byrne,theodore,DNF,28,26,1,13,984.94779,991.219544,6.271754,0.550633,0.425198,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,riccardo-patrese,Riccardo Patrese,brabham,DNF,27,2,1,14,1114.315512,1113.894364,-0.421148,0.512195,0.545887,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,eddie-cheever,Eddie Cheever,ligier,DNF,22,22,1,15,992.687529,993.501176,0.813647,0.5,0.434908,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,nigel-mansell,Nigel Mansell,lotus,DNF,17,12,1,16,1083.194205,1082.823007,-0.371198,0.487805,0.517501,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,rene-arnoux,René Arnoux,renault,DNF,16,5,1,17,1139.973013,1138.80458,-1.168433,0.47561,0.569084,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,15,25,1,18,907.17037,911.604843,4.434473,0.443038,0.354349,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,derek-warwick,Derek Warwick,toleman,DNF,7,15,1,19,851.893551,853.075374,1.181823,0.408537,0.313991,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,teo-fabi,Teo Fabi,toleman,DNF,7,17,1,20,902.13828,902.802413,0.664134,0.408537,0.355406,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,roberto-guerrero,Roberto Guerrero,ensign,DNF,6,16,1,21,930.920123,930.497072,-0.423052,0.367089,0.37555,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,michele-alboreto,Michele Alboreto,tyrrell,DNF,1,8,1,22,1113.916682,1102.06034,-11.856342,0.310127,0.547253,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,rupert-keegan,Rupert Keegan,march,DNF,1,24,1,23,882.42382,881.401679,-1.022142,0.317073,0.338879,187.5,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,DNF,0,11,1,24,1034.648256,1021.173266,-13.474989,0.202532,0.472031,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,DNF,0,13,1,25,1094.107698,1077.808266,-16.299433,0.202532,0.52852,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,derek-daly,Derek Daly,williams,DNF,0,9,1,26,1064.858317,1049.947975,-14.910342,0.202532,0.500738,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,eliseo-salazar,Eliseo Salazar,ats-wheels,DNQ,,,2,27,930.78181,914.542209,-16.239601,0.050633,0.375425,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,jean-pierre-jarier,Jean-Pierre Jarier,osella,DNQ,,,2,28,1064.399456,1041.915994,-22.483462,0.050633,0.500302,50.0,29
+1982,13,1982-08-15,austria,Grosser Preis von Österreich 1982,370,raul-boesel,Raul Boesel,march,DNQ,,,2,29,956.803231,939.378917,-17.424314,0.050633,0.399119,50.0,29

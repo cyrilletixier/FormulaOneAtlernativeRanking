@@ -1,24 +1,32 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,riccardo-patrese,Riccardo Patrese,brabham,1,76,2,0,1,1121.409458,1141.346411,19.936953,1.0,0.601261,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,didier-pironi,Didier Pironi,ferrari,2,75,5,0,2,1195.009229,1209.367435,14.358206,0.954545,0.667381,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,3,75,7,0,3,1012.790596,1033.338249,20.547653,0.909091,0.498138,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,nigel-mansell,Nigel Mansell,lotus,4,75,11,0,4,1088.270343,1102.93964,14.669298,0.863636,0.57025,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,elio-de-angelis,Elio de Angelis,lotus,5,75,15,0,5,1192.659528,1200.301447,7.641919,0.818182,0.665343,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,derek-daly,Derek Daly,williams,6,74,8,0,6,954.168012,970.702096,16.534083,0.772727,0.442046,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,alain-prost,Alain Prost,renault,7,73,4,0,7,1177.881164,1181.624553,3.743389,0.727273,0.652405,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,brian-henton,Brian Henton,tyrrell,8,72,17,0,8,824.677963,842.5571,17.879138,0.681818,0.324235,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,marc-surer,Marc Surer,arrows,9,70,19,0,9,1054.19277,1059.118281,4.925511,0.636364,0.537853,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,michele-alboreto,Michele Alboreto,tyrrell,10,69,9,0,10,1066.206767,1068.28625,2.079483,0.590909,0.549319,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,keke-rosberg,Keke Rosberg,williams,DNF,64,6,1,11,1011.411258,1013.843353,2.432095,0.545455,0.496813,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,rene-arnoux,René Arnoux,renault,DNF,14,1,1,12,1142.827918,1136.780585,-6.047333,0.5,0.620947,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,chico-serra,Chico Serra,fittipaldi,DNPQ,,,1,13,893.992108,892.884,-1.108108,0.363636,0.385799,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,emilio-de-villota,Emilio de Villota,march,DNPQ,,,1,14,898.350119,897.041941,-1.308178,0.363636,0.3898,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,raul-boesel,Raul Boesel,march,DNPQ,,,1,15,1017.064223,1010.133849,-6.930374,0.363636,0.502244,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,riccardo-paletti,Riccardo Paletti,osella,DNPQ,,,1,16,950.048372,946.323308,-3.725065,0.363636,0.438138,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,teo-fabi,Teo Fabi,toleman,DNPQ,,,1,17,936.192773,933.122302,-3.070472,0.363636,0.425046,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,derek-warwick,Derek Warwick,toleman,DNQ,,,2,18,847.681997,836.154257,-11.527741,0.113636,0.344191,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,jan-lammers,Jan Lammers,theodore,DNQ,,,2,19,837.461546,826.3803,-11.081246,0.113636,0.335261,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,jean-pierre-jarier,Jean-Pierre Jarier,osella,DNQ,,,2,20,1091.74231,1068.74783,-22.99448,0.113636,0.573526,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,jochen-mass,Jochen Mass,march,DNQ,,,2,21,1075.818515,1053.577311,-22.241204,0.113636,0.55846,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,mauro-baldi,Mauro Baldi,arrows,DNQ,,,2,22,973.288485,955.957325,-17.33116,0.113636,0.46026,50.0,23
-1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,roberto-guerrero,Roberto Guerrero,ensign,DNQ,,,2,23,974.360287,956.97792,-17.382368,0.113636,0.461284,50.0,23
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,riccardo-patrese,Riccardo Patrese,brabham,1,76,2,0,1,1124.771522,1145.19622,20.424698,1.0,0.591506,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,didier-pironi,Didier Pironi,ferrari,2,75,5,0,2,1191.978626,1207.315575,15.336949,0.958333,0.651594,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,3,75,7,0,3,1013.826572,1035.274608,21.448036,0.916667,0.487706,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,nigel-mansell,Nigel Mansell,lotus,4,75,11,0,4,1078.502728,1094.822492,16.319764,0.875,0.548605,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,elio-de-angelis,Elio de Angelis,lotus,5,75,15,0,5,1202.89207,1211.507944,8.615874,0.833333,0.661016,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,derek-daly,Derek Daly,williams,6,74,8,0,6,969.488584,986.76901,17.280426,0.791667,0.446058,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,alain-prost,Alain Prost,renault,7,73,4,0,7,1176.198888,1181.809417,5.610529,0.75,0.637789,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,brian-henton,Brian Henton,tyrrell,8,72,17,0,8,739.665606,762.565953,22.900348,0.708333,0.250326,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,marc-surer,Marc Surer,arrows,9,70,19,0,9,1065.512165,1072.024409,6.512244,0.666667,0.536422,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,michele-alboreto,Michele Alboreto,tyrrell,10,69,9,0,10,1074.011554,1078.041665,4.030112,0.625,0.544398,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,keke-rosberg,Keke Rosberg,williams,DNF,64,6,1,11,1025.879454,1030.092292,4.212838,0.583333,0.499077,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,niki-lauda,Niki Lauda,mclaren,DNF,56,12,1,12,1207.246765,1203.339371,-3.907394,0.555556,0.659753,150.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,nelson-piquet,Nelson Piquet,brabham,DNF,49,13,1,13,1249.271901,1247.418566,-1.853336,0.545455,0.693721,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,john-watson,John Watson,mclaren,DNF,35,10,1,14,1321.828724,1319.171936,-2.656788,0.535354,0.747897,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,31,14,1,15,965.447266,968.239071,2.791804,0.525253,0.444036,137.5,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,jacques-laffite,Jacques Laffite,ligier,DNF,29,18,1,16,1343.285958,1340.191305,-3.094652,0.515152,0.762724,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,eddie-cheever,Eddie Cheever,ligier,DNF,27,16,1,17,985.586616,986.120913,0.534296,0.505051,0.462307,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,eliseo-salazar,Eliseo Salazar,ats-wheels,DNF,22,20,1,18,962.283143,962.955291,0.672148,0.494949,0.441178,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,rene-arnoux,René Arnoux,renault,DNF,14,1,1,19,1144.0443,1137.028849,-7.01545,0.46875,0.609059,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,DNF,4,3,1,20,1077.854714,1076.578474,-1.276239,0.444444,0.546544,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,chico-serra,Chico Serra,fittipaldi,DNPQ,,,1,21,897.456827,895.122597,-2.334231,0.333333,0.380018,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,emilio-de-villota,Emilio de Villota,march,DNPQ,,,1,22,870.870938,866.530665,-4.340273,0.333333,0.356481,187.5,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,raul-boesel,Raul Boesel,march,DNPQ,,,1,23,1019.297405,1011.320759,-7.976646,0.333333,0.492866,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,riccardo-paletti,Riccardo Paletti,osella,DNPQ,,,1,24,944.826668,940.33595,-4.490717,0.333333,0.423148,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,teo-fabi,Teo Fabi,toleman,DNPQ,,,1,25,944.832037,940.341072,-4.490965,0.333333,0.423153,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,derek-warwick,Derek Warwick,toleman,DNQ,,,2,26,843.457508,832.024216,-11.433291,0.104167,0.332832,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,jan-lammers,Jan Lammers,theodore,DNQ,,,2,27,842.025376,799.378639,-42.646737,0.104167,0.331616,187.5,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,jean-pierre-jarier,Jean-Pierre Jarier,osella,DNQ,,,2,28,1117.932469,1093.879496,-24.052973,0.104167,0.585226,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,jochen-mass,Jochen Mass,march,DNQ,,,2,29,1151.104451,1074.414859,-76.689592,0.104167,0.615431,150.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,mauro-baldi,Mauro Baldi,arrows,DNQ,,,2,30,974.756994,957.416233,-17.34076,0.104167,0.450982,50.0,31
+1982,6,1982-05-23,monaco,Grand Prix de Monaco 1982,363,roberto-guerrero,Roberto Guerrero,ensign,DNQ,,,2,31,972.881612,955.628537,-17.253075,0.104167,0.449228,50.0,31

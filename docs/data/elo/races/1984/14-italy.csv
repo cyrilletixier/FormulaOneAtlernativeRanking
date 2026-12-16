@@ -1,14 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,niki-lauda,Niki Lauda,mclaren,1,51,4,0,1,1338.898504,1350.180723,11.28222,1.0,0.774356,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,michele-alboreto,Michele Alboreto,ferrari,2,51,11,0,2,1157.606041,1172.388013,14.781971,0.916667,0.621027,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,riccardo-patrese,Riccardo Patrese,alfa-romeo,3,50,9,0,3,1133.588107,1145.340033,11.751925,0.833333,0.598295,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,stefan-johansson,Stefan Johansson,toleman,4,49,17,0,4,908.463532,927.044125,18.580593,0.75,0.378388,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,jo-gartner,Jo Gartner,osella,5,49,24,0,5,985.309111,996.001159,10.692048,0.666667,0.452826,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,gerhard-berger,Gerhard Berger,ats-wheels,6,49,20,0,6,993.690001,999.802282,6.112281,0.583333,0.461088,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,piercarlo-ghinzani,Piercarlo Ghinzani,osella,7,48,22,0,7,915.466216,921.214486,5.74827,0.5,0.385035,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,huub-rothengatter,Huub Rothengatter,spirit,8,48,25,0,8,959.949367,959.385057,-0.56431,0.416667,0.427953,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,thierry-boutsen,Thierry Boutsen,arrows,NC,45,19,1,9,1025.914702,1017.933428,-7.981274,0.333333,0.492959,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,nigel-mansell,Nigel Mansell,lotus,DNF,13,7,1,10,1145.617085,1127.630535,-17.98655,0.25,0.609731,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,francois-hesnault,François Hesnault,ligier,DNF,7,18,1,11,977.753425,963.817116,-13.936309,0.166667,0.445393,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,pierluigi-martini,Pierluigi Martini,toleman,DNQ,,,2,12,1000.0,980.800763,-19.199237,0.083333,0.467318,50.0,13
-1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNS,,21,2,13,916.094479,896.812851,-19.281628,0.0,0.385633,50.0,13
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,niki-lauda,Niki Lauda,mclaren,1,51,4,0,1,1267.133653,1281.839263,14.70561,1.0,0.705888,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,michele-alboreto,Michele Alboreto,ferrari,2,51,11,0,2,1145.909778,1162.692141,16.782363,0.935484,0.599837,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,riccardo-patrese,Riccardo Patrese,alfa-romeo,3,50,9,0,3,1103.342565,1118.884135,15.541571,0.870968,0.560136,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,stefan-johansson,Stefan Johansson,toleman,4,49,17,0,4,775.343271,856.693753,81.350482,0.806452,0.264115,150.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,jo-gartner,Jo Gartner,osella,5,49,24,0,5,983.31191,998.103641,14.791731,0.741935,0.446101,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,gerhard-berger,Gerhard Berger,ats-wheels,6,49,20,0,6,998.744856,1009.580293,10.835437,0.677419,0.460711,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,piercarlo-ghinzani,Piercarlo Ghinzani,osella,7,48,22,0,7,798.451541,814.979356,16.527814,0.612903,0.282347,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,huub-rothengatter,Huub Rothengatter,spirit,8,48,25,0,8,973.486103,979.063568,5.577464,0.548387,0.436838,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,eddie-cheever,Eddie Cheever,alfa-romeo,DNF,45,10,1,9,1063.246094,1063.078315,-0.167779,0.507692,0.521115,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,thierry-boutsen,Thierry Boutsen,arrows,NC,45,19,1,10,1047.283314,1045.32405,-1.959264,0.467742,0.506927,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,marc-surer,Marc Surer,arrows,DNF,43,15,1,11,1072.873435,1071.442622,-1.430812,0.415385,0.52985,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,patrick-tambay,Patrick Tambay,renault,DNF,43,8,1,12,1198.112733,1195.301897,-2.810836,0.415385,0.640252,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,teo-fabi,Teo Fabi,brabham,DNF,43,5,1,13,1078.638908,1076.394752,-2.244156,0.415385,0.535073,75.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,derek-warwick,Derek Warwick,renault,DNF,31,12,1,14,1052.028369,1050.449537,-1.578832,0.384615,0.510922,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,jonathan-palmer,Jonathan Palmer,ram,DNF,20,26,1,15,1003.965093,1002.739843,-1.22525,0.369231,0.467251,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,nelson-piquet,Nelson Piquet,brabham,DNF,15,1,1,16,1300.711505,1296.109841,-4.601665,0.353846,0.721979,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,elio-de-angelis,Elio de Angelis,lotus,DNF,14,3,1,17,1258.683322,1254.292136,-4.391187,0.338462,0.689756,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,nigel-mansell,Nigel Mansell,lotus,DNF,13,7,1,18,1148.973244,1133.356497,-15.616747,0.290323,0.602658,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,jacques-laffite,Jacques Laffite,williams,DNF,10,13,1,19,1196.348618,1191.633325,-4.715293,0.261538,0.638762,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,keke-rosberg,Keke Rosberg,williams,DNF,8,6,1,20,1229.945804,1224.68916,-5.256644,0.246154,0.666685,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,andrea-de-cesaris,Andrea de Cesaris,ligier,DNF,7,16,1,21,1077.997694,1073.81654,-4.181154,0.2,0.534492,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,francois-hesnault,François Hesnault,ligier,DNF,7,18,1,22,985.284798,972.160757,-13.12404,0.185484,0.447965,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,philippe-alliot,Philippe Alliot,ram,DNF,6,23,1,23,957.42712,954.03283,-3.39429,0.153846,0.425389,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,rene-arnoux,René Arnoux,ferrari,DNF,5,14,1,24,1283.325217,1276.195,-7.130216,0.138462,0.708879,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,alain-prost,Alain Prost,mclaren,DNF,3,2,1,25,1365.845479,1357.784345,-8.061135,0.123077,0.767968,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,pierluigi-martini,Pierluigi Martini,toleman,DNQ,,,2,26,1000.0,980.130729,-19.869271,0.064516,0.461902,50.0,27
+1984,14,1984-09-09,italy,Gran Premio d'Italia 1984,402,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNS,,21,2,27,899.437925,881.010328,-18.427597,0.0,0.368552,50.0,27

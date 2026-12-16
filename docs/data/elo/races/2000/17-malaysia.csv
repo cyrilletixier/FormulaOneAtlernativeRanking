@@ -1,17 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,michael-schumacher,Michael Schumacher,ferrari,1,56,1,0,1,1473.570402,1484.334917,10.764515,1.0,0.78471,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,david-coulthard,David Coulthard,mclaren,2,56,3,0,2,1405.485065,1415.256424,9.771359,0.933333,0.737906,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,rubens-barrichello,Rubens Barrichello,ferrari,3,56,4,0,3,1289.486099,1300.438986,10.952887,0.866667,0.647609,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,mika-hakkinen,Mika Häkkinen,mclaren,4,56,2,0,4,1522.402663,1521.644162,-0.758501,0.8,0.81517,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,jacques-villeneuve,Jacques Villeneuve,bar,5,56,6,0,5,1185.373556,1194.149419,8.775864,0.733333,0.557816,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,eddie-irvine,Eddie Irvine,jaguar,6,56,7,0,6,1201.942512,1206.650749,4.708237,0.666667,0.572502,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,alexander-wurz,Alexander Wurz,benetton,7,56,5,0,7,1002.003656,1012.364166,10.36051,0.6,0.39279,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,mika-salo,Mika Salo,sauber,8,55,17,0,8,1088.360589,1091.510189,3.1496,0.533333,0.470341,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,giancarlo-fisichella,Giancarlo Fisichella,benetton,9,55,13,0,9,1105.296546,1104.345058,-0.951488,0.466667,0.485696,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,jos-verstappen,Jos Verstappen,arrows,10,55,15,0,10,960.70421,962.866718,2.162508,0.4,0.35675,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,jean-alesi,Jean Alesi,prost,11,55,18,0,11,1078.054552,1071.671043,-6.383509,0.333333,0.461004,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,jarno-trulli,Jarno Trulli,jordan,12,55,9,0,12,973.332532,968.282586,-5.049946,0.266667,0.367666,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,gaston-mazzacane,Gastón Mazzacane,minardi,13,50,22,0,13,940.545647,933.56838,-6.977267,0.2,0.339545,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,nick-heidfeld,Nick Heidfeld,prost,DNF,0,19,1,14,968.2305,953.401662,-14.828838,0.066667,0.363243,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,pedro-de-la-rosa,Pedro de la Rosa,arrows,DNF,0,14,1,15,890.271164,878.703563,-11.567601,0.066667,0.298019,50.0,16
-2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,pedro-diniz,Pedro Diniz,sauber,DNF,0,20,1,16,951.937819,937.809488,-14.128331,0.066667,0.349233,50.0,16
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,michael-schumacher,Michael Schumacher,ferrari,1,56,1,0,1,1449.653204,1460.738293,11.085089,1.0,0.778298,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,david-coulthard,David Coulthard,mclaren,2,56,3,0,2,1374.889781,1385.602184,10.712402,0.939394,0.725146,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,rubens-barrichello,Rubens Barrichello,ferrari,3,56,4,0,3,1265.443429,1277.527428,12.083998,0.878788,0.637108,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,mika-hakkinen,Mika Häkkinen,mclaren,4,56,2,0,4,1481.726855,1482.677812,0.950956,0.818182,0.799163,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,jacques-villeneuve,Jacques Villeneuve,bar,5,56,6,0,5,1172.392025,1182.516436,10.124411,0.757576,0.555088,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,eddie-irvine,Eddie Irvine,jaguar,6,56,7,0,6,1211.139407,1216.496113,5.356706,0.69697,0.589836,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,alexander-wurz,Alexander Wurz,benetton,7,56,5,0,7,1023.881302,1034.739529,10.858226,0.636364,0.419199,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,mika-salo,Mika Salo,sauber,8,55,17,0,8,1081.828256,1087.007533,5.179277,0.575758,0.472172,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,giancarlo-fisichella,Giancarlo Fisichella,benetton,9,55,13,0,9,1103.074468,1104.246593,1.172124,0.515152,0.491709,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,jos-verstappen,Jos Verstappen,arrows,10,55,15,0,10,965.263856,969.647335,4.383479,0.454545,0.366876,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,jean-alesi,Jean Alesi,prost,11,55,18,0,11,1040.138442,1038.136505,-2.001937,0.393939,0.433978,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,jarno-trulli,Jarno Trulli,jordan,12,55,9,0,12,977.777504,975.549685,-2.227818,0.333333,0.37789,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,gaston-mazzacane,Gastón Mazzacane,minardi,13,50,22,0,13,951.912901,947.787363,-4.125538,0.272727,0.355238,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,johnny-herbert,Johnny Herbert,jaguar,DNF,48,12,1,14,1061.162603,1058.551876,-2.610727,0.246377,0.455235,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,ricardo-zonta,Ricardo Zonta,bar,DNF,46,11,1,15,993.951595,991.888318,-2.063277,0.231884,0.396946,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,ralf-schumacher,Ralf Schumacher,williams,DNF,43,8,1,16,1197.066929,1192.610116,-4.456813,0.217391,0.573936,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,marc-gene,Marc Gené,minardi,DNF,36,21,1,17,932.540126,930.756383,-1.783743,0.202899,0.345598,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,jenson-button,Jenson Button,williams,DNF,18,16,1,18,1085.89436,1082.287465,-3.606895,0.188406,0.476957,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,DNF,7,10,1,19,1235.320011,1229.915294,-5.404718,0.173913,0.60629,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,nick-heidfeld,Nick Heidfeld,prost,DNF,0,19,1,20,961.447997,946.301436,-15.146562,0.060606,0.363537,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,pedro-de-la-rosa,Pedro de la Rosa,arrows,DNF,0,14,1,21,902.884312,890.231243,-12.653069,0.060606,0.313667,50.0,22
+2000,17,2000-10-22,malaysia,2000 Petronas Malaysian Grand Prix,663,pedro-diniz,Pedro Diniz,sauber,DNF,0,20,1,22,956.247268,941.32743,-14.919838,0.060606,0.359003,50.0,22

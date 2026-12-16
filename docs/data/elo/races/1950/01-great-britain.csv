@@ -1,15 +1,24 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,nino-farina,Nino Farina,alfa-romeo,1,70,1,0,1,1000.0,1025.0,25.0,1.0,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,luigi-fagioli,Luigi Fagioli,alfa-romeo,2,70,2,0,2,1000.0,1021.153846,21.153846,0.923077,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,reg-parnell,Reg Parnell,alfa-romeo,3,70,4,0,3,1000.0,1017.307692,17.307692,0.846154,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,yves-giraud-cabantous,Yves Giraud-Cabantous,talbot-lago,4,68,6,0,4,1000.0,1013.461538,13.461538,0.769231,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,louis-rosier,Louis Rosier,talbot-lago,5,68,9,0,5,1000.0,1009.615385,9.615385,0.692308,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,bob-gerard,Bob Gerard,era,6,67,13,0,6,1000.0,1005.769231,5.769231,0.615385,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,cuth-harrison,Cuth Harrison,era,7,67,15,0,7,1000.0,1001.923077,1.923077,0.538462,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,philippe-etancelin,Philippe Étancelin,talbot-lago,8,65,14,0,8,1000.0,998.076923,-1.923077,0.461538,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,david-hampshire,David Hampshire,maserati,9,64,16,0,9,1000.0,994.230769,-5.769231,0.384615,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,brian-shawe-taylor,Brian Shawe-Taylor,maserati,10,,,0,10,1000.0,988.461538,-11.538462,0.269231,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,joe-fry,Joe Fry,maserati,10,64,20,0,11,1000.0,988.461538,-11.538462,0.269231,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,johnny-claes,Johnny Claes,talbot-lago,11,64,21,0,12,1000.0,982.692308,-17.307692,0.153846,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,joe-kelly,Joe Kelly,alta,NC,57,19,1,13,1000.0,978.846154,-21.153846,0.076923,0.5,50.0,14
-1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,tony-rolt,Tony Rolt,era,DNF,,,1,14,1000.0,975.0,-25.0,0.0,0.5,50.0,14
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,nino-farina,Nino Farina,alfa-romeo,1,70,1,0,1,1000.0,1025.0,25.0,1.0,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,luigi-fagioli,Luigi Fagioli,alfa-romeo,2,70,2,0,2,1000.0,1021.721311,21.721311,0.934426,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,reg-parnell,Reg Parnell,alfa-romeo,3,70,4,0,3,1000.0,1018.442623,18.442623,0.868852,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,yves-giraud-cabantous,Yves Giraud-Cabantous,talbot-lago,4,68,6,0,4,1000.0,1015.163934,15.163934,0.803279,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,louis-rosier,Louis Rosier,talbot-lago,5,68,9,0,5,1000.0,1011.885246,11.885246,0.737705,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,bob-gerard,Bob Gerard,era,6,67,13,0,6,1000.0,1008.606557,8.606557,0.672131,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,cuth-harrison,Cuth Harrison,era,7,67,15,0,7,1000.0,1005.327869,5.327869,0.606557,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,philippe-etancelin,Philippe Étancelin,talbot-lago,8,65,14,0,8,1000.0,1002.04918,2.04918,0.540984,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,david-hampshire,David Hampshire,maserati,9,64,16,0,9,1000.0,998.770492,-1.229508,0.47541,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,brian-shawe-taylor,Brian Shawe-Taylor,maserati,10,,,0,10,1000.0,993.852459,-6.147541,0.377049,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,joe-fry,Joe Fry,maserati,10,64,20,0,11,1000.0,993.852459,-6.147541,0.377049,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,johnny-claes,Johnny Claes,talbot-lago,11,64,21,0,12,1000.0,988.934426,-11.065574,0.278689,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,juan-manuel-fangio,Juan Manuel Fangio,alfa-romeo,DNF,62,3,1,13,1000.0,996.875,-3.125,0.25,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,joe-kelly,Joe Kelly,alta,NC,57,19,1,14,1000.0,984.836066,-15.163934,0.196721,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,birabongse-bhanudej,Birabongse Bhanudej,maserati,DNF,49,5,1,15,1000.0,995.898438,-4.101562,0.171875,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,david-murray,David Murray,maserati,DNF,44,18,1,16,1000.0,995.703125,-4.296875,0.15625,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,geoffrey-crossley,Geoffrey Crossley,alta,DNF,43,17,1,17,1000.0,995.507812,-4.492188,0.140625,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,DNF,36,8,1,18,1000.0,995.3125,-4.6875,0.125,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,louis-chiron,Louis Chiron,maserati,DNF,24,11,1,19,1000.0,995.117188,-4.882812,0.109375,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,eugene-martin,Eugène Martin,talbot-lago,DNF,8,7,1,20,1000.0,994.921875,-5.078125,0.09375,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,peter-walker,Peter Walker,era,DNF,5,10,1,21,1000.0,994.726562,-5.273438,0.078125,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,leslie-johnson,Leslie Johnson,era,DNF,2,12,1,22,1000.0,994.53125,-5.46875,0.0625,0.5,50.0,23
+1950,1,1950-05-13,great-britain,1950 RAC British Grand Prix,1,tony-rolt,Tony Rolt,era,DNF,,,1,23,1000.0,975.0,-25.0,0.0,0.5,50.0,23

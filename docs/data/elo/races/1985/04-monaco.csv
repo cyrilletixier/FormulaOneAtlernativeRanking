@@ -1,24 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,alain-prost,Alain Prost,mclaren,1,78,5,0,1,1364.752998,1377.787469,13.034471,1.0,0.739311,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,michele-alboreto,Michele Alboreto,ferrari,2,78,3,0,2,1236.033155,1251.908088,15.874933,0.954545,0.637047,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,elio-de-angelis,Elio de Angelis,lotus,3,78,9,0,3,1325.324759,1335.295137,9.970378,0.909091,0.709683,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,andrea-de-cesaris,Andrea de Cesaris,ligier,4,77,8,0,4,1037.808161,1058.009046,20.200886,0.863636,0.459619,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,derek-warwick,Derek Warwick,renault,5,77,10,0,5,1037.742887,1055.674011,17.931124,0.818182,0.459559,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,jacques-laffite,Jacques Laffite,ligier,6,77,16,0,6,1242.465021,1248.976211,6.51119,0.772727,0.642503,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,nigel-mansell,Nigel Mansell,williams,7,77,2,0,7,1146.106712,1154.5667,8.459988,0.727273,0.558073,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,keke-rosberg,Keke Rosberg,williams,8,76,7,0,8,1196.847087,1200.778689,3.931601,0.681818,0.603186,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,thierry-boutsen,Thierry Boutsen,arrows,9,76,6,0,9,1039.513981,1048.273718,8.759737,0.636364,0.461169,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,martin-brundle,Martin Brundle,tyrrell,10,74,18,0,10,869.840621,883.713399,13.872778,0.590909,0.313454,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,jonathan-palmer,Jonathan Palmer,zakspeed,11,74,19,0,11,968.524666,975.927654,7.402988,0.545455,0.397395,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,niki-lauda,Niki Lauda,mclaren,DNF,17,14,1,12,1369.929687,1357.775873,-12.153814,0.5,0.743076,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,nelson-piquet,Nelson Piquet,brabham,DNF,16,13,1,13,1327.368459,1313.39642,-13.972039,0.431818,0.711259,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,16,12,1,14,1129.681521,1124.10996,-5.571561,0.431818,0.543249,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,stefan-johansson,Stefan Johansson,ferrari,DNF,1,15,1,15,963.684376,962.210006,-1.47437,0.363636,0.393124,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,gerhard-berger,Gerhard Berger,arrows,DNF,0,11,1,16,969.0716,963.950418,-5.121181,0.295455,0.397878,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,patrick-tambay,Patrick Tambay,renault,DNF,0,17,1,17,1210.136536,1194.170225,-15.966312,0.295455,0.614781,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,francois-hesnault,François Hesnault,brabham,DNQ,,,2,18,946.756432,933.523689,-13.232743,0.113636,0.378291,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,manfred-winkelhock,Manfred Winkelhock,ram,DNQ,,,2,19,899.84776,888.620148,-11.227612,0.113636,0.338189,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,philippe-alliot,Philippe Alliot,ram,DNQ,,,2,20,937.828764,924.983612,-12.845152,0.113636,0.370539,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,21,909.069685,897.454346,-11.615339,0.113636,0.345943,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,pierluigi-martini,Pierluigi Martini,minardi,DNQ,,,2,22,967.740954,953.587652,-14.153301,0.113636,0.396702,50.0,23
-1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,stefan-bellof,Stefan Bellof,tyrrell,DNQ,,,2,23,835.235194,826.618546,-8.616648,0.113636,0.285969,50.0,23
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,alain-prost,Alain Prost,mclaren,1,78,5,0,1,1344.684732,1357.937384,13.252652,1.0,0.734947,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,michele-alboreto,Michele Alboreto,ferrari,2,78,3,0,2,1223.948691,1239.892717,15.944026,0.956044,0.637163,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,elio-de-angelis,Elio de Angelis,lotus,3,78,9,0,3,1292.620569,1303.498028,10.877459,0.912088,0.694539,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,andrea-de-cesaris,Andrea de Cesaris,ligier,4,77,8,0,4,1046.806832,1066.395641,19.588809,0.868132,0.476356,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,derek-warwick,Derek Warwick,renault,5,77,10,0,5,1052.24761,1069.387002,17.139392,0.824176,0.481388,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,jacques-laffite,Jacques Laffite,ligier,6,77,16,0,6,1171.32879,1180.803943,9.475153,0.78022,0.590717,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,nigel-mansell,Nigel Mansell,williams,7,77,2,0,7,1141.729353,1150.34718,8.617827,0.736264,0.563907,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,keke-rosberg,Keke Rosberg,williams,8,76,7,0,8,1165.830359,1171.157361,5.327002,0.692308,0.585768,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,thierry-boutsen,Thierry Boutsen,arrows,9,76,6,0,9,1064.372288,1072.159322,7.787034,0.648352,0.492611,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,martin-brundle,Martin Brundle,tyrrell,10,74,18,0,10,945.012975,980.860995,35.84802,0.604396,0.383792,162.5,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,jonathan-palmer,Jonathan Palmer,zakspeed,11,74,19,0,11,971.0478,978.717701,7.669901,0.56044,0.407042,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,niki-lauda,Niki Lauda,mclaren,DNF,17,14,1,12,1301.707241,1292.441495,-9.265746,0.516484,0.701798,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,nelson-piquet,Nelson Piquet,brabham,DNF,16,13,1,13,1290.491208,1278.102685,-12.388523,0.445055,0.692825,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,16,12,1,14,1100.002337,1095.97615,-4.026187,0.445055,0.525579,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,teo-fabi,Teo Fabi,toleman,DNF,16,20,1,15,1075.028621,1074.333736,-0.694885,0.446809,0.502399,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,ayrton-senna,Ayrton Senna,lotus,DNF,13,1,1,16,1091.065816,1089.526438,-1.539377,0.393617,0.516767,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,eddie-cheever,Eddie Cheever,alfa-romeo,DNF,10,4,1,17,1041.496968,1040.379713,-1.117256,0.382979,0.472359,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,stefan-johansson,Stefan Johansson,ferrari,DNF,1,15,1,18,968.152444,964.193284,-3.95916,0.351648,0.404437,75.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,gerhard-berger,Gerhard Berger,arrows,DNF,0,11,1,19,973.707726,967.521542,-6.186184,0.285714,0.409438,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,patrick-tambay,Patrick Tambay,renault,DNF,0,17,1,20,1230.633795,1212.773185,-17.86061,0.285714,0.642926,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,francois-hesnault,François Hesnault,brabham,DNQ,,,2,21,948.266902,934.427601,-13.839302,0.10989,0.386676,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,manfred-winkelhock,Manfred Winkelhock,ram,DNQ,,,2,22,896.758857,885.158026,-11.60083,0.10989,0.341907,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,philippe-alliot,Philippe Alliot,ram,DNQ,,,2,23,935.711343,922.426504,-13.284839,0.10989,0.375587,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,24,829.040549,820.208254,-8.832295,0.10989,0.286536,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,pierluigi-martini,Pierluigi Martini,minardi,DNQ,,,2,25,962.818561,948.330517,-14.488044,0.10989,0.399651,50.0,26
+1985,4,1985-05-19,monaco,Grand Prix de Monaco 1985,408,stefan-bellof,Stefan Bellof,tyrrell,DNQ,,,2,26,829.119966,820.284559,-8.835407,0.10989,0.286598,50.0,26
