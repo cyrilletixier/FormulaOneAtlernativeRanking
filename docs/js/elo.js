@@ -34,9 +34,12 @@ function addGridAndAxes(svg, pad, width, height, minY, maxY, yScale) {
 }
 
 const ERA_SERIES = [
-    { era: 'moderne', label: 'Ère moderne (depuis 1961)', cls: 'elo-line' },
-    { era: 'pionniers', label: 'Pionniers (1950-1960)', cls: 'elo-line elo-line-alt' },
+    { era: 'moderne', label: 'Ère moderne (depuis 1980)', cls: 'elo-line' },
+    { era: 'pionniers', label: 'Pionniers (1950-1979)', cls: 'elo-line' },
 ];
+
+// Un point n'est affiché que s'il repose sur au moins 5 pilotes distincts
+const MIN_DRIVERS_PER_POINT = 5;
 
 /** Courbes ELO moyennes par époque : [{ era, label, cls, points: [{ x, mean, nDrivers }] }]. */
 function parseMeanEloCurves(csvText, xColumnName) {
@@ -58,6 +61,7 @@ function parseMeanEloCurves(csvText, xColumnName) {
         const mean = Number.parseFloat(r[idxMean] || '');
         const n = idxDrivers >= 0 ? Number.parseInt(r[idxDrivers] || '', 10) : Number.NaN;
         if (!Number.isFinite(x) || !Number.isFinite(mean)) continue;
+        if (Number.isFinite(n) && n < MIN_DRIVERS_PER_POINT) continue;
         if (!byEra.has(era)) byEra.set(era, []);
         byEra.get(era).push({ x, mean, nDrivers: Number.isFinite(n) ? n : null });
     }
@@ -176,8 +180,13 @@ function renderMeanEloChart(container, tooltip, series, { formatAxisX, formatToo
             parts.push(`${s.label} : <strong>${Math.round(p.mean)}</strong>${n}`);
         });
 
+        if (!parts.length) {
+            hoverLine.style.display = 'none';
+            if (tooltip) tooltip.classList.remove('visible');
+            return;
+        }
         if (tooltip) {
-            tooltip.innerHTML = `${formatTooltipX(x)} · ${parts.length ? parts.join(' · ') : 'moins de 5 pilotes'}`;
+            tooltip.innerHTML = `${formatTooltipX(x)} · ${parts.join(' · ')}`;
             tooltip.classList.add('visible');
         }
     });
@@ -188,6 +197,11 @@ function renderMeanEloChart(container, tooltip, series, { formatAxisX, formatToo
         dots.forEach(d => { d.style.display = 'none'; });
         if (tooltip) tooltip.classList.remove('visible');
     });
+
+    if (series.length < 2) {
+        container.appendChild(svg);
+        return;
+    }
 
     const legend = document.createElement('div');
     legend.className = 'chart-legend';
@@ -243,6 +257,13 @@ document.addEventListener('DOMContentLoaded', () => {
     let loadSeq = 0;
 
     segmented(viewSelector);
+    // Époque des courbes par âge et par expérience
+    const eraSelector = document.getElementById('elo-era');
+    segmented(eraSelector);
+    eraSelector.addEventListener('change', () => {
+        if (viewSelector.value === 'age') loadAgeCurve();
+        else if (viewSelector.value === 'races') loadRacesCurve();
+    });
 
     function setView(view) {
         const isRanking = view === 'ranking' || view === 'current';
@@ -256,8 +277,8 @@ document.addEventListener('DOMContentLoaded', () => {
         chartContainer.style.display = isChart ? '' : 'none';
         tableContainer.style.display = isChart ? 'none' : '';
         chartCaption.textContent = view === 'age'
-            ? 'Niveau ELO moyen des pilotes selon leur âge, par époque (au moins 5 pilotes par point).'
-            : 'Niveau ELO moyen des pilotes selon le nombre de courses disputées, par époque (au moins 5 pilotes par point).';
+            ? 'Niveau ELO moyen des pilotes selon leur âge (chaque point repose sur au moins 5 pilotes).'
+            : 'Niveau ELO moyen des pilotes selon le nombre de courses disputées (chaque point repose sur au moins 5 pilotes).';
     }
 
     function loadRanking() {
@@ -354,7 +375,7 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchTextCached('data/elo/elo_by_age.csv')
             .then((t) => {
                 if (seq !== loadSeq) return;
-                const series = parseMeanEloCurves(t, 'age');
+                const series = parseMeanEloCurves(t, 'age').filter(s => s.era === eraSelector.value);
                 renderMeanEloChart(chartEl, chartTooltip, series, {
                     formatAxisX: (v) => `${v} ans`,
                     formatTooltipX: (v) => `${v} ans`,
@@ -375,7 +396,7 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchTextCached('data/elo/elo_by_races.csv')
             .then((t) => {
                 if (seq !== loadSeq) return;
-                const series = parseMeanEloCurves(t, 'raceCount');
+                const series = parseMeanEloCurves(t, 'raceCount').filter(s => s.era === eraSelector.value);
                 renderMeanEloChart(chartEl, chartTooltip, series, {
                     formatAxisX: (v) => `${v} GP`,
                     formatTooltipX: (v) => `${v}${v === 1 ? 'ère' : 'e'} course`,
