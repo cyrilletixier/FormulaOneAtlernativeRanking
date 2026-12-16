@@ -238,6 +238,12 @@ function reorderQualificationColumns(header, rows, indexData, year) {
         }
 
         if (picked && !used.has(picked)) {
+            // Le sprint du week-end se court avant le Grand Prix
+            const sprint = eventCols.find(c => normalizeKey(c) === `${normalizeKey(picked).slice(0, -1)}s`);
+            if (sprint && !used.has(sprint)) {
+                used.add(sprint);
+                orderedEvents.push(sprint);
+            }
             used.add(picked);
             orderedEvents.push(picked);
         }
