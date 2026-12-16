@@ -1,22 +1,25 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,pastor-maldonado,Pastor Maldonado,williams,1,66,1,0,1,973.004043,1006.046337,33.042294,1.0,0.339154,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,fernando-alonso,Fernando Alonso,ferrari,2,66,2,0,2,1503.27967,1512.806067,9.526397,0.95,0.759472,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,kimi-raikkonen,Kimi Räikkönen,lotus-f1,3,66,4,0,3,1393.662379,1404.538688,10.876308,0.9,0.682474,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,romain-grosjean,Romain Grosjean,lotus-f1,4,66,3,0,4,963.480617,989.397418,25.916801,0.85,0.331664,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,kamui-kobayashi,Kamui Kobayashi,sauber,5,66,9,0,5,1109.968802,1127.389492,17.42069,0.8,0.451586,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,sebastian-vettel,Sebastian Vettel,red-bull,6,66,7,0,6,1583.669659,1580.716684,-2.952975,0.75,0.80906,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,nico-rosberg,Nico Rosberg,mercedes,7,66,6,0,7,1290.941887,1295.82072,4.878833,0.7,0.602423,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,lewis-hamilton,Lewis Hamilton,mclaren,8,66,24,0,8,1452.927719,1449.160216,-3.767503,0.65,0.72535,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,jenson-button,Jenson Button,mclaren,9,66,10,0,9,1483.759388,1476.433857,-7.325531,0.6,0.746511,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,nico-hulkenberg,Nico Hülkenberg,force-india,10,65,13,0,10,1025.349762,1033.787435,8.437673,0.55,0.381247,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,mark-webber,Mark Webber,red-bull,11,65,11,0,11,1490.074552,1477.53747,-12.537082,0.5,0.750742,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,jean-eric-vergne,Jean-Éric Vergne,toro-rosso,12,65,14,0,12,1016.198485,1020.009123,3.810638,0.45,0.373787,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,daniel-ricciardo,Daniel Ricciardo,toro-rosso,13,65,15,0,13,922.251107,927.25345,5.002343,0.4,0.299953,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,paul-di-resta,Paul di Resta,force-india,14,65,12,0,14,1122.629655,1117.017518,-5.612137,0.35,0.462243,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,felipe-massa,Felipe Massa,ferrari,15,65,16,0,15,1314.159632,1298.107059,-16.052573,0.3,0.621051,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,heikki-kovalainen,Heikki Kovalainen,caterham,16,65,19,0,16,909.552685,907.530517,-2.022167,0.25,0.290443,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,vitaly-petrov,Vitaly Petrov,caterham,17,65,18,0,17,1032.029671,1022.693941,-9.33573,0.2,0.386715,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,timo-glock,Timo Glock,marussia,18,64,21,0,18,840.61419,836.051722,-4.562467,0.15,0.241249,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,pedro-de-la-rosa,Pedro de la Rosa,hrt,19,63,22,0,19,968.814346,957.021753,-11.792593,0.1,0.335852,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,bruno-senna,Bruno Senna,williams,DNF,12,17,1,20,952.386455,937.485804,-14.900651,0.025,0.323013,50.0,21
-2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,michael-schumacher,Michael Schumacher,mercedes,DNF,12,8,1,21,1270.742916,1242.692349,-28.050567,0.025,0.586011,50.0,21
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,pastor-maldonado,Pastor Maldonado,williams,1,66,1,0,1,965.415323,998.050733,32.63541,1.0,0.347292,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,fernando-alonso,Fernando Alonso,ferrari,2,66,2,0,2,1499.974897,1509.031617,9.056719,0.951807,0.770673,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,kimi-raikkonen,Kimi Räikkönen,lotus-f1,3,66,4,0,3,1328.63376,1366.931209,38.297449,0.903614,0.648298,150.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,romain-grosjean,Romain Grosjean,lotus-f1,4,66,3,0,4,1033.366691,1101.25973,67.893038,0.855422,0.402801,150.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,kamui-kobayashi,Kamui Kobayashi,sauber,5,66,9,0,5,1097.556997,1115.078734,17.521737,0.807229,0.456794,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,sebastian-vettel,Sebastian Vettel,red-bull,6,66,7,0,6,1563.825389,1561.303444,-2.521945,0.759036,0.809475,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,nico-rosberg,Nico Rosberg,mercedes,7,66,6,0,7,1290.903113,1295.524419,4.621306,0.710843,0.618417,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,lewis-hamilton,Lewis Hamilton,mclaren,8,66,24,0,8,1439.740468,1436.348959,-3.391509,0.662651,0.730481,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,jenson-button,Jenson Button,mclaren,9,66,10,0,9,1468.24354,1461.470569,-6.77297,0.614458,0.749917,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,nico-hulkenberg,Nico Hülkenberg,force-india,10,65,13,0,10,1021.258003,1047.284758,26.026755,0.566265,0.392753,150.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,mark-webber,Mark Webber,red-bull,11,65,11,0,11,1485.140262,1472.989493,-12.150769,0.518072,0.761088,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,jean-eric-vergne,Jean-Éric Vergne,toro-rosso,12,65,14,0,12,1015.871614,1019.950467,4.078852,0.46988,0.388302,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,daniel-ricciardo,Daniel Ricciardo,toro-rosso,13,65,15,0,13,925.290873,930.586893,5.29602,0.421687,0.315766,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,paul-di-resta,Paul di Resta,force-india,14,65,12,0,14,1124.556218,1119.245589,-5.310629,0.373494,0.479707,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,felipe-massa,Felipe Massa,ferrari,15,65,16,0,15,1304.633374,1289.429006,-15.204368,0.325301,0.629389,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,heikki-kovalainen,Heikki Kovalainen,caterham,16,65,19,0,16,910.470576,909.105298,-1.365278,0.277108,0.304414,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,vitaly-petrov,Vitaly Petrov,caterham,17,65,18,0,17,1034.640223,1025.892934,-8.747289,0.228916,0.403861,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,timo-glock,Timo Glock,marussia,18,64,21,0,18,848.836461,844.914425,-3.922037,0.180723,0.259164,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,pedro-de-la-rosa,Pedro de la Rosa,hrt,19,63,22,0,19,835.511737,817.915913,-17.595824,0.13253,0.249836,150.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,sergio-perez,Sergio Pérez,sauber,DNF,37,5,1,20,1077.416869,1073.347163,-4.069706,0.116279,0.441856,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,charles-pic,Charles Pic,marussia,DNF,35,20,1,21,967.845756,964.722715,-3.123041,0.104651,0.354494,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,narain-karthikeyan,Narain Karthikeyan,hrt,DNF,22,23,1,22,742.497977,741.153256,-1.344721,0.093023,0.200601,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,bruno-senna,Bruno Senna,williams,DNF,12,17,1,23,997.998561,980.522081,-17.47648,0.024096,0.373626,50.0,24
+2012,5,2012-05-13,spain,Formula 1 Gran Premio de España Santander 2012,863,michael-schumacher,Michael Schumacher,mercedes,DNF,12,8,1,24,1193.694712,1167.986854,-25.707858,0.024096,0.538254,50.0,24

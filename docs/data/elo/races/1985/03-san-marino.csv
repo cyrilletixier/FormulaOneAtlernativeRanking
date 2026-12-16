@@ -1,15 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,elio-de-angelis,Elio de Angelis,lotus,1,60,3,0,1,1308.951576,1325.324759,16.373182,1.0,0.672536,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,thierry-boutsen,Thierry Boutsen,arrows,2,59,5,0,2,1013.517362,1039.513981,25.996619,0.923077,0.403145,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,patrick-tambay,Patrick Tambay,renault,3,59,11,0,3,1196.480154,1210.136536,13.656382,0.846154,0.573026,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,niki-lauda,Niki Lauda,mclaren,4,59,8,0,4,1367.482973,1369.929687,2.446714,0.769231,0.720296,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,nigel-mansell,Nigel Mansell,williams,5,58,7,0,5,1137.403924,1146.106712,8.702788,0.692308,0.518252,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,stefan-johansson,Stefan Johansson,ferrari,6,57,15,0,6,950.248075,963.684376,13.436301,0.615385,0.346659,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,ayrton-senna,Ayrton Senna,lotus,7,57,1,0,7,1102.101872,1104.763127,2.661255,0.538462,0.485236,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,nelson-piquet,Nelson Piquet,brabham,8,57,9,0,8,1339.171981,1327.368459,-11.803523,0.461538,0.697609,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,martin-brundle,Martin Brundle,tyrrell,9,56,25,0,9,864.364441,869.840621,5.47618,0.384615,0.275092,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,derek-warwick,Derek Warwick,renault,10,56,14,0,10,1043.910731,1037.742887,-6.167844,0.307692,0.431049,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,piercarlo-ghinzani,Piercarlo Ghinzani,osella,NC,46,22,1,11,913.282045,909.069685,-4.21236,0.230769,0.315016,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,andrea-de-cesaris,Andrea de Cesaris,ligier,DNF,11,13,1,12,1052.044675,1037.808161,-14.236515,0.153846,0.438576,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,alain-prost,Alain Prost,mclaren,DSQ,60,6,2,13,1398.101321,1364.752998,-33.348323,0.076923,0.74389,50.0,14
-1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,jonathan-palmer,Jonathan Palmer,zakspeed,DNS,,17,2,14,987.505523,968.524666,-18.980857,0.0,0.379617,50.0,14
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,elio-de-angelis,Elio de Angelis,lotus,1,60,3,0,1,1275.973188,1292.620569,16.647381,1.0,0.667052,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,thierry-boutsen,Thierry Boutsen,arrows,2,59,5,0,2,1040.073305,1064.372288,24.298983,0.9375,0.45152,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,patrick-tambay,Patrick Tambay,renault,3,59,11,0,3,1217.690931,1230.633795,12.942863,0.875,0.616143,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,niki-lauda,Niki Lauda,mclaren,4,59,8,0,4,1295.245285,1301.707241,6.461956,0.8125,0.683261,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,nigel-mansell,Nigel Mansell,williams,5,58,7,0,5,1131.06398,1141.729353,10.665373,0.75,0.536693,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,stefan-johansson,Stefan Johansson,ferrari,6,57,15,0,6,939.499503,968.152444,28.652941,0.6875,0.360038,87.5,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,ayrton-senna,Ayrton Senna,lotus,7,57,1,0,7,1084.468537,1091.065816,6.597279,0.625,0.493054,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,nelson-piquet,Nelson Piquet,brabham,8,57,9,0,8,1296.584942,1290.491208,-6.093733,0.5625,0.684375,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,martin-brundle,Martin Brundle,tyrrell,9,56,25,0,9,917.107664,945.012975,27.905311,0.5,0.340541,175.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,derek-warwick,Derek Warwick,renault,10,56,14,0,10,1053.578706,1052.24761,-1.331096,0.4375,0.464122,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,eddie-cheever,Eddie Cheever,alfa-romeo,DNF,50,12,1,11,1042.153941,1041.496968,-0.656972,0.402985,0.455543,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,piercarlo-ghinzani,Piercarlo Ghinzani,osella,NC,46,22,1,12,824.307324,829.040549,4.733224,0.359375,0.264711,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,michele-alboreto,Michele Alboreto,ferrari,DNF,29,4,1,13,1227.586338,1223.948691,-3.637647,0.328358,0.61937,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,manfred-winkelhock,Manfred Winkelhock,ram,DNF,27,23,1,14,896.982029,896.758857,-0.223173,0.313433,0.331287,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,philippe-alliot,Philippe Alliot,ram,DNF,24,21,1,15,936.527641,935.711343,-0.816297,0.298507,0.363811,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,keke-rosberg,Keke Rosberg,williams,DNF,23,2,1,16,1169.398325,1165.830359,-3.567965,0.283582,0.569019,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,jacques-laffite,Jacques Laffite,ligier,DNF,22,16,1,17,1175.14644,1171.32879,-3.81765,0.268657,0.574069,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,pierluigi-martini,Pierluigi Martini,minardi,DNF,14,19,1,18,964.490849,962.818561,-1.672288,0.253731,0.387514,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,andrea-de-cesaris,Andrea de Cesaris,ligier,DNF,11,13,1,19,1060.164609,1046.806832,-13.357778,0.203125,0.470281,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,mauro-baldi,Mauro Baldi,spirit,DNF,9,26,1,20,997.758244,994.792936,-2.965308,0.179104,0.416329,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,francois-hesnault,François Hesnault,brabham,DNF,5,20,1,21,951.008198,948.266902,-2.741296,0.156716,0.37602,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,stefan-bellof,Stefan Bellof,tyrrell,DNF,5,24,1,22,830.660124,829.119966,-1.540159,0.156716,0.279929,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,gerhard-berger,Gerhard Berger,arrows,DNF,4,10,1,23,977.101485,973.707726,-3.393759,0.126866,0.398366,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,4,18,1,24,1104.811368,1100.002337,-4.809031,0.126866,0.511588,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,alain-prost,Alain Prost,mclaren,DSQ,60,6,2,25,1379.026198,1344.684732,-34.341466,0.0625,0.749329,50.0,26
+1985,3,1985-05-05,san-marino,Gran Premio di San Marino 1985,407,jonathan-palmer,Jonathan Palmer,zakspeed,DNS,,17,2,26,991.376475,971.0478,-20.328675,0.0,0.406574,50.0,26

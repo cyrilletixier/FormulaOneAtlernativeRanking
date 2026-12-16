@@ -1,16 +1,21 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,kimi-raikkonen,Kimi Räikkönen,mclaren,1,56,7,0,1,1155.968106,1179.719369,23.751263,1.0,0.524975,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,rubens-barrichello,Rubens Barrichello,ferrari,2,56,5,0,2,1354.351128,1365.858846,11.507717,0.928571,0.698417,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,fernando-alonso,Fernando Alonso,renault,3,56,1,0,3,951.898253,977.894304,25.996051,0.857143,0.337222,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,ralf-schumacher,Ralf Schumacher,williams,4,56,17,0,4,1259.592868,1267.921375,8.328507,0.785714,0.619144,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,jarno-trulli,Jarno Trulli,renault,5,55,2,0,5,1101.595245,1113.605342,12.010096,0.714286,0.474084,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,michael-schumacher,Michael Schumacher,ferrari,6,55,3,0,6,1670.372917,1657.952217,-12.420699,0.642857,0.891271,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,jenson-button,Jenson Button,bar,7,55,9,0,7,1055.557885,1062.577111,7.019227,0.571429,0.431044,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,nick-heidfeld,Nick Heidfeld,sauber,8,55,6,0,8,1054.380278,1057.882829,3.50255,0.5,0.429949,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,9,55,13,0,9,1100.479335,1098.256036,-2.223298,0.428571,0.473037,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,ralph-firman,Ralph Firman,jordan,10,55,20,0,10,985.078923,984.608727,-0.470195,0.357143,0.366547,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,cristiano-da-matta,Cristiano da Matta,toyota,11,55,PL,0,11,988.412256,984.221149,-4.191107,0.285714,0.369536,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,juan-pablo-montoya,Juan Pablo Montoya,williams,12,53,8,0,12,1257.946367,1237.77574,-20.170627,0.214286,0.617698,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,jos-verstappen,Jos Verstappen,minardi,13,52,18,0,13,974.302038,963.598252,-10.703785,0.142857,0.356933,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,justin-wilson,Justin Wilson,minardi,DNF,41,19,1,14,1000.0,984.572194,-15.427806,0.071429,0.379985,50.0,15
-2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,jacques-villeneuve,Jacques Villeneuve,bar,DNS,,12,2,15,1161.537058,1135.029164,-26.507894,0.0,0.530158,50.0,15
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,kimi-raikkonen,Kimi Räikkönen,mclaren,1,56,7,0,1,1135.876561,1160.454624,24.578062,1.0,0.508439,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,rubens-barrichello,Rubens Barrichello,ferrari,2,56,5,0,2,1339.020281,1351.297294,12.277012,0.934426,0.688886,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,fernando-alonso,Fernando Alonso,renault,3,56,1,0,3,1010.415435,1099.984541,89.569106,0.868852,0.391151,187.5,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,ralf-schumacher,Ralf Schumacher,williams,4,56,17,0,4,1257.532771,1266.699139,9.166367,0.803279,0.619951,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,jarno-trulli,Jarno Trulli,renault,5,55,2,0,5,1096.116382,1109.451282,13.3349,0.737705,0.471007,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,michael-schumacher,Michael Schumacher,ferrari,6,55,3,0,6,1647.6887,1637.147095,-10.541605,0.672131,0.882963,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,jenson-button,Jenson Button,bar,7,55,9,0,7,1071.413537,1079.35242,7.938882,0.606557,0.44778,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,nick-heidfeld,Nick Heidfeld,sauber,8,55,6,0,8,1075.887277,1080.337491,4.450213,0.540984,0.451979,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,9,55,13,0,9,1081.435198,1082.346073,0.910875,0.47541,0.457192,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,ralph-firman,Ralph Firman,jordan,10,55,20,0,10,984.33569,986.452947,2.117257,0.409836,0.367491,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,cristiano-da-matta,Cristiano da Matta,toyota,11,55,PL,0,11,987.46069,986.15865,-1.30204,0.344262,0.370303,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,juan-pablo-montoya,Juan Pablo Montoya,williams,12,53,8,0,12,1242.459511,1226.064761,-16.39475,0.278689,0.606584,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,jos-verstappen,Jos Verstappen,minardi,13,52,18,0,13,991.917886,961.690891,-30.226994,0.213115,0.374325,187.5,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,antonio-pizzonia,Antônio Pizzonia,jaguar,DNF,42,15,1,14,993.71069,991.282416,-2.428274,0.1875,0.381762,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,justin-wilson,Justin Wilson,minardi,DNF,41,19,1,15,997.658523,985.239659,-12.418864,0.131148,0.379525,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,mark-webber,Mark Webber,jaguar,DNF,35,16,1,16,960.346848,957.297156,-3.049692,0.109375,0.35335,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,olivier-panis,Olivier Panis,toyota,DNF,12,10,1,17,1053.336777,1049.082409,-4.254368,0.09375,0.434099,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,david-coulthard,David Coulthard,mclaren,DNF,2,4,1,18,1416.904221,1408.67091,-8.233311,0.078125,0.73679,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,giancarlo-fisichella,Giancarlo Fisichella,jordan,DNF,0,14,1,19,1063.977836,1059.21429,-4.763546,0.0625,0.443584,50.0,20
+2003,2,2003-03-23,malaysia,2003 Petronas Malaysian Grand Prix,699,jacques-villeneuve,Jacques Villeneuve,bar,DNS,,12,2,20,1150.197757,1124.103903,-26.093854,0.0,0.521877,50.0,20

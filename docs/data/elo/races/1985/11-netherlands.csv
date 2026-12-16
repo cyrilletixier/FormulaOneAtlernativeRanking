@@ -1,14 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,niki-lauda,Niki Lauda,mclaren,1,70,10,0,1,1356.512796,1371.285076,14.772281,1.0,0.704554,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,alain-prost,Alain Prost,mclaren,2,70,3,0,2,1396.02284,1405.076647,9.053808,0.916667,0.735591,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,ayrton-senna,Ayrton Senna,lotus,3,70,4,0,3,1104.014722,1121.644087,17.629365,0.833333,0.480746,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,michele-alboreto,Michele Alboreto,ferrari,4,70,16,0,4,1318.803693,1322.625761,3.822068,0.75,0.673559,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,elio-de-angelis,Elio de Angelis,lotus,5,69,11,0,5,1320.497686,1320.08214,-0.415546,0.666667,0.674978,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,nigel-mansell,Nigel Mansell,williams,6,69,7,0,6,1122.335295,1126.617574,4.282279,0.583333,0.497688,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,martin-brundle,Martin Brundle,tyrrell,7,69,21,0,7,892.398575,902.698356,10.299781,0.5,0.294004,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,nelson-piquet,Nelson Piquet,brabham,8,69,1,0,8,1303.72006,1291.512332,-12.207728,0.416667,0.660821,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,gerhard-berger,Gerhard Berger,arrows,9,68,14,0,9,973.502902,972.045465,-1.457437,0.333333,0.362482,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,marc-surer,Marc Surer,brabham,10,65,9,0,10,1065.860794,1056.081789,-9.779005,0.25,0.44558,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,huub-rothengatter,Huub Rothengatter,osella,NC,56,26,1,11,959.685551,950.496245,-9.189305,0.166667,0.350453,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,pierluigi-martini,Pierluigi Martini,minardi,DNF,1,24,1,12,923.344815,911.536866,-11.807949,0.083333,0.319492,50.0,13
-1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,kenny-acheson,Kenny Acheson,ram,DNQ,,,2,13,899.838158,884.835548,-15.002609,0.0,0.300052,50.0,13
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,niki-lauda,Niki Lauda,mclaren,1,70,10,0,1,1270.6522,1288.009143,17.356943,1.0,0.652861,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,alain-prost,Alain Prost,mclaren,2,70,3,0,2,1382.50349,1392.077551,9.574061,0.935484,0.744003,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,ayrton-senna,Ayrton Senna,lotus,3,70,4,0,3,1091.603955,1110.742325,19.13837,0.870968,0.4882,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,michele-alboreto,Michele Alboreto,ferrari,4,70,16,0,4,1302.92454,1309.224896,6.300356,0.806452,0.680444,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,elio-de-angelis,Elio de Angelis,lotus,5,69,11,0,5,1296.251066,1299.606925,3.355859,0.741935,0.674818,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,nigel-mansell,Nigel Mansell,williams,6,69,7,0,6,1117.499511,1125.738508,8.238996,0.677419,0.512639,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,martin-brundle,Martin Brundle,tyrrell,7,69,21,0,7,979.268924,996.454023,17.185099,0.612903,0.383769,75.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,nelson-piquet,Nelson Piquet,brabham,8,69,1,0,8,1264.404345,1259.452881,-4.951465,0.548387,0.647416,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,gerhard-berger,Gerhard Berger,arrows,9,68,14,0,9,986.020452,990.719532,4.69908,0.483871,0.389889,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,marc-surer,Marc Surer,brabham,10,65,9,0,10,1078.412646,1075.592517,-2.820129,0.419355,0.475757,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,huub-rothengatter,Huub Rothengatter,osella,NC,56,26,1,11,996.176782,988.422591,-7.75419,0.354839,0.399148,175.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,thierry-boutsen,Thierry Boutsen,arrows,DNF,54,8,1,12,1105.76244,1103.532247,-2.230193,0.323077,0.501492,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,philippe-alliot,Philippe Alliot,ram,DNF,52,25,1,13,889.110048,889.026891,-0.083157,0.307692,0.314345,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,stefan-bellof,Stefan Bellof,tyrrell,DNF,39,22,1,14,902.104573,901.699628,-0.404945,0.292308,0.324703,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,derek-warwick,Derek Warwick,renault,DNF,27,12,1,15,1066.575795,1064.209296,-2.366499,0.276923,0.466243,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,andrea-de-cesaris,Andrea de Cesaris,ligier,DNF,25,18,1,16,1020.584661,1018.538376,-2.046285,0.261538,0.425241,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,patrick-tambay,Patrick Tambay,renault,DNF,22,6,1,17,1145.855864,1142.213904,-3.64196,0.246154,0.537511,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,keke-rosberg,Keke Rosberg,williams,DNF,20,2,1,18,1197.045309,1192.643597,-4.401713,0.230769,0.582906,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,teo-fabi,Teo Fabi,toleman,DNF,18,5,1,19,1046.949074,1044.032999,-2.916075,0.215385,0.448671,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,jacques-laffite,Jacques Laffite,ligier,DNF,17,13,1,20,1189.863499,1185.156007,-4.707492,0.2,0.576599,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,jonathan-palmer,Jonathan Palmer,zakspeed,DNF,13,23,1,21,966.134646,963.719137,-2.415509,0.184615,0.377856,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,piercarlo-ghinzani,Piercarlo Ghinzani,toleman,DNF,12,15,1,22,780.777355,779.956695,-0.82066,0.169231,0.234884,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,stefan-johansson,Stefan Johansson,ferrari,DNF,9,17,1,23,1052.333691,1048.588235,-3.745456,0.153846,0.453483,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,eddie-cheever,Eddie Cheever,alfa-romeo,DNF,1,20,1,24,1032.238908,1028.044304,-4.194604,0.1,0.435568,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,pierluigi-martini,Pierluigi Martini,minardi,DNF,1,24,1,25,926.236725,913.42827,-12.808456,0.080645,0.336814,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,1,19,1,26,1087.719901,1082.904289,-4.815612,0.1,0.485249,50.0,27
+1985,11,1985-08-25,netherlands,Grote Prijs van Nederland 1985,415,kenny-acheson,Kenny Acheson,ram,DNQ,,,2,27,921.993826,859.527216,-62.46661,0.0,0.333155,187.5,27

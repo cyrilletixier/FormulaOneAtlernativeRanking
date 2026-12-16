@@ -1,18 +1,30 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,nelson-piquet,Nelson Piquet,brabham,1,52,4,0,1,1275.569958,1291.967291,16.397333,1.0,0.672053,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,rene-arnoux,René Arnoux,ferrari,2,52,3,0,2,1265.274109,1278.991267,13.717157,0.9375,0.663157,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,eddie-cheever,Eddie Cheever,renault,3,52,7,0,3,1137.601969,1154.035781,16.433812,0.875,0.546324,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,patrick-tambay,Patrick Tambay,ferrari,4,52,2,0,4,1210.220011,1220.142366,9.922355,0.8125,0.614053,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,elio-de-angelis,Elio de Angelis,lotus,5,52,8,0,5,1189.677168,1197.418777,7.741609,0.75,0.595168,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,derek-warwick,Derek Warwick,toleman,6,52,12,0,6,915.512336,932.936643,17.424307,0.6875,0.339014,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,bruno-giacomelli,Bruno Giacomelli,toleman,7,52,14,0,7,1029.388064,1038.475325,9.087261,0.625,0.443255,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,nigel-mansell,Nigel Mansell,lotus,8,52,11,0,8,1087.293479,1090.499096,3.205617,0.5625,0.498388,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,jean-pierre-jarier,Jean-Pierre Jarier,ligier,9,51,19,0,9,1025.875863,1028.879099,3.003236,0.5,0.439935,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,marc-surer,Marc Surer,arrows,10,51,20,0,10,1089.725803,1086.565241,-3.160562,0.4375,0.500711,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,keke-rosberg,Keke Rosberg,williams,11,51,16,0,11,1184.214201,1173.459028,-10.755173,0.375,0.590103,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,johnny-cecotto,Johnny Cecotto,theodore,12,50,26,0,12,947.440638,944.697575,-2.743063,0.3125,0.367361,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,roberto-guerrero,Roberto Guerrero,theodore,13,50,21,0,13,884.85047,881.718029,-3.132441,0.25,0.312649,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,DNF,2,6,1,14,1052.600906,1038.711653,-13.889254,0.1875,0.465285,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,jacques-laffite,Jacques Laffite,williams,DNQ,,,2,15,1349.195812,1315.695704,-33.500107,0.0625,0.732502,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,kenny-acheson,Kenny Acheson,ram,DNQ,,,2,16,932.346902,917.779139,-14.567763,0.0625,0.353855,50.0,17
-1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,raul-boesel,Raul Boesel,ligier,DNQ,,,2,17,946.135612,930.951288,-15.184324,0.0625,0.366186,50.0,17
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,nelson-piquet,Nelson Piquet,brabham,1,52,4,0,1,1270.259597,1286.597354,16.337757,1.0,0.673245,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,rene-arnoux,René Arnoux,ferrari,2,52,3,0,2,1258.572857,1272.778557,14.2057,0.947368,0.663254,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,eddie-cheever,Eddie Cheever,renault,3,52,7,0,3,1093.364269,1112.495535,19.131267,0.894737,0.512112,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,patrick-tambay,Patrick Tambay,ferrari,4,52,2,0,4,1253.33933,1262.507606,9.168276,0.842105,0.65874,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,elio-de-angelis,Elio de Angelis,lotus,5,52,8,0,5,1148.249852,1159.534864,11.285012,0.789474,0.563773,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,derek-warwick,Derek Warwick,toleman,6,52,12,0,6,913.475697,933.013094,19.537397,0.736842,0.346094,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,bruno-giacomelli,Bruno Giacomelli,toleman,7,52,14,0,7,1035.315074,1046.663637,11.348563,0.684211,0.457239,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,nigel-mansell,Nigel Mansell,lotus,8,52,11,0,8,1085.933287,1092.258324,6.325037,0.631579,0.505078,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,jean-pierre-jarier,Jean-Pierre Jarier,ligier,9,51,19,0,9,1024.659015,1031.245049,6.586033,0.578947,0.447227,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,marc-surer,Marc Surer,arrows,10,51,20,0,10,1112.628277,1112.428124,-0.200154,0.526316,0.530319,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,keke-rosberg,Keke Rosberg,williams,11,51,16,0,11,1198.973321,1192.132067,-6.841255,0.473684,0.610509,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,johnny-cecotto,Johnny Cecotto,theodore,12,50,26,0,12,950.947821,953.035526,2.087704,0.421053,0.379299,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,roberto-guerrero,Roberto Guerrero,theodore,13,50,21,0,13,895.488973,897.381296,1.892322,0.368421,0.330575,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,corrado-fabi,Corrado Fabi,osella,DNF,45,25,1,14,922.543865,922.321395,-0.22247,0.341772,0.35957,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,danny-sullivan,Danny Sullivan,tyrrell,DNF,44,22,1,15,993.433444,992.282036,-1.151408,0.329114,0.421227,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,thierry-boutsen,Thierry Boutsen,arrows,DNF,41,18,1,16,1016.047219,1014.484527,-1.562692,0.316456,0.441471,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,35,9,1,17,879.102721,878.854428,-0.248292,0.303797,0.323661,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,michele-alboreto,Michele Alboreto,tyrrell,DNF,28,24,1,18,1121.906264,1118.825728,-3.080536,0.291139,0.537582,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,alain-prost,Alain Prost,renault,DNF,26,5,1,19,1315.08533,1309.78738,-5.29795,0.278481,0.702317,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,niki-lauda,Niki Lauda,mclaren,DNF,24,13,1,20,1159.505984,1155.685832,-3.820153,0.265823,0.571435,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,john-watson,John Watson,mclaren,DNF,13,15,1,21,1280.212992,1274.943142,-5.269851,0.253165,0.674753,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNF,10,23,1,22,711.909071,712.362245,0.453174,0.240506,0.204252,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,mauro-baldi,Mauro Baldi,alfa-romeo,DNF,4,10,1,23,1019.143272,1016.359035,-2.784237,0.221519,0.444258,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,stefan-johansson,Stefan Johansson,spirit,DNF,4,17,1,24,1023.869333,1015.356862,-8.512471,0.221519,0.448518,150.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,DNF,2,6,1,25,1050.010963,1034.679961,-15.331002,0.164474,0.471094,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,riccardo-patrese,Riccardo Patrese,brabham,DNF,2,1,1,26,1118.428505,1113.963319,-4.465186,0.177215,0.53443,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,jacques-laffite,Jacques Laffite,williams,DNQ,,,2,27,1302.592647,1270.214905,-32.377743,0.052632,0.700186,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,kenny-acheson,Kenny Acheson,ram,DNQ,,,2,28,928.975732,913.622602,-15.35313,0.052632,0.359694,50.0,29
+1983,13,1983-09-11,italy,Gran Premio d'Italia 1983,386,raul-boesel,Raul Boesel,ligier,DNQ,,,2,29,950.632369,934.313219,-16.31915,0.052632,0.379015,50.0,29

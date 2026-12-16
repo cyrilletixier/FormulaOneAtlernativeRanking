@@ -1,14 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,alain-prost,Alain Prost,mclaren,1,43,6,0,1,1466.760492,1476.278833,9.518341,1.0,0.809633,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,stefan-johansson,Stefan Johansson,mclaren,2,43,10,0,2,1159.365103,1176.934347,17.569244,0.916667,0.565282,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,andrea-de-cesaris,Andrea de Cesaris,brabham,3,42,13,0,3,980.253594,1001.925395,21.671801,0.833333,0.399897,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,eddie-cheever,Eddie Cheever,arrows,4,42,11,0,4,1027.088108,1042.446717,15.358609,0.75,0.442828,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,satoru-nakajima,Satoru Nakajima,lotus,5,42,15,0,5,1021.383475,1032.838814,11.455339,0.666667,0.43756,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,rene-arnoux,René Arnoux,ligier,6,41,16,0,6,1210.458398,1209.059593,-1.398805,0.583333,0.611309,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,piercarlo-ghinzani,Piercarlo Ghinzani,ligier,7,40,17,0,7,797.387199,810.073128,12.685929,0.5,0.246281,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,philippe-alliot,Philippe Alliot,lola,8,40,22,0,8,916.290179,919.97182,3.681642,0.416667,0.343034,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,philippe-streiff,Philippe Streiff,tyrrell,9,39,23,0,9,1031.714903,1026.026256,-5.688647,0.333333,0.447106,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,pascal-fabre,Pascal Fabre,ags,10,38,25,0,10,981.020751,973.491076,-7.529675,0.25,0.400594,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,nigel-mansell,Nigel Mansell,williams,DNF,17,1,1,11,1341.651209,1313.933844,-27.717364,0.166667,0.721014,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,ayrton-senna,Ayrton Senna,lotus,DNF,0,3,1,12,1313.385404,1280.535738,-32.849666,0.041667,0.69866,50.0,13
-1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,jonathan-palmer,Jonathan Palmer,tyrrell,DNF,0,24,1,13,954.612399,937.855652,-16.756746,0.041667,0.376802,50.0,13
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,alain-prost,Alain Prost,mclaren,1,43,6,0,1,1440.004316,1450.105118,10.100802,1.0,0.797984,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,stefan-johansson,Stefan Johansson,mclaren,2,43,10,0,2,1176.858919,1194.095761,17.236841,0.934426,0.589689,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,andrea-de-cesaris,Andrea de Cesaris,brabham,3,42,13,0,3,959.583015,983.536259,23.953244,0.868852,0.389788,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,eddie-cheever,Eddie Cheever,arrows,4,42,11,0,4,963.75884,1035.463444,71.704603,0.803279,0.393538,175.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,satoru-nakajima,Satoru Nakajima,lotus,5,42,15,0,5,1025.586432,1039.970787,14.384355,0.737705,0.450018,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,rene-arnoux,René Arnoux,ligier,6,41,16,0,6,1204.487419,1207.373407,2.885988,0.672131,0.614411,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,piercarlo-ghinzani,Piercarlo Ghinzani,ligier,7,40,17,0,7,739.774224,759.421583,19.647359,0.606557,0.21361,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,philippe-alliot,Philippe Alliot,lola,8,40,22,0,8,983.982782,996.897746,12.914964,0.540984,0.411834,100.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,philippe-streiff,Philippe Streiff,tyrrell,9,39,23,0,9,1091.492382,1089.70112,-1.791262,0.47541,0.511235,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,pascal-fabre,Pascal Fabre,ags,10,38,25,0,10,990.970778,990.552498,-0.41828,0.409836,0.418202,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,teo-fabi,Teo Fabi,benetton,DNF,34,9,1,11,1007.59469,1006.825304,-0.769385,0.375,0.436551,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,martin-brundle,Martin Brundle,zakspeed,DNF,19,18,1,12,1068.393185,1066.757485,-1.635699,0.359375,0.490231,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,thierry-boutsen,Thierry Boutsen,benetton,DNF,18,7,1,13,1109.595232,1107.308045,-2.287187,0.34375,0.526725,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,nigel-mansell,Nigel Mansell,williams,DNF,17,1,1,14,1328.237681,1307.092996,-21.144685,0.295082,0.717976,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,ivan-capelli,Ivan Capelli,march,DNF,14,21,1,15,909.313056,906.045206,-3.267851,0.265625,0.352768,150.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,alex-caffi,Alex Caffi,osella,DNF,11,26,1,16,995.704854,993.405211,-2.299643,0.242188,0.426159,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,nelson-piquet,Nelson Piquet,williams,DNF,11,2,1,17,1329.133905,1323.305963,-5.827943,0.242188,0.708423,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,christian-danner,Christian Danner,zakspeed,DNF,9,20,1,18,1004.260482,1001.476805,-2.783677,0.210938,0.433632,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,michele-alboreto,Michele Alboreto,ferrari,DNF,9,5,1,19,1223.94531,1218.764938,-5.180372,0.210938,0.625367,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,derek-warwick,Derek Warwick,arrows,DNF,8,12,1,20,1014.249059,1011.062966,-3.186093,0.1875,0.442387,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,riccardo-patrese,Riccardo Patrese,brabham,DNF,5,8,1,21,1045.745862,1042.017234,-3.728628,0.171875,0.470165,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,gerhard-berger,Gerhard Berger,ferrari,DNF,2,4,1,22,1092.556797,1088.11428,-4.442516,0.15625,0.511651,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,alessandro-nannini,Alessandro Nannini,minardi,DNF,1,14,1,23,908.619109,905.974451,-2.644658,0.140625,0.352198,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,adrian-campos,Adrián Campos,minardi,DNF,0,19,1,24,980.146027,975.769234,-4.376794,0.0625,0.412643,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,ayrton-senna,Ayrton Senna,lotus,DNF,0,3,1,25,1273.76969,1242.115921,-31.653769,0.040984,0.674059,50.0,26
+1987,3,1987-05-17,belgium,1987 Belgian Grand Prix,439,jonathan-palmer,Jonathan Palmer,tyrrell,DNF,0,24,1,26,970.104581,952.190956,-17.913625,0.040984,0.399256,50.0,26

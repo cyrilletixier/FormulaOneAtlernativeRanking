@@ -1,19 +1,35 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,phil-hill,Phil Hill,ferrari,1,43,4,0,1,1185.998222,1203.823123,17.824901,1.0,0.643502,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,dan-gurney,Dan Gurney,porsche,2,43,12,0,2,1102.905628,1121.754633,18.849005,0.941176,0.564196,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,bruce-mclaren,Bruce McLaren,cooper,3,43,14,0,3,1186.828071,1198.732372,11.904301,0.882353,0.644267,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,jackie-lewis,Jackie Lewis,cooper,4,43,16,0,4,1010.083825,1027.64959,17.565765,0.823529,0.472214,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,tony-brooks,Tony Brooks,brm,5,43,13,0,5,1085.116006,1096.016336,10.900331,0.764706,0.546699,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,roy-salvadori,Roy Salvadori,cooper,6,42,18,0,6,1040.596109,1050.763131,10.167022,0.705882,0.502542,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,7,41,15,0,7,920.572991,933.67895,13.105959,0.647059,0.38494,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,lorenzo-bandini,Lorenzo Bandini,cooper,8,41,21,0,8,997.748088,1004.160304,6.412216,0.588235,0.459991,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,maurice-trintignant,Maurice Trintignant,cooper,9,41,22,0,9,1070.810982,1070.653933,-0.157049,0.529412,0.532553,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,tim-parnell,Tim Parnell,lotus,10,40,27,0,10,982.163178,983.462167,1.298989,0.470588,0.444608,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,henry-taylor,Henry Taylor,lotus,11,39,23,0,11,943.383411,943.632709,0.249298,0.411765,0.406779,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,renato-pirocchi,Renato Pirocchi,cooper,12,38,29,0,12,1000.0,994.536076,-5.463924,0.352941,0.46222,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,john-surtees,John Surtees,cooper,DNF,2,19,1,13,1020.477732,1011.056837,-9.420895,0.294118,0.482536,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,jim-clark,Jim Clark,lotus,DNF,1,7,1,14,1055.440832,1039.869905,-15.570927,0.205882,0.517301,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,wolfgang-von-trips,Wolfgang von Trips,ferrari,DNF,1,1,1,15,1147.703446,1127.619741,-20.083705,0.205882,0.607556,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,gerry-ashmore,Gerry Ashmore,lotus,DNF,0,25,1,16,989.756138,973.033839,-16.7223,0.117647,0.452093,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,andre-pilette,André Pilette,emeryson,DNQ,,,2,17,950.625654,932.877651,-17.748004,0.058824,0.413784,50.0,18
-1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,massimo-natili,Massimo Natili,cooper,DNS,,,2,18,1000.0,976.889017,-23.110983,0.0,0.46222,50.0,18
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,phil-hill,Phil Hill,ferrari,1,43,4,0,1,1209.45136,1226.527341,17.075981,1.0,0.65848,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,dan-gurney,Dan Gurney,porsche,2,43,12,0,2,1113.847169,1132.957411,19.110242,0.952381,0.570176,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,bruce-mclaren,Bruce McLaren,cooper,3,43,14,0,3,1192.496974,1205.567766,13.070792,0.904762,0.643346,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,jackie-lewis,Jackie Lewis,cooper,4,43,16,0,4,1005.855524,1025.428568,19.573044,0.857143,0.465682,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,tony-brooks,Tony Brooks,brm,5,43,13,0,5,1135.037041,1145.998746,10.961704,0.809524,0.59029,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,roy-salvadori,Roy Salvadori,cooper,6,42,18,0,6,1089.285141,1100.050195,10.765053,0.761905,0.546604,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,7,41,15,0,7,911.637247,958.10928,46.472033,0.714286,0.376307,137.5,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,lorenzo-bandini,Lorenzo Bandini,cooper,8,41,21,0,8,995.848075,1006.38116,10.533085,0.666667,0.456005,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,maurice-trintignant,Maurice Trintignant,cooper,9,41,22,0,9,1081.468518,1085.468012,3.999494,0.619048,0.539058,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,tim-parnell,Tim Parnell,lotus,10,40,27,0,10,970.190609,996.457201,26.266592,0.571429,0.43134,187.5,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,henry-taylor,Henry Taylor,lotus,11,39,23,0,11,900.784217,914.560405,13.776188,0.52381,0.366367,87.5,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,renato-pirocchi,Renato Pirocchi,cooper,12,38,29,0,12,1000.0,1000.808689,0.808689,0.47619,0.460017,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,stirling-moss,Stirling Moss,lotus,DNF,36,11,1,13,1266.848804,1263.697577,-3.151228,0.448276,0.700374,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,richie-ginther,Richie Ginther,ferrari,DNF,23,3,1,14,1194.180566,1187.834192,-6.346374,0.436782,0.639866,125.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,gaetano-starrabba,Gaetano Starrabba,lotus,DNF,19,30,1,15,1000.0,999.548649,-0.451351,0.425287,0.461395,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,jo-bonnier,Jo Bonnier,porsche,DNF,14,8,1,16,1043.703335,1042.596466,-1.106869,0.413793,0.502343,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,giancarlo-baghetti,Giancarlo Baghetti,ferrari,DNF,13,6,1,17,1009.87701,1008.879239,-0.997772,0.390805,0.470626,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,nino-vaccarella,Nino Vaccarella,de-tomaso,DNF,13,20,1,18,1000.0,999.117615,-0.882385,0.390805,0.461395,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,ricardo-rodriguez,Ricardo Rodríguez,ferrari,DNF,13,2,1,19,1000.0,999.117615,-0.882385,0.390805,0.461395,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,masten-gregory,Masten Gregory,lotus,DNF,11,17,1,20,955.898157,954.085153,-1.813004,0.367816,0.420558,137.5,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,graham-hill,Graham Hill,brm,DNF,10,5,1,21,964.477345,963.575871,-0.901474,0.356322,0.42844,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,jack-brabham,Jack Brabham,cooper,DNF,8,10,1,22,1191.509272,1187.850317,-3.658955,0.344828,0.637544,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,brian-naylor,Brian Naylor,jbw,DNF,6,31,1,23,913.429294,910.987664,-2.44163,0.333333,0.382166,200.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,innes-ireland,Innes Ireland,lotus,DNF,5,9,1,24,1071.019698,1068.3715,-2.648198,0.316092,0.527948,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,jack-fairman,Jack Fairman,cooper,DNF,5,26,1,25,889.901824,887.775778,-2.126047,0.316092,0.361448,187.5,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,john-surtees,John Surtees,cooper,DNF,2,19,1,26,1021.646805,1011.287563,-10.359242,0.27381,0.480994,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,jim-clark,Jim Clark,lotus,DNF,1,7,1,27,1070.148254,1052.969371,-17.178883,0.184524,0.528101,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,roberto-bussinello,Roberto Bussinello,de-tomaso,DNF,1,24,1,28,1000.0,996.675086,-3.324914,0.195402,0.461395,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,roberto-lippi,Roberto Lippi,de-tomaso,DNF,1,32,1,29,1000.0,996.675086,-3.324914,0.195402,0.461395,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,wolfgang-seidel,Wolfgang Seidel,lotus,DNF,1,28,1,30,790.823807,787.650015,-3.173792,0.195402,0.280037,150.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,wolfgang-von-trips,Wolfgang von Trips,ferrari,DNF,1,1,1,31,1197.420578,1174.25834,-23.162238,0.184524,0.647769,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,gerry-ashmore,Gerry Ashmore,lotus,DNF,0,25,1,32,988.119504,970.453869,-17.665635,0.095238,0.448551,50.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,andre-pilette,André Pilette,emeryson,DNQ,,,2,33,963.012013,887.638395,-75.373618,0.047619,0.424487,200.0,34
+1961,7,1961-09-10,italy,Gran Premio d'Italia 1961,101,massimo-natili,Massimo Natili,cooper,DNS,,,2,34,994.698275,971.953533,-22.744742,0.0,0.454895,50.0,34

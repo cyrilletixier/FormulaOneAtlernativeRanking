@@ -1,16 +1,29 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,ayrton-senna,Ayrton Senna,mclaren,1,53,2,0,1,1538.133483,1547.345949,9.212465,1.0,0.815751,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,martin-brundle,Martin Brundle,benetton,2,53,9,0,2,1169.70706,1190.191952,20.484892,0.928571,0.518874,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,michael-schumacher,Michael Schumacher,benetton,3,53,6,0,3,1201.185981,1216.631737,15.445755,0.857143,0.548228,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,gerhard-berger,Gerhard Berger,mclaren,4,53,5,0,4,1412.487754,1415.308917,2.821163,0.785714,0.729291,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,riccardo-patrese,Riccardo Patrese,williams,5,53,4,0,5,1435.412439,1433.80515,-1.607288,0.714286,0.746431,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,andrea-de-cesaris,Andrea de Cesaris,tyrrell,6,52,21,0,6,1155.726155,1162.580937,6.854782,0.642857,0.505762,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,michele-alboreto,Michele Alboreto,footwork,7,52,16,0,7,1113.663949,1118.924401,5.260453,0.571429,0.46622,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,pierluigi-martini,Pierluigi Martini,dallara,8,52,22,0,8,1096.243859,1098.750281,2.506422,0.5,0.449872,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,ukyo-katayama,Ukyo Katayama,venturi,9,50,23,0,9,966.944331,971.757813,4.813483,0.428571,0.332302,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,karl-wendlinger,Karl Wendlinger,march,10,50,17,0,10,1028.111356,1026.629704,-1.481652,0.357143,0.386776,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,jj-lehto,JJ Lehto,dallara,11,47,14,0,11,1046.130751,1040.252611,-5.87814,0.285714,0.403277,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,erik-comas,Érik Comas,ligier,DNF,35,15,1,12,1064.001449,1053.726091,-10.275358,0.214286,0.419793,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,ivan-capelli,Ivan Capelli,ferrari,DNF,12,7,1,13,1095.037086,1079.742897,-15.29419,0.142857,0.448741,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,christian-fittipaldi,Christian Fittipaldi,minardi,DNQ,,,2,14,975.828539,960.612264,-15.216275,0.035714,0.34004,50.0,15
-1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,stefano-modena,Stefano Modena,jordan,DNQ,,,2,15,1030.161355,1012.514844,-17.646511,0.035714,0.388645,50.0,15
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,ayrton-senna,Ayrton Senna,mclaren,1,53,2,0,1,1503.568733,1513.307175,9.738441,1.0,0.805231,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,martin-brundle,Martin Brundle,benetton,2,53,9,0,2,1180.807202,1200.517436,19.710234,0.942029,0.547824,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,michael-schumacher,Michael Schumacher,benetton,3,53,6,0,3,1202.466387,1218.283788,15.817401,0.884058,0.56771,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,gerhard-berger,Gerhard Berger,mclaren,4,53,5,0,4,1370.801125,1376.519926,5.7188,0.826087,0.711711,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,riccardo-patrese,Riccardo Patrese,williams,5,53,4,0,5,1422.828961,1423.694632,0.86567,0.768116,0.750803,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,andrea-de-cesaris,Andrea de Cesaris,tyrrell,6,52,21,0,6,1143.495443,1153.341503,9.84606,0.710145,0.513224,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,michele-alboreto,Michele Alboreto,footwork,7,52,16,0,7,1110.094616,1118.59965,8.505034,0.652174,0.482073,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,pierluigi-martini,Pierluigi Martini,dallara,8,52,22,0,8,1108.116249,1113.815018,5.698768,0.594203,0.480228,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,ukyo-katayama,Ukyo Katayama,venturi,9,50,23,0,9,976.944494,985.738678,8.794184,0.536232,0.360348,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,karl-wendlinger,Karl Wendlinger,march,10,50,17,0,10,1027.014733,1030.666495,3.651762,0.478261,0.405226,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,jj-lehto,JJ Lehto,dallara,11,47,14,0,11,1063.519066,1062.595787,-0.923279,0.42029,0.438755,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,mauricio-gugelmin,Maurício Gugelmin,jordan,DNF,46,26,1,12,1089.192433,1088.251697,-0.940736,0.388889,0.464148,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,nigel-mansell,Nigel Mansell,williams,DNF,41,1,1,13,1453.364449,1448.453181,-4.911269,0.368056,0.760957,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,thierry-boutsen,Thierry Boutsen,ligier,DNF,41,8,1,14,1179.992223,1177.779027,-2.213196,0.368056,0.545111,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,erik-comas,Érik Comas,ligier,DNF,35,15,1,15,1078.064882,1071.394872,-6.67001,0.318841,0.452241,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,gabriele-tarquini,Gabriele Tarquini,fondmetal,DNF,30,20,1,16,821.295273,821.867764,0.572491,0.291667,0.245867,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,olivier-grouillard,Olivier Grouillard,tyrrell,DNF,26,18,1,17,923.288904,922.735457,-0.553448,0.277778,0.322054,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,johnny-herbert,Johnny Herbert,lotus,DNF,18,13,1,18,1077.106055,1074.73745,-2.368606,0.263889,0.453377,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,emanuele-naspetti,Emanuele Naspetti,march,DNF,17,24,1,19,1006.908656,1005.137049,-1.771607,0.25,0.391729,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,gianni-morbidelli,Gianni Morbidelli,minardi,DNF,12,12,1,20,1051.639079,1048.771488,-2.867591,0.201389,0.430796,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,ivan-capelli,Ivan Capelli,ferrari,DNF,12,7,1,21,1080.980772,1067.653554,-13.327218,0.188406,0.45495,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,jean-alesi,Jean Alesi,ferrari,DNF,12,3,1,22,1213.102207,1208.44237,-4.659837,0.201389,0.574176,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,bertrand-gachot,Bertrand Gachot,venturi,DNF,11,10,1,23,945.688715,943.346174,-2.342541,0.152778,0.340181,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,mika-hakkinen,Mika Häkkinen,lotus,DNF,5,11,1,24,1105.492547,1101.244835,-4.247713,0.138889,0.478706,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,aguri-suzuki,Aguri Suzuki,footwork,DNF,2,19,1,25,966.147251,963.245932,-2.901319,0.125,0.357105,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,eric-van-de-poele,Eric van de Poele,fondmetal,DNF,0,25,1,26,776.730433,775.415557,-1.314877,0.111111,0.216301,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,christian-fittipaldi,Christian Fittipaldi,minardi,DNQ,,,2,27,977.717314,961.115172,-16.602142,0.028986,0.361028,50.0,28
+1992,13,1992-09-13,italy,Pioneer Gran Premio d'Italia 1992,529,stefano-modena,Stefano Modena,jordan,DNQ,,,2,28,1030.623508,1011.647016,-18.976492,0.028986,0.408515,50.0,28

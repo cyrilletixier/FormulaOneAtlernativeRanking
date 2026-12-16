@@ -1,20 +1,33 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,nigel-mansell,Nigel Mansell,williams,1,72,1,0,1,1386.955859,1399.443422,12.487563,1.0,0.750249,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,riccardo-patrese,Riccardo Patrese,williams,2,72,4,0,2,1398.633953,1407.943278,9.309325,0.944444,0.758258,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,ayrton-senna,Ayrton Senna,mclaren,3,72,2,0,3,1550.382074,1552.392101,2.010027,0.888889,0.848688,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,michael-schumacher,Michael Schumacher,benetton,4,72,6,0,4,1046.803323,1065.141311,18.337988,0.833333,0.466574,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,gerhard-berger,Gerhard Berger,mclaren,5,72,3,0,5,1401.836719,1402.70417,0.867451,0.777778,0.760429,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,johnny-herbert,Johnny Herbert,lotus,6,71,11,0,6,1032.262565,1045.70707,13.444505,0.722222,0.453332,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,erik-comas,Érik Comas,ligier,7,71,13,0,7,1013.484571,1025.004148,11.519577,0.666667,0.436275,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,aguri-suzuki,Aguri Suzuki,footwork,8,70,16,0,8,926.551468,939.161485,12.610016,0.611111,0.358911,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,mika-hakkinen,Mika Häkkinen,lotus,9,70,21,0,9,1025.519679,1030.937451,5.417772,0.555556,0.4472,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,michele-alboreto,Michele Alboreto,footwork,10,70,17,0,10,993.228536,997.330165,4.10163,0.5,0.417967,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,mauricio-gugelmin,Maurício Gugelmin,jordan,11,70,23,0,11,1107.072089,1103.224414,-3.847674,0.444444,0.521398,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,ukyo-katayama,Ukyo Katayama,venturi,12,68,18,0,12,1000.0,998.240727,-1.759273,0.388889,0.424074,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,eric-van-de-poele,Eric van de Poele,brabham,13,68,26,0,13,844.105133,846.265261,2.160128,0.333333,0.290131,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,alex-caffi,Alex Caffi,andrea-moda,EX,,,1,14,963.62974,956.55594,-7.0738,0.25,0.391476,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,enrico-bertaggia,Enrico Bertaggia,andrea-moda,EX,,,1,15,953.428562,946.806636,-6.621926,0.25,0.382439,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,andrea-chiesa,Andrea Chiesa,fondmetal,DNQ,,,2,16,1000.0,982.962949,-17.037051,0.083333,0.424074,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,giovanna-amati,Giovanna Amati,brabham,DNQ,,,2,17,1000.0,982.962949,-17.037051,0.083333,0.424074,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,paul-belmondo,Paul Belmondo,march,DNQ,,,2,18,1000.0,982.962949,-17.037051,0.083333,0.424074,50.0,19
-1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,stefano-modena,Stefano Modena,jordan,DNQ,,,2,19,1105.943562,1084.091407,-21.852155,0.083333,0.520376,50.0,19
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,nigel-mansell,Nigel Mansell,williams,1,72,1,0,1,1361.091605,1374.166572,13.074967,1.0,0.738501,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,riccardo-patrese,Riccardo Patrese,williams,2,72,4,0,2,1385.819412,1395.672463,9.85305,0.952941,0.75588,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,ayrton-senna,Ayrton Senna,mclaren,3,72,2,0,3,1534.560996,1537.572441,3.011445,0.905882,0.845653,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,michael-schumacher,Michael Schumacher,benetton,4,72,6,0,4,1047.69346,1066.97674,19.283281,0.858824,0.473158,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,gerhard-berger,Gerhard Berger,mclaren,5,72,3,0,5,1374.872303,1378.047031,3.174728,0.811765,0.74827,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,johnny-herbert,Johnny Herbert,lotus,6,71,11,0,6,1077.945971,1097.734944,19.788973,0.764706,0.500853,75.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,erik-comas,Érik Comas,ligier,7,71,13,0,7,1022.527698,1035.902386,13.374688,0.717647,0.450153,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,aguri-suzuki,Aguri Suzuki,footwork,8,70,16,0,8,922.157587,937.664262,15.506675,0.670588,0.360455,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,mika-hakkinen,Mika Häkkinen,lotus,9,70,21,0,9,1031.242493,1039.513452,8.27096,0.623529,0.45811,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,michele-alboreto,Michele Alboreto,footwork,10,70,17,0,10,973.146923,981.698041,8.551119,0.576471,0.405448,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,mauricio-gugelmin,Maurício Gugelmin,jordan,11,70,23,0,11,1109.547502,1109.534145,-0.013357,0.529412,0.529679,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,ukyo-katayama,Ukyo Katayama,venturi,12,68,18,0,12,1000.0,1002.634577,2.634577,0.482353,0.429661,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,eric-van-de-poele,Eric van de Poele,brabham,13,68,26,0,13,835.407377,842.751631,7.344254,0.435294,0.288409,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,olivier-grouillard,Olivier Grouillard,tyrrell,DNF,62,12,1,14,869.114566,870.204662,1.090096,0.409091,0.321883,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,thierry-boutsen,Thierry Boutsen,ligier,DNF,60,14,1,15,1247.59243,1244.496494,-3.095937,0.397727,0.645402,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,pierluigi-martini,Pierluigi Martini,dallara,DNF,56,25,1,16,1112.488614,1110.677563,-1.811051,0.386364,0.531248,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,gianni-morbidelli,Gianni Morbidelli,minardi,DNF,55,19,1,17,1074.109932,1072.579508,-1.530425,0.375,0.497434,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,jj-lehto,JJ Lehto,dallara,DNF,46,24,1,18,1001.01291,1000.146535,-0.866375,0.363636,0.432946,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,christian-fittipaldi,Christian Fittipaldi,minardi,DNF,43,20,1,19,1000.0,999.002668,-0.997332,0.352273,0.432059,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,andrea-de-cesaris,Andrea de Cesaris,tyrrell,DNF,41,10,1,20,1131.058941,1128.476779,-2.582162,0.340909,0.547482,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,jean-alesi,Jean Alesi,ferrari,DNF,40,5,1,21,1193.677016,1190.282121,-3.394895,0.329545,0.601137,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,ivan-capelli,Ivan Capelli,ferrari,DNF,28,9,1,22,1077.196136,1074.921392,-2.274744,0.318182,0.500161,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,gabriele-tarquini,Gabriele Tarquini,fondmetal,DNF,23,15,1,23,792.231978,792.771306,0.539328,0.306818,0.263672,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,karl-wendlinger,Karl Wendlinger,march,DNF,13,7,1,24,994.379227,992.733128,-1.646099,0.295455,0.427142,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,bertrand-gachot,Bertrand Gachot,venturi,DNF,8,22,1,25,935.602674,934.447253,-1.15542,0.284091,0.376525,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,martin-brundle,Martin Brundle,benetton,DNF,1,8,1,26,1089.779905,1086.798112,-2.981794,0.272727,0.511271,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,alex-caffi,Alex Caffi,andrea-moda,EX,,,1,27,962.182598,952.988312,-9.194286,0.211765,0.39565,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,enrico-bertaggia,Enrico Bertaggia,andrea-moda,EX,,,1,28,963.890739,926.809088,-37.08165,0.211765,0.397173,200.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,andrea-chiesa,Andrea Chiesa,fondmetal,DNQ,,,2,29,1000.0,982.046342,-17.953658,0.070588,0.429661,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,giovanna-amati,Giovanna Amati,brabham,DNQ,,,2,30,1000.0,982.046342,-17.953658,0.070588,0.429661,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,paul-belmondo,Paul Belmondo,march,DNQ,,,2,31,1000.0,982.046342,-17.953658,0.070588,0.429661,50.0,32
+1992,1,1992-03-01,south-africa,Yellow Pages South African Grand Prix 1992,517,stefano-modena,Stefano Modena,jordan,DNQ,,,2,32,1121.480243,1097.984518,-23.495724,0.070588,0.540503,50.0,32

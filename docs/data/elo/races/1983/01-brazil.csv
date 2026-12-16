@@ -1,22 +1,29 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,nelson-piquet,Nelson Piquet,brabham,1,63,4,0,1,1238.837899,1256.150962,17.313063,1.0,0.653739,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,niki-lauda,Niki Lauda,mclaren,3,63,9,0,2,1330.67109,1341.74051,11.069419,0.95,0.728612,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,jacques-laffite,Jacques Laffite,williams,4,63,18,0,3,1360.489744,1367.942287,7.452543,0.9,0.750949,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,patrick-tambay,Patrick Tambay,ferrari,5,63,3,0,4,1089.781543,1106.358989,16.577446,0.85,0.518451,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,marc-surer,Marc Surer,arrows,6,63,20,0,5,1088.693476,1102.821912,14.128435,0.8,0.517431,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,alain-prost,Alain Prost,renault,7,62,2,0,6,1225.036515,1230.446941,5.410426,0.75,0.641791,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,derek-warwick,Derek Warwick,toleman,8,62,5,0,7,845.465343,865.529654,20.064311,0.7,0.298714,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,chico-serra,Chico Serra,arrows,9,62,23,0,8,882.055306,898.099727,16.044421,0.65,0.329112,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,rene-arnoux,René Arnoux,ferrari,10,62,6,0,9,1144.270068,1145.811524,1.541456,0.6,0.569171,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,danny-sullivan,Danny Sullivan,tyrrell,11,62,21,0,10,1000.0,1005.777617,5.777617,0.55,0.434448,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,nigel-mansell,Nigel Mansell,lotus,12,61,22,0,11,1087.781042,1086.952242,-0.8288,0.5,0.516576,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,johnny-cecotto,Johnny Cecotto,theodore,13,60,19,0,12,1000.0,1000.777617,0.777617,0.45,0.434448,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,eliseo-salazar,Eliseo Salazar,ram,14,59,26,0,13,903.409955,906.038121,2.628166,0.4,0.347437,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,manfred-winkelhock,Manfred Winkelhock,ats-wheels,15,59,25,0,14,931.94783,930.822033,-1.125798,0.35,0.372516,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,roberto-guerrero,Roberto Guerrero,theodore,NC,53,14,1,15,912.214793,909.459484,-2.755309,0.3,0.355106,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,mauro-baldi,Mauro Baldi,alfa-romeo,DNF,23,10,1,16,973.913965,965.893118,-8.020847,0.25,0.410417,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,bruno-giacomelli,Bruno Giacomelli,toleman,DNF,16,15,1,17,1071.904791,1056.820724,-15.084067,0.2,0.501681,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,EX,,,1,18,1035.656096,1019.772175,-15.883921,0.15,0.467678,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,keke-rosberg,Keke Rosberg,williams,DSQ,63,1,2,19,1145.877413,1122.344813,-23.5326,0.1,0.570652,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,elio-de-angelis,Elio de Angelis,lotus,DSQ,60,13,2,20,1244.082848,1213.671021,-30.411827,0.05,0.658237,50.0,21
-1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,21,987.434323,966.292572,-21.141752,0.0,0.422835,50.0,21
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,nelson-piquet,Nelson Piquet,brabham,1,63,4,0,1,1229.491353,1247.054352,17.562999,1.0,0.64874,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,niki-lauda,Niki Lauda,mclaren,3,63,9,0,2,1212.669181,1228.673721,16.00454,0.954023,0.633932,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,jacques-laffite,Jacques Laffite,williams,4,63,18,0,3,1303.254334,1313.128338,9.874004,0.908046,0.710566,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,patrick-tambay,Patrick Tambay,ferrari,5,63,3,0,4,1161.798048,1189.214834,27.416786,0.862069,0.587901,100.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,marc-surer,Marc Surer,arrows,6,63,20,0,5,1106.364771,1120.358844,13.994073,0.816092,0.536211,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,alain-prost,Alain Prost,renault,7,62,2,0,6,1218.751815,1225.291907,6.540093,0.770115,0.639313,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,derek-warwick,Derek Warwick,toleman,8,62,5,0,7,846.75991,867.935467,21.175558,0.724138,0.300627,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,chico-serra,Chico Serra,arrows,9,62,23,0,8,887.799548,904.958958,17.15941,0.678161,0.334973,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,rene-arnoux,René Arnoux,ferrari,10,62,6,0,9,1143.79359,1146.840469,3.04688,0.632184,0.571246,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,danny-sullivan,Danny Sullivan,tyrrell,11,62,21,0,10,1000.0,1007.512771,7.512771,0.586207,0.435951,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,nigel-mansell,Nigel Mansell,lotus,12,61,22,0,11,1085.359765,1086.551663,1.191899,0.54023,0.516392,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,johnny-cecotto,Johnny Cecotto,theodore,13,60,19,0,12,1000.0,1002.91507,2.91507,0.494253,0.435951,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,eliseo-salazar,Eliseo Salazar,ram,14,59,26,0,13,917.769069,922.12996,4.36089,0.448276,0.361058,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,manfred-winkelhock,Manfred Winkelhock,ats-wheels,15,59,25,0,14,898.042402,900.967367,2.924965,0.402299,0.3438,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,roberto-guerrero,Roberto Guerrero,theodore,NC,53,14,1,15,912.026343,912.042433,0.01609,0.356322,0.356,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,eddie-cheever,Eddie Cheever,renault,DNF,41,8,1,16,1029.053676,1027.415118,-1.638558,0.333333,0.464418,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,john-watson,John Watson,mclaren,DNF,34,16,1,17,1302.666614,1297.905736,-4.760878,0.322222,0.703092,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,raul-boesel,Raul Boesel,ligier,DNF,25,17,1,18,924.822193,924.064463,-0.75773,0.311111,0.37173,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,mauro-baldi,Mauro Baldi,alfa-romeo,DNF,23,10,1,19,983.584035,976.342319,-7.241716,0.275862,0.420696,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,jean-pierre-jarier,Jean-Pierre Jarier,ligier,DNF,22,12,1,20,1014.638533,1012.19145,-2.447083,0.255556,0.451322,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,riccardo-patrese,Riccardo Patrese,brabham,DNF,19,7,1,21,1121.491059,1117.687321,-3.803737,0.244444,0.548743,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,corrado-fabi,Corrado Fabi,osella,DNF,17,24,1,22,1000.0,997.440586,-2.559414,0.233333,0.438086,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,bruno-giacomelli,Bruno Giacomelli,toleman,DNF,16,15,1,23,1079.505721,1063.73293,-15.772791,0.195402,0.510858,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,michele-alboreto,Michele Alboreto,tyrrell,DNF,7,11,1,24,1144.947164,1140.045544,-4.90162,0.177778,0.569907,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,EX,,,1,25,1040.244954,1023.454432,-16.790522,0.137931,0.473741,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,keke-rosberg,Keke Rosberg,williams,DSQ,63,1,2,26,1161.90162,1137.099499,-24.802121,0.091954,0.587996,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,elio-de-angelis,Elio de Angelis,lotus,DSQ,60,13,2,27,1235.422462,1205.026098,-30.396364,0.045977,0.653904,50.0,28
+1983,1,1983-03-13,brazil,Grande Prêmio do Brasil 1983,374,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,28,991.361764,905.779855,-85.581908,0.0,0.42791,200.0,28

@@ -1,16 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,niki-lauda,Niki Lauda,mclaren,1,75,8,0,1,1243.263879,1260.061962,16.798083,1.0,0.664038,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,alain-prost,Alain Prost,mclaren,2,75,5,0,2,1343.446813,1352.508133,9.06132,0.928571,0.747345,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,derek-warwick,Derek Warwick,renault,3,74,9,0,3,976.20633,998.594638,22.388308,0.857143,0.409377,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,riccardo-patrese,Riccardo Patrese,alfa-romeo,4,73,18,0,4,1171.641449,1181.007415,9.365966,0.785714,0.598395,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,andrea-de-cesaris,Andrea de Cesaris,ligier,5,73,14,0,5,1081.491524,1091.630261,10.138738,0.714286,0.511511,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,ayrton-senna,Ayrton Senna,toleman,6,72,13,0,6,1000.0,1010.533835,10.533835,0.642857,0.43218,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,elio-de-angelis,Elio de Angelis,lotus,7,71,7,0,7,1208.363506,1205.306549,-3.056957,0.571429,0.632568,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,mauro-baldi,Mauro Baldi,spirit,8,71,20,0,8,1001.188609,1004.522296,3.333687,0.5,0.433326,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,thierry-boutsen,Thierry Boutsen,arrows,9,71,24,0,9,1014.302296,1013.430726,-0.87157,0.428571,0.446003,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,marc-surer,Marc Surer,arrows,10,71,23,0,10,1087.123203,1079.129954,-7.99325,0.357143,0.517008,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,francois-hesnault,François Hesnault,ligier,11,71,17,0,11,1000.0,992.676692,-7.323308,0.285714,0.43218,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,michele-alboreto,Michele Alboreto,ferrari,12,70,10,0,12,1111.264621,1094.953394,-16.311228,0.214286,0.54051,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNS,,,2,13,862.177109,854.039679,-8.13743,0.142857,0.305606,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,martin-brundle,Martin Brundle,tyrrell,DSQ,,,2,14,982.075598,963.112501,-18.963097,0.035714,0.414976,50.0,15
-1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,stefan-bellof,Stefan Bellof,tyrrell,DSQ,,,2,15,982.075598,963.112501,-18.963097,0.035714,0.414976,50.0,15
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,niki-lauda,Niki Lauda,mclaren,1,75,8,0,1,1142.373731,1163.488141,21.11441,1.0,0.577712,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,alain-prost,Alain Prost,mclaren,2,75,5,0,2,1329.904522,1339.946136,10.041615,0.941176,0.740344,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,derek-warwick,Derek Warwick,renault,3,74,9,0,3,978.694501,1001.722804,23.028303,0.882353,0.421787,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,riccardo-patrese,Riccardo Patrese,alfa-romeo,4,73,18,0,4,1145.136918,1157.297978,12.16106,0.823529,0.580308,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,andrea-de-cesaris,Andrea de Cesaris,ligier,5,73,14,0,5,1077.755965,1090.17994,12.423975,0.764706,0.516226,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,ayrton-senna,Ayrton Senna,toleman,6,72,13,0,6,997.16582,1010.500065,13.334246,0.705882,0.439197,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,elio-de-angelis,Elio de Angelis,lotus,7,71,7,0,7,1164.287748,1166.730961,2.443214,0.647059,0.598195,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,mauro-baldi,Mauro Baldi,spirit,8,71,20,0,8,1006.979829,1013.966386,6.986556,0.588235,0.448504,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,thierry-boutsen,Thierry Boutsen,arrows,9,71,24,0,9,1035.621137,1038.300334,2.679197,0.529412,0.475828,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,marc-surer,Marc Surer,arrows,10,71,23,0,10,1116.119886,1112.005303,-4.114584,0.470588,0.55288,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,francois-hesnault,François Hesnault,ligier,11,71,17,0,11,998.375497,996.946599,-1.428898,0.411765,0.440343,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,michele-alboreto,Michele Alboreto,ferrari,12,70,10,0,12,1108.318565,1098.692935,-9.62563,0.352941,0.545454,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,patrick-tambay,Patrick Tambay,renault,DNF,66,4,1,13,1243.494284,1239.264671,-4.229613,0.323944,0.662313,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,jacques-laffite,Jacques Laffite,williams,DNF,60,11,1,14,1205.310108,1201.308394,-4.001714,0.309859,0.629996,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,53,12,1,15,884.087638,883.498696,-0.588941,0.295775,0.34289,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,keke-rosberg,Keke Rosberg,williams,DNF,51,2,1,16,1212.608266,1208.088032,-4.520234,0.274648,0.636267,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,nigel-mansell,Nigel Mansell,lotus,DNF,51,3,1,17,1094.88071,1091.673233,-3.207477,0.274648,0.531246,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,rene-arnoux,René Arnoux,ferrari,DNF,40,15,1,18,1259.804908,1254.527432,-5.277476,0.253521,0.675719,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,nelson-piquet,Nelson Piquet,brabham,DNF,29,1,1,19,1306.963871,1301.044833,-5.919038,0.239437,0.71296,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,johnny-cecotto,Johnny Cecotto,toleman,DNF,26,19,1,20,951.530299,949.336307,-2.193992,0.225352,0.400871,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,philippe-alliot,Philippe Alliot,ram,DNF,24,22,1,21,998.173884,995.281222,-2.892662,0.211268,0.442681,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,jonathan-palmer,Jonathan Palmer,ram,DNF,22,21,1,22,1006.139534,1002.980378,-3.159156,0.197183,0.449916,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,teo-fabi,Teo Fabi,brabham,DNF,18,6,1,23,914.291257,905.604271,-8.686986,0.183099,0.368421,187.5,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,eddie-cheever,Eddie Cheever,alfa-romeo,DNF,4,16,1,24,1137.328127,1132.31732,-5.010807,0.169014,0.569879,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNS,,,2,25,714.952566,710.580837,-4.37173,0.117647,0.205082,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,martin-brundle,Martin Brundle,tyrrell,DSQ,,,2,26,980.883445,961.161933,-19.721512,0.029412,0.423842,50.0,27
+1984,2,1984-04-07,south-africa,National Panasonic South African Grand Prix 1984,390,stefan-bellof,Stefan Bellof,tyrrell,DSQ,,,2,27,980.883445,961.161933,-19.721512,0.029412,0.423842,50.0,27

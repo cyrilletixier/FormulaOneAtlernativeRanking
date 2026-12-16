@@ -1,12 +1,20 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,jack-brabham,Jack Brabham,cooper,1,36,1,0,1,1097.925686,1120.767501,22.841815,1.0,0.543164,50.0,11
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,bruce-mclaren,Bruce McLaren,cooper,2,36,13,0,2,1116.996732,1133.868094,16.871362,0.9,0.562573,50.0,11
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,olivier-gendebien,Olivier Gendebien,cooper,3,35,4,0,3,1004.491571,1022.126192,17.634621,0.8,0.447308,50.0,11
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,phil-hill,Phil Hill,ferrari,4,35,3,0,4,1093.41577,1101.488011,8.072241,0.7,0.538555,50.0,11
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,jim-clark,Jim Clark,lotus,5,34,9,0,5,1000.0,1007.863623,7.863623,0.6,0.442728,50.0,11
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,lucien-bianchi,Lucien Bianchi,cooper,6,28,14,0,6,985.067163,988.689313,3.622151,0.5,0.427557,50.0,11
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,alan-stacey,Alan Stacey,lotus,DNF,24,16,1,7,991.122945,989.43805,-1.684895,0.4,0.433698,50.0,11
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,chris-bristow,Chris Bristow,cooper,DNF,19,8,1,8,1003.413178,996.102813,-7.310365,0.3,0.446207,50.0,11
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,innes-ireland,Innes Ireland,lotus,DNF,13,7,1,9,1044.617623,1030.195153,-14.42247,0.2,0.488449,50.0,11
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,mike-taylor,Mike Taylor,lotus,DNS,,,2,10,1000.0,980.363623,-19.636377,0.05,0.442728,50.0,11
-1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,stirling-moss,Stirling Moss,lotus,DNS,,,2,11,1290.93659,1257.084884,-33.851706,0.05,0.727034,50.0,11
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,jack-brabham,Jack Brabham,cooper,1,36,1,0,1,1135.65474,1156.745056,21.090316,1.0,0.578194,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,bruce-mclaren,Bruce McLaren,cooper,2,36,13,0,2,1113.67897,1131.696136,18.017166,0.916667,0.556323,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,olivier-gendebien,Olivier Gendebien,cooper,3,35,4,0,3,1058.67466,1125.162336,66.487676,0.833333,0.500895,200.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,phil-hill,Phil Hill,ferrari,4,35,3,0,4,1107.738082,1117.719332,9.98125,0.75,0.550375,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,jim-clark,Jim Clark,lotus,5,34,9,0,5,998.729529,1010.041019,11.31149,0.666667,0.440437,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,lucien-bianchi,Lucien Bianchi,cooper,6,28,14,0,6,987.656281,1018.447698,30.791418,0.583333,0.429376,200.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,graham-hill,Graham Hill,brm,DNF,35,5,1,7,983.932625,985.174755,1.24213,0.529412,0.430041,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,alan-stacey,Alan Stacey,lotus,DNF,24,16,1,8,967.480105,977.076704,9.596599,0.479167,0.409373,137.5,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,willy-mairesse,Willy Mairesse,ferrari,DNF,23,12,1,9,1000.0,999.827933,-0.172067,0.431373,0.445138,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,wolfgang-von-trips,Wolfgang von Trips,ferrari,DNF,22,10,1,10,1080.434511,1077.00376,-3.43075,0.411765,0.521549,125.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,chris-bristow,Chris Bristow,cooper,DNF,19,8,1,11,999.936708,984.627882,-15.308826,0.354167,0.441646,175.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,chuck-daigh,Chuck Daigh,scarab,DNF,16,17,1,12,970.396518,969.100427,-1.296091,0.313725,0.417413,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,jo-bonnier,Jo Bonnier,brm,DNF,14,6,1,13,1012.119242,1010.08838,-2.030862,0.294118,0.456587,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,innes-ireland,Innes Ireland,lotus,DNF,13,7,1,14,1043.212728,1030.40855,-12.804178,0.229167,0.48525,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,dan-gurney,Dan Gurney,brm,DNF,4,11,1,15,1043.621853,1030.915588,-12.706265,0.196078,0.486507,175.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,tony-brooks,Tony Brooks,cooper,DNF,2,2,1,16,1204.84775,1199.097087,-5.750662,0.176471,0.636524,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,lance-reventlow,Lance Reventlow,scarab,DNF,1,15,1,17,970.396518,967.139643,-3.256875,0.156863,0.417413,50.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,mike-taylor,Mike Taylor,lotus,DNS,,,2,18,997.796351,918.229122,-79.567229,0.041667,0.439503,200.0,19
+1960,5,1960-06-19,belgium,1960 Belgian Grand Prix,89,stirling-moss,Stirling Moss,lotus,DNS,,,2,19,1287.24096,1253.385011,-33.85595,0.041667,0.718786,50.0,19

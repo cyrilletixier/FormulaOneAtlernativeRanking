@@ -1,18 +1,26 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,jack-brabham,Jack Brabham,cooper,1,77,1,0,1,1141.158009,1161.285073,20.127064,1.0,0.597459,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,john-surtees,John Surtees,lotus,2,77,11,0,2,1000.0,1024.050631,24.050631,0.9375,0.456487,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,innes-ireland,Innes Ireland,lotus,3,77,5,0,3,1036.353979,1055.453445,19.099466,0.875,0.493011,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,bruce-mclaren,Bruce McLaren,cooper,4,76,3,0,4,1147.370957,1157.821265,10.450308,0.8125,0.603494,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,tony-brooks,Tony Brooks,cooper,5,76,9,0,5,1128.033218,1136.301908,8.268691,0.75,0.584626,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,wolfgang-von-trips,Wolfgang von Trips,ferrari,6,75,7,0,6,1017.677231,1028.341352,10.66412,0.6875,0.474218,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,phil-hill,Phil Hill,ferrari,7,75,10,0,7,1088.451693,1092.433035,3.981341,0.625,0.545373,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,henry-taylor,Henry Taylor,cooper,8,74,16,0,8,1019.273861,1023.607743,4.333882,0.5625,0.475822,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,olivier-gendebien,Olivier Gendebien,cooper,9,74,12,0,9,1044.316756,1044.265219,-0.051538,0.5,0.501031,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,dan-gurney,Dan Gurney,brm,10,74,6,0,10,1053.85297,1050.196247,-3.656723,0.4375,0.510634,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,maurice-trintignant,Maurice Trintignant,aston-martin,11,72,21,0,11,1105.168551,1095.816681,-9.35187,0.375,0.562037,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,david-piper,David Piper,lotus,12,72,23,0,12,979.554645,973.374548,-6.180096,0.3125,0.436102,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,brian-naylor,Brian Naylor,jbw,13,72,18,0,13,973.16484,964.176526,-8.988314,0.25,0.429766,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,masten-gregory,Masten Gregory,cooper,14,71,14,0,14,1033.861168,1018.711149,-15.150018,0.1875,0.4905,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,gino-munaron,Gino Munaron,cooper,15,68,24,0,15,977.251009,961.810227,-15.440782,0.125,0.433816,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,jim-clark,Jim Clark,lotus,16,68,8,0,16,1021.397685,1000.624801,-20.772884,0.0625,0.477958,50.0,17
-1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,lance-reventlow,Lance Reventlow,cooper,DNS,,,2,17,971.041793,949.658515,-21.383278,0.0,0.427666,50.0,17
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,jack-brabham,Jack Brabham,cooper,1,77,1,0,1,1175.966206,1194.984957,19.018751,1.0,0.619625,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,john-surtees,John Surtees,lotus,2,77,11,0,2,1000.614185,1025.400363,24.786178,0.944444,0.448721,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,innes-ireland,Innes Ireland,lotus,3,77,5,0,3,1038.679534,1058.816271,20.136736,0.888889,0.486154,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,bruce-mclaren,Bruce McLaren,cooper,4,76,3,0,4,1146.401941,1158.489105,12.087163,0.833333,0.59159,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,tony-brooks,Tony Brooks,cooper,5,76,9,0,5,1194.41412,1201.463858,7.049738,0.777778,0.636783,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,wolfgang-von-trips,Wolfgang von Trips,ferrari,6,75,7,0,6,1064.689964,1085.729042,21.039077,0.722222,0.511831,100.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,phil-hill,Phil Hill,ferrari,7,75,10,0,7,1107.388599,1113.031602,5.643003,0.666667,0.553807,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,henry-taylor,Henry Taylor,cooper,8,74,16,0,8,1089.834299,1102.873492,13.039192,0.611111,0.536601,175.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,olivier-gendebien,Olivier Gendebien,cooper,9,74,12,0,9,1192.208868,1178.350364,-13.858504,0.555556,0.634747,175.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,dan-gurney,Dan Gurney,brm,10,74,6,0,10,1023.705521,1027.996647,4.291126,0.5,0.471392,150.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,maurice-trintignant,Maurice Trintignant,aston-martin,11,72,21,0,11,1110.249807,1104.641972,-5.607835,0.444444,0.556601,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,david-piper,David Piper,lotus,12,72,23,0,12,917.553364,921.237668,3.684304,0.388889,0.369239,187.5,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,brian-naylor,Brian Naylor,jbw,13,72,18,0,13,927.606283,919.115962,-8.490321,0.333333,0.378615,187.5,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,masten-gregory,Masten Gregory,cooper,14,71,14,0,14,1063.186457,1051.557966,-11.628491,0.277778,0.510348,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,gino-munaron,Gino Munaron,cooper,15,68,24,0,15,976.931875,966.759969,-10.171906,0.222222,0.42566,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,jim-clark,Jim Clark,lotus,16,68,8,0,16,1025.038467,1009.736544,-15.301923,0.166667,0.472705,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,graham-hill,Graham Hill,brm,DNF,71,2,1,17,972.830724,969.353744,-3.47698,0.146667,0.424825,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,lucien-bianchi,Lucien Bianchi,cooper,DNF,60,17,1,18,1011.327835,996.99885,-14.328985,0.133333,0.460853,175.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,jo-bonnier,Jo Bonnier,brm,DNF,59,4,1,19,1008.460493,1004.233597,-4.226896,0.12,0.458152,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,chuck-daigh,Chuck Daigh,cooper,DNF,56,19,1,20,950.402949,946.601009,-3.80194,0.1,0.404155,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,ian-burgess,Ian Burgess,cooper,DNF,56,20,1,21,936.630503,923.872335,-12.758168,0.1,0.391615,175.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,jack-fairman,Jack Fairman,cooper,DNF,44,15,1,22,994.609186,976.018962,-18.590223,0.073333,0.445138,200.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,roy-salvadori,Roy Salvadori,aston-martin,DNF,44,13,1,23,1069.955435,1064.417784,-5.537651,0.073333,0.516345,50.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,keith-greene,Keith Greene,cooper,DNF,12,22,1,24,984.54688,965.427188,-19.119691,0.053333,0.435727,200.0,25
+1960,7,1960-07-16,great-britain,1960 RAC British Grand Prix,91,lance-reventlow,Lance Reventlow,cooper,DNS,,,2,25,967.139643,946.329561,-20.810082,0.0,0.416202,50.0,25

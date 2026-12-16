@@ -1,17 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,nigel-mansell,Nigel Mansell,williams,1,75,3,0,1,1135.125663,1159.58586,24.460197,1.0,0.510796,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,ayrton-senna,Ayrton Senna,lotus,2,75,1,0,2,1160.801302,1180.705106,19.903804,0.933333,0.535257,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,keke-rosberg,Keke Rosberg,williams,3,75,4,0,3,1234.307952,1247.435034,13.127082,0.866667,0.604125,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,alain-prost,Alain Prost,mclaren,4,75,6,0,4,1422.029117,1423.976169,1.947051,0.8,0.761059,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,elio-de-angelis,Elio de Angelis,lotus,5,74,9,0,5,1317.295176,1320.072571,2.777395,0.733333,0.677785,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,thierry-boutsen,Thierry Boutsen,arrows,6,73,12,0,6,1071.347284,1082.180801,10.833517,0.666667,0.449996,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,john-watson,John Watson,mclaren,7,73,21,0,7,1221.274686,1221.669639,0.394953,0.6,0.592101,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,philippe-streiff,Philippe Streiff,ligier,8,73,5,0,8,1002.80092,1010.170298,7.369378,0.533333,0.385946,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,riccardo-patrese,Riccardo Patrese,alfa-romeo,9,73,11,0,9,1118.060675,1116.668967,-1.391708,0.466667,0.494501,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,gerhard-berger,Gerhard Berger,arrows,10,73,19,0,10,984.46318,986.000394,1.537214,0.4,0.369256,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,eddie-cheever,Eddie Cheever,alfa-romeo,11,73,18,0,11,1061.386017,1056.024431,-5.361586,0.333333,0.440565,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,patrick-tambay,Patrick Tambay,renault,12,72,17,0,12,1122.561508,1110.954867,-11.606641,0.266667,0.498799,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,ivan-capelli,Ivan Capelli,tyrrell,DNF,44,24,1,13,1000.0,990.830914,-9.169086,0.2,0.383382,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,nelson-piquet,Nelson Piquet,brabham,DNF,6,2,1,14,1307.639644,1280.830451,-26.809193,0.133333,0.669517,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,pierluigi-martini,Pierluigi Martini,minardi,DNF,3,26,1,15,897.817056,886.440865,-11.376191,0.066667,0.29419,50.0,16
-1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,huub-rothengatter,Huub Rothengatter,osella,DNQ,,,2,16,943.288746,926.65256,-16.636186,0.0,0.332724,50.0,16
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,nigel-mansell,Nigel Mansell,williams,1,75,3,0,1,1140.337809,1163.725532,23.387723,1.0,0.532246,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,ayrton-senna,Ayrton Senna,lotus,2,75,1,0,2,1152.145918,1172.155961,20.010042,0.943662,0.543461,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,keke-rosberg,Keke Rosberg,williams,3,75,4,0,3,1200.705926,1215.618736,14.91281,0.887324,0.589068,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,alain-prost,Alain Prost,mclaren,4,75,6,0,4,1410.401166,1413.715639,3.314474,0.830986,0.764696,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,elio-de-angelis,Elio de Angelis,lotus,5,74,9,0,5,1294.94913,1300.012798,5.063668,0.774648,0.673375,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,thierry-boutsen,Thierry Boutsen,arrows,6,73,12,0,6,1104.524887,1115.536045,11.011158,0.71831,0.498087,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,john-watson,John Watson,mclaren,7,73,21,0,7,1157.531498,1180.213079,22.681581,0.661972,0.548564,200.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,philippe-streiff,Philippe Streiff,ligier,8,73,5,0,8,1035.348003,1065.675737,30.327734,0.605634,0.432332,175.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,riccardo-patrese,Riccardo Patrese,alfa-romeo,9,73,11,0,9,1076.852064,1080.733098,3.881034,0.549296,0.471675,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,gerhard-berger,Gerhard Berger,arrows,10,73,19,0,10,1001.299703,1005.919832,4.62013,0.492958,0.400555,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,eddie-cheever,Eddie Cheever,alfa-romeo,11,73,18,0,11,1021.996953,1022.837729,0.840776,0.43662,0.419804,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,patrick-tambay,Patrick Tambay,renault,12,72,17,0,12,1143.57392,1135.821872,-7.752048,0.380282,0.535323,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,marc-surer,Marc Surer,brabham,DNF,62,7,1,13,1098.707843,1096.939315,-1.768528,0.351351,0.492834,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,stefan-johansson,Stefan Johansson,ferrari,DNF,59,13,1,14,1044.666881,1043.346012,-1.320869,0.337838,0.443507,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,jacques-laffite,Jacques Laffite,ligier,DNF,58,10,1,15,1174.800872,1171.827036,-2.973836,0.324324,0.562231,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,christian-danner,Christian Danner,zakspeed,DNF,55,25,1,16,997.413945,996.284768,-1.129177,0.310811,0.401145,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,ivan-capelli,Ivan Capelli,tyrrell,DNF,44,24,1,17,1000.0,993.412566,-6.587434,0.267606,0.399354,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,martin-brundle,Martin Brundle,tyrrell,DNF,40,16,1,18,1004.189178,1002.140324,-2.048854,0.243243,0.407152,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,teo-fabi,Teo Fabi,toleman,DNF,33,20,1,19,1036.139449,1033.563688,-2.575761,0.22973,0.435791,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,philippe-alliot,Philippe Alliot,ram,DNF,31,23,1,20,879.936508,878.857969,-1.078538,0.216216,0.302499,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,piercarlo-ghinzani,Piercarlo Ghinzani,toleman,DNF,16,14,1,21,763.265827,763.065332,-0.200495,0.202703,0.218742,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,alan-jones,Alan Jones,lola,DNF,13,22,1,22,1146.383377,1129.788716,-16.594661,0.182432,0.536452,187.5,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,michele-alboreto,Michele Alboreto,ferrari,DNF,13,15,1,23,1281.142703,1275.236377,-5.906326,0.182432,0.654939,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,nelson-piquet,Nelson Piquet,brabham,DNF,6,2,1,24,1279.86257,1253.181913,-26.680657,0.126761,0.660374,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,derek-warwick,Derek Warwick,renault,DNF,4,8,1,25,1073.095987,1068.579959,-4.516027,0.108108,0.46939,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,pierluigi-martini,Pierluigi Martini,minardi,DNF,3,26,1,26,902.519296,889.690397,-12.828899,0.056338,0.312916,50.0,27
+1985,14,1985-10-06,europe,1985 Shell Oils Grand Prix of Europe,418,huub-rothengatter,Huub Rothengatter,osella,DNQ,,,2,27,965.717112,915.106476,-50.610636,0.0,0.368077,137.5,27

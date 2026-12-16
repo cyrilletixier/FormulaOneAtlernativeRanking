@@ -1,12 +1,24 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jim-clark,Jim Clark,lotus,1,80,1,0,1,1372.523523,1385.675766,13.152243,1.0,0.736955,50.0,11
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,graham-hill,Graham Hill,lotus,2,80,2,0,2,1328.90573,1338.846973,9.941243,0.9,0.701175,50.0,11
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jochen-rindt,Jochen Rindt,brabham,3,80,4,0,3,1092.694647,1108.610405,15.915758,0.8,0.481685,50.0,11
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,chris-amon,Chris Amon,ferrari,4,78,8,0,4,1014.442282,1029.128011,14.685729,0.7,0.406285,50.0,11
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,denny-hulme,Denny Hulme,mclaren,5,78,9,0,5,1219.653177,1219.47352,-0.179657,0.6,0.603593,50.0,11
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,6,77,18,0,6,980.786242,987.055373,6.269131,0.5,0.374617,50.0,11
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jo-siffert,Jo Siffert,cooper,7,77,16,0,7,942.894613,945.901374,3.006761,0.4,0.339865,50.0,11
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,john-surtees,John Surtees,honda,8,75,6,0,8,1309.106275,1289.892662,-19.213613,0.3,0.684272,50.0,11
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,john-love,John Love,brabham,9,75,17,0,9,1002.668164,992.911461,-9.756703,0.2,0.395134,50.0,11
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jackie-pretorius,Jackie Pretorius,brabham,NC,70,23,1,10,990.618769,976.42874,-14.190029,0.1,0.383801,50.0,11
-1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,andrea-de-adamich,Andrea de Adamich,ferrari,DNF,13,7,1,11,1000.0,980.369137,-19.630863,0.0,0.392617,50.0,11
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jim-clark,Jim Clark,lotus,1,80,1,0,1,1343.39681,1358.291593,14.894783,1.0,0.702104,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,graham-hill,Graham Hill,lotus,2,80,2,0,2,1280.010262,1293.811346,13.801083,0.923077,0.647055,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jochen-rindt,Jochen Rindt,brabham,3,80,4,0,3,1082.7177,1102.036602,19.318902,0.846154,0.459776,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,chris-amon,Chris Amon,ferrari,4,78,8,0,4,1168.106641,1185.120943,17.014303,0.769231,0.542373,75.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,denny-hulme,Denny Hulme,mclaren,5,78,9,0,5,1304.919401,1306.077322,1.157922,0.692308,0.669149,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,6,77,18,0,6,984.10616,1024.540056,40.433896,0.615385,0.366561,162.5,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jo-siffert,Jo Siffert,cooper,7,77,16,0,7,1000.775962,1008.60203,7.826069,0.538462,0.38194,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,john-surtees,John Surtees,honda,8,75,6,0,8,1308.014891,1297.499058,-10.515833,0.461538,0.671855,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,john-love,John Love,brabham,9,75,17,0,9,1057.71733,1047.494526,-10.222804,0.384615,0.435729,200.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jackie-pretorius,Jackie Pretorius,brabham,NC,70,23,1,10,994.129967,980.511439,-13.618529,0.307692,0.375785,200.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,dan-gurney,Dan Gurney,eagle,DNF,58,12,1,11,1210.366203,1206.547654,-3.818549,0.272727,0.578211,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jacky-ickx,Jacky Ickx,ferrari,DNF,51,11,1,12,1001.705493,996.235315,-5.470178,0.254545,0.389196,162.5,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jo-bonnier,Jo Bonnier,cooper,DNF,47,19,1,13,1036.264782,1033.970662,-2.294121,0.236364,0.419893,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jackie-stewart,Jackie Stewart,matra,DNF,43,3,1,14,1142.992639,1139.255635,-3.737003,0.218182,0.517142,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,sam-tingle,Sam Tingle,lds,DNF,35,22,1,15,982.771106,974.136961,-8.634145,0.2,0.372683,200.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,basil-van-rooyen,Basil van Rooyen,cooper,DNF,22,20,1,16,1000.0,997.426492,-2.573508,0.181818,0.387699,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,pedro-rodriguez,Pedro Rodríguez,brm,DNF,20,10,1,17,1112.745067,1108.672551,-4.072516,0.163636,0.489438,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,jack-brabham,Jack Brabham,brabham,DNF,17,5,1,18,1319.709064,1313.126413,-6.58265,0.145455,0.672067,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,andrea-de-adamich,Andrea de Adamich,ferrari,DNF,13,7,1,19,1000.0,984.785156,-15.214844,0.076923,0.38122,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,mike-spence,Mike Spence,brm,DNF,8,13,1,20,1133.945711,1128.266765,-5.678946,0.054545,0.508861,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,brian-redman,Brian Redman,cooper,DNF,4,21,1,21,979.208109,975.042612,-4.165497,0.036364,0.369603,50.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,dave-charlton,Dave Charlton,brabham,DNF,3,14,1,22,1004.650586,985.970399,-18.680187,0.018182,0.391786,200.0,23
+1968,1,1968-01-01,south-africa,South African Grand Prix 1968,162,ludovico-scarfiotti,Ludovico Scarfiotti,cooper,DNF,2,15,1,23,1012.107725,995.924104,-16.183621,0.0,0.398366,162.5,23

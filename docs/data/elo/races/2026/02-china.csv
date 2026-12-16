@@ -1,20 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,kimi-antonelli,Kimi Antonelli,mercedes,1,56,1,0,1,1216.352301,1240.599046,24.246745,1.0,0.515065,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,george-russell,George Russell,mercedes,2,56,2,0,2,1575.589647,1583.251899,7.662252,0.944444,0.791199,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,lewis-hamilton,Lewis Hamilton,ferrari,3,56,3,0,3,1413.651314,1424.163334,10.51202,0.888889,0.678648,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,charles-leclerc,Charles Leclerc,ferrari,4,56,4,0,4,1530.285971,1533.841067,3.555097,0.833333,0.762231,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,oliver-bearman,Oliver Bearman,haas,5,56,10,0,5,1152.952321,1168.856115,15.903794,0.777778,0.459702,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,pierre-gasly,Pierre Gasly,alpine,6,56,7,0,6,1023.635481,1042.294881,18.6594,0.722222,0.349034,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,liam-lawson,Liam Lawson,racing-bulls,7,56,14,0,7,1053.285902,1067.929483,14.64358,0.666667,0.373795,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,isack-hadjar,Isack Hadjar,red-bull,8,56,9,0,8,1073.979995,1084.967991,10.987996,0.611111,0.391351,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,carlos-sainz-jr,Carlos Sainz Jr.,williams,9,55,17,0,9,1235.202449,1236.408553,1.206103,0.555556,0.531433,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,franco-colapinto,Franco Colapinto,alpine,10,55,12,0,10,916.69249,928.439951,11.747461,0.5,0.265051,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,nico-hulkenberg,Nico Hülkenberg,audi,11,55,11,0,11,1069.351403,1072.203265,2.851862,0.444444,0.387407,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,arvid-lindblad,Arvid Lindblad,racing-bulls,12,55,15,0,12,1015.160815,1017.502501,2.341686,0.388889,0.342055,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,valtteri-bottas,Valtteri Bottas,cadillac,13,55,19,0,13,971.218015,972.550266,1.33225,0.333333,0.306688,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,esteban-ocon,Esteban Ocon,haas,14,55,13,0,14,1098.633931,1091.897685,-6.736246,0.277778,0.412503,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,sergio-perez,Sergio Pérez,cadillac,15,55,21,0,15,1329.744825,1310.272538,-19.472287,0.222222,0.611668,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,alexander-albon,Alexander Albon,williams,DNS,,PL,2,16,1128.848671,1111.081092,-17.767579,0.083333,0.438685,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,gabriel-bortoleto,Gabriel Bortoleto,audi,DNS,,16,2,17,1003.772417,991.301451,-12.470966,0.083333,0.332753,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,lando-norris,Lando Norris,mclaren,DNS,,6,2,18,1598.932712,1562.833921,-36.098791,0.083333,0.805309,50.0,19
-2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,oscar-piastri,Oscar Piastri,mclaren,DNS,,5,2,19,1505.354575,1472.250198,-33.104377,0.083333,0.745421,50.0,19
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,kimi-antonelli,Kimi Antonelli,mercedes,1,56,1,0,1,1201.848686,1225.860169,24.011482,1.0,0.51977,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,george-russell,George Russell,mercedes,2,56,2,0,2,1553.321348,1561.246813,7.925465,0.946667,0.788157,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,lewis-hamilton,Lewis Hamilton,ferrari,3,56,3,0,3,1394.195165,1404.943732,10.748567,0.893333,0.678362,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,charles-leclerc,Charles Leclerc,ferrari,4,56,4,0,4,1505.747194,1509.854315,4.107121,0.84,0.757858,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,oliver-bearman,Oliver Bearman,haas,5,56,10,0,5,1134.667391,1150.943584,16.276194,0.786667,0.461143,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,pierre-gasly,Pierre Gasly,alpine,6,56,7,0,6,1007.088794,1026.169912,19.081118,0.733333,0.351711,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,liam-lawson,Liam Lawson,racing-bulls,7,56,14,0,7,1033.290246,1048.607724,15.317478,0.68,0.37365,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,isack-hadjar,Isack Hadjar,red-bull,8,56,9,0,8,1062.764959,1074.160896,11.395937,0.626667,0.398748,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,carlos-sainz-jr,Carlos Sainz Jr.,williams,9,55,17,0,9,1219.49295,1221.40704,1.91409,0.573333,0.535052,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,franco-colapinto,Franco Colapinto,alpine,10,55,12,0,10,909.429919,921.717129,12.28721,0.52,0.274256,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,nico-hulkenberg,Nico Hülkenberg,audi,11,55,11,0,11,1044.009246,1048.205989,4.196743,0.466667,0.382732,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,arvid-lindblad,Arvid Lindblad,racing-bulls,12,55,15,0,12,1014.952885,1017.706836,2.753951,0.413333,0.358254,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,valtteri-bottas,Valtteri Bottas,cadillac,13,55,19,0,13,948.33813,958.804751,10.466621,0.36,0.304178,187.5,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,esteban-ocon,Esteban Ocon,haas,14,55,13,0,14,1081.269963,1075.869161,-5.400801,0.306667,0.414683,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,sergio-perez,Sergio Pérez,cadillac,15,55,21,0,15,1195.038784,1146.191427,-48.847356,0.253333,0.513853,187.5,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,max-verstappen,Max Verstappen,red-bull,DNF,45,8,1,16,1761.438885,1753.341999,-8.096887,0.230769,0.87852,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,fernando-alonso,Fernando Alonso,aston-martin,DNF,32,18,1,17,1217.63265,1213.705034,-3.927616,0.217949,0.532158,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,lance-stroll,Lance Stroll,aston-martin,DNF,9,20,1,18,984.753408,983.070592,-1.682816,0.205128,0.339753,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,alexander-albon,Alexander Albon,williams,DNS,,PL,2,19,1100.726675,1083.149277,-17.577398,0.08,0.431548,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,gabriel-bortoleto,Gabriel Bortoleto,audi,DNS,,16,2,20,995.597494,982.486519,-13.110975,0.08,0.342219,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,lando-norris,Lando Norris,mclaren,DNS,,6,2,21,1579.60256,1543.406686,-36.195873,0.08,0.803917,50.0,22
+2026,2,2026-03-15,china,Formula 1 Heineken Chinese Grand Prix 2026,1151,oscar-piastri,Oscar Piastri,mclaren,DNS,,5,2,22,1486.252432,1453.012598,-33.239833,0.08,0.744797,50.0,22

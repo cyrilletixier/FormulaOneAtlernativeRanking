@@ -1,24 +1,30 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,alain-prost,Alain Prost,renault,1,80,3,0,1,1033.514251,1060.613313,27.099061,1.0,0.458019,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,john-watson,John Watson,mclaren,2,80,2,0,2,1235.920257,1251.502339,15.582082,0.954545,0.642904,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,nelson-piquet,Nelson Piquet,brabham,3,80,4,0,3,1209.709891,1224.16089,14.450999,0.909091,0.620071,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,rene-arnoux,René Arnoux,renault,4,80,1,0,4,1144.580217,1159.694179,15.113962,0.863636,0.561357,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,didier-pironi,Didier Pironi,ferrari,5,79,14,0,5,1232.116092,1241.044003,8.927911,0.818182,0.639624,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,elio-de-angelis,Elio de Angelis,lotus,6,79,8,0,6,1116.072169,1127.957321,11.885152,0.772727,0.535024,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,nigel-mansell,Nigel Mansell,lotus,7,79,13,0,7,1035.853221,1049.207021,13.353801,0.727273,0.460197,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,mario-andretti,Mario Andretti,alfa-romeo,8,79,10,0,8,1249.713091,1251.06927,1.356179,0.681818,0.654695,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,hector-rebaque,Héctor Rebaque,brabham,9,78,15,0,9,956.79989,969.237628,12.437737,0.636364,0.387609,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,carlos-reutemann,Carlos Reutemann,williams,10,78,7,0,10,1442.024644,1431.652291,-10.372353,0.590909,0.798356,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,andrea-de-cesaris,Andrea de Cesaris,mclaren,11,78,5,0,11,992.048248,998.338212,6.289963,0.545455,0.419655,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,marc-surer,Marc Surer,theodore,12,78,21,0,12,1036.395021,1038.359953,1.964932,0.5,0.460701,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,eddie-cheever,Eddie Cheever,tyrrell,13,77,19,0,13,979.730751,982.038821,2.30807,0.454545,0.408384,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,riccardo-patrese,Riccardo Patrese,arrows,14,77,18,0,14,1120.574763,1114.069273,-6.50549,0.409091,0.539201,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,15,77,12,0,15,1045.801178,1040.509481,-5.291697,0.363636,0.46947,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,michele-alboreto,Michele Alboreto,tyrrell,16,77,23,0,16,995.789275,990.54377,-5.245505,0.318182,0.423092,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,alan-jones,Alan Jones,williams,17,76,9,0,17,1391.028006,1366.442627,-24.585379,0.272727,0.764435,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,beppe-gabbiani,Beppe Gabbiani,osella,DNQ,,,2,18,910.911187,900.376183,-10.535005,0.136364,0.347064,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,brian-henton,Brian Henton,toleman,DNQ,,,2,19,880.365416,871.132687,-9.232729,0.136364,0.321018,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,derek-warwick,Derek Warwick,toleman,DNQ,,,2,20,951.142349,938.834003,-12.308346,0.136364,0.382531,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,siegfried-stohr,Siegfried Stohr,arrows,DNQ,,,2,21,967.355209,954.316616,-13.038593,0.136364,0.397135,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,slim-borgudd,Slim Borgudd,ats-wheels,DNQ,,,2,22,969.415778,956.283823,-13.131954,0.136364,0.399003,50.0,23
-1981,8,1981-07-05,france,Grand Prix de France 1981,350,chico-serra,Chico Serra,fittipaldi,DNS,,,2,23,982.000851,961.478052,-20.522799,0.0,0.410456,50.0,23
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,alain-prost,Alain Prost,renault,1,80,3,0,1,1038.235859,1064.996743,26.760884,1.0,0.464782,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,john-watson,John Watson,mclaren,2,80,2,0,2,1230.272519,1246.226503,15.953984,0.957447,0.638367,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,nelson-piquet,Nelson Piquet,brabham,3,80,4,0,3,1221.094457,1235.315672,14.221215,0.914894,0.630469,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,rene-arnoux,René Arnoux,renault,4,80,1,0,4,1155.438423,1170.438235,14.999812,0.87234,0.572344,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,didier-pironi,Didier Pironi,ferrari,5,79,14,0,5,1231.835152,1241.339248,9.504096,0.829787,0.639705,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,elio-de-angelis,Elio de Angelis,lotus,6,79,8,0,6,1129.406704,1141.333837,11.927133,0.787234,0.548691,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,nigel-mansell,Nigel Mansell,lotus,7,79,13,0,7,1032.152681,1046.42725,14.274569,0.744681,0.459189,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,mario-andretti,Mario Andretti,alfa-romeo,8,79,10,0,8,1213.198029,1217.123206,3.925176,0.702128,0.623624,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,hector-rebaque,Héctor Rebaque,brabham,9,78,15,0,9,1053.11394,1062.168378,9.054437,0.659574,0.478486,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,carlos-reutemann,Carlos Reutemann,williams,10,78,7,0,10,1433.999979,1425.22941,-8.770568,0.617021,0.792433,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,andrea-de-cesaris,Andrea de Cesaris,mclaren,11,78,5,0,11,991.281175,998.911117,7.629942,0.574468,0.421869,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,marc-surer,Marc Surer,theodore,12,78,21,0,12,1047.592113,1050.518032,2.925918,0.531915,0.473397,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,eddie-cheever,Eddie Cheever,tyrrell,13,77,19,0,13,909.645061,916.624854,6.979793,0.489362,0.349766,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,riccardo-patrese,Riccardo Patrese,arrows,14,77,18,0,14,1127.202168,1122.208731,-4.993436,0.446809,0.546677,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,15,77,12,0,15,1056.561092,1052.690644,-3.870448,0.404255,0.481664,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,michele-alboreto,Michele Alboreto,tyrrell,16,77,23,0,16,998.582745,995.243103,-3.339642,0.361702,0.428495,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,alan-jones,Alan Jones,williams,17,76,9,0,17,1393.292881,1370.982522,-22.310359,0.319149,0.765356,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,jacques-laffite,Jacques Laffite,ligier,DNF,57,6,1,18,1347.249226,1341.921736,-5.32749,0.298969,0.725168,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,derek-daly,Derek Daly,march,DNF,55,20,1,19,931.222523,930.174881,-1.047641,0.28866,0.372471,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,gilles-villeneuve,Gilles Villeneuve,ferrari,DNF,41,11,1,20,1300.165878,1295.019208,-5.14667,0.278351,0.690084,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,patrick-tambay,Patrick Tambay,ligier,DNF,30,16,1,21,1109.408106,1102.056511,-7.351595,0.268041,0.529431,112.5,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,keke-rosberg,Keke Rosberg,fittipaldi,DNF,11,17,1,22,1015.48532,1013.136433,-2.348887,0.257732,0.445643,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,eliseo-salazar,Eliseo Salazar,ensign,DNF,6,22,1,23,945.809005,944.090992,-1.718013,0.247423,0.384864,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,beppe-gabbiani,Beppe Gabbiani,osella,DNQ,,,2,24,832.840576,814.943584,-17.896992,0.12766,0.286744,112.5,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,brian-henton,Brian Henton,toleman,DNQ,,,2,25,794.06382,774.626952,-19.436868,0.12766,0.257239,150.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,derek-warwick,Derek Warwick,toleman,DNQ,,,2,26,949.20568,936.379294,-12.826386,0.12766,0.384187,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,siegfried-stohr,Siegfried Stohr,arrows,DNQ,,,2,27,970.166272,956.407133,-13.759139,0.12766,0.402842,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,slim-borgudd,Slim Borgudd,ats-wheels,DNQ,,,2,28,968.463721,954.78081,-13.682911,0.12766,0.401318,50.0,29
+1981,8,1981-07-05,france,Grand Prix de France 1981,350,chico-serra,Chico Serra,fittipaldi,DNS,,,2,29,982.865502,962.152475,-20.713028,0.0,0.414261,50.0,29

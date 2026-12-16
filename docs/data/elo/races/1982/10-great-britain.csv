@@ -1,22 +1,31 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,niki-lauda,Niki Lauda,mclaren,1,76,5,0,1,1347.406816,1359.910895,12.50408,1.0,0.749918,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,didier-pironi,Didier Pironi,ferrari,2,76,4,0,2,1237.220062,1251.613684,14.393622,0.95,0.662128,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,patrick-tambay,Patrick Tambay,ferrari,3,76,13,0,3,1050.708679,1071.1085,20.399821,0.9,0.492004,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,elio-de-angelis,Elio de Angelis,lotus,4,76,7,0,4,1210.437789,1220.9899,10.552111,0.85,0.638958,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,derek-daly,Derek Daly,williams,5,76,10,0,5,1021.438029,1038.213912,16.775882,0.8,0.464482,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,alain-prost,Alain Prost,renault,6,76,8,0,6,1178.058607,1185.049272,6.990664,0.75,0.610187,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,7,75,14,0,7,1057.81768,1067.882849,10.065168,0.7,0.498697,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,brian-henton,Brian Henton,tyrrell,8,75,17,0,8,865.292906,881.6052,16.312294,0.65,0.323754,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,mauro-baldi,Mauro Baldi,arrows,9,74,26,0,9,974.296175,983.267859,8.971685,0.6,0.420566,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,jochen-mass,Jochen Mass,march,10,73,25,0,10,1064.213897,1066.477993,2.264096,0.55,0.504718,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,nigel-mansell,Nigel Mansell,lotus,DNF,29,23,1,11,1089.934447,1088.489656,-1.444791,0.5,0.528896,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,chico-serra,Chico Serra,fittipaldi,DNF,2,21,1,12,888.990326,891.789293,2.798967,0.4,0.344021,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,jean-pierre-jarier,Jean-Pierre Jarier,osella,DNF,2,18,1,13,1061.157822,1056.065761,-5.092062,0.4,0.501841,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,john-watson,John Watson,mclaren,DNF,2,12,1,14,1337.031285,1319.919679,-17.111606,0.4,0.742232,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,rene-arnoux,René Arnoux,renault,DNF,0,6,1,15,1113.18558,1098.153394,-15.032186,0.25,0.550644,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,riccardo-patrese,Riccardo Patrese,brabham,DNF,0,2,1,16,1133.039679,1117.085766,-15.953913,0.25,0.569078,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,teo-fabi,Teo Fabi,toleman,DNF,0,15,1,17,918.151887,912.170837,-5.98105,0.25,0.369621,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,eliseo-salazar,Eliseo Salazar,ats-wheels,DNQ,,,2,18,951.687797,935.446413,-16.241383,0.075,0.399828,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,jan-lammers,Jan Lammers,theodore,DNQ,,,2,19,815.769887,805.360136,-10.409751,0.075,0.283195,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNQ,,,2,20,956.129049,939.685028,-16.44402,0.075,0.40388,50.0,21
-1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,raul-boesel,Raul Boesel,march,DNQ,,,2,21,996.706704,978.389075,-18.317628,0.075,0.441353,50.0,21
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,niki-lauda,Niki Lauda,mclaren,1,76,5,0,1,1202.956956,1239.349595,36.392639,1.0,0.636074,100.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,didier-pironi,Didier Pironi,ferrari,2,76,4,0,2,1236.789288,1251.277158,14.487869,0.955056,0.665299,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,patrick-tambay,Patrick Tambay,ferrari,3,76,13,0,3,1090.999847,1161.503202,70.503355,0.910112,0.534094,187.5,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,elio-de-angelis,Elio de Angelis,lotus,4,76,7,0,4,1215.214666,1226.134444,10.919777,0.865169,0.646773,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,derek-daly,Derek Daly,williams,5,76,10,0,5,1037.169443,1053.994845,16.825402,0.820225,0.483717,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,alain-prost,Alain Prost,renault,6,76,8,0,6,1172.594213,1180.903814,8.309601,0.775281,0.609089,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,7,75,14,0,7,1061.699374,1072.881823,11.182449,0.730337,0.506688,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,brian-henton,Brian Henton,tyrrell,8,75,17,0,8,794.554938,815.219707,20.664769,0.685393,0.272098,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,mauro-baldi,Mauro Baldi,arrows,9,74,26,0,9,977.224417,987.846039,10.621623,0.640449,0.428017,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,jochen-mass,Jochen Mass,march,10,73,25,0,10,1098.364725,1103.819076,5.45435,0.595506,0.540962,100.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,DNF,66,11,1,11,1044.429565,1045.359508,0.929943,0.565217,0.490822,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,eddie-cheever,Eddie Cheever,ligier,DNF,60,24,1,12,997.553715,998.876508,1.322793,0.554348,0.448524,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,marc-surer,Marc Surer,arrows,DNF,59,22,1,13,1098.929854,1098.971636,0.041782,0.543478,0.540136,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,keke-rosberg,Keke Rosberg,williams,DNF,50,1,1,14,1070.134221,1070.36544,0.23122,0.532609,0.514111,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,michele-alboreto,Michele Alboreto,tyrrell,DNF,44,9,1,15,1085.675533,1085.595107,-0.080425,0.521739,0.528173,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,jacques-laffite,Jacques Laffite,ligier,DNF,41,20,1,16,1331.122682,1328.345994,-2.776689,0.51087,0.733005,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,derek-warwick,Derek Warwick,toleman,DNF,40,16,1,17,830.999493,833.408869,2.409376,0.5,0.30725,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,nigel-mansell,Nigel Mansell,lotus,DNF,29,23,1,18,1081.054516,1078.409823,-2.644693,0.47191,0.524804,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,nelson-piquet,Nelson Piquet,brabham,DNF,9,3,1,19,1249.291062,1246.485365,-2.805697,0.445652,0.670108,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,roberto-guerrero,Roberto Guerrero,ensign,DNF,3,19,1,20,933.072079,933.612122,0.540042,0.434783,0.391579,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,chico-serra,Chico Serra,fittipaldi,DNF,2,21,1,21,889.479232,889.977167,0.497935,0.359551,0.349592,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,jean-pierre-jarier,Jean-Pierre Jarier,osella,DNF,2,18,1,22,1080.662013,1072.417691,-8.244322,0.359551,0.524437,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,john-watson,John Watson,mclaren,DNF,2,12,1,23,1335.127017,1315.912234,-19.214783,0.359551,0.743846,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,rene-arnoux,René Arnoux,renault,DNF,0,6,1,24,1114.818089,1098.241317,-16.576772,0.224719,0.556255,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,riccardo-patrese,Riccardo Patrese,brabham,DNF,0,2,1,25,1139.841068,1122.110385,-17.730684,0.224719,0.579333,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,teo-fabi,Teo Fabi,toleman,DNF,0,15,1,26,923.915724,916.163842,-7.751883,0.224719,0.379757,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,eliseo-salazar,Eliseo Salazar,ats-wheels,DNQ,,,2,27,962.908884,945.534504,-17.37438,0.067416,0.414903,50.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,jan-lammers,Jan Lammers,theodore,DNQ,,,2,28,767.837701,740.141784,-27.695916,0.067416,0.252055,150.0,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNQ,,,2,29,919.691764,892.689907,-27.001857,0.067416,0.376008,87.5,30
+1982,10,1982-07-18,great-britain,1982 Marlboro British Grand Prix,367,raul-boesel,Raul Boesel,march,DNQ,,,2,30,994.79188,975.951167,-18.840713,0.067416,0.44423,50.0,30

@@ -1,19 +1,26 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,ronnie-peterson,Ronnie Peterson,lotus,1,54,5,0,1,1146.854862,1169.71649,22.861628,1.0,0.542767,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,francois-cevert,François Cevert,tyrrell,2,54,4,0,2,1172.462953,1191.174994,18.71204,0.941176,0.566936,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,carlos-reutemann,Carlos Reutemann,brabham,3,54,8,0,3,1043.536584,1065.445054,21.90847,0.882353,0.444184,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,jackie-stewart,Jackie Stewart,tyrrell,4,54,1,0,4,1449.812236,1451.268346,1.45611,0.823529,0.794407,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,jacky-ickx,Jacky Ickx,ferrari,5,54,12,0,5,1218.117464,1225.891454,7.773989,0.764706,0.609226,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,james-hunt,James Hunt,march,6,54,14,0,6,996.650506,1011.939805,15.289299,0.705882,0.400096,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,arturo-merzario,Arturo Merzario,ferrari,7,54,10,0,7,1036.008788,1046.509455,10.500667,0.647059,0.437045,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,denny-hulme,Denny Hulme,mclaren,8,54,6,0,8,1323.241011,1317.628334,-5.612677,0.588235,0.700489,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,niki-lauda,Niki Lauda,brm,9,54,17,0,9,970.317524,977.995992,7.678468,0.529412,0.375842,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,graham-hill,Graham Hill,shadow,10,53,16,0,10,1121.34022,1118.945462,-2.394757,0.470588,0.518483,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,11,53,15,0,11,1101.002298,1096.638305,-4.363993,0.411765,0.499045,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,clay-regazzoni,Clay Regazzoni,brm,12,53,9,0,12,1074.803859,1068.751724,-6.052135,0.352941,0.473984,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,carlos-pace,Carlos Pace,surtees,13,51,18,0,13,975.644467,971.314728,-4.329739,0.294118,0.380712,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,howden-ganley,Howden Ganley,iso-marlboro,14,51,24,0,14,961.962001,955.314497,-6.647504,0.235294,0.368244,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,rikky-von-opel,Rikky von Opel,ensign,15,51,25,0,15,1000.0,988.662951,-11.337049,0.176471,0.403212,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,wilson-fittipaldi,Wilson Fittipaldi,brabham,16,50,19,0,16,997.177318,983.030375,-14.146943,0.117647,0.400586,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,jody-scheckter,Jody Scheckter,mclaren,DNF,43,2,1,17,1015.098846,997.173657,-17.925189,0.058824,0.417327,50.0,18
-1973,8,1973-07-01,france,Grand Prix de France 1973,228,emerson-fittipaldi,Emerson Fittipaldi,lotus,DNF,41,3,1,18,1283.756971,1250.386285,-33.370686,0.0,0.667414,50.0,18
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,ronnie-peterson,Ronnie Peterson,lotus,1,54,5,0,1,1162.210084,1184.082799,21.872714,1.0,0.562546,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,francois-cevert,François Cevert,tyrrell,2,54,4,0,2,1201.100767,1218.505953,17.405186,0.946667,0.598563,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,carlos-reutemann,Carlos Reutemann,brabham,3,54,8,0,3,1031.278879,1054.018889,22.74001,0.893333,0.438533,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,jackie-stewart,Jackie Stewart,tyrrell,4,54,1,0,4,1421.617122,1424.713941,3.096819,0.84,0.778064,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,jacky-ickx,Jacky Ickx,ferrari,5,54,12,0,5,1219.635474,1228.198119,8.562645,0.786667,0.615414,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,james-hunt,James Hunt,march,6,54,14,0,6,1003.411203,1019.45614,16.044937,0.733333,0.412435,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,arturo-merzario,Arturo Merzario,ferrari,7,54,10,0,7,1047.215469,1058.536309,11.32084,0.68,0.453583,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,denny-hulme,Denny Hulme,mclaren,8,54,6,0,8,1344.008688,1339.299145,-4.709543,0.626667,0.720858,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,niki-lauda,Niki Lauda,brm,9,54,17,0,9,978.046945,987.263077,9.216132,0.573333,0.389011,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,graham-hill,Graham Hill,shadow,10,53,16,0,10,1119.298352,1119.194524,-0.103828,0.52,0.522077,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,11,53,15,0,11,1116.487066,1113.849965,-2.637102,0.466667,0.519409,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,clay-regazzoni,Clay Regazzoni,brm,12,53,9,0,12,1094.978471,1090.696955,-4.281516,0.413333,0.498964,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,carlos-pace,Carlos Pace,surtees,13,51,18,0,13,981.602565,979.988974,-1.613591,0.36,0.392272,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,howden-ganley,Howden Ganley,iso-marlboro,14,51,24,0,14,991.373116,986.642835,-4.730281,0.306667,0.401272,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,rikky-von-opel,Rikky von Opel,ensign,15,51,25,0,15,1000.0,992.203474,-7.796526,0.253333,0.409264,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,wilson-fittipaldi,Wilson Fittipaldi,brabham,16,50,19,0,16,1001.316725,990.792372,-10.524353,0.2,0.410487,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,jody-scheckter,Jody Scheckter,mclaren,DNF,43,2,1,17,1019.271268,1005.242174,-14.029095,0.146667,0.427249,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,emerson-fittipaldi,Emerson Fittipaldi,lotus,DNF,41,3,1,18,1292.41238,1263.131738,-29.280642,0.093333,0.678946,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,mike-hailwood,Mike Hailwood,surtees,DNF,29,11,1,19,1037.583063,1032.961936,-4.621127,0.076923,0.446613,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,andrea-de-adamich,Andrea de Adamich,brabham,DNF,28,13,1,20,908.661986,905.289601,-3.372385,0.064103,0.333893,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,reine-wisell,Reine Wisell,march,DNF,20,22,1,21,940.399566,925.900619,-14.498947,0.051282,0.360593,187.5,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,george-follmer,George Follmer,shadow,DNF,16,20,1,22,1003.071133,998.278046,-4.793088,0.032051,0.415498,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,henri-pescarolo,Henri Pescarolo,iso-marlboro,DNF,16,23,1,23,966.78875,962.396857,-4.391892,0.032051,0.383403,50.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,jean-pierre-jarier,Jean-Pierre Jarier,march,DNF,7,7,1,24,945.911121,934.895688,-11.015433,0.012821,0.365314,125.0,25
+1973,8,1973-07-01,france,Grand Prix de France 1973,228,jackie-oliver,Jackie Oliver,shadow,DNF,0,21,1,25,884.437205,874.62059,-9.816615,0.0,0.314132,125.0,25

@@ -1,16 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,michael-schumacher,Michael Schumacher,ferrari,1,71,2,0,1,1593.054851,1600.091332,7.036481,1.0,0.85927,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,ralf-schumacher,Ralf Schumacher,williams,2,71,3,0,2,1259.170089,1274.208824,15.038735,0.928571,0.627797,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,david-coulthard,David Coulthard,mclaren,3,71,4,0,3,1489.662988,1492.47832,2.815331,0.857143,0.800836,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,jenson-button,Jenson Button,renault,4,71,7,0,4,1028.212463,1046.66974,18.457277,0.785714,0.416569,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,juan-pablo-montoya,Juan Pablo Montoya,williams,5,71,1,0,5,1131.617551,1141.695813,10.078263,0.714286,0.51272,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,mika-salo,Mika Salo,toyota,6,70,10,0,6,1081.210418,1090.065688,8.855271,0.642857,0.465752,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,eddie-irvine,Eddie Irvine,jaguar,7,70,13,0,7,1146.777373,1149.010069,2.232697,0.571429,0.526775,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,pedro-de-la-rosa,Pedro de la Rosa,jaguar,8,70,11,0,8,908.989803,918.449406,9.459603,0.5,0.310808,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,takuma-sato,Takuma Sato,jordan,9,69,19,0,9,996.313254,998.371696,2.058442,0.428571,0.387403,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,jacques-villeneuve,Jacques Villeneuve,bar,10,68,15,0,10,1175.906256,1166.084451,-9.821805,0.357143,0.553579,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,mark-webber,Mark Webber,minardi,11,68,20,0,11,1017.876332,1011.808578,-6.067754,0.285714,0.407069,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,kimi-raikkonen,Kimi Räikkönen,mclaren,12,67,5,0,12,1084.448556,1071.724274,-12.724282,0.214286,0.468771,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,alex-yoong,Alex Yoong,minardi,13,67,22,0,13,986.853216,975.053596,-11.79962,0.142857,0.37885,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,felipe-massa,Felipe Massa,sauber,DNF,41,12,1,14,1003.349095,987.230773,-16.118323,0.071429,0.393795,50.0,15
-2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,allan-mcnish,Allan McNish,toyota,DNF,40,16,1,15,999.182429,979.682113,-19.500315,0.0,0.390006,50.0,15
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,michael-schumacher,Michael Schumacher,ferrari,1,71,2,0,1,1565.454798,1572.790277,7.33548,1.0,0.85329,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,ralf-schumacher,Ralf Schumacher,williams,2,71,3,0,2,1244.744244,1260.263678,15.519434,0.936508,0.626119,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,david-coulthard,David Coulthard,mclaren,3,71,4,0,3,1435.032345,1439.924749,4.892405,0.873016,0.775168,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,jenson-button,Jenson Button,renault,4,71,7,0,4,1038.32927,1057.038727,18.709457,0.809524,0.435335,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,juan-pablo-montoya,Juan Pablo Montoya,williams,5,71,1,0,5,1119.593359,1131.308671,11.715312,0.746032,0.511726,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,mika-salo,Mika Salo,toyota,6,70,10,0,6,1064.532023,1103.49263,38.960607,0.68254,0.459908,175.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,eddie-irvine,Eddie Irvine,jaguar,7,70,13,0,7,1125.823226,1130.897014,5.073788,0.619048,0.517572,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,pedro-de-la-rosa,Pedro de la Rosa,jaguar,8,70,11,0,8,930.261658,941.180842,10.919185,0.555556,0.337172,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,takuma-sato,Takuma Sato,jordan,9,69,19,0,9,1003.239262,1007.704704,4.465442,0.492063,0.402755,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,jacques-villeneuve,Jacques Villeneuve,bar,10,68,15,0,10,1173.341295,1166.680062,-6.661233,0.428571,0.561796,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,mark-webber,Mark Webber,minardi,11,68,20,0,11,1014.508574,1012.10433,-2.404245,0.365079,0.413164,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,kimi-raikkonen,Kimi Räikkönen,mclaren,12,67,5,0,12,1074.376234,1065.99713,-8.379105,0.301587,0.469169,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,alex-yoong,Alex Yoong,minardi,13,67,22,0,13,985.828508,978.393464,-7.435044,0.238095,0.386796,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,nick-heidfeld,Nick Heidfeld,sauber,DNF,61,9,1,14,1019.193234,1016.579031,-2.614203,0.212121,0.421257,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,jarno-trulli,Jarno Trulli,renault,DNF,60,6,1,15,1020.416299,1017.599154,-2.817145,0.19697,0.422341,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,felipe-massa,Felipe Massa,sauber,DNF,41,12,1,16,1006.105099,992.97814,-13.126959,0.142857,0.405396,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,allan-mcnish,Allan McNish,toyota,DNF,40,16,1,17,1002.596327,986.456454,-16.139873,0.079365,0.402163,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,heinz-harald-frentzen,Heinz-Harald Frentzen,arrows,DNF,25,18,1,18,1122.643581,1116.882387,-5.761193,0.05303,0.513926,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,olivier-panis,Olivier Panis,bar,DNF,25,17,1,19,1080.720989,1075.430455,-5.290534,0.05303,0.476273,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,enrique-bernoldi,Enrique Bernoldi,arrows,DNF,19,21,1,20,919.937457,916.115915,-3.821542,0.030303,0.336026,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,rubens-barrichello,Rubens Barrichello,ferrari,DNF,16,8,1,21,1299.191531,1291.071875,-8.119656,0.015152,0.664724,50.0,22
+2002,3,2002-03-31,brazil,Grande Prêmio do Brasil 2002,683,giancarlo-fisichella,Giancarlo Fisichella,jordan,DNF,6,14,1,22,1046.75257,1041.180089,-5.572481,0.0,0.445798,50.0,22

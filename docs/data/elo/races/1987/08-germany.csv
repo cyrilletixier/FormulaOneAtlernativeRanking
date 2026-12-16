@@ -1,8 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,nelson-piquet,Nelson Piquet,williams,1,44,4,0,1,1393.233576,1404.784668,11.551092,1.0,0.768978,50.0,7
-1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,stefan-johansson,Stefan Johansson,mclaren,2,44,8,0,2,1164.903652,1178.562525,13.658873,0.833333,0.560156,50.0,7
-1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,ayrton-senna,Ayrton Senna,lotus,3,43,2,0,3,1318.848089,1316.873759,-1.97433,0.666667,0.706153,50.0,7
-1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,philippe-streiff,Philippe Streiff,tyrrell,4,43,22,0,4,1013.946574,1018.520602,4.574028,0.5,0.408519,50.0,7
-1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,jonathan-palmer,Jonathan Palmer,tyrrell,5,43,23,0,5,958.935583,957.867377,-1.068206,0.333333,0.354697,50.0,7
-1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,philippe-alliot,Philippe Alliot,lola,6,42,21,0,6,914.276585,906.9828,-7.293785,0.166667,0.312542,50.0,7
-1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,martin-brundle,Martin Brundle,zakspeed,NC,34,19,1,7,994.147325,974.699654,-19.447671,0.0,0.388953,50.0,7
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,nelson-piquet,Nelson Piquet,williams,1,44,4,0,1,1366.229768,1379.155097,12.925328,1.0,0.741493,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,stefan-johansson,Stefan Johansson,mclaren,2,44,8,0,2,1184.201855,1200.463651,16.261795,0.906977,0.581741,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,ayrton-senna,Ayrton Senna,lotus,3,43,2,0,3,1291.764878,1298.470678,6.7058,0.813953,0.679837,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,philippe-streiff,Philippe Streiff,tyrrell,4,43,22,0,4,1075.836336,1088.025616,12.18928,0.72093,0.477145,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,jonathan-palmer,Jonathan Palmer,tyrrell,5,43,23,0,5,990.078679,1001.732992,11.654313,0.627907,0.394821,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,philippe-alliot,Philippe Alliot,lola,6,42,21,0,6,977.716106,985.299199,7.583093,0.534884,0.383222,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,alain-prost,Alain Prost,mclaren,DNF,39,3,1,7,1440.039333,1436.306731,-3.732601,0.478261,0.776869,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,martin-brundle,Martin Brundle,zakspeed,NC,34,19,1,8,1061.790171,1059.54459,-2.245581,0.418605,0.463516,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,piercarlo-ghinzani,Piercarlo Ghinzani,ligier,DNF,32,17,1,9,759.497867,761.350802,1.852935,0.369565,0.22133,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,adrian-campos,Adrián Campos,minardi,DNF,28,18,1,10,936.168899,936.077717,-0.091182,0.347826,0.355121,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,thierry-boutsen,Thierry Boutsen,benetton,DNF,26,6,1,11,1100.467435,1098.280906,-2.186529,0.326087,0.501009,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,alessandro-nannini,Alessandro Nannini,minardi,DNF,25,16,1,12,898.45028,898.070519,-0.37976,0.293478,0.323859,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,nigel-mansell,Nigel Mansell,williams,DNF,25,1,1,13,1335.976995,1330.857804,-5.119191,0.293478,0.703014,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,derek-warwick,Derek Warwick,arrows,DNF,23,13,1,14,1010.775548,1008.786271,-1.989277,0.26087,0.420012,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,christian-danner,Christian Danner,zakspeed,DNF,21,20,1,15,989.015917,986.995738,-2.020179,0.23913,0.400745,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,gerhard-berger,Gerhard Berger,ferrari,DNF,19,10,1,16,1098.7779,1095.25186,-3.52604,0.217391,0.499474,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,teo-fabi,Teo Fabi,benetton,DNF,18,9,1,17,1026.252832,1023.275428,-2.977404,0.195652,0.433844,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,alex-caffi,Alex Caffi,osella,DNF,17,26,1,18,981.034644,978.28681,-2.747833,0.173913,0.39374,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,andrea-de-cesaris,Andrea de Cesaris,brabham,DNF,12,7,1,19,970.164483,967.263417,-2.901067,0.152174,0.384259,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,michele-alboreto,Michele Alboreto,ferrari,DNF,10,5,1,20,1219.145419,1213.051653,-6.093766,0.119565,0.607066,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,pascal-fabre,Pascal Fabre,ags,DNF,10,25,1,21,989.035307,985.520349,-3.514958,0.119565,0.400762,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,eddie-cheever,Eddie Cheever,arrows,DNF,9,15,1,22,1050.757096,1040.07454,-10.682556,0.076087,0.455911,112.5,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,satoru-nakajima,Satoru Nakajima,lotus,DNF,9,14,1,23,1030.039212,1025.524772,-4.514441,0.076087,0.437242,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,ivan-capelli,Ivan Capelli,march,DNF,7,24,1,24,914.867798,908.440124,-6.427674,0.043478,0.337315,87.5,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,rene-arnoux,René Arnoux,ligier,DNF,6,12,1,25,1182.431227,1175.517473,-6.913754,0.021739,0.574839,50.0,26
+1987,8,1987-07-26,germany,Mobil Grosser Preis von Deutschland 1987,444,riccardo-patrese,Riccardo Patrese,brabham,DNF,5,11,1,26,1037.933157,1032.378894,-5.554263,0.0,0.444341,50.0,26

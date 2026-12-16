@@ -1,23 +1,25 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,lewis-hamilton,Lewis Hamilton,mclaren,1,56,2,0,1,1433.045046,1446.228295,13.183249,1.0,0.736335,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,sebastian-vettel,Sebastian Vettel,red-bull,2,56,1,0,2,1596.202448,1602.073879,5.87143,0.952381,0.834952,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,fernando-alonso,Fernando Alonso,ferrari,3,56,7,0,3,1511.991137,1517.864091,5.872954,0.904762,0.787303,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,felipe-massa,Felipe Massa,ferrari,4,56,11,0,4,1346.180328,1355.344983,9.164655,0.857143,0.67385,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,jenson-button,Jenson Button,mclaren,5,56,12,0,5,1433.988381,1437.615657,3.627276,0.809524,0.736978,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,kimi-raikkonen,Kimi Räikkönen,lotus-f1,6,56,4,0,6,1466.532199,1466.693808,0.161609,0.761905,0.758673,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,romain-grosjean,Romain Grosjean,lotus-f1,7,56,8,0,7,1040.263967,1054.880442,14.616474,0.714286,0.421956,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,nico-hulkenberg,Nico Hülkenberg,force-india,8,56,6,0,8,1097.002042,1106.838392,9.836349,0.666667,0.46994,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,pastor-maldonado,Pastor Maldonado,williams,9,56,9,0,9,1028.108431,1038.472445,10.364014,0.619048,0.411767,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,bruno-senna,Bruno Senna,williams,10,56,10,0,10,1015.115786,1023.640723,8.524937,0.571429,0.40093,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,sergio-perez,Sergio Pérez,sauber,11,56,15,0,11,1069.985828,1073.824962,3.839134,0.52381,0.447027,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,daniel-ricciardo,Daniel Ricciardo,toro-rosso,12,56,18,0,12,1020.960661,1024.480291,3.51963,0.47619,0.405798,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,nico-rosberg,Nico Rosberg,mercedes,13,56,17,0,13,1226.727561,1219.197382,-7.530179,0.428571,0.579175,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,kamui-kobayashi,Kamui Kobayashi,sauber,14,55,16,0,14,1126.693262,1120.982754,-5.710508,0.380952,0.495163,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,paul-di-resta,Paul di Resta,force-india,15,55,13,0,15,1156.597416,1147.238557,-9.358859,0.333333,0.520511,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,michael-schumacher,Michael Schumacher,mercedes,16,55,5,0,16,1217.910263,1203.601556,-14.308707,0.285714,0.571888,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,vitaly-petrov,Vitaly Petrov,caterham,17,55,21,0,17,951.515599,945.973004,-5.542594,0.238095,0.348947,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,heikki-kovalainen,Heikki Kovalainen,caterham,18,55,22,0,18,904.341782,898.269094,-6.072688,0.190476,0.31193,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,timo-glock,Timo Glock,marussia,19,55,19,0,19,827.850314,822.210557,-5.639758,0.142857,0.255652,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,charles-pic,Charles Pic,marussia,20,54,20,0,20,909.61224,898.574783,-11.037456,0.095238,0.315987,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,pedro-de-la-rosa,Pedro de la Rosa,hrt,21,54,23,0,21,882.072222,869.701842,-12.37038,0.047619,0.295027,50.0,22
-2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,narain-karthikeyan,Narain Karthikeyan,hrt,22,54,24,0,22,775.337118,764.326536,-11.010583,0.0,0.220212,50.0,22
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,lewis-hamilton,Lewis Hamilton,mclaren,1,56,2,0,1,1400.617842,1414.828719,14.210877,1.0,0.715782,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,sebastian-vettel,Sebastian Vettel,red-bull,2,56,1,0,2,1575.636937,1582.01173,6.374793,0.953488,0.825993,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,fernando-alonso,Fernando Alonso,ferrari,3,56,7,0,3,1508.144482,1514.141873,5.997392,0.906977,0.787029,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,felipe-massa,Felipe Massa,ferrari,4,56,11,0,4,1341.961085,1351.351425,9.39034,0.860465,0.672658,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,jenson-button,Jenson Button,mclaren,5,56,12,0,5,1418.101959,1422.3952,4.293241,0.813953,0.728089,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,kimi-raikkonen,Kimi Räikkönen,lotus-f1,6,56,4,0,6,1465.959367,1466.312931,0.353563,0.767442,0.760371,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,romain-grosjean,Romain Grosjean,lotus-f1,7,56,8,0,7,1116.01107,1127.636212,11.625143,0.72093,0.488427,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,nico-hulkenberg,Nico Hülkenberg,force-india,8,56,6,0,8,1142.58164,1150.759075,8.177435,0.674419,0.51087,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,pastor-maldonado,Pastor Maldonado,williams,9,56,9,0,9,1020.904162,1031.866417,10.962255,0.627907,0.408662,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,bruno-senna,Bruno Senna,williams,10,56,10,0,10,1043.259494,1050.967827,7.708333,0.581395,0.427229,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,sergio-perez,Sergio Pérez,sauber,11,56,15,0,11,1067.397686,1071.770035,4.372349,0.534884,0.447437,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,daniel-ricciardo,Daniel Ricciardo,toro-rosso,12,56,18,0,12,1024.452658,1028.291378,3.838721,0.488372,0.411598,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,nico-rosberg,Nico Rosberg,mercedes,13,56,17,0,13,1226.054425,1219.115612,-6.938814,0.44186,0.580637,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,kamui-kobayashi,Kamui Kobayashi,sauber,14,55,16,0,14,1120.220348,1115.388587,-4.831761,0.395349,0.491984,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,paul-di-resta,Paul di Resta,force-india,15,55,13,0,15,1159.53677,1150.720539,-8.816232,0.348837,0.525162,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,michael-schumacher,Michael Schumacher,mercedes,16,55,5,0,16,1159.09966,1147.976245,-11.123415,0.302326,0.524794,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,vitaly-petrov,Vitaly Petrov,caterham,17,55,21,0,17,956.564482,951.535028,-5.029454,0.255814,0.356403,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,heikki-kovalainen,Heikki Kovalainen,caterham,18,55,22,0,18,909.962727,904.425858,-5.536869,0.209302,0.32004,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,timo-glock,Timo Glock,marussia,19,55,19,0,19,835.31614,830.19337,-5.12277,0.162791,0.265246,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,charles-pic,Charles Pic,marussia,20,54,20,0,20,904.345491,894.371484,-9.974007,0.116279,0.315759,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,pedro-de-la-rosa,Pedro de la Rosa,hrt,21,54,23,0,21,759.393473,752.144121,-7.249352,0.069767,0.214754,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,narain-karthikeyan,Narain Karthikeyan,hrt,22,54,24,0,22,710.897197,702.780708,-8.116489,0.023256,0.185586,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,mark-webber,Mark Webber,red-bull,DNF,16,3,1,23,1429.877345,1420.914509,-8.962836,0.011236,0.728263,50.0,24
+2012,19,2012-11-18,united-states,2012 Formula 1 United States Grand Prix,877,jean-eric-vergne,Jean-Éric Vergne,toro-rosso,DNF,14,14,1,24,1017.367911,1012.256434,-5.111477,0.0,0.408918,50.0,24

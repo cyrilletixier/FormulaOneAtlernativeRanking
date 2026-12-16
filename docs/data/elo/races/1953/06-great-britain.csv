@@ -1,14 +1,30 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,alberto-ascari,Alberto Ascari,ferrari,1,90,1,0,1,1260.464351,1275.711836,15.247485,1.0,0.69505,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,juan-manuel-fangio,Juan Manuel Fangio,maserati,2,90,4,0,2,1155.24778,1171.221213,15.973433,0.916667,0.597198,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,nino-farina,Nino Farina,ferrari,3,88,5,0,3,1176.413053,1187.197007,10.783954,0.833333,0.617654,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,jose-froilan-gonzalez,José Froilán González,maserati,4,88,2,0,4,1150.803292,1158.66009,7.856798,0.75,0.592864,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,mike-hawthorn,Mike Hawthorn,ferrari,5,87,3,0,5,1086.279017,1093.169954,6.890937,0.666667,0.528848,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,felice-bonetto,Felice Bonetto,maserati,6,82,16,0,6,1041.308163,1046.293836,4.985673,0.583333,0.48362,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,birabongse-bhanudej,Birabongse Bhanudej,connaught,7,82,19,0,7,1025.24681,1026.872743,1.625933,0.5,0.467481,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,ken-wharton,Ken Wharton,cooper,8,80,11,0,8,975.62512,975.554879,-0.070241,0.416667,0.418071,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,peter-whitehead,Peter Whitehead,cooper,9,79,14,0,9,948.461595,945.552224,-2.90937,0.333333,0.391521,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,louis-rosier,Louis Rosier,ferrari,10,78,24,0,10,997.812059,988.309529,-9.502529,0.25,0.440051,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,jimmy-stewart,Jimmy Stewart,cooper,DNF,79,15,1,11,1000.0,986.221863,-13.778137,0.166667,0.442229,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,peter-collins,Peter Collins,hwm,DNF,56,23,1,12,951.230705,935.687067,-15.543639,0.083333,0.394206,50.0,13
-1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,louis-chiron,Louis Chiron,osca,DNS,,,2,13,988.910665,967.350367,-21.560298,0.0,0.431206,50.0,13
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,alberto-ascari,Alberto Ascari,ferrari,1,90,1,0,1,1356.607426,1368.83562,12.228194,1.0,0.755436,50.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,juan-manuel-fangio,Juan Manuel Fangio,maserati,2,90,4,0,2,1206.610937,1252.294053,45.683117,0.9375,0.632946,150.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,nino-farina,Nino Farina,ferrari,3,88,5,0,3,1261.578856,1271.303828,9.724973,0.875,0.680501,50.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,jose-froilan-gonzalez,José Froilán González,maserati,4,88,2,0,4,1324.988898,1336.107715,11.118817,0.8125,0.731636,137.5,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,mike-hawthorn,Mike Hawthorn,ferrari,5,87,3,0,5,1098.452687,1109.291825,10.839138,0.75,0.533217,50.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,felice-bonetto,Felice Bonetto,maserati,6,82,16,0,6,1111.8803,1131.351353,19.471053,0.6875,0.545892,137.5,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,birabongse-bhanudej,Birabongse Bhanudej,connaught,7,82,19,0,7,982.254576,1020.107252,37.852676,0.625,0.423119,187.5,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,ken-wharton,Ken Wharton,cooper,8,80,11,0,8,917.983086,952.715919,34.732834,0.5625,0.364027,175.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,peter-whitehead,Peter Whitehead,cooper,9,79,14,0,9,920.343806,947.113662,26.769856,0.5,0.366151,200.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,louis-rosier,Louis Rosier,ferrari,10,78,24,0,10,1037.88463,1031.679703,-6.204927,0.4375,0.475684,162.5,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,jimmy-stewart,Jimmy Stewart,cooper,DNF,79,15,1,11,1000.0,996.76026,-3.23974,0.375,0.439795,50.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,tony-rolt,Tony Rolt,connaught,DNF,71,10,1,12,985.092851,980.801944,-4.290906,0.343284,0.429102,200.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,luigi-villoresi,Luigi Villoresi,ferrari,DNF,67,6,1,13,1291.844775,1280.11496,-11.729815,0.320896,0.69625,125.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,onofre-marimon,Onofre Marimón,maserati,DNF,67,7,1,14,1078.052461,1069.636624,-8.415836,0.320896,0.513257,175.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,alan-brown,Alan Brown,cooper,DNF,56,21,1,15,993.127306,991.031659,-2.095648,0.268657,0.436309,50.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,peter-collins,Peter Collins,hwm,DNF,56,23,1,16,932.722143,913.296689,-19.425454,0.257812,0.377354,162.5,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,jack-fairman,Jack Fairman,hwm,DNF,54,27,1,17,1000.0,997.267375,-2.732625,0.223881,0.442491,50.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,roy-salvadori,Roy Salvadori,connaught,DNF,50,28,1,18,970.894021,961.817137,-9.076884,0.208955,0.416427,175.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,DNF,34,26,1,19,1096.420841,1082.77637,-13.644471,0.19403,0.529894,162.5,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,lance-macklin,Lance Macklin,hwm,DNF,31,12,1,20,935.159975,926.796896,-8.363079,0.179104,0.384965,162.5,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,jean-behra,Jean Behra,gordini,DNF,30,22,1,21,1017.42243,1013.746905,-3.675526,0.164179,0.458221,50.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,ian-stewart,Ian Stewart,connaught,DNF,26,20,1,22,1000.0,996.33454,-3.66546,0.149254,0.442491,50.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,maurice-trintignant,Maurice Trintignant,gordini,DNF,15,8,1,23,956.995956,953.6237,-3.372255,0.134328,0.404109,50.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,duncan-hamilton,Duncan Hamilton,hwm,DNF,14,17,1,24,983.684414,968.262524,-15.42189,0.119403,0.427841,200.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,bob-gerard,Bob Gerard,cooper,DNF,8,18,1,25,978.48281,963.543132,-14.939677,0.104478,0.423191,187.5,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,harry-schell,Harry Schell,gordini,DNF,5,9,1,26,943.807527,935.286754,-8.520773,0.089552,0.392513,112.5,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,kenneth-mcalpine,Kenneth McAlpine,connaught,DNF,0,13,1,27,986.886731,969.845577,-17.041153,0.067164,0.430709,187.5,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,tony-crook,Tony Crook,cooper,DNF,0,25,1,28,986.697941,968.52917,-18.168771,0.067164,0.43054,200.0,29
+1953,6,1953-07-18,great-britain,1953 RAC British Grand Prix,29,louis-chiron,Louis Chiron,osca,DNS,,,2,29,922.792016,853.724924,-69.067092,0.0,0.368358,187.5,29

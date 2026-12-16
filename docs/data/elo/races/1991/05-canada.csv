@@ -1,21 +1,35 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,nelson-piquet,Nelson Piquet,benetton,1,69,8,0,1,1383.922871,1394.621282,10.698411,1.0,0.786032,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,stefano-modena,Stefano Modena,tyrrell,2,69,9,0,2,1044.782579,1067.116564,22.333985,0.947368,0.500689,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,riccardo-patrese,Riccardo Patrese,williams,3,69,1,0,3,1326.416806,1333.872351,7.455545,0.894737,0.745626,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,andrea-de-cesaris,Andrea de Cesaris,jordan,4,69,11,0,4,1047.162815,1064.120921,16.958106,0.842105,0.502943,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,bertrand-gachot,Bertrand Gachot,jordan,5,69,14,0,5,863.23587,886.037517,22.801647,0.789474,0.333441,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,nigel-mansell,Nigel Mansell,williams,6,68,2,0,6,1329.657004,1329.09858,-0.558424,0.736842,0.748011,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,pierluigi-martini,Pierluigi Martini,minardi,7,68,18,0,7,1073.833572,1081.636348,7.802776,0.684211,0.528155,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,erik-comas,Érik Comas,ligier,8,68,26,0,8,1002.879476,1011.407833,8.528356,0.631579,0.461012,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,emanuele-pirro,Emanuele Pirro,dallara,9,68,10,0,9,1079.560197,1081.830047,2.26985,0.578947,0.53355,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,satoru-nakajima,Satoru Nakajima,tyrrell,10,67,12,0,10,1079.829757,1079.455341,-0.374417,0.526316,0.533804,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,mika-hakkinen,Mika Häkkinen,lotus,DNF,21,24,1,11,1033.04276,1032.248695,-0.794065,0.473684,0.489566,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,gianni-morbidelli,Gianni Morbidelli,minardi,DNF,20,15,1,12,1005.729626,1003.596992,-2.132634,0.421053,0.463705,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,eric-van-de-poele,Eric van de Poele,modena,DNPQ,,,1,13,988.68395,980.776568,-7.907382,0.289474,0.447621,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,nicola-larini,Nicola Larini,modena,DNPQ,,,1,14,1004.694561,996.031896,-8.662665,0.289474,0.462727,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,olivier-grouillard,Olivier Grouillard,fondmetal,DNPQ,,,1,15,890.932007,887.518932,-3.413076,0.289474,0.357735,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,pedro-chaves,Pedro Chaves,coloni,DNPQ,,,1,16,967.536142,960.620961,-6.915181,0.289474,0.427777,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,fabrizio-barbazza,Fabrizio Barbazza,ags,DNQ,,,2,17,965.621379,948.269329,-17.35205,0.078947,0.425988,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,gabriele-tarquini,Gabriele Tarquini,ags,DNQ,,,2,18,846.460209,834.454421,-12.005788,0.078947,0.319063,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,johnny-herbert,Johnny Herbert,lotus,DNQ,,,2,19,1004.893087,985.694725,-19.198362,0.078947,0.462915,50.0,20
-1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,mark-blundell,Mark Blundell,brabham,DNQ,,,2,20,1012.004725,992.470091,-19.534634,0.078947,0.46964,50.0,20
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,nelson-piquet,Nelson Piquet,benetton,1,69,8,0,1,1368.11272,1379.885096,11.772376,1.0,0.764552,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,stefano-modena,Stefano Modena,tyrrell,2,69,9,0,2,1059.586177,1082.098488,22.512311,0.955556,0.505309,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,riccardo-patrese,Riccardo Patrese,williams,3,69,1,0,3,1311.640936,1321.014181,9.373246,0.911111,0.723646,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,andrea-de-cesaris,Andrea de Cesaris,jordan,4,69,11,0,4,1023.755955,1043.493702,19.737747,0.866667,0.471912,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,bertrand-gachot,Bertrand Gachot,jordan,5,69,14,0,5,859.827832,884.702847,24.875015,0.822222,0.324722,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,nigel-mansell,Nigel Mansell,williams,6,68,2,0,6,1297.844393,1301.078504,3.23411,0.777778,0.713096,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,pierluigi-martini,Pierluigi Martini,minardi,7,68,18,0,7,1093.630877,1103.450924,9.820047,0.733333,0.536932,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,erik-comas,Érik Comas,ligier,8,68,26,0,8,1006.58074,1018.228416,11.647676,0.688889,0.455935,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,emanuele-pirro,Emanuele Pirro,dallara,9,68,10,0,9,1070.90618,1077.33603,6.429851,0.644444,0.515847,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,satoru-nakajima,Satoru Nakajima,tyrrell,10,67,12,0,10,1079.355146,1083.170152,3.815006,0.6,0.5237,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,mauricio-gugelmin,Maurício Gugelmin,leyton-house,DNF,61,23,1,11,1048.170718,1049.108851,0.938133,0.569892,0.494842,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,jj-lehto,JJ Lehto,dallara,DNF,50,17,1,12,965.472134,967.203361,1.731227,0.55914,0.420642,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,stefan-johansson,Stefan Johansson,footwork,DNF,48,25,1,13,858.134722,867.73296,9.598238,0.548387,0.328999,175.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,ivan-capelli,Ivan Capelli,leyton-house,DNF,42,13,1,14,1082.385661,1082.53537,0.149708,0.537634,0.525658,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,jean-alesi,Jean Alesi,ferrari,DNF,34,7,1,15,1148.626138,1147.906972,-0.719166,0.526882,0.584415,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,eric-bernard,Éric Bernard,lola,DNF,29,19,1,16,1108.100099,1107.693427,-0.406672,0.516129,0.548663,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,alain-prost,Alain Prost,ferrari,DNF,27,4,1,17,1521.231798,1516.925544,-4.306254,0.5,0.8445,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,thierry-boutsen,Thierry Boutsen,ligier,DNF,27,16,1,18,1357.451329,1354.341034,-3.110295,0.5,0.748824,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,ayrton-senna,Ayrton Senna,mclaren,DNF,25,3,1,19,1478.349909,1474.116764,-4.233145,0.483871,0.822523,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,martin-brundle,Martin Brundle,brabham,DNF,21,20,1,20,1078.481894,1075.836732,-2.645162,0.451613,0.522151,150.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,mika-hakkinen,Mika Häkkinen,lotus,DNF,21,24,1,21,1036.110478,1034.43922,-1.671258,0.45,0.483425,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,gianni-morbidelli,Gianni Morbidelli,minardi,DNF,20,15,1,22,1005.172801,1002.4414,-2.7314,0.4,0.454628,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,roberto-moreno,Roberto Moreno,benetton,DNF,10,5,1,23,889.504899,889.772652,0.267753,0.376344,0.354924,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,gerhard-berger,Gerhard Berger,mclaren,DNF,4,6,1,24,1320.631275,1316.163993,-4.467283,0.365591,0.722974,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,aguri-suzuki,Aguri Suzuki,lola,DNF,3,22,1,25,991.138989,990.030654,-1.108336,0.354839,0.443506,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,michele-alboreto,Michele Alboreto,footwork,DNF,2,21,1,26,1047.533467,1045.656207,-1.877261,0.344086,0.494267,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,eric-van-de-poele,Eric van de Poele,modena,DNPQ,,,1,27,985.564566,975.963211,-9.601355,0.244444,0.436472,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,nicola-larini,Nicola Larini,modena,DNPQ,,,1,28,1013.553838,1002.655258,-10.898581,0.244444,0.462416,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,olivier-grouillard,Olivier Grouillard,fondmetal,DNPQ,,,1,29,892.163937,886.766282,-5.397656,0.244444,0.352398,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,pedro-chaves,Pedro Chaves,coloni,DNPQ,,,1,30,962.740879,954.188227,-8.552652,0.244444,0.415497,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,fabrizio-barbazza,Fabrizio Barbazza,ags,DNQ,,,2,31,964.713138,947.181392,-17.531746,0.066667,0.417302,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,gabriele-tarquini,Gabriele Tarquini,ags,DNQ,,,2,32,829.497879,817.848517,-11.649362,0.066667,0.299654,50.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,johnny-herbert,Johnny Herbert,lotus,DNQ,,,2,33,1009.381266,940.80395,-68.577316,0.066667,0.458537,175.0,34
+1991,5,1991-06-02,canada,Grand Prix Molson du Canada 1991,505,mark-blundell,Mark Blundell,brabham,DNQ,,,2,34,1013.813319,994.013784,-19.799536,0.066667,0.462657,50.0,34

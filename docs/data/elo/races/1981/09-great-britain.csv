@@ -1,23 +1,31 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,john-watson,John Watson,mclaren,1,68,5,0,1,1251.502339,1268.582168,17.07983,1.0,0.658403,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,carlos-reutemann,Carlos Reutemann,williams,2,68,9,0,2,1431.652291,1439.68494,8.032649,0.952381,0.791728,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,jacques-laffite,Jacques Laffite,ligier,3,67,14,0,3,1362.321506,1370.329753,8.008247,0.904762,0.744597,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,eddie-cheever,Eddie Cheever,tyrrell,4,67,23,0,4,982.038821,1004.055667,22.016846,0.857143,0.416806,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,hector-rebaque,Héctor Rebaque,brabham,5,67,13,0,5,969.237628,989.450358,20.21273,0.809524,0.405269,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,slim-borgudd,Slim Borgudd,ats-wheels,6,67,21,0,6,956.283823,974.695365,18.411541,0.761905,0.393674,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,derek-daly,Derek Daly,march,7,66,17,0,7,917.50865,935.245607,17.736957,0.714286,0.359547,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,jean-pierre-jarier,Jean-Pierre Jarier,osella,8,65,20,0,8,1096.660807,1103.904793,7.243987,0.666667,0.521787,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,rene-arnoux,René Arnoux,renault,9,64,1,0,9,1159.694179,1161.699066,2.004887,0.619048,0.57895,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,riccardo-patrese,Riccardo Patrese,arrows,10,64,10,0,10,1114.069273,1115.755508,1.686235,0.571429,0.537704,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,marc-surer,Marc Surer,theodore,11,61,24,0,11,1038.359953,1041.139871,2.779919,0.52381,0.468211,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,gilles-villeneuve,Gilles Villeneuve,ferrari,DNF,4,8,1,12,1300.347108,1289.260904,-11.086203,0.47619,0.697915,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,alan-jones,Alan Jones,williams,DNF,3,7,1,13,1366.442627,1349.303065,-17.139561,0.404762,0.747553,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,andrea-de-cesaris,Andrea de Cesaris,mclaren,DNF,3,6,1,14,998.338212,996.996773,-1.341438,0.404762,0.431591,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,siegfried-stohr,Siegfried Stohr,arrows,DNF,0,18,1,15,954.316616,951.387249,-2.929367,0.333333,0.391921,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,elio-de-angelis,Elio de Angelis,lotus,DSQ,25,22,2,16,1127.957321,1114.725923,-13.231398,0.285714,0.550342,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,beppe-gabbiani,Beppe Gabbiani,osella,DNQ,,,2,17,900.376183,889.088709,-11.287473,0.119048,0.344797,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,brian-henton,Brian Henton,toleman,DNQ,,,2,18,871.132687,861.076456,-10.056231,0.119048,0.320172,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,chico-serra,Chico Serra,fittipaldi,DNQ,,,2,19,961.478052,947.514774,-13.963278,0.119048,0.398313,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,derek-warwick,Derek Warwick,toleman,DNQ,,,2,20,938.834003,925.876443,-12.95756,0.119048,0.378199,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,eliseo-salazar,Eliseo Salazar,ensign,DNQ,,,2,21,945.78285,932.51823,-13.26462,0.119048,0.38434,50.0,22
-1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,nigel-mansell,Nigel Mansell,lotus,DNQ,,,2,22,1049.207021,1031.250324,-17.956698,0.119048,0.478182,50.0,22
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,john-watson,John Watson,mclaren,1,68,5,0,1,1246.226503,1263.598671,17.372168,1.0,0.652557,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,carlos-reutemann,Carlos Reutemann,williams,2,68,9,0,2,1425.22941,1433.75101,8.521599,0.956522,0.78609,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,jacques-laffite,Jacques Laffite,ligier,3,67,14,0,3,1341.921736,1351.166797,9.245061,0.913043,0.728142,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,eddie-cheever,Eddie Cheever,tyrrell,4,67,23,0,4,916.624854,942.103616,25.478761,0.869565,0.35999,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,hector-rebaque,Héctor Rebaque,brabham,5,67,13,0,5,1062.168378,1078.987757,16.819379,0.826087,0.489699,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,slim-borgudd,Slim Borgudd,ats-wheels,6,67,21,0,6,954.78081,974.256794,19.475983,0.782609,0.393089,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,derek-daly,Derek Daly,march,7,66,17,0,7,930.174881,948.5496,18.374719,0.73913,0.371636,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,jean-pierre-jarier,Jean-Pierre Jarier,osella,8,65,20,0,8,1122.177673,1129.750444,7.572771,0.695652,0.544197,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,rene-arnoux,René Arnoux,renault,9,64,1,0,9,1170.438235,1173.679596,3.241361,0.652174,0.587347,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,riccardo-patrese,Riccardo Patrese,arrows,10,64,10,0,10,1122.208731,1125.432274,3.223543,0.608696,0.544225,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,marc-surer,Marc Surer,theodore,11,61,24,0,11,1050.518032,1054.824207,4.306176,0.565217,0.479094,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,mario-andretti,Mario Andretti,alfa-romeo,DNF,59,11,1,12,1217.123206,1216.034555,-1.088651,0.536842,0.623934,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,keke-rosberg,Keke Rosberg,fittipaldi,DNF,56,16,1,13,1013.136433,1014.128999,0.992567,0.526316,0.44691,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,alain-prost,Alain Prost,renault,DNF,17,2,1,14,1064.996743,1065.287627,0.290884,0.515789,0.492519,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,patrick-tambay,Patrick Tambay,ligier,DNF,15,15,1,15,1102.056511,1101.55903,-0.497481,0.505263,0.525162,100.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,didier-pironi,Didier Pironi,ferrari,DNF,13,4,1,16,1241.339248,1239.476139,-1.863109,0.494737,0.643786,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,nelson-piquet,Nelson Piquet,brabham,DNF,11,3,1,17,1235.315672,1233.382207,-1.933465,0.484211,0.638888,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,bruno-giacomelli,Bruno Giacomelli,alfa-romeo,DNF,5,12,1,18,1052.690644,1052.590836,-0.099807,0.473684,0.481669,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,gilles-villeneuve,Gilles Villeneuve,ferrari,DNF,4,8,1,19,1295.019208,1282.692285,-12.326924,0.445652,0.692191,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,alan-jones,Alan Jones,williams,DNF,3,7,1,20,1370.982522,1352.541774,-18.440748,0.380435,0.74925,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,andrea-de-cesaris,Andrea de Cesaris,mclaren,DNF,3,6,1,21,998.911117,996.314932,-2.596185,0.380435,0.432358,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,michele-alboreto,Michele Alboreto,tyrrell,DNF,0,19,1,22,995.243103,993.799178,-1.443924,0.315789,0.431303,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,siegfried-stohr,Siegfried Stohr,arrows,DNF,0,18,1,23,956.407133,952.170287,-4.236846,0.309783,0.39452,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,elio-de-angelis,Elio de Angelis,lotus,DSQ,25,22,2,24,1141.333837,1126.305696,-15.028141,0.26087,0.561432,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,beppe-gabbiani,Beppe Gabbiani,osella,DNQ,,,2,25,814.943584,798.06463,-16.878953,0.108696,0.277485,100.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,brian-henton,Brian Henton,toleman,DNQ,,,2,26,774.626952,755.520893,-19.106058,0.108696,0.247649,137.5,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,chico-serra,Chico Serra,fittipaldi,DNQ,,,2,27,962.152475,947.608029,-14.544445,0.108696,0.399585,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,derek-warwick,Derek Warwick,toleman,DNQ,,,2,28,936.379294,922.963573,-13.415721,0.108696,0.37701,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,eliseo-salazar,Eliseo Salazar,ensign,DNQ,,,2,29,944.090992,930.339587,-13.751405,0.108696,0.383724,50.0,30
+1981,9,1981-07-18,great-britain,1981 Marlboro British Grand Prix,351,nigel-mansell,Nigel Mansell,lotus,DNQ,,,2,30,1046.42725,1028.093424,-18.333826,0.108696,0.475372,50.0,30

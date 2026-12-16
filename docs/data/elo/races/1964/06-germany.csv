@@ -1,17 +1,25 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,john-surtees,John Surtees,ferrari,1,15,1,0,1,1134.74875,1155.655274,20.906524,1.0,0.58187,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,graham-hill,Graham Hill,brm,2,15,5,0,2,1264.375592,1276.05101,11.675418,0.933333,0.699825,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,lorenzo-bandini,Lorenzo Bandini,ferrari,3,15,4,0,3,1042.004394,1060.768138,18.763744,0.866667,0.491392,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,jo-siffert,Jo Siffert,brabham,4,15,10,0,4,961.438741,980.793531,19.35479,0.8,0.412904,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,maurice-trintignant,Maurice Trintignant,brm,5,14,14,0,5,1034.698549,1047.154543,12.455994,0.733333,0.484213,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,tony-maggs,Tony Maggs,brm,6,14,16,0,6,1056.868312,1064.901624,8.033312,0.666667,0.506,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,richie-ginther,Richie Ginther,brm,7,14,11,0,7,1194.300362,1192.407365,-1.892997,0.6,0.63786,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,mike-spence,Mike Spence,lotus,8,14,17,0,8,1006.622889,1010.454872,3.831983,0.533333,0.456694,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,gerhard-mitter,Gerhard Mitter,lotus,9,14,19,0,9,1018.760929,1018.665573,-0.095356,0.466667,0.468574,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,dan-gurney,Dan Gurney,brabham,10,14,3,0,10,1183.483241,1172.089092,-11.39415,0.4,0.627883,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,chris-amon,Chris Amon,lotus,11,12,9,0,11,966.048276,961.848446,-4.199831,0.333333,0.41733,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,jack-brabham,Jack Brabham,brabham,12,11,6,0,12,1190.782447,1172.384484,-18.397962,0.266667,0.634626,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,ronnie-bucknum,Ronnie Bucknum,honda,13,11,22,0,13,1000.0,987.48863,-12.51137,0.2,0.450227,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,peter-revson,Peter Revson,lotus,14,10,18,0,14,954.786367,941.126156,-13.660211,0.133333,0.406538,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,andre-pilette,André Pilette,scirocco,DNQ,,,2,15,906.87309,892.129195,-14.743894,0.066667,0.361545,50.0,16
-1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,DNS,,,2,16,907.931736,889.805741,-18.125995,0.0,0.36252,50.0,16
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,john-surtees,John Surtees,ferrari,1,15,1,0,1,1116.954978,1139.150842,22.195864,1.0,0.556083,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,graham-hill,Graham Hill,brm,2,15,5,0,2,1268.034237,1280.423536,12.389298,0.941176,0.693391,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,lorenzo-bandini,Lorenzo Bandini,ferrari,3,15,4,0,3,1076.028521,1094.312613,18.284092,0.882353,0.516671,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,jo-siffert,Jo Siffert,brabham,4,15,10,0,4,989.23914,1008.767864,19.528725,0.823529,0.432955,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,maurice-trintignant,Maurice Trintignant,brm,5,14,14,0,5,940.327363,1001.724102,61.39674,0.764706,0.38688,162.5,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,tony-maggs,Tony Maggs,brm,6,14,16,0,6,1122.264279,1129.500437,7.236158,0.705882,0.561159,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,richie-ginther,Richie Ginther,brm,7,14,11,0,7,1235.979487,1235.03977,-0.939717,0.647059,0.665853,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,mike-spence,Mike Spence,lotus,8,14,17,0,8,1029.154248,1051.077427,21.923179,0.588235,0.471312,187.5,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,gerhard-mitter,Gerhard Mitter,lotus,9,14,19,0,9,1012.052745,1026.970668,14.917924,0.529412,0.454822,200.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,dan-gurney,Dan Gurney,brabham,10,14,3,0,10,1181.794318,1174.46809,-7.326228,0.470588,0.617113,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,chris-amon,Chris Amon,lotus,11,12,9,0,11,960.09841,960.419499,0.321089,0.411765,0.405343,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,jack-brabham,Jack Brabham,brabham,12,11,6,0,12,1195.055053,1181.238772,-13.816281,0.352941,0.629267,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,ronnie-bucknum,Ronnie Bucknum,honda,13,11,22,0,13,1000.0,992.543529,-7.456471,0.294118,0.443247,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,peter-revson,Peter Revson,lotus,14,10,18,0,14,952.043814,943.918945,-8.124868,0.235294,0.397791,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,jim-clark,Jim Clark,lotus,DNF,7,2,1,15,1323.274152,1316.813741,-6.460411,0.211268,0.7281,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,bob-anderson,Bob Anderson,brabham,DNF,4,15,1,16,1004.015045,995.105307,-8.909738,0.190141,0.449333,137.5,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,bruce-mclaren,Bruce McLaren,cooper,DNF,4,7,1,17,1235.54276,1229.688532,-5.854228,0.190141,0.658479,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,edgar-barth,Edgar Barth,cooper,DNF,3,20,1,18,1008.56685,994.341534,-14.225316,0.169014,0.45352,200.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,giancarlo-baghetti,Giancarlo Baghetti,brm,DNF,2,21,1,19,1016.35495,1008.710741,-7.64421,0.15493,0.460698,100.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,phil-hill,Phil Hill,cooper,DNF,1,8,1,20,1075.125268,1069.277066,-5.848202,0.140845,0.51513,62.5,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,jo-bonnier,Jo Bonnier,brabham,DNF,0,12,1,21,1074.940966,1070.000455,-4.940512,0.119718,0.514959,50.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,mike-hailwood,Mike Hailwood,lotus,DNF,0,13,1,22,1011.402287,998.786784,-12.615503,0.119718,0.456132,150.0,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,andre-pilette,André Pilette,scirocco,DNQ,,,2,23,848.067324,801.932934,-46.13439,0.058824,0.304874,187.5,24
+1964,6,1964-08-02,germany,Grosser Preis von Deutschland 1964,127,carel-godin-de-beaufort,Carel Godin de Beaufort,porsche,DNS,,,2,24,956.05291,935.975647,-20.077264,0.0,0.401545,50.0,24

@@ -1,15 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,stirling-moss,Stirling Moss,maserati,1,50,6,0,1,1124.299852,1144.818647,20.518796,1.0,0.589624,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,juan-manuel-fangio,Juan Manuel Fangio,ferrari,2,,,0,2,1397.567552,1401.052241,3.484688,0.884615,0.814922,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,peter-collins,Peter Collins,ferrari,2,50,7,0,3,1010.202132,1030.5918,20.389668,0.884615,0.476822,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,ron-flockhart,Ron Flockhart,connaught,3,49,23,0,4,981.151229,997.217427,16.066198,0.769231,0.447907,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,paco-godia,Paco Godia,maserati,4,49,17,0,5,982.786367,994.925288,12.138922,0.692308,0.449529,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,jack-fairman,Jack Fairman,connaught,5,47,15,0,6,971.107856,979.979101,8.871245,0.615385,0.43796,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,luigi-piotti,Luigi Piotti,maserati,6,47,14,0,7,944.611898,950.939466,6.327568,0.538462,0.41191,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,7,46,18,0,8,1015.131427,1014.121299,-1.010128,0.461538,0.481741,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,eugenio-castellotti,Eugenio Castellotti,ferrari,8,,,0,9,1057.029067,1050.083278,-6.945789,0.384615,0.523531,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,andre-simon,André Simon,gordini,9,45,24,0,10,1018.882385,1009.99274,-8.889645,0.307692,0.485485,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,gerino-gerini,Gerino Gerini,maserati,10,42,16,0,11,1004.511035,992.492207,-12.018828,0.230769,0.471146,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,roy-salvadori,Roy Salvadori,maserati,11,41,13,0,12,1009.502352,993.388466,-16.113886,0.153846,0.476124,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,jo-bonnier,Jo Bonnier,maserati,DNF,,,1,13,1000.0,980.513673,-19.486327,0.076923,0.46665,50.0,14
-1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,wolfgang-von-trips,Wolfgang von Trips,ferrari,DNS,,,2,14,1000.0,976.667519,-23.332481,0.0,0.46665,50.0,14
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,stirling-moss,Stirling Moss,maserati,1,50,6,0,1,1168.735303,1187.727628,18.992326,1.0,0.620153,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,juan-manuel-fangio,Juan Manuel Fangio,ferrari,2,,,0,2,1479.754094,1482.528987,2.774893,0.90625,0.850752,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,peter-collins,Peter Collins,ferrari,2,50,7,0,3,1139.084633,1170.44641,31.361776,0.90625,0.592632,100.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,ron-flockhart,Ron Flockhart,connaught,3,49,23,0,4,964.355106,1037.213836,72.85873,0.8125,0.42392,187.5,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,paco-godia,Paco Godia,maserati,4,49,17,0,5,1032.80659,1071.757289,38.950699,0.75,0.490329,150.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,jack-fairman,Jack Fairman,connaught,5,47,15,0,6,983.905045,1029.792199,45.887153,0.6875,0.442769,187.5,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,luigi-piotti,Luigi Piotti,maserati,6,47,14,0,7,946.435491,957.346087,10.910596,0.625,0.406788,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,emmanuel-de-graffenried,Emmanuel de Graffenried,maserati,7,46,18,0,8,1059.722673,1068.913122,9.190449,0.5625,0.516548,200.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,eugenio-castellotti,Eugenio Castellotti,ferrari,8,,,0,9,1062.720787,1061.747668,-0.97312,0.5,0.519462,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,andre-simon,André Simon,gordini,9,45,24,0,10,969.516552,971.132401,1.615849,0.4375,0.428882,187.5,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,gerino-gerini,Gerino Gerini,maserati,10,42,16,0,11,1006.97657,1002.468522,-4.508048,0.375,0.465161,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,roy-salvadori,Roy Salvadori,maserati,11,41,13,0,12,927.504406,914.137984,-13.366423,0.3125,0.38888,175.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,luigi-musso,Luigi Musso,ferrari,DNF,47,3,1,13,1039.744867,1037.074355,-2.670512,0.283582,0.497223,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,umberto-maglioli,Umberto Maglioli,maserati,DNF,42,12,1,14,1016.01747,1006.984291,-9.033179,0.268657,0.475129,175.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,harry-schell,Harry Schell,vanwall,DNF,32,10,1,15,943.352275,938.043724,-5.308552,0.253731,0.408162,137.5,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,jean-behra,Jean Behra,maserati,DNF,23,5,1,16,1103.945414,1099.972631,-3.972783,0.238806,0.556629,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,bruce-halford,Bruce Halford,maserati,DNF,16,21,1,17,983.935558,981.167074,-2.768484,0.223881,0.445359,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,maurice-trintignant,Maurice Trintignant,vanwall,DNF,13,11,1,18,1022.921557,1012.699023,-10.222534,0.208955,0.481556,150.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,piero-taruffi,Piero Taruffi,vanwall,DNF,12,4,1,19,1107.231841,1090.094124,-17.137717,0.19403,0.559634,187.5,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,luigi-villoresi,Luigi Villoresi,maserati,DNF,7,8,1,20,1050.730656,1038.137927,-12.592729,0.171642,0.507448,150.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,robert-manzon,Robert Manzon,gordini,DNF,7,22,1,21,943.430379,934.558216,-8.872163,0.171642,0.408233,150.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,alfonso-de-portago,Alfonso de Portago,ferrari,DNF,6,9,1,22,1020.906239,1016.68263,-4.223609,0.141791,0.47968,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,les-leston,Les Leston,connaught,DNF,6,19,1,23,1000.0,996.019379,-3.980621,0.141791,0.460241,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,hermano-da-silva-ramos,Hermano da Silva Ramos,gordini,DNF,3,20,1,24,1021.115186,1006.471038,-14.644147,0.119403,0.479874,162.5,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,jo-bonnier,Jo Bonnier,maserati,DNF,,,1,25,1000.0,980.206148,-19.793852,0.0625,0.458377,50.0,26
+1956,8,1956-09-02,italy,Gran Premio d'Italia 1956,56,wolfgang-von-trips,Wolfgang von Trips,ferrari,DNS,,,2,26,1000.0,977.081148,-22.918852,0.0,0.458377,50.0,26

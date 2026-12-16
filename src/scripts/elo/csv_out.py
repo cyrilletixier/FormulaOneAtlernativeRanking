@@ -20,7 +20,7 @@ def write_race_csv(
     ranked_entries: list[RankedEntry],
     driver_id_to_name: dict[str, str],
     elo_rows: dict[str, EloResultRow],
-    k_used: float,
+    k_used: float | dict[str, float],
 ) -> None:
     ensure_dir(os.path.dirname(output_file))
 
@@ -65,7 +65,7 @@ def write_race_csv(
                 "gridPosition": re_entry.entry.grid_position or "",
                 "rankKeyTier": re_entry.tie_key[0],
                 "rankInRace": idx,
-                "kUsed": k_used,
+                "kUsed": round(k_used.get(d, 0.0), 6) if isinstance(k_used, dict) else k_used,
                 "nParticipants": n,
             }
             er = elo_rows.get(d)

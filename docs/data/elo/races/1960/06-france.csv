@@ -1,18 +1,24 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,jack-brabham,Jack Brabham,cooper,1,50,1,0,1,1120.767501,1141.158009,20.390508,1.0,0.59219,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,olivier-gendebien,Olivier Gendebien,cooper,2,50,11,0,2,1022.126192,1044.316756,22.190564,0.9375,0.493689,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,bruce-mclaren,Bruce McLaren,cooper,3,50,9,0,3,1133.868094,1147.370957,13.502863,0.875,0.604943,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,henry-taylor,Henry Taylor,cooper,4,49,13,0,4,1002.336709,1019.273861,16.937152,0.8125,0.473757,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,jim-clark,Jim Clark,lotus,5,49,12,0,5,1007.863623,1021.397685,13.534062,0.75,0.479319,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,ron-flockhart,Ron Flockhart,lotus,6,49,8,0,6,966.943746,979.402549,12.458802,0.6875,0.438324,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,innes-ireland,Innes Ireland,lotus,7,43,4,0,7,1030.195153,1036.353979,6.158826,0.625,0.501823,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,bruce-halford,Bruce Halford,cooper,8,40,16,0,8,972.481661,978.414643,5.932983,0.5625,0.44384,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,masten-gregory,Masten Gregory,cooper,9,37,17,0,9,1034.151779,1033.861168,-0.290611,0.5,0.505812,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,ian-burgess,Ian Burgess,cooper,10,36,20,0,10,971.814421,971.530669,-0.283752,0.4375,0.443175,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,wolfgang-von-trips,Wolfgang von Trips,ferrari,11,31,6,0,11,1023.690517,1017.677231,-6.013285,0.375,0.495266,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,phil-hill,Phil Hill,ferrari,12,29,2,0,12,1101.488011,1088.451693,-13.036318,0.3125,0.573226,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,graham-hill,Graham Hill,brm,DNF,0,3,1,13,984.90776,973.03225,-11.87551,0.21875,0.45626,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,maurice-trintignant,Maurice Trintignant,cooper,DNF,0,18,1,14,1123.998335,1105.168551,-18.829784,0.21875,0.595346,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,chuck-daigh,Chuck Daigh,scarab,DNS,,,2,15,971.041793,952.046549,-18.995243,0.0625,0.442405,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,david-piper,David Piper,lotus,DNS,,,2,16,1000.0,979.554645,-20.445355,0.0625,0.471407,50.0,17
-1960,6,1960-07-03,france,Grand Prix de France 1960,90,richie-ginther,Richie Ginther,scarab,DNS,,,2,17,1017.690802,996.354899,-21.335903,0.0625,0.489218,50.0,17
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,jack-brabham,Jack Brabham,cooper,1,50,1,0,1,1156.745056,1175.966206,19.221149,1.0,0.615577,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,olivier-gendebien,Olivier Gendebien,cooper,2,50,11,0,2,1125.162336,1192.208868,67.046531,0.942857,0.585276,187.5,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,bruce-mclaren,Bruce McLaren,cooper,3,50,9,0,3,1131.696136,1146.401941,14.705806,0.885714,0.591598,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,henry-taylor,Henry Taylor,cooper,4,49,13,0,4,1025.819221,1089.834299,64.015078,0.828571,0.487158,187.5,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,jim-clark,Jim Clark,lotus,5,49,12,0,5,1010.041019,1025.038467,14.997448,0.771429,0.47148,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,ron-flockhart,Ron Flockhart,lotus,6,49,8,0,6,972.393814,1028.387321,55.993507,0.714286,0.434318,200.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,innes-ireland,Innes Ireland,lotus,7,43,4,0,7,1030.40855,1038.679534,8.270984,0.657143,0.491723,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,bruce-halford,Bruce Halford,cooper,8,40,16,0,8,927.741376,966.911795,39.170419,0.6,0.391091,187.5,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,masten-gregory,Masten Gregory,cooper,9,37,17,0,9,1062.21144,1063.186457,0.975017,0.542857,0.523357,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,ian-burgess,Ian Burgess,cooper,10,36,20,0,10,916.970366,936.630503,19.660138,0.485714,0.38086,187.5,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,wolfgang-von-trips,Wolfgang von Trips,ferrari,11,31,6,0,11,1077.00376,1064.689964,-12.313796,0.428571,0.538027,112.5,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,phil-hill,Phil Hill,ferrari,12,29,2,0,12,1117.719332,1107.388599,-10.330733,0.371429,0.578043,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,jo-bonnier,Jo Bonnier,brm,DNF,22,10,1,13,1010.08838,1008.460493,-1.627888,0.342466,0.472697,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,lucien-bianchi,Lucien Bianchi,cooper,DNF,18,15,1,14,1018.447698,1011.327835,-7.119863,0.328767,0.480658,187.5,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,dan-gurney,Dan Gurney,brm,DNF,17,7,1,15,1030.915588,1023.705521,-7.210067,0.315068,0.492547,162.5,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,gino-munaron,Gino Munaron,cooper,DNF,15,19,1,16,978.701686,976.931875,-1.769811,0.30137,0.442955,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,willy-mairesse,Willy Mairesse,ferrari,DNF,14,5,1,17,999.827933,997.637025,-2.190907,0.287671,0.462944,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,tony-brooks,Tony Brooks,vanwall,DNF,7,14,1,18,1199.097087,1194.41412,-4.682967,0.273973,0.64861,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,graham-hill,Graham Hill,brm,DNF,0,3,1,19,985.174755,972.830724,-12.344031,0.2,0.446881,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,maurice-trintignant,Maurice Trintignant,cooper,DNF,0,18,1,20,1129.734963,1110.249807,-19.485156,0.2,0.589703,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,chuck-daigh,Chuck Daigh,scarab,DNS,,,2,21,969.100427,950.402949,-18.697478,0.057143,0.431092,50.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,david-piper,David Piper,lotus,DNS,,,2,22,998.042484,917.553364,-80.489119,0.057143,0.459588,200.0,23
+1960,6,1960-07-03,france,Grand Prix de France 1960,90,richie-ginther,Richie Ginther,scarab,DNS,,,2,23,1022.765003,1001.416131,-21.348872,0.057143,0.48412,50.0,23

@@ -1,20 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,alain-prost,Alain Prost,williams,1,72,2,0,1,1564.66858,1573.637381,8.968801,1.0,0.820624,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,damon-hill,Damon Hill,williams,2,72,1,0,2,1021.618472,1049.946377,28.327905,0.944444,0.377886,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,michael-schumacher,Michael Schumacher,benetton,3,72,7,0,3,1277.322578,1291.327114,14.004536,0.888889,0.608798,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,ayrton-senna,Ayrton Senna,mclaren,4,72,5,0,4,1527.324526,1529.085269,1.760743,0.833333,0.798118,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,martin-brundle,Martin Brundle,ligier,5,72,3,0,5,1219.63488,1230.639262,11.004382,0.777778,0.55769,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,michael-andretti,Michael Andretti,mclaren,6,71,16,0,6,987.13949,1005.858337,18.718847,0.722222,0.347845,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,rubens-barrichello,Rubens Barrichello,jordan,7,71,8,0,7,998.645952,1014.09026,15.444308,0.666667,0.357781,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,christian-fittipaldi,Christian Fittipaldi,minardi,8,71,23,0,8,1054.823889,1065.005174,10.181285,0.611111,0.407485,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,philippe-alliot,Philippe Alliot,larrousse,9,70,10,0,9,1023.35392,1032.160764,8.806844,0.555556,0.379419,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,riccardo-patrese,Riccardo Patrese,benetton,10,70,12,0,10,1348.845415,1340.390824,-8.454591,0.5,0.669092,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,thierry-boutsen,Thierry Boutsen,jordan,11,70,20,0,11,1184.510351,1180.439765,-4.070585,0.444444,0.525856,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,aguri-suzuki,Aguri Suzuki,footwork,12,70,13,0,12,985.157797,987.295039,2.137242,0.388889,0.346144,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,derek-warwick,Derek Warwick,footwork,13,70,15,0,13,1179.367619,1169.976015,-9.391603,0.333333,0.521165,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,gerhard-berger,Gerhard Berger,ferrari,14,70,14,0,14,1391.437172,1370.18064,-21.256532,0.277778,0.702908,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,andrea-de-cesaris,Andrea de Cesaris,tyrrell,15,68,25,0,15,1129.062551,1116.41921,-12.643341,0.222222,0.475089,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,erik-comas,Érik Comas,larrousse,16,66,9,0,16,1078.576845,1065.462214,-13.114631,0.166667,0.428959,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,mark-blundell,Mark Blundell,ligier,DNF,20,4,1,17,1004.961722,992.353594,-12.608128,0.111111,0.363274,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,johnny-herbert,Johnny Herbert,lotus,DNF,16,19,1,18,1067.470327,1049.303473,-18.166855,0.055556,0.418893,50.0,19
-1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,michele-alboreto,Michele Alboreto,lola,DNQ,,,2,19,1038.621775,1018.973148,-19.648626,0.0,0.392973,50.0,19
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,alain-prost,Alain Prost,williams,1,72,2,0,1,1514.805661,1536.791026,21.985365,1.0,0.804575,112.5,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,damon-hill,Damon Hill,williams,2,72,1,0,2,1021.389653,1049.23226,27.842607,0.949367,0.392515,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,michael-schumacher,Michael Schumacher,benetton,3,72,7,0,3,1270.57773,1284.506768,13.929038,0.898734,0.620153,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,ayrton-senna,Ayrton Senna,mclaren,4,72,5,0,4,1487.624755,1490.662797,3.038042,0.848101,0.78734,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,martin-brundle,Martin Brundle,ligier,5,72,3,0,5,1225.768178,1236.622677,10.854498,0.797468,0.580378,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,michael-andretti,Michael Andretti,mclaren,6,71,16,0,6,992.896302,1011.882467,18.986165,0.746835,0.367112,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,rubens-barrichello,Rubens Barrichello,jordan,7,71,8,0,7,1001.562814,1017.633729,16.070915,0.696203,0.374784,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,christian-fittipaldi,Christian Fittipaldi,minardi,8,71,23,0,8,1065.702302,1076.337415,10.635113,0.64557,0.432867,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,philippe-alliot,Philippe Alliot,larrousse,9,70,10,0,9,1070.40206,1088.148353,17.746292,0.594937,0.437192,112.5,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,riccardo-patrese,Riccardo Patrese,benetton,10,70,12,0,10,1330.392499,1324.060617,-6.331883,0.544304,0.670941,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,thierry-boutsen,Thierry Boutsen,jordan,11,70,20,0,11,1169.912237,1168.127149,-1.785088,0.493671,0.529373,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,aguri-suzuki,Aguri Suzuki,footwork,12,70,13,0,12,998.283045,1001.8412,3.558156,0.443038,0.371875,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,derek-warwick,Derek Warwick,footwork,13,70,15,0,13,1086.105603,1079.436577,-6.669026,0.392405,0.451685,112.5,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,gerhard-berger,Gerhard Berger,ferrari,14,70,14,0,14,1355.515982,1338.038526,-17.477456,0.341772,0.691321,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,andrea-de-cesaris,Andrea de Cesaris,tyrrell,15,68,25,0,15,1113.178849,1103.896835,-9.282014,0.291139,0.47678,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,erik-comas,Érik Comas,larrousse,16,66,9,0,16,1086.606532,1076.02442,-10.582112,0.240506,0.452149,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,jean-alesi,Jean Alesi,ferrari,DNF,47,6,1,17,1210.266762,1205.961609,-4.305153,0.219512,0.563924,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,luca-badoer,Luca Badoer,lola,DNF,28,22,1,18,974.542036,972.677381,-1.864656,0.207317,0.35649,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,karl-wendlinger,Karl Wendlinger,sauber,DNF,25,11,1,19,1027.825626,1025.23916,-2.586465,0.195122,0.402039,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,jj-lehto,JJ Lehto,sauber,DNF,22,18,1,20,1084.828327,1081.460974,-3.367353,0.182927,0.452315,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,mark-blundell,Mark Blundell,ligier,DNF,20,4,1,21,984.383111,959.589685,-24.793427,0.139241,0.359627,112.5,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,fabrizio-barbazza,Fabrizio Barbazza,minardi,DNF,16,24,1,22,974.09137,966.819612,-7.271758,0.097561,0.356112,112.5,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,johnny-herbert,Johnny Herbert,lotus,DNF,16,19,1,23,1090.34503,1071.678573,-18.666457,0.082278,0.455608,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,ukyo-katayama,Ukyo Katayama,tyrrell,DNF,9,21,1,24,949.857473,946.418819,-3.438654,0.060976,0.336068,50.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,alex-zanardi,Alex Zanardi,lotus,DNF,3,17,1,25,1023.303925,1016.754029,-6.549896,0.04878,0.398108,75.0,26
+1993,8,1993-07-04,france,Rhone Poulenc Grand Prix de France 1993,540,michele-alboreto,Michele Alboreto,lola,DNQ,,,2,26,1039.045958,1018.621526,-20.424432,0.0,0.408489,50.0,26

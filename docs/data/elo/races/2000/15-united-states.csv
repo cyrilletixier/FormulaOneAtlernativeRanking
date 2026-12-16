@@ -1,15 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,michael-schumacher,Michael Schumacher,ferrari,1,73,1,0,1,1451.125892,1462.110753,10.984861,1.0,0.780303,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,rubens-barrichello,Rubens Barrichello,ferrari,2,73,4,0,2,1265.844979,1280.354601,14.509622,0.923077,0.632884,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,3,73,7,0,3,1260.305028,1271.213444,10.908416,0.846154,0.627986,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,jacques-villeneuve,Jacques Villeneuve,bar,4,73,8,0,4,1166.616983,1177.957485,11.340501,0.769231,0.542421,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,david-coulthard,David Coulthard,mclaren,5,73,2,0,5,1400.542838,1397.975208,-2.567631,0.692308,0.74366,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,ricardo-zonta,Ricardo Zonta,bar,6,73,12,0,6,954.884221,968.32246,13.438239,0.615385,0.34662,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,eddie-irvine,Eddie Irvine,jaguar,7,73,17,0,7,1203.777433,1201.856722,-1.920711,0.538462,0.576876,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,pedro-diniz,Pedro Diniz,sauber,8,72,9,0,8,943.681712,949.916786,6.235074,0.461538,0.336837,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,nick-heidfeld,Nick Heidfeld,prost,9,72,16,0,9,966.85901,968.2305,1.371489,0.384615,0.357186,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,alexander-wurz,Alexander Wurz,benetton,10,72,11,0,10,1027.064201,1021.862148,-5.202053,0.307692,0.411733,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,johnny-herbert,Johnny Herbert,jaguar,11,72,19,0,11,1074.630202,1063.367829,-11.262373,0.230769,0.456017,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,marc-gene,Marc Gené,minardi,12,72,22,0,12,915.870304,907.911998,-7.958306,0.153846,0.313012,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,mika-salo,Mika Salo,sauber,DNF,18,14,1,13,1110.015845,1089.397949,-20.617896,0.076923,0.489281,50.0,14
-2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,jarno-trulli,Jarno Trulli,jordan,DNF,12,5,1,14,998.056354,978.797122,-19.259232,0.0,0.385185,50.0,14
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,michael-schumacher,Michael Schumacher,ferrari,1,73,1,0,1,1426.381754,1437.906522,11.524768,1.0,0.769505,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,rubens-barrichello,Rubens Barrichello,ferrari,2,73,4,0,2,1239.381164,1255.140072,15.758908,0.933333,0.618155,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,3,73,7,0,3,1229.665914,1242.527694,12.86178,0.866667,0.609431,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,jacques-villeneuve,Jacques Villeneuve,bar,4,73,8,0,4,1150.599688,1163.772581,13.172894,0.8,0.536542,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,david-coulthard,David Coulthard,mclaren,5,73,2,0,5,1365.855705,1366.29717,0.441465,0.733333,0.724504,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,ricardo-zonta,Ricardo Zonta,bar,6,73,12,0,6,971.009259,985.879584,14.870325,0.666667,0.36926,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,eddie-irvine,Eddie Irvine,jaguar,7,73,17,0,7,1210.024201,1210.44365,0.419449,0.6,0.591611,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,pedro-diniz,Pedro Diniz,sauber,8,72,9,0,8,943.0729,952.514544,9.441645,0.533333,0.3445,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,nick-heidfeld,Nick Heidfeld,prost,9,72,16,0,9,959.003787,964.409749,5.405962,0.466667,0.358547,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,alexander-wurz,Alexander Wurz,benetton,10,72,11,0,10,1044.874361,1043.021608,-1.852753,0.4,0.437055,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,johnny-herbert,Johnny Herbert,jaguar,11,72,19,0,11,1055.898554,1050.196527,-5.702027,0.333333,0.447374,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,marc-gene,Marc Gené,minardi,12,72,22,0,12,938.361002,934.675089,-3.685914,0.266667,0.340385,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,jean-alesi,Jean Alesi,prost,DNF,64,20,1,13,1047.915682,1045.35737,-2.558312,0.238095,0.44276,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,gaston-mazzacane,Gastón Mazzacane,minardi,DNF,59,21,1,14,961.92148,960.102338,-1.819142,0.222222,0.367754,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,ralf-schumacher,Ralf Schumacher,williams,DNF,58,10,1,15,1226.061257,1221.126593,-4.934664,0.206349,0.601122,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,pedro-de-la-rosa,Pedro de la Rosa,arrows,DNF,45,18,1,16,901.434047,899.84103,-1.593016,0.190476,0.317917,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,giancarlo-fisichella,Giancarlo Fisichella,benetton,DNF,44,15,1,17,1119.564143,1115.409171,-4.154971,0.174603,0.507001,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,jos-verstappen,Jos Verstappen,arrows,DNF,34,13,1,18,972.571046,969.844919,-2.726127,0.15873,0.37682,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,mika-hakkinen,Mika Häkkinen,mclaren,DNF,25,3,1,19,1482.223368,1474.103,-8.120369,0.142857,0.792487,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,mika-salo,Mika Salo,sauber,DNF,18,14,1,20,1101.314862,1080.974795,-20.340067,0.083333,0.490135,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,jenson-button,Jenson Button,williams,DNF,14,6,1,21,1075.088145,1070.043627,-5.044518,0.063492,0.467054,50.0,22
+2000,15,2000-09-24,united-states,2000 SAP United States Grand Prix,661,jarno-trulli,Jarno Trulli,jordan,DNF,12,5,1,22,1000.905697,981.087939,-19.817758,0.0,0.396355,50.0,22

@@ -1,21 +1,27 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,alain-prost,Alain Prost,williams,1,59,1,0,1,1573.637381,1581.670464,8.033084,1.0,0.839338,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,michael-schumacher,Michael Schumacher,benetton,2,59,3,0,2,1291.327114,1306.560755,15.233641,0.947368,0.642696,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,riccardo-patrese,Riccardo Patrese,benetton,3,59,5,0,3,1340.390824,1350.98065,10.589826,0.894737,0.68294,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,johnny-herbert,Johnny Herbert,lotus,4,59,7,0,4,1049.303473,1070.17099,20.867517,0.842105,0.424755,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,ayrton-senna,Ayrton Senna,mclaren,5,58,4,0,5,1529.085269,1527.84514,-1.240129,0.789474,0.814276,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,derek-warwick,Derek Warwick,footwork,6,58,8,0,6,1169.976015,1180.037671,10.061655,0.736842,0.535609,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,mark-blundell,Mark Blundell,ligier,7,58,9,0,7,992.353594,1007.886459,15.532865,0.684211,0.373553,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,jj-lehto,JJ Lehto,sauber,8,58,16,0,8,1066.623021,1076.17259,9.549569,0.631579,0.440588,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,jean-alesi,Jean Alesi,ferrari,9,58,12,0,9,1240.025699,1239.047724,-0.977975,0.578947,0.598507,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,rubens-barrichello,Rubens Barrichello,jordan,10,58,15,0,10,1014.09026,1020.760788,6.670527,0.526316,0.392905,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,philippe-alliot,Philippe Alliot,larrousse,11,57,24,0,11,1032.160764,1035.385816,3.225052,0.473684,0.409183,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,christian-fittipaldi,Christian Fittipaldi,minardi,12,56,19,0,12,1065.005174,1064.102551,-0.902624,0.421053,0.439105,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,ukyo-katayama,Ukyo Katayama,tyrrell,13,55,22,0,13,942.464024,944.367923,1.903899,0.368421,0.330343,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,martin-brundle,Martin Brundle,ligier,14,53,6,0,14,1230.639262,1216.917443,-13.721818,0.315789,0.590226,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,andrea-de-cesaris,Andrea de Cesaris,tyrrell,NC,43,21,1,15,1116.41921,1105.256326,-11.162884,0.263158,0.486416,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,pierluigi-martini,Pierluigi Martini,minardi,DNF,31,20,1,16,1073.741523,1061.911955,-11.829568,0.210526,0.447118,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,karl-wendlinger,Karl Wendlinger,sauber,DNF,24,18,1,17,1022.563794,1010.432589,-12.131206,0.157895,0.400519,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,aguri-suzuki,Aguri Suzuki,footwork,DNF,8,10,1,18,987.295039,974.10367,-13.191369,0.105263,0.369091,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,michael-andretti,Michael Andretti,mclaren,DNF,0,11,1,19,1005.858337,989.212687,-16.64565,0.052632,0.385545,50.0,20
-1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,michele-alboreto,Michele Alboreto,lola,DNQ,,,2,20,1018.973148,999.108737,-19.864411,0.0,0.397288,50.0,20
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,alain-prost,Alain Prost,williams,1,59,1,0,1,1536.791026,1554.263768,17.472742,1.0,0.825273,100.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,michael-schumacher,Michael Schumacher,benetton,2,59,3,0,2,1284.506768,1299.867577,15.360809,0.95122,0.644003,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,riccardo-patrese,Riccardo Patrese,benetton,3,59,5,0,3,1324.060617,1335.33441,11.273794,0.902439,0.676963,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,johnny-herbert,Johnny Herbert,lotus,4,59,7,0,4,1071.678573,1091.820003,20.141431,0.853659,0.45083,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,ayrton-senna,Ayrton Senna,mclaren,5,58,4,0,5,1490.662797,1491.02525,0.362453,0.804878,0.797629,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,derek-warwick,Derek Warwick,footwork,6,58,8,0,6,1079.436577,1109.243958,29.80738,0.756098,0.458024,100.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,mark-blundell,Mark Blundell,ligier,7,58,9,0,7,959.589685,995.363193,35.773508,0.707317,0.349582,100.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,jj-lehto,JJ Lehto,sauber,8,58,16,0,8,1081.460974,1091.392669,9.931695,0.658537,0.459903,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,jean-alesi,Jean Alesi,ferrari,9,58,12,0,9,1205.961609,1207.705238,1.743628,0.609756,0.574884,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,rubens-barrichello,Rubens Barrichello,jordan,10,58,15,0,10,1017.633729,1025.622039,7.98831,0.560976,0.401209,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,philippe-alliot,Philippe Alliot,larrousse,11,57,24,0,11,1088.148353,1092.756486,4.608134,0.512195,0.466114,100.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,christian-fittipaldi,Christian Fittipaldi,minardi,12,56,19,0,12,1076.337415,1076.750716,0.4133,0.463415,0.455149,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,ukyo-katayama,Ukyo Katayama,tyrrell,13,55,22,0,13,946.418819,950.240194,3.821375,0.414634,0.338207,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,martin-brundle,Martin Brundle,ligier,14,53,6,0,14,1236.622677,1224.797251,-11.825426,0.365854,0.602362,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,andrea-de-cesaris,Andrea de Cesaris,tyrrell,NC,43,21,1,15,1103.896835,1095.71258,-8.184255,0.317073,0.480758,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,alex-zanardi,Alex Zanardi,lotus,DNF,41,14,1,16,1016.754029,1014.854442,-1.899588,0.282353,0.403927,62.5,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,damon-hill,Damon Hill,williams,DNF,41,2,1,17,1049.23226,1047.354627,-1.877633,0.282353,0.432564,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,thierry-boutsen,Thierry Boutsen,jordan,DNF,41,23,1,18,1168.127149,1164.920268,-3.206881,0.282353,0.538903,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,luca-badoer,Luca Badoer,lola,DNF,32,25,1,19,972.677381,971.338584,-1.338797,0.258824,0.365927,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,pierluigi-martini,Pierluigi Martini,minardi,DNF,31,20,1,20,1078.535355,1031.000292,-47.535063,0.219512,0.457188,200.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,karl-wendlinger,Karl Wendlinger,sauber,DNF,24,18,1,21,1025.23916,1013.369629,-11.869531,0.170732,0.408122,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,gerhard-berger,Gerhard Berger,ferrari,DNF,10,13,1,22,1338.038526,1331.430127,-6.608399,0.152941,0.681613,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,aguri-suzuki,Aguri Suzuki,footwork,DNF,8,10,1,23,1001.8412,987.981443,-13.859757,0.109756,0.386951,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,erik-comas,Érik Comas,larrousse,DNF,0,17,1,24,1076.02442,1071.201129,-4.823292,0.070588,0.456452,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,michael-andretti,Michael Andretti,mclaren,DNF,0,11,1,25,1011.882467,994.82631,-17.056157,0.054878,0.396001,50.0,26
+1993,9,1993-07-11,great-britain,1993 Foster's British Grand Prix,541,michele-alboreto,Michele Alboreto,lola,DNQ,,,2,26,1018.621526,998.516243,-20.105283,0.0,0.402106,50.0,26

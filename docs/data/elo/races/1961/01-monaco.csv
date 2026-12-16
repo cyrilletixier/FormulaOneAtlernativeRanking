@@ -1,19 +1,22 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,stirling-moss,Stirling Moss,lotus,1,100,1,0,1,1245.348636,1261.202208,15.853572,1.0,0.682929,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,richie-ginther,Richie Ginther,ferrari,2,100,2,0,2,1016.622038,1040.560517,23.938479,0.941176,0.462407,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,phil-hill,Phil Hill,ferrari,3,100,5,0,3,1106.082841,1122.623032,16.540192,0.882353,0.551549,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,wolfgang-von-trips,Wolfgang von Trips,ferrari,4,98,6,0,4,1047.703805,1064.210079,16.506274,0.823529,0.493404,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,dan-gurney,Dan Gurney,porsche,5,98,10,0,5,1050.196247,1063.636849,13.440602,0.764706,0.495894,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,bruce-mclaren,Bruce McLaren,cooper,6,95,7,0,6,1187.575062,1191.351824,3.776763,0.705882,0.630347,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,maurice-trintignant,Maurice Trintignant,cooper,7,95,15,0,7,1077.783835,1083.964967,6.181132,0.647059,0.523436,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,cliff-allison,Cliff Allison,lotus,8,93,14,0,8,1016.847534,1023.127742,6.280208,0.588235,0.462631,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,hans-herrmann,Hans Herrmann,porsche,9,91,12,0,9,992.77596,997.307577,4.531618,0.529412,0.438779,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,jim-clark,Jim Clark,lotus,10,89,3,0,10,1002.774139,1003.870423,1.096284,0.470588,0.448663,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,john-surtees,John Surtees,cooper,11,68,11,0,11,1000.760512,999.015292,-1.745219,0.411765,0.446669,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,jo-bonnier,Jo Bonnier,porsche,12,59,9,0,12,1017.409768,1011.89731,-5.512458,0.352941,0.46319,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,tony-brooks,Tony Brooks,brm,13,54,8,0,13,1112.678147,1099.480817,-13.19733,0.294118,0.558064,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,henry-taylor,Henry Taylor,lotus,DNQ,,,2,14,991.373052,976.856203,-14.516849,0.147059,0.437396,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,lucien-bianchi,Lucien Bianchi,emeryson,DNQ,,,2,15,988.689313,974.304689,-14.384625,0.147059,0.434751,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,masten-gregory,Masten Gregory,cooper,DNQ,,,2,16,1018.711149,1002.83984,-15.871309,0.147059,0.464485,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,olivier-gendebien,Olivier Gendebien,emeryson,DNQ,,,2,17,1034.895152,1018.217387,-16.677765,0.147059,0.480614,50.0,18
-1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,innes-ireland,Innes Ireland,lotus,DNS,,,2,18,1079.14347,1052.903903,-26.239567,0.0,0.524791,50.0,18
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,stirling-moss,Stirling Moss,lotus,1,100,1,0,1,1243.492195,1260.194709,16.702514,1.0,0.66595,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,richie-ginther,Richie Ginther,ferrari,2,100,2,0,2,1019.319698,1118.13647,98.816772,0.943662,0.449578,200.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,phil-hill,Phil Hill,ferrari,3,100,5,0,3,1129.586464,1146.025461,16.438997,0.887324,0.558544,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,wolfgang-von-trips,Wolfgang von Trips,ferrari,4,98,6,0,4,1113.859827,1128.254288,14.394461,0.830986,0.543097,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,dan-gurney,Dan Gurney,porsche,5,98,10,0,5,1011.045022,1048.529402,37.48438,0.774648,0.441453,112.5,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,bruce-mclaren,Bruce McLaren,cooper,6,95,7,0,6,1191.19792,1196.220341,5.022421,0.71831,0.617861,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,maurice-trintignant,Maurice Trintignant,cooper,7,95,15,0,7,1089.77646,1096.909835,7.133375,0.661972,0.519304,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,cliff-allison,Cliff Allison,lotus,8,93,14,0,8,1021.513961,1052.293396,30.779434,0.605634,0.451737,200.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,hans-herrmann,Hans Herrmann,porsche,9,91,12,0,9,985.657287,1012.174666,26.517379,0.549296,0.416709,200.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,jim-clark,Jim Clark,lotus,10,89,3,0,10,1017.009268,1019.291802,2.282534,0.492958,0.447307,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,john-surtees,John Surtees,cooper,11,68,11,0,11,1001.777652,1001.989339,0.211687,0.43662,0.432386,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,jo-bonnier,Jo Bonnier,porsche,12,59,9,0,12,1018.932165,1015.486397,-3.445768,0.380282,0.449197,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,tony-brooks,Tony Brooks,brm,13,54,8,0,13,1175.611161,1161.654278,-13.956883,0.323944,0.603081,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,michael-may,Michael May,lotus,DNF,42,13,1,14,1000.0,998.297936,-1.702064,0.297297,0.433462,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,jack-brabham,Jack Brabham,cooper,DNF,38,16,1,15,1225.735875,1221.235301,-4.500575,0.283784,0.64383,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,graham-hill,Graham Hill,brm,DNF,11,4,1,16,964.083313,962.459491,-1.623821,0.27027,0.400176,50.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,henry-taylor,Henry Taylor,lotus,DNQ,,,2,17,998.753575,959.07242,-39.681156,0.140845,0.429435,137.5,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,lucien-bianchi,Lucien Bianchi,emeryson,DNQ,,,2,18,997.37621,939.926669,-57.449541,0.140845,0.428093,200.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,masten-gregory,Masten Gregory,cooper,DNQ,,,2,19,1043.067488,976.634404,-66.433084,0.140845,0.47301,200.0,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,olivier-gendebien,Olivier Gendebien,emeryson,DNQ,,,2,20,1133.677675,1075.693653,-57.984023,0.140845,0.562547,137.5,21
+1961,1,1961-05-14,monaco,Grand Prix de Monaco 1961,95,innes-ireland,Innes Ireland,lotus,DNS,,,2,21,1087.026654,1061.197617,-25.829037,0.0,0.516581,50.0,21

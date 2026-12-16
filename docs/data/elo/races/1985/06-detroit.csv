@@ -1,20 +1,26 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,keke-rosberg,Keke Rosberg,williams,1,63,5,0,1,1213.524472,1233.282726,19.758254,1.0,0.604835,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,stefan-johansson,Stefan Johansson,ferrari,2,63,9,0,2,990.638654,1017.850001,27.211347,0.944444,0.400217,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,michele-alboreto,Michele Alboreto,ferrari,3,63,3,0,3,1269.554373,1281.303994,11.749622,0.888889,0.653896,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,stefan-bellof,Stefan Bellof,tyrrell,4,63,19,0,4,839.253942,867.28213,28.028188,0.833333,0.27277,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,elio-de-angelis,Elio de Angelis,lotus,5,63,8,0,5,1339.996614,1343.291957,3.295343,0.777778,0.711871,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,nelson-piquet,Nelson Piquet,brabham,6,62,10,0,6,1278.487261,1281.523415,3.036154,0.722222,0.661499,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,thierry-boutsen,Thierry Boutsen,arrows,7,62,21,0,7,1056.124539,1066.455537,10.330998,0.666667,0.460047,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,marc-surer,Marc Surer,brabham,8,62,11,0,8,1032.425939,1041.07085,8.644911,0.611111,0.438213,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,eddie-cheever,Eddie Cheever,alfa-romeo,9,61,7,0,9,1057.524889,1062.2356,4.710711,0.555556,0.461341,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,andrea-de-cesaris,Andrea de Cesaris,ligier,10,61,17,0,10,1053.50477,1055.623478,2.118708,0.5,0.457626,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,gerhard-berger,Gerhard Berger,arrows,11,60,24,0,11,966.111326,969.416797,3.305471,0.444444,0.378335,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,jacques-laffite,Jacques Laffite,ligier,12,58,16,0,12,1250.081826,1237.671226,-12.4106,0.388889,0.637101,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,ayrton-senna,Ayrton Senna,lotus,DNF,51,1,1,13,1093.328365,1085.267949,-8.060416,0.333333,0.494542,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,martin-brundle,Martin Brundle,tyrrell,DNF,30,18,1,14,891.698883,889.856843,-1.842041,0.277778,0.314619,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,philippe-alliot,Philippe Alliot,ram,DNF,27,23,1,15,914.563537,908.989276,-5.574261,0.222222,0.333707,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,nigel-mansell,Nigel Mansell,williams,DNF,26,2,1,16,1164.643684,1144.951098,-19.692586,0.166667,0.560518,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,alain-prost,Alain Prost,mclaren,DNF,19,4,1,17,1385.646168,1353.865091,-31.781076,0.111111,0.746733,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,patrick-tambay,Patrick Tambay,renault,DNF,15,15,1,18,1200.069193,1173.209391,-26.859802,0.055556,0.592752,50.0,19
-1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNS,,22,2,19,897.454346,881.485422,-15.968924,0.0,0.319378,50.0,19
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,keke-rosberg,Keke Rosberg,williams,1,63,5,0,1,1185.192831,1205.753809,20.560978,1.0,0.58878,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,stefan-johansson,Stefan Johansson,ferrari,2,63,9,0,2,999.480439,1026.089278,26.608839,0.948718,0.416541,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,michele-alboreto,Michele Alboreto,ferrari,3,63,3,0,3,1257.747184,1269.958928,12.211744,0.897436,0.653201,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,stefan-bellof,Stefan Bellof,tyrrell,4,63,19,0,4,833.857337,862.397556,28.540219,0.846154,0.275349,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,elio-de-angelis,Elio de Angelis,lotus,5,63,8,0,5,1309.477258,1314.393876,4.916618,0.794872,0.696539,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,nelson-piquet,Nelson Piquet,brabham,6,62,10,0,6,1244.324386,1249.425507,5.101121,0.74359,0.641567,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,thierry-boutsen,Thierry Boutsen,arrows,7,62,21,0,7,1079.310859,1089.399271,10.088411,0.692308,0.490539,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,marc-surer,Marc Surer,brabham,8,62,11,0,8,1042.93924,1052.159861,9.220621,0.641026,0.456613,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,eddie-cheever,Eddie Cheever,alfa-romeo,9,61,7,0,9,1030.627363,1037.854903,7.22754,0.589744,0.445193,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,andrea-de-cesaris,Andrea de Cesaris,ligier,10,61,17,0,10,1062.323085,1065.512747,3.189662,0.538462,0.474668,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,gerhard-berger,Gerhard Berger,arrows,11,60,24,0,11,970.314095,975.166412,4.852317,0.487179,0.390133,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,jacques-laffite,Jacques Laffite,ligier,12,58,16,0,12,1185.203316,1177.558689,-7.644628,0.435897,0.58879,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,ayrton-senna,Ayrton Senna,lotus,DNF,51,1,1,13,1079.771603,1074.453858,-5.317745,0.384615,0.49097,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,martin-brundle,Martin Brundle,tyrrell,DNF,30,18,1,14,994.323761,983.52927,-10.79449,0.333333,0.411839,137.5,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,philippe-alliot,Philippe Alliot,ram,DNF,27,23,1,15,912.273467,909.412337,-2.861131,0.282051,0.339274,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,nigel-mansell,Nigel Mansell,williams,DNF,26,2,1,16,1160.743036,1143.962672,-16.780363,0.230769,0.566376,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,alain-prost,Alain Prost,mclaren,DNF,19,4,1,17,1366.386135,1337.987691,-28.398444,0.173077,0.741046,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,19,14,1,18,1099.712035,1095.661063,-4.050972,0.185185,0.509263,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,derek-warwick,Derek Warwick,renault,DNF,18,6,1,19,1050.231719,1046.274167,-3.957552,0.148148,0.464752,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,patrick-tambay,Patrick Tambay,renault,DNF,15,15,1,20,1218.029974,1192.239286,-25.790688,0.102564,0.618378,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,pierluigi-martini,Pierluigi Martini,minardi,DNF,11,25,1,21,940.487646,936.958801,-3.528845,0.08642,0.368727,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,niki-lauda,Niki Lauda,mclaren,DNF,10,12,1,22,1286.426236,1278.965122,-7.461113,0.074074,0.670963,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,teo-fabi,Teo Fabi,toleman,DNF,4,13,1,23,1068.745719,1063.500059,-5.24566,0.061728,0.481381,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,manfred-winkelhock,Manfred Winkelhock,ram,DNF,3,20,1,24,871.995059,868.701604,-3.293455,0.049383,0.312859,50.0,25
+1985,6,1985-06-23,detroit,1985 Detroit Grand Prix,410,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNS,,22,2,25,819.114047,805.910981,-13.203066,0.0,0.264061,50.0,25

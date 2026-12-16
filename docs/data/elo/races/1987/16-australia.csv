@@ -1,16 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,gerhard-berger,Gerhard Berger,ferrari,1,82,1,0,1,1142.654466,1163.039338,20.384873,1.0,0.592303,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,michele-alboreto,Michele Alboreto,ferrari,2,82,6,0,2,1258.862189,1270.432874,11.570685,0.928571,0.697158,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,thierry-boutsen,Thierry Boutsen,benetton,3,81,5,0,3,1104.112351,1119.204164,15.091813,0.857143,0.555307,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,jonathan-palmer,Jonathan Palmer,tyrrell,4,80,19,0,4,966.029456,984.293851,18.264395,0.785714,0.420426,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,yannick-dalmas,Yannick Dalmas,lola,5,79,21,0,5,994.071127,1007.40371,13.332583,0.714286,0.447634,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,roberto-moreno,Roberto Moreno,ags,6,79,25,0,6,981.93024,992.282202,10.351962,0.642857,0.435818,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,christian-danner,Christian Danner,zakspeed,7,79,24,0,7,976.489724,983.534158,7.044434,0.571429,0.43054,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,andrea-de-cesaris,Andrea de Cesaris,brabham,8,78,10,0,8,997.310968,999.771218,2.46025,0.5,0.450795,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,riccardo-patrese,Riccardo Patrese,williams,9,76,7,0,9,1105.079546,1098.695936,-6.38361,0.428571,0.556244,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,ivan-capelli,Ivan Capelli,march,DNF,58,23,1,10,965.600096,962.456624,-3.143472,0.357143,0.420012,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,stefano-modena,Stefano Modena,brabham,DNF,31,15,1,11,1000.0,991.614678,-8.385322,0.285714,0.453421,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,philippe-streiff,Philippe Streiff,tyrrell,DNF,6,18,1,12,1011.899059,999.360337,-12.538723,0.214286,0.46506,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,alessandro-nannini,Alessandro Nannini,minardi,DNF,0,13,1,13,923.018345,911.188611,-11.829734,0.142857,0.379452,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,ayrton-senna,Ayrton Senna,lotus,DSQ,82,4,2,14,1353.014141,1318.014531,-34.99961,0.071429,0.771421,50.0,15
-1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,alex-caffi,Alex Caffi,osella,DNQ,,,2,15,970.156054,948.93553,-21.220523,0.0,0.42441,50.0,15
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,gerhard-berger,Gerhard Berger,ferrari,1,82,1,0,1,1141.107928,1161.677072,20.569144,1.0,0.588617,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,michele-alboreto,Michele Alboreto,ferrari,2,82,6,0,2,1188.282141,1203.743679,15.461537,0.941176,0.631946,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,thierry-boutsen,Thierry Boutsen,benetton,3,81,5,0,3,1127.925076,1143.23003,15.304955,0.882353,0.576254,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,jonathan-palmer,Jonathan Palmer,tyrrell,4,80,19,0,4,1018.776348,1036.36729,17.590942,0.823529,0.471711,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,yannick-dalmas,Yannick Dalmas,lola,5,79,21,0,5,1002.022681,1017.477375,15.454694,0.764706,0.455612,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,roberto-moreno,Roberto Moreno,ags,6,79,25,0,6,983.060593,1033.387018,50.326425,0.705882,0.437475,187.5,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,christian-danner,Christian Danner,zakspeed,7,79,24,0,7,963.022863,974.453372,11.430509,0.647059,0.418449,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,andrea-de-cesaris,Andrea de Cesaris,brabham,8,78,10,0,8,948.670443,957.835449,9.165006,0.588235,0.404935,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,riccardo-patrese,Riccardo Patrese,williams,9,76,7,0,9,1056.815675,1057.868166,1.052491,0.529412,0.508362,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,ivan-capelli,Ivan Capelli,march,DNF,58,23,1,10,933.452311,937.077467,3.625156,0.463235,0.390732,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,nelson-piquet,Nelson Piquet,williams,DNF,58,3,1,11,1405.350332,1401.28954,-4.060792,0.464789,0.789652,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,alain-prost,Alain Prost,mclaren,DNF,53,2,1,12,1393.573731,1388.989709,-4.584022,0.415493,0.782215,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,eddie-cheever,Eddie Cheever,arrows,DNF,53,11,1,13,1088.374068,1086.854664,-1.519404,0.415493,0.537045,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,stefan-johansson,Stefan Johansson,mclaren,DNF,48,8,1,14,1220.113317,1216.87515,-3.238167,0.394366,0.65342,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,adrian-campos,Adrián Campos,minardi,DNF,46,26,1,15,905.056361,905.092339,0.035979,0.373239,0.370361,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,teo-fabi,Teo Fabi,benetton,DNF,46,9,1,16,1077.77982,1075.853826,-1.925994,0.373239,0.527319,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,philippe-alliot,Philippe Alliot,lola,DNF,45,17,1,17,978.000106,976.957765,-1.042341,0.352113,0.4355,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,rene-arnoux,René Arnoux,ligier,DNF,41,20,1,18,1138.756704,1135.697461,-3.059243,0.338028,0.582768,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,stefano-modena,Stefano Modena,brabham,DNF,31,15,1,19,1000.0,992.02226,-7.97774,0.294118,0.453672,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,piercarlo-ghinzani,Piercarlo Ghinzani,ligier,DNF,26,22,1,20,813.641866,813.304997,-0.336869,0.267606,0.294555,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,satoru-nakajima,Satoru Nakajima,lotus,DNF,22,14,1,21,1037.713593,1034.75289,-2.960703,0.253521,0.490377,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,derek-warwick,Derek Warwick,arrows,DNF,19,12,1,22,1021.415315,1018.466539,-2.948775,0.239437,0.475339,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,martin-brundle,Martin Brundle,zakspeed,DNF,18,16,1,23,1025.624251,1022.450898,-3.173353,0.225352,0.47922,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,philippe-streiff,Philippe Streiff,tyrrell,DNF,6,18,1,24,1083.920689,1066.023507,-17.897183,0.176471,0.534414,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,alessandro-nannini,Alessandro Nannini,minardi,DNF,0,13,1,25,897.051255,885.063778,-11.987477,0.117647,0.357397,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,ayrton-senna,Ayrton Senna,lotus,DSQ,82,4,2,26,1340.644836,1305.709837,-34.935,0.058824,0.757524,50.0,27
+1987,16,1987-11-15,australia,1987 Foster's Australian Grand Prix,452,alex-caffi,Alex Caffi,osella,DNQ,,,2,27,947.51363,927.321092,-20.192537,0.0,0.403851,50.0,27

@@ -1,19 +1,30 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,alain-prost,Alain Prost,renault,1,54,1,0,1,1224.431497,1242.768029,18.336532,1.0,0.633269,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,nelson-piquet,Nelson Piquet,brabham,2,54,6,0,2,1256.150962,1270.125467,13.974504,0.941176,0.661686,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,eddie-cheever,Eddie Cheever,renault,3,54,2,0,3,1060.776688,1081.033437,20.256749,0.882353,0.477218,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,patrick-tambay,Patrick Tambay,ferrari,4,54,11,0,4,1092.280745,1108.065356,15.784611,0.823529,0.507837,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,keke-rosberg,Keke Rosberg,williams,5,53,16,0,5,1107.520013,1119.623598,12.103585,0.764706,0.522634,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,jacques-laffite,Jacques Laffite,williams,6,53,19,0,6,1373.754273,1371.164767,-2.589506,0.705882,0.757672,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,rene-arnoux,René Arnoux,ferrari,7,53,4,0,7,1163.644815,1167.166661,3.521846,0.647059,0.576622,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,michele-alboreto,Michele Alboreto,tyrrell,8,53,15,0,8,1138.582524,1140.361817,1.779293,0.588235,0.552649,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,jean-pierre-jarier,Jean-Pierre Jarier,ligier,9,53,20,0,9,1006.550154,1011.775048,5.224894,0.529412,0.424914,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,marc-surer,Marc Surer,arrows,10,53,21,0,10,1117.659017,1114.565508,-3.093509,0.470588,0.532458,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,johnny-cecotto,Johnny Cecotto,theodore,11,52,17,0,11,1017.850303,1016.651827,-1.198476,0.411765,0.435734,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,12,50,7,0,12,1019.772175,1015.540249,-4.231927,0.352941,0.43758,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,bruno-giacomelli,Bruno Giacomelli,toleman,13,49,13,0,13,1056.820724,1047.857718,-8.963006,0.294118,0.473378,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,mauro-baldi,Mauro Baldi,alfa-romeo,DNF,28,8,1,14,963.289001,955.848452,-7.440549,0.235294,0.384105,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,nigel-mansell,Nigel Mansell,lotus,DNF,6,18,1,15,1085.031444,1068.81543,-16.216014,0.176471,0.500791,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,eliseo-salazar,Eliseo Salazar,ram,DNQ,,,2,16,906.038121,892.369722,-13.668399,0.058824,0.332192,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,jean-louis-schlesser,Jean-Louis Schlesser,ram,DNQ,,,2,17,1000.0,982.007768,-17.992232,0.058824,0.418668,50.0,18
-1983,3,1983-04-17,france,Grand Prix de France 1983,376,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,18,948.670653,933.082257,-15.588396,0.058824,0.370591,50.0,18
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,alain-prost,Alain Prost,renault,1,54,1,0,1,1220.940968,1239.126373,18.185405,1.0,0.636292,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,nelson-piquet,Nelson Piquet,brabham,2,54,6,0,2,1244.174057,1258.799396,14.625339,0.949367,0.65686,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,eddie-cheever,Eddie Cheever,renault,3,54,2,0,3,1027.681122,1049.894457,22.213335,0.898734,0.454467,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,patrick-tambay,Patrick Tambay,ferrari,4,54,11,0,4,1155.782459,1176.155414,20.372955,0.848101,0.576462,75.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,keke-rosberg,Keke Rosberg,williams,5,53,16,0,5,1120.40566,1133.127383,12.721724,0.797468,0.543034,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,jacques-laffite,Jacques Laffite,williams,6,53,19,0,6,1321.130949,1322.412911,1.281962,0.746835,0.721196,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,rene-arnoux,René Arnoux,ferrari,7,53,4,0,7,1164.46211,1170.043161,5.581051,0.696203,0.584582,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,michele-alboreto,Michele Alboreto,tyrrell,8,53,15,0,8,1144.191062,1148.191407,4.000344,0.64557,0.565563,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,jean-pierre-jarier,Jean-Pierre Jarier,ligier,9,53,20,0,9,1006.528266,1014.553589,8.025323,0.594937,0.43443,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,marc-surer,Marc Surer,arrows,10,53,21,0,10,1134.621766,1134.01082,-0.610946,0.544304,0.556523,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,johnny-cecotto,Johnny Cecotto,theodore,11,52,17,0,11,1020.381744,1022.688488,2.306744,0.493671,0.447536,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,andrea-de-cesaris,Andrea de Cesaris,alfa-romeo,12,50,7,0,12,1022.931678,1022.585798,-0.34588,0.443038,0.449956,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,bruno-giacomelli,Bruno Giacomelli,toleman,13,49,13,0,13,1061.782199,1057.051889,-4.73031,0.392405,0.487011,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,raul-boesel,Raul Boesel,ligier,DNF,47,25,1,14,942.774353,942.598656,-0.175697,0.365854,0.379909,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,corrado-fabi,Corrado Fabi,osella,DNF,36,23,1,15,977.803009,977.011224,-0.791785,0.347561,0.410904,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,manfred-winkelhock,Manfred Winkelhock,ats-wheels,DNF,36,10,1,16,889.060622,889.228115,0.167493,0.347561,0.334162,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,niki-lauda,Niki Lauda,mclaren,DNF,29,12,1,17,1244.862309,1240.831894,-4.030415,0.329268,0.651702,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,mauro-baldi,Mauro Baldi,alfa-romeo,DNF,28,8,1,18,972.32401,966.759138,-5.564872,0.291139,0.402437,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,chico-serra,Chico Serra,arrows,DNF,26,26,1,19,904.958958,903.969556,-0.989402,0.268293,0.347445,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,roberto-guerrero,Roberto Guerrero,theodore,DNF,23,22,1,20,912.453452,911.232354,-1.221098,0.256098,0.353785,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,danny-sullivan,Danny Sullivan,tyrrell,DNF,21,24,1,21,1020.169499,1017.602511,-2.566988,0.243902,0.449261,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,elio-de-angelis,Elio de Angelis,lotus,DNF,20,5,1,22,1202.319102,1197.526511,-4.792591,0.231707,0.615115,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,riccardo-patrese,Riccardo Patrese,brabham,DNF,19,3,1,23,1120.581441,1116.555087,-4.026354,0.219512,0.541621,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,derek-warwick,Derek Warwick,toleman,DNF,14,9,1,24,859.702857,858.415895,-1.286962,0.207317,0.310274,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,nigel-mansell,Nigel Mansell,lotus,DNF,6,18,1,25,1086.313385,1069.016645,-17.29674,0.164557,0.510492,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,john-watson,John Watson,mclaren,DNF,3,14,1,26,1313.426327,1306.41585,-7.010476,0.146341,0.70718,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,eliseo-salazar,Eliseo Salazar,ram,DNQ,,,2,27,920.49127,905.255576,-15.235694,0.050633,0.355347,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,jean-louis-schlesser,Jean-Louis Schlesser,ram,DNQ,,,2,28,1000.0,981.117628,-18.882372,0.050633,0.42828,50.0,29
+1983,3,1983-04-17,france,Grand Prix de France 1983,376,piercarlo-ghinzani,Piercarlo Ghinzani,osella,DNQ,,,2,29,847.430464,805.020048,-42.410417,0.050633,0.292978,175.0,29

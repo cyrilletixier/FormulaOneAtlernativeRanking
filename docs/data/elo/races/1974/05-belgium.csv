@@ -1,23 +1,33 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,emerson-fittipaldi,Emerson Fittipaldi,mclaren,1,85,4,0,1,1260.860093,1275.176219,14.316127,1.0,0.713677,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,niki-lauda,Niki Lauda,ferrari,2,85,3,0,2,977.638986,1002.708038,25.069052,0.952381,0.451,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,jody-scheckter,Jody Scheckter,tyrrell,3,85,2,0,3,987.470294,1009.681729,22.211435,0.904762,0.460533,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,clay-regazzoni,Clay Regazzoni,ferrari,4,85,1,0,4,1152.11967,1164.034639,11.914968,0.857143,0.618843,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,5,85,7,0,5,1136.676872,1146.928561,10.251688,0.809524,0.60449,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,denny-hulme,Denny Hulme,mclaren,6,85,12,0,6,1262.275389,1264.629308,2.353919,0.761905,0.714826,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,mike-hailwood,Mike Hailwood,mclaren,7,84,13,0,7,1055.906639,1065.260931,9.354292,0.714286,0.5272,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,graham-hill,Graham Hill,lola,8,83,29,0,8,1057.611657,1064.502135,6.890478,0.666667,0.528857,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,vittorio-brambilla,Vittorio Brambilla,march,9,83,31,0,9,979.885305,988.178898,8.293593,0.619048,0.453176,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,tim-schenken,Tim Schenken,trojan,10,83,23,0,10,975.318471,981.452209,6.133737,0.571429,0.448754,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,john-watson,John Watson,brabham,11,83,19,0,11,992.122149,995.059995,2.937847,0.52381,0.465053,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,guy-edwards,Guy Edwards,lola,12,82,21,0,12,975.556311,976.916637,1.360326,0.47619,0.448984,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,jean-pierre-jarier,Jean-Pierre Jarier,shadow,13,82,17,0,13,938.159031,938.933804,0.774773,0.428571,0.413076,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,gijs-van-lennep,Gijs van Lennep,iso-marlboro,14,82,30,0,14,1004.748253,999.928855,-4.819399,0.380952,0.47734,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,vern-schuppan,Vern Schuppan,ensign,15,82,14,0,15,976.577711,970.745755,-5.831957,0.333333,0.449972,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,francois-migault,François Migault,brm,16,82,25,0,16,953.005249,945.928151,-7.077098,0.285714,0.427256,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,teddy-pilette,Teddy Pilette,brabham,17,81,27,0,17,1000.0,988.268951,-11.731049,0.238095,0.472716,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,brian-redman,Brian Redman,shadow,18,80,18,0,18,997.894023,983.884512,-14.00951,0.190476,0.470666,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,tom-pryce,Tom Pryce,token,DNF,66,20,1,19,1000.0,983.507046,-16.492954,0.142857,0.472716,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,james-hunt,James Hunt,hesketh,DNF,45,9,1,20,1067.928238,1045.746648,-22.18159,0.095238,0.53887,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,henri-pescarolo,Henri Pescarolo,brm,DNF,12,15,1,21,891.37216,875.289291,-16.082869,0.047619,0.369276,50.0,22
-1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,leo-kinnunen,Leo Kinnunen,surtees,DNQ,,,2,22,1000.0,976.364189,-23.635811,0.0,0.472716,50.0,22
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,emerson-fittipaldi,Emerson Fittipaldi,mclaren,1,85,4,0,1,1282.55447,1296.710517,14.156046,1.0,0.716879,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,niki-lauda,Niki Lauda,ferrari,2,85,3,0,2,986.342638,1011.958624,25.615987,0.957447,0.445127,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,jody-scheckter,Jody Scheckter,tyrrell,3,85,2,0,3,999.806958,1022.649622,22.842664,0.914894,0.45804,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,clay-regazzoni,Clay Regazzoni,ferrari,4,85,1,0,4,1165.011624,1177.854136,12.842512,0.87234,0.61549,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,jean-pierre-beltoise,Jean-Pierre Beltoise,brm,5,85,7,0,5,1153.089701,1164.353862,11.26416,0.829787,0.604504,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,denny-hulme,Denny Hulme,mclaren,6,85,12,0,6,1292.520412,1295.643067,3.122654,0.787234,0.724781,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,mike-hailwood,Mike Hailwood,mclaren,7,84,13,0,7,1091.681037,1101.586362,9.905325,0.744681,0.546574,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,graham-hill,Graham Hill,lola,8,83,29,0,8,1068.390228,1077.286556,8.896328,0.702128,0.524201,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,vittorio-brambilla,Vittorio Brambilla,march,9,83,31,0,9,982.961273,993.845339,10.884065,0.659574,0.441893,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,tim-schenken,Tim Schenken,trojan,10,83,23,0,10,980.475987,1011.538908,31.062921,0.617021,0.439519,175.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,john-watson,John Watson,brabham,11,83,19,0,11,990.713517,996.971269,6.257751,0.574468,0.449313,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,guy-edwards,Guy Edwards,lola,12,82,21,0,12,976.108691,980.93682,4.828129,0.531915,0.435352,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,jean-pierre-jarier,Jean-Pierre Jarier,shadow,13,82,17,0,13,904.60678,910.645226,6.038446,0.489362,0.368593,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,gijs-van-lennep,Gijs van Lennep,iso-marlboro,14,82,30,0,14,1044.134155,1033.33688,-10.797275,0.446809,0.500795,200.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,vern-schuppan,Vern Schuppan,ensign,15,82,14,0,15,983.512758,975.879757,-7.633001,0.404255,0.44242,200.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,francois-migault,François Migault,brm,16,82,25,0,16,913.221874,911.008793,-2.21308,0.361702,0.376456,150.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,teddy-pilette,Teddy Pilette,brabham,17,81,27,0,17,1000.0,993.046154,-6.953846,0.319149,0.458226,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,brian-redman,Brian Redman,shadow,18,80,18,0,18,1063.152051,1020.704607,-42.447445,0.276596,0.519153,175.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,jacky-ickx,Jacky Ickx,lotus,DNF,72,16,1,19,1242.715093,1237.456442,-5.258651,0.257732,0.678424,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,tom-pryce,Tom Pryce,token,DNF,66,20,1,20,1000.0,988.25892,-11.74108,0.223404,0.458226,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,carlos-reutemann,Carlos Reutemann,brabham,DNF,62,24,1,21,1132.359734,1127.655309,-4.704425,0.206186,0.58254,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,ronnie-peterson,Ronnie Peterson,lotus,DNF,56,5,1,22,1188.908138,1183.444859,-5.463279,0.195876,0.632939,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,gerard-larrousse,Gérard Larrousse,brabham,DNF,53,28,1,23,1000.0,996.446749,-3.553251,0.175258,0.459518,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,jochen-mass,Jochen Mass,surtees,DNF,53,26,1,24,975.015715,971.752157,-3.263558,0.175258,0.436342,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,patrick-depailler,Patrick Depailler,tyrrell,DNF,53,11,1,25,1155.80321,1139.736484,-16.066727,0.175258,0.603704,150.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,carlos-pace,Carlos Pace,surtees,DNF,50,8,1,26,1027.510937,1023.378798,-4.132139,0.154639,0.48521,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,rikky-von-opel,Rikky von Opel,brabham,DNF,49,22,1,27,932.111967,928.951421,-3.160546,0.14433,0.397174,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,james-hunt,James Hunt,hesketh,DNF,45,9,1,28,1070.976732,1049.961275,-21.015458,0.106383,0.526692,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,arturo-merzario,Arturo Merzario,iso-marlboro,DNF,29,6,1,29,1042.162273,1037.085512,-5.076761,0.092784,0.498924,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,henri-pescarolo,Henri Pescarolo,brm,DNF,12,15,1,30,961.591863,943.173396,-18.418467,0.053191,0.421561,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,hans-joachim-stuck,Hans-Joachim Stuck,march,DNF,6,10,1,31,1031.271627,1025.67797,-5.593657,0.041237,0.48873,50.0,32
+1974,5,1974-05-12,belgium,1974 Belgian Grand Prix,240,leo-kinnunen,Leo Kinnunen,surtees,DNQ,,,2,32,1000.0,977.088708,-22.911292,0.0,0.458226,50.0,32

@@ -1,4 +1,7 @@
 date,year,round,grandPrixId,careerRaceNumber,constructorId,constructorName,positionRaw,laps,nParticipants,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed
-1950-06-18,1950,5,belgium,5,talbot-lago,Talbot-Lago,7,33,10,1000.0,992.204785,-7.795215,0.333333,0.489238,50.0
-1951-06-17,1951,3,belgium,10,talbot-lago,Talbot-Lago,8,32,9,992.204785,974.540764,-17.664021,0.125,0.47828,50.0
-1951-07-29,1951,6,germany,13,talbot-lago,Talbot-Lago,9,18,14,974.540764,970.490474,-4.05029,0.384615,0.465621,50.0
+1950-06-18,1950,5,belgium,5,talbot-lago,Talbot-Lago,7,33,14,1000.0,995.466614,-4.533386,0.4,0.490668,50.0
+1950-07-02,1950,6,france,6,talbot-lago,Talbot-Lago,DNF,37,19,995.466614,991.475601,-3.991013,0.166667,0.485948,50.0
+1950-09-03,1950,7,italy,7,talbot-lago,Talbot-Lago,DNF,29,27,991.475601,989.010359,-2.465242,0.283019,0.480238,50.0
+1951-06-17,1951,3,belgium,10,talbot-lago,Talbot-Lago,8,32,13,990.32784,941.09637,-49.23147,0.222222,0.46838,200.0
+1951-07-29,1951,6,germany,13,talbot-lago,Talbot-Lago,9,18,23,941.09637,951.455861,10.359491,0.47541,0.420159,187.5
+1951-09-16,1951,7,italy,14,talbot-lago,Talbot-Lago,DNF,9,24,951.455861,947.633605,-3.822257,0.323077,0.410443,175.0

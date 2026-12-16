@@ -1,11 +1,16 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jackie-stewart,Jackie Stewart,matra,1,90,2,0,1,1264.945057,1283.940706,18.995649,1.0,0.620087,50.0,10
-1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jo-siffert,Jo Siffert,lotus,2,90,10,0,2,1011.158612,1037.125723,25.967111,0.888889,0.369547,50.0,10
-1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,chris-amon,Chris Amon,ferrari,3,90,4,0,3,1035.397413,1054.643907,19.246494,0.777778,0.392848,50.0,10
-1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,denny-hulme,Denny Hulme,mclaren,4,90,7,0,4,1244.134906,1247.468272,3.333366,0.666667,0.599999,50.0,10
-1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jacky-ickx,Jacky Ickx,brabham,5,90,5,0,5,1064.547813,1071.258039,6.710226,0.555556,0.421351,50.0,10
-1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jack-brabham,Jack Brabham,brabham,6,90,8,0,6,1190.27523,1185.151287,-5.123944,0.444444,0.546923,50.0,10
-1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,graham-hill,Graham Hill,lotus,7,88,3,0,7,1358.597905,1339.961588,-18.636317,0.333333,0.70606,50.0,10
-1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,8,87,11,0,8,1011.154287,1003.788271,-7.366016,0.222222,0.369543,50.0,10
-1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,john-surtees,John Surtees,brm,9,87,12,0,9,1275.364451,1249.418414,-25.946037,0.111111,0.630032,50.0,10
-1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,vic-elford,Vic Elford,mclaren,10,84,15,0,10,983.615666,966.435134,-17.180532,0.0,0.343611,50.0,10
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jackie-stewart,Jackie Stewart,matra,1,90,2,0,1,1255.323215,1275.650006,20.326791,1.0,0.593464,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jo-siffert,Jo Siffert,lotus,2,90,10,0,2,1078.74633,1103.013769,24.267439,0.902439,0.41709,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,chris-amon,Chris Amon,ferrari,3,90,4,0,3,1139.736595,1156.085502,16.348907,0.804878,0.4779,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,denny-hulme,Denny Hulme,mclaren,4,90,7,0,4,1311.427016,1314.42505,2.998034,0.707317,0.647356,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jacky-ickx,Jacky Ickx,brabham,5,90,5,0,5,1158.979653,1164.603968,5.624315,0.609756,0.49727,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jack-brabham,Jack Brabham,brabham,6,90,8,0,6,1178.361656,1178.131975,-0.22968,0.512195,0.516789,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,graham-hill,Graham Hill,lotus,7,88,3,0,7,1325.952263,1313.639414,-12.312849,0.414634,0.660891,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,8,87,11,0,8,1074.588219,1069.791846,-4.796373,0.317073,0.413001,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,john-surtees,John Surtees,brm,9,87,12,0,9,1253.278736,1234.681365,-18.597371,0.219512,0.59146,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,vic-elford,Vic Elford,mclaren,10,84,15,0,10,1004.149751,992.971935,-11.177816,0.121951,0.345508,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,silvio-moser,Silvio Moser,brabham,DNF,54,14,1,11,882.057788,874.230679,-7.827109,0.090909,0.257887,187.5,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,bruce-mclaren,Bruce McLaren,mclaren,DNF,24,6,1,12,1168.870618,1163.388649,-5.481969,0.068182,0.506739,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jochen-rindt,Jochen Rindt,lotus,DNF,16,1,1,13,1071.730371,1067.094572,-4.635799,0.045455,0.416318,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,piers-courage,Piers Courage,brabham,DNF,12,9,1,14,1069.943724,1065.044234,-4.89949,0.022727,0.414686,50.0,15
+1969,4,1969-06-21,netherlands,Grote Prijs van Nederland 1969,177,jackie-oliver,Jackie Oliver,brm,DNF,9,13,1,15,943.545953,939.72982,-3.816133,0.0,0.305291,50.0,15

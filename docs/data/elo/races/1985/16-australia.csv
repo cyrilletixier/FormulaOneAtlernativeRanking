@@ -1,11 +1,26 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,keke-rosberg,Keke Rosberg,williams,1,82,3,0,1,1261.484357,1276.744288,15.259932,1.0,0.694801,50.0,10
-1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,jacques-laffite,Jacques Laffite,ligier,2,82,20,0,2,1228.050481,1239.232983,11.182502,0.888889,0.665239,50.0,10
-1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,philippe-streiff,Philippe Streiff,ligier,3,82,18,0,3,1005.635183,1021.980029,16.344846,0.777778,0.450881,50.0,10
-1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,ivan-capelli,Ivan Capelli,tyrrell,4,81,22,0,4,990.830914,1002.346974,11.51606,0.666667,0.436345,50.0,10
-1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,stefan-johansson,Stefan Johansson,ferrari,5,81,15,0,5,1047.476984,1050.645501,3.168517,0.555556,0.492185,50.0,10
-1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,gerhard-berger,Gerhard Berger,arrows,6,81,7,0,6,997.598259,997.671372,0.073113,0.444444,0.442982,50.0,10
-1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,huub-rothengatter,Huub Rothengatter,osella,7,78,25,0,7,926.65256,924.599572,-2.052988,0.333333,0.374393,50.0,10
-1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,pierluigi-martini,Pierluigi Martini,minardi,8,78,23,0,8,886.440865,880.706628,-5.734237,0.222222,0.336907,50.0,10
-1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,martin-brundle,Martin Brundle,tyrrell,NC,49,17,1,9,914.051692,901.481602,-12.570091,0.111111,0.362513,50.0,10
-1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,elio-de-angelis,Elio de Angelis,lotus,DSQ,18,10,2,10,1320.072571,1282.884918,-37.187654,0.0,0.743753,50.0,10
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,keke-rosberg,Keke Rosberg,williams,1,82,3,0,1,1231.482937,1249.269729,17.786792,1.0,0.644264,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,jacques-laffite,Jacques Laffite,ligier,2,82,20,0,2,1171.827036,1188.460488,16.633452,0.921569,0.5889,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,philippe-streiff,Philippe Streiff,ligier,3,82,18,0,3,1053.162288,1108.501986,55.339699,0.843137,0.474206,150.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,ivan-capelli,Ivan Capelli,tyrrell,4,81,22,0,4,993.412566,1010.817471,17.404905,0.764706,0.416608,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,stefan-johansson,Stefan Johansson,ferrari,5,81,15,0,5,1059.582034,1069.873364,10.291331,0.686275,0.480448,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,gerhard-berger,Gerhard Berger,arrows,6,81,7,0,6,1019.953455,1028.243216,8.289761,0.607843,0.442048,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,huub-rothengatter,Huub Rothengatter,osella,7,78,25,0,7,911.977733,933.157471,21.179738,0.529412,0.341147,112.5,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,pierluigi-martini,Pierluigi Martini,minardi,8,78,23,0,8,891.527266,897.924398,6.397133,0.45098,0.323038,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,ayrton-senna,Ayrton Senna,lotus,DNF,62,1,1,9,1169.312561,1167.133789,-2.178772,0.407407,0.581709,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,michele-alboreto,Michele Alboreto,ferrari,DNF,61,5,1,10,1271.253995,1267.745104,-3.508891,0.388889,0.6696,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,derek-warwick,Derek Warwick,renault,DNF,57,12,1,11,1068.579959,1066.971304,-1.608655,0.361111,0.489804,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,niki-lauda,Niki Lauda,mclaren,DNF,57,16,1,12,1246.190599,1242.595202,-3.595397,0.361111,0.648743,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,martin-brundle,Martin Brundle,tyrrell,NC,49,17,1,13,1008.353385,1001.514621,-6.838764,0.294118,0.430893,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,marc-surer,Marc Surer,brabham,DNF,42,6,1,14,1094.0193,1090.729403,-3.289897,0.25,0.513192,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,riccardo-patrese,Riccardo Patrese,alfa-romeo,DNF,42,14,1,15,1063.146576,1060.21146,-2.935116,0.25,0.484809,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,teo-fabi,Teo Fabi,toleman,DNF,40,24,1,16,1031.372438,1028.454205,-2.918233,0.222222,0.455681,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,thierry-boutsen,Thierry Boutsen,arrows,DNF,37,11,1,17,1120.242862,1116.0737,-4.169162,0.203704,0.537237,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,piercarlo-ghinzani,Piercarlo Ghinzani,toleman,DNF,28,21,1,18,763.927307,763.291954,-0.635353,0.185185,0.236013,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,alain-prost,Alain Prost,mclaren,DNF,26,4,1,19,1417.141901,1409.503102,-7.638799,0.166667,0.777771,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,alan-jones,Alan Jones,lola,DNF,20,19,1,20,1038.817492,1025.671236,-13.146256,0.138889,0.462489,162.5,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,patrick-tambay,Patrick Tambay,renault,DNF,20,8,1,21,1135.821872,1130.664865,-5.157008,0.138889,0.55145,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,nelson-piquet,Nelson Piquet,brabham,DNF,14,9,1,22,1249.081694,1242.330866,-6.750828,0.111111,0.651177,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,eddie-cheever,Eddie Cheever,alfa-romeo,DNF,5,13,1,23,1008.063097,1003.789639,-4.273458,0.092593,0.434469,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,nigel-mansell,Nigel Mansell,williams,DNF,1,2,1,24,1186.078091,1179.545797,-6.532295,0.074074,0.596658,50.0,25
+1985,16,1985-11-03,australia,1985 Mitsubishi Australian Grand Prix,420,elio-de-angelis,Elio de Angelis,lotus,DSQ,18,10,2,25,1297.540626,1262.437619,-35.103007,0.0,0.70206,50.0,25

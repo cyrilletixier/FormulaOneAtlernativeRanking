@@ -1,18 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,1,72,5,0,1,1216.162521,1236.760722,20.598201,1.0,0.588036,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,mika-hakkinen,Mika Häkkinen,mclaren,2,72,14,0,2,1401.816172,1411.545173,9.729001,0.9375,0.74292,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,rubens-barrichello,Rubens Barrichello,stewart,3,72,1,0,3,1057.280357,1078.988413,21.708056,0.875,0.440839,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,ralf-schumacher,Ralf Schumacher,williams,4,72,16,0,4,1142.54197,1157.154445,14.612475,0.8125,0.520251,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,michael-schumacher,Michael Schumacher,ferrari,5,72,6,0,5,1459.707461,1458.006851,-1.70061,0.75,0.784012,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,eddie-irvine,Eddie Irvine,ferrari,6,72,17,0,6,1310.975888,1311.803002,0.827114,0.6875,0.670958,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,jarno-trulli,Jarno Trulli,prost,7,72,8,0,7,956.688745,970.432677,13.743931,0.625,0.350121,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,olivier-panis,Olivier Panis,prost,8,72,3,0,8,1062.597363,1068.434247,5.836884,0.5625,0.445762,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,ricardo-zonta,Ricardo Zonta,bar,9,72,10,0,9,969.782334,976.703239,6.920906,0.5,0.361582,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,luca-badoer,Luca Badoer,minardi,10,71,21,0,10,888.88067,896.100114,7.219444,0.4375,0.293111,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,pedro-de-la-rosa,Pedro de la Rosa,arrows,11,71,19,0,11,986.5068,986.436826,-0.069974,0.375,0.376399,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,giancarlo-fisichella,Giancarlo Fisichella,benetton,DNF,42,7,1,12,1179.432043,1167.334547,-12.097495,0.3125,0.55445,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,alexander-wurz,Alexander Wurz,benetton,DNF,25,13,1,13,1068.647896,1055.454189,-13.193707,0.1875,0.451374,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,jacques-villeneuve,Jacques Villeneuve,bar,DNF,25,12,1,14,1250.04316,1228.498271,-21.544889,0.1875,0.618398,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,marc-gene,Marc Gené,minardi,DNF,25,22,1,15,994.36411,984.567871,-9.796239,0.1875,0.383425,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,jean-alesi,Jean Alesi,sauber,DNF,24,2,1,16,1206.684358,1180.837994,-25.846364,0.0625,0.579427,50.0,17
-1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,toranosuke-takagi,Toranosuke Takagi,arrows,DSQ,71,20,2,17,943.758,926.811267,-16.946733,0.0,0.338935,50.0,17
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,1,72,5,0,1,1209.652437,1230.262159,20.609722,1.0,0.587806,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,mika-hakkinen,Mika Häkkinen,mclaren,2,72,14,0,2,1367.726531,1378.686426,10.959895,0.942029,0.722831,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,rubens-barrichello,Rubens Barrichello,stewart,3,72,1,0,3,1025.018861,1048.462566,23.443705,0.884058,0.415184,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,ralf-schumacher,Ralf Schumacher,williams,4,72,16,0,4,1133.126793,1148.601876,15.475083,0.826087,0.516585,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,michael-schumacher,Michael Schumacher,ferrari,5,72,6,0,5,1440.640876,1440.223452,-0.417424,0.768116,0.776464,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,eddie-irvine,Eddie Irvine,ferrari,6,72,17,0,6,1301.525244,1303.583102,2.057857,0.710145,0.668988,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,jarno-trulli,Jarno Trulli,prost,7,72,8,0,7,964.281183,978.884222,14.603039,0.652174,0.360113,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,olivier-panis,Olivier Panis,prost,8,72,3,0,8,1056.309518,1063.805273,7.495755,0.594203,0.444288,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,ricardo-zonta,Ricardo Zonta,bar,9,72,10,0,9,969.38671,977.96585,8.57914,0.536232,0.364649,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,luca-badoer,Luca Badoer,minardi,10,71,21,0,10,962.825596,979.24823,16.422634,0.478261,0.358824,137.5,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,pedro-de-la-rosa,Pedro de la Rosa,arrows,11,71,19,0,11,989.712888,991.582768,1.86988,0.42029,0.382892,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,giancarlo-fisichella,Giancarlo Fisichella,benetton,DNF,42,7,1,12,1188.915259,1178.59502,-10.320239,0.362319,0.568724,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,damon-hill,Damon Hill,jordan,DNF,31,18,1,13,1134.066144,1131.773541,-2.292603,0.333333,0.516742,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,alex-zanardi,Alex Zanardi,williams,DNF,26,15,1,14,958.218504,956.925999,-1.292505,0.319444,0.360805,125.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,alexander-wurz,Alexander Wurz,benetton,DNF,25,13,1,15,1075.367778,1063.129163,-12.238615,0.217391,0.462164,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,jacques-villeneuve,Jacques Villeneuve,bar,DNF,25,12,1,16,1226.098787,1206.829557,-19.26923,0.217391,0.602776,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,marc-gene,Marc Gené,minardi,DNF,25,22,1,17,998.054905,989.401556,-8.653349,0.217391,0.390458,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,jean-alesi,Jean Alesi,sauber,DNF,24,2,1,18,1184.923765,1161.744842,-23.178923,0.101449,0.565028,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,david-coulthard,David Coulthard,mclaren,DNF,9,4,1,19,1310.282167,1302.961144,-7.321023,0.083333,0.669015,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,pedro-diniz,Pedro Diniz,sauber,DNF,6,11,1,20,949.811426,946.257892,-3.553534,0.069444,0.353727,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,johnny-herbert,Johnny Herbert,stewart,DNF,4,9,1,21,1049.187579,1044.379132,-4.808447,0.055556,0.440231,50.0,22
+1999,7,1999-06-27,france,Mobil 1 Grand Prix de France 1999,637,toranosuke-takagi,Toranosuke Takagi,arrows,DSQ,71,20,2,22,957.172376,939.480848,-17.691528,0.0,0.353831,50.0,22

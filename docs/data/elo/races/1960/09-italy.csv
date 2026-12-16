@@ -1,13 +1,18 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,phil-hill,Phil Hill,ferrari,1,50,1,0,1,1077.086302,1097.740315,20.654013,1.0,0.58692,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,richie-ginther,Richie Ginther,ferrari,2,50,2,0,2,996.354899,1016.622038,20.267139,0.909091,0.503748,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,willy-mairesse,Willy Mairesse,ferrari,3,49,3,0,3,1000.0,1015.532275,15.532275,0.818182,0.507536,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,giulio-cabianca,Giulio Cabianca,cooper,4,48,4,0,4,968.099666,980.743312,12.643646,0.727273,0.4744,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,wolfgang-von-trips,Wolfgang von Trips,ferrari,5,48,6,0,5,1041.290908,1045.593486,4.302578,0.636364,0.550312,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,hans-herrmann,Hans Herrmann,porsche,6,47,10,0,6,990.380146,992.77596,2.395814,0.545455,0.497538,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,edgar-barth,Edgar Barth,porsche,7,47,12,0,7,996.473339,994.00705,-2.466289,0.454545,0.503871,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,piero-drogo,Piero Drogo,cooper,8,45,15,0,8,1000.0,992.805002,-7.194998,0.363636,0.507536,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,wolfgang-seidel,Wolfgang Seidel,cooper,9,44,13,0,9,957.050598,947.539247,-9.51135,0.272727,0.462954,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,fred-gamble,Fred Gamble,behra-porsche,10,41,14,0,10,1000.0,983.714093,-16.285907,0.181818,0.507536,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,arthur-owen,Arthur Owen,cooper,DNF,0,11,1,11,1000.0,979.168638,-20.831362,0.090909,0.507536,50.0,12
-1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,horace-gould,Horace Gould,maserati,DNS,,,2,12,885.558148,866.05259,-19.505558,0.0,0.390111,50.0,12
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,phil-hill,Phil Hill,ferrari,1,50,1,0,1,1101.306128,1120.574689,19.268562,1.0,0.614629,50.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,richie-ginther,Richie Ginther,ferrari,2,50,2,0,2,1001.416131,1021.612098,20.195967,0.918367,0.514448,50.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,willy-mairesse,Willy Mairesse,ferrari,3,49,3,0,3,997.637025,1013.944028,16.307002,0.836735,0.510595,50.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,giulio-cabianca,Giulio Cabianca,cooper,4,48,4,0,4,932.0422,994.286752,62.244552,0.755102,0.443879,200.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,wolfgang-von-trips,Wolfgang von Trips,ferrari,5,48,6,0,5,1108.477104,1112.367182,3.890078,0.673469,0.621602,75.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,hans-herrmann,Hans Herrmann,porsche,6,47,10,0,6,960.041327,983.955437,23.91411,0.591837,0.472266,200.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,edgar-barth,Edgar Barth,porsche,7,47,12,0,7,1021.010565,1016.172178,-4.838387,0.510204,0.534396,200.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,piero-drogo,Piero Drogo,cooper,8,45,15,0,8,1000.0,995.778362,-4.221638,0.428571,0.513004,50.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,wolfgang-seidel,Wolfgang Seidel,cooper,9,44,13,0,9,923.247845,905.631782,-17.616063,0.346939,0.435019,200.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,fred-gamble,Fred Gamble,behra-porsche,10,41,14,0,10,1000.0,987.615096,-12.384904,0.265306,0.513004,50.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,brian-naylor,Brian Naylor,jbw,DNF,41,7,1,11,919.115962,910.187148,-8.928813,0.230769,0.434856,175.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,alfonso-thiele,Alfonso Thiele,cooper,DNF,32,9,1,12,1000.0,996.241056,-3.758944,0.211538,0.512254,50.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,gino-munaron,Gino Munaron,cooper,DNF,27,8,1,13,966.759969,963.159918,-3.600052,0.192308,0.480312,50.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,giorgio-scarlatti,Giorgio Scarlatti,cooper,DNF,26,5,1,14,906.697235,898.101048,-8.596187,0.173077,0.423148,137.5,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,vic-wilson,Vic Wilson,cooper,DNF,23,16,1,15,1000.0,995.519902,-4.480098,0.153846,0.512254,50.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,arthur-owen,Arthur Owen,cooper,DNF,0,11,1,16,1000.0,978.431423,-21.568577,0.081633,0.513004,50.0,17
+1960,9,1960-09-04,italy,Gran Premio d'Italia 1960,93,horace-gould,Horace Gould,maserati,DNS,,,2,17,836.891827,766.78235,-70.109476,0.0,0.350547,200.0,17

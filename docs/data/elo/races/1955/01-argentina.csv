@@ -1,18 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,juan-manuel-fangio,Juan Manuel Fangio,mercedes,1,96,3,0,1,1309.786644,1323.589328,13.802684,1.0,0.723946,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,jose-froilan-gonzalez,José Froilán González,ferrari,2,96,1,0,2,1215.229481,1226.834523,11.605043,0.875,0.642899,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,maurice-trintignant,Maurice Trintignant,ferrari,2,,,0,3,1070.788718,1089.264276,18.475557,0.875,0.505489,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,nino-farina,Nino Farina,ferrari,2,,,0,4,1245.468429,1255.726312,10.257883,0.875,0.669842,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,umberto-maglioli,Umberto Maglioli,ferrari,3,,,0,5,1011.380369,1026.505555,15.125185,0.75,0.447496,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,hans-herrmann,Hans Herrmann,mercedes,4,94,10,0,6,1026.599103,1034.733978,8.134875,0.625,0.462302,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,karl-kling,Karl Kling,mercedes,4,,,0,7,1026.10516,1034.264107,8.158947,0.625,0.461821,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,stirling-moss,Stirling Moss,mercedes,4,,,0,8,1002.616162,1011.916141,9.29998,0.625,0.439,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,roberto-mieres,Roberto Mieres,maserati,5,91,16,0,9,1044.49729,1045.508488,1.011198,0.5,0.479776,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,harry-schell,Harry Schell,maserati,6,88,7,0,10,989.185895,988.196567,-0.989329,0.40625,0.426037,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,jean-behra,Jean Behra,maserati,6,,,0,11,974.107515,973.841116,-0.266399,0.40625,0.411578,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,luigi-musso,Luigi Musso,maserati,7,83,18,0,12,1011.956376,1003.616099,-8.340277,0.28125,0.448056,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,sergio-mantovani,Sergio Mantovani,maserati,7,,,0,13,975.880281,969.279183,-6.601098,0.28125,0.413272,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,eugenio-castellotti,Eugenio Castellotti,lancia,DNF,35,12,1,14,1000.0,987.551524,-12.448476,0.1875,0.43647,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,alberto-ascari,Alberto Ascari,lancia,DNF,21,2,1,15,1255.76305,1228.07261,-27.690439,0.125,0.678809,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,carlos-menditeguy,Carlos Menditéguy,maserati,DNF,1,13,1,16,979.501296,960.226939,-19.274357,0.03125,0.416737,50.0,17
-1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,pablo-birger,Pablo Birger,gordini,DNF,1,9,1,17,1000.0,979.739024,-20.260976,0.03125,0.43647,50.0,17
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,juan-manuel-fangio,Juan Manuel Fangio,mercedes,1,96,3,0,1,1431.801477,1441.893564,10.092087,1.0,0.798158,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,jose-froilan-gonzalez,José Froilán González,ferrari,2,96,1,0,2,1367.209748,1373.720485,6.510737,0.884058,0.753843,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,maurice-trintignant,Maurice Trintignant,ferrari,2,,,0,3,1050.131143,1070.469658,20.338515,0.884058,0.477288,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,nino-farina,Nino Farina,ferrari,2,,,0,4,1313.361211,1321.911767,8.550556,0.884058,0.713047,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,umberto-maglioli,Umberto Maglioli,ferrari,3,,,0,5,1025.303352,1041.022789,15.719437,0.768116,0.453727,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,hans-herrmann,Hans Herrmann,mercedes,4,94,10,0,6,1081.987637,1101.872213,19.884576,0.652174,0.507559,137.5,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,karl-kling,Karl Kling,mercedes,4,,,0,7,1040.465734,1049.669115,9.20338,0.652174,0.468106,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,stirling-moss,Stirling Moss,mercedes,4,,,0,8,1001.839667,1029.414343,27.574676,0.652174,0.431577,125.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,roberto-mieres,Roberto Mieres,maserati,5,91,16,0,9,1035.51837,1039.159435,3.641066,0.536232,0.463411,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,harry-schell,Harry Schell,maserati,6,88,7,0,10,972.194913,974.465133,2.27022,0.449275,0.403871,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,jean-behra,Jean Behra,maserati,6,,,0,11,980.743067,982.615831,1.872764,0.449275,0.41182,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,luigi-musso,Luigi Musso,maserati,7,83,18,0,12,1011.767608,1006.387768,-5.37984,0.333333,0.44093,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,sergio-mantovani,Sergio Mantovani,maserati,7,,,0,13,975.621514,966.40654,-9.214974,0.333333,0.407053,125.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,clemar-bucci,Clemar Bucci,maserati,DNF,54,20,1,14,975.336697,973.675517,-1.661181,0.277778,0.410672,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,jesus-iglesias,Jesús Iglesias,gordini,DNF,38,17,1,15,1000.0,997.888988,-2.111012,0.263889,0.43277,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,eugenio-castellotti,Eugenio Castellotti,lancia,DNF,35,12,1,16,1000.0,989.377224,-10.622776,0.217391,0.429847,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,alberto-uria,Alberto Uria,maserati,DNF,22,21,1,17,1000.0,997.020932,-2.979068,0.194444,0.43277,50.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,alberto-ascari,Alberto Ascari,lancia,DNF,21,2,1,18,1213.678791,1141.016521,-72.662269,0.144928,0.629343,150.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,elie-bayol,Élie Bayol,gordini,DNF,7,15,1,19,966.534499,952.641922,-13.892577,0.125,0.402852,200.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,luigi-villoresi,Luigi Villoresi,lancia,DNF,2,11,1,20,1085.927321,1072.187105,-13.740216,0.111111,0.510826,137.5,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,carlos-menditeguy,Carlos Menditéguy,maserati,DNF,1,13,1,21,929.589145,862.41043,-67.178714,0.028986,0.364879,200.0,22
+1955,1,1955-01-16,argentina,Gran Premio de Argentina 1955,42,pablo-birger,Pablo Birger,gordini,DNF,1,9,1,22,996.37276,916.881866,-79.490894,0.028986,0.42644,200.0,22

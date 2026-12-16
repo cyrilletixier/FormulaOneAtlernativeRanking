@@ -1,15 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,michael-schumacher,Michael Schumacher,ferrari,1,71,3,0,1,1448.297633,1459.12802,10.830387,1.0,0.783392,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,giancarlo-fisichella,Giancarlo Fisichella,benetton,2,71,5,0,2,1096.327977,1118.03917,21.711193,0.923077,0.488853,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,3,71,7,0,3,1312.168371,1320.429024,8.260653,0.846154,0.680941,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,jarno-trulli,Jarno Trulli,jordan,4,71,12,0,4,1002.833476,1021.15783,18.324354,0.769231,0.402744,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,ralf-schumacher,Ralf Schumacher,williams,5,70,11,0,5,1198.108083,1203.60783,5.499746,0.692308,0.582313,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,jenson-button,Jenson Button,williams,6,70,9,0,6,1000.0,1010.760497,10.760497,0.615385,0.400175,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,jos-verstappen,Jos Verstappen,arrows,7,70,14,0,7,937.174626,946.879794,9.705168,0.538462,0.344358,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,pedro-de-la-rosa,Pedro de la Rosa,arrows,8,70,16,0,8,938.091432,943.910648,5.819216,0.461538,0.345154,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,ricardo-zonta,Ricardo Zonta,bar,9,69,8,0,9,967.552838,968.23127,0.678431,0.384615,0.371047,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,gaston-mazzacane,Gastón Mazzacane,minardi,10,69,20,0,10,1000.0,995.375881,-4.624119,0.307692,0.400175,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,eddie-irvine,Eddie Irvine,jaguar,DNF,20,6,1,11,1350.719762,1326.663742,-24.05602,0.230769,0.71189,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,david-coulthard,David Coulthard,mclaren,DSQ,71,2,2,12,1370.366022,1341.703155,-28.662867,0.153846,0.727103,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,mika-salo,Mika Salo,sauber,DNS,,,2,13,1043.607705,1023.528049,-20.079656,0.038462,0.440055,50.0,14
-2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,pedro-diniz,Pedro Diniz,sauber,DNS,,,2,14,910.86983,896.702848,-14.166982,0.038462,0.321801,50.0,14
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,michael-schumacher,Michael Schumacher,ferrari,1,71,3,0,1,1432.109553,1443.284006,11.174453,1.0,0.776511,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,giancarlo-fisichella,Giancarlo Fisichella,benetton,2,71,5,0,2,1110.09481,1131.468581,21.373771,0.933333,0.505858,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,heinz-harald-frentzen,Heinz-Harald Frentzen,jordan,3,71,7,0,3,1298.506063,1308.115952,9.609889,0.866667,0.674469,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,jarno-trulli,Jarno Trulli,jordan,4,71,12,0,4,1002.333167,1022.034667,19.7015,0.8,0.40597,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,ralf-schumacher,Ralf Schumacher,williams,5,70,11,0,5,1197.242073,1204.599639,7.357566,0.733333,0.586182,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,jenson-button,Jenson Button,williams,6,70,9,0,6,999.210736,1012.387789,13.177053,0.666667,0.403126,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,jos-verstappen,Jos Verstappen,arrows,7,70,14,0,7,932.327791,980.408513,48.080722,0.6,0.343569,187.5,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,pedro-de-la-rosa,Pedro de la Rosa,arrows,8,70,16,0,8,945.684565,954.590136,8.905572,0.533333,0.355222,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,ricardo-zonta,Ricardo Zonta,bar,9,69,8,0,9,971.662998,976.08374,4.420743,0.466667,0.378252,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,gaston-mazzacane,Gastón Mazzacane,minardi,10,69,20,0,10,998.747773,998.61256,-0.135213,0.4,0.402704,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,johnny-herbert,Johnny Herbert,jaguar,DNF,51,17,1,11,1071.95849,1070.625639,-1.332851,0.365079,0.471707,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,marc-gene,Marc Gené,minardi,DNF,31,18,1,12,967.136141,966.748762,-0.387379,0.349206,0.380197,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,mika-hakkinen,Mika Häkkinen,mclaren,DNF,30,1,1,13,1387.126665,1382.134725,-4.99194,0.333333,0.732689,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,rubens-barrichello,Rubens Barrichello,ferrari,DNF,27,4,1,14,1140.377982,1137.691252,-2.68673,0.31746,0.532399,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,eddie-irvine,Eddie Irvine,jaguar,DNF,20,6,1,15,1345.823629,1323.518401,-22.305227,0.266667,0.712771,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,jacques-villeneuve,Jacques Villeneuve,bar,DNF,16,10,1,16,1149.180397,1145.404588,-3.77581,0.238095,0.54016,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,jean-alesi,Jean Alesi,prost,DNF,11,15,1,17,1132.915496,1129.120718,-3.794778,0.222222,0.525804,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,nick-heidfeld,Nick Heidfeld,prost,DNF,9,19,1,18,999.108215,996.591957,-2.516257,0.206349,0.40765,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,alexander-wurz,Alexander Wurz,benetton,DNF,6,13,1,19,1065.209509,1061.768951,-3.440557,0.190476,0.465721,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,david-coulthard,David Coulthard,mclaren,DSQ,71,2,2,20,1316.286147,1288.497026,-27.78912,0.133333,0.689116,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,mika-salo,Mika Salo,sauber,DNS,,,2,21,1030.63657,1010.706125,-19.930445,0.033333,0.431942,50.0,22
+2000,2,2000-03-26,brazil,Grande Prêmio Marlboro do Brasil 2000,648,pedro-diniz,Pedro Diniz,sauber,DNS,,,2,22,904.219314,889.909867,-14.309448,0.033333,0.319522,50.0,22

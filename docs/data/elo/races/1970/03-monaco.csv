@@ -1,15 +1,22 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,jochen-rindt,Jochen Rindt,lotus,1,80,8,0,1,1124.853628,1146.75285,21.899222,1.0,0.562016,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,jack-brabham,Jack Brabham,brabham,2,80,4,0,2,1231.765927,1244.765644,12.999717,0.923077,0.663083,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,henri-pescarolo,Henri Pescarolo,matra,3,80,7,0,3,994.853498,1015.489403,20.635904,0.846154,0.433436,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,denny-hulme,Denny Hulme,mclaren,4,80,3,0,4,1252.428876,1256.815766,4.386891,0.769231,0.681493,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,graham-hill,Graham Hill,lotus,5,79,16,0,5,1265.45241,1265.424616,-0.027794,0.692308,0.692864,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,pedro-rodriguez,Pedro Rodríguez,brm,6,78,15,0,6,1079.735868,1084.630089,4.894221,0.615385,0.5175,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,ronnie-peterson,Ronnie Peterson,march,7,78,12,0,7,1000.0,1004.998625,4.998625,0.538462,0.438489,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,jo-siffert,Jo Siffert,march,8,76,11,0,8,980.028903,982.158695,2.129792,0.461538,0.418943,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,piers-courage,Piers Courage,de-tomaso,NC,58,9,1,9,991.040214,988.786063,-2.254151,0.384615,0.429698,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,andrea-de-adamich,Andrea de Adamich,mclaren,DNQ,,,2,10,971.758779,958.905908,-12.852871,0.153846,0.410904,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,george-eaton,George Eaton,brm,DNQ,,,2,11,990.426671,976.664095,-13.762575,0.153846,0.429098,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,john-miles,John Miles,lotus,DNQ,,,2,12,985.594313,972.068027,-13.526285,0.153846,0.424372,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,johnny-servoz-gavin,Johnny Servoz-Gavin,march,DNQ,,,2,13,1012.292734,997.455168,-14.837565,0.153846,0.450597,50.0,14
-1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,rolf-stommelen,Rolf Stommelen,brabham,DNQ,,,2,14,1009.161741,994.478613,-14.683128,0.153846,0.447509,50.0,14
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,jochen-rindt,Jochen Rindt,lotus,1,80,8,0,1,1110.387414,1134.630194,24.24278,1.0,0.515144,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,jack-brabham,Jack Brabham,brabham,2,80,4,0,2,1229.948634,1245.064695,15.116061,0.932203,0.629882,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,henri-pescarolo,Henri Pescarolo,matra,3,80,7,0,3,1093.493174,1152.943806,59.450632,0.864407,0.498557,162.5,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,denny-hulme,Denny Hulme,mclaren,4,80,3,0,4,1295.635799,1301.034769,5.39897,0.79661,0.688631,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,graham-hill,Graham Hill,lotus,5,79,16,0,5,1270.840565,1273.933916,3.093352,0.728814,0.666947,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,pedro-rodriguez,Pedro Rodríguez,brm,6,78,15,0,6,1139.897606,1145.747361,5.849755,0.661017,0.544022,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,ronnie-peterson,Ronnie Peterson,march,7,78,12,0,7,1000.0,1009.283352,9.283352,0.59322,0.407553,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,jo-siffert,Jo Siffert,march,8,76,11,0,8,1042.011897,1045.87684,3.864942,0.525424,0.448125,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,chris-amon,Chris Amon,march,DNF,60,2,1,9,1139.721264,1138.998049,-0.723215,0.483871,0.541728,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,piers-courage,Piers Courage,de-tomaso,NC,58,9,1,10,1040.38631,1040.093126,-0.293184,0.440678,0.446542,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,jackie-stewart,Jackie Stewart,march,DNF,57,1,1,11,1336.225349,1332.36711,-3.858239,0.403226,0.711885,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,jackie-oliver,Jackie Oliver,brm,DNF,42,14,1,12,944.804122,945.107593,0.303472,0.387097,0.362819,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,DNF,21,6,1,13,1133.703976,1131.639326,-2.06465,0.370968,0.53614,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,bruce-mclaren,Bruce McLaren,mclaren,DNF,19,10,1,14,1166.786682,1164.138185,-2.648497,0.354839,0.566718,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,john-surtees,John Surtees,mclaren,DNF,14,13,1,15,1179.895593,1176.895548,-3.000045,0.33871,0.578713,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,jacky-ickx,Jacky Ickx,ferrari,DNF,11,5,1,16,1216.106402,1212.49677,-3.609633,0.322581,0.611351,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,andrea-de-adamich,Andrea de Adamich,mclaren,DNQ,,,2,17,950.364389,908.110481,-42.253908,0.135593,0.360947,187.5,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,george-eaton,George Eaton,brm,DNQ,,,2,18,982.413914,969.651365,-12.762549,0.135593,0.390844,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,john-miles,John Miles,lotus,DNQ,,,2,19,985.006544,972.121444,-12.8851,0.135593,0.393295,50.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,johnny-servoz-gavin,Johnny Servoz-Gavin,march,DNQ,,,2,20,1080.307128,1036.555427,-43.751701,0.135593,0.485607,125.0,21
+1970,3,1970-05-10,monaco,Grand Prix de Monaco 1970,187,rolf-stommelen,Rolf Stommelen,brabham,DNQ,,,2,21,1009.194575,995.156152,-14.038423,0.135593,0.416362,50.0,21

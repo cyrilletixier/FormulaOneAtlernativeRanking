@@ -1,17 +1,21 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,michael-schumacher,Michael Schumacher,ferrari,1,65,1,0,1,1633.382286,1639.978178,6.595892,1.0,0.868082,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,fernando-alonso,Fernando Alonso,renault,2,65,3,0,2,1017.582483,1044.388491,26.806008,0.933333,0.397213,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,rubens-barrichello,Rubens Barrichello,ferrari,3,65,2,0,3,1374.749036,1382.709971,7.960935,0.866667,0.707448,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,juan-pablo-montoya,Juan Pablo Montoya,williams,4,65,9,0,4,1216.352861,1227.525077,11.172216,0.8,0.576556,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,ralf-schumacher,Ralf Schumacher,williams,5,64,7,0,5,1276.979817,1282.200763,5.220946,0.733333,0.628914,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,cristiano-da-matta,Cristiano da Matta,toyota,6,64,13,0,6,981.014037,996.099475,15.085438,0.666667,0.364958,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,mark-webber,Mark Webber,jaguar,7,64,12,0,7,968.34852,980.6502,12.301679,0.6,0.353966,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,ralph-firman,Ralph Firman,jordan,8,63,15,0,8,984.608727,992.8706,8.261873,0.533333,0.368096,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,jenson-button,Jenson Button,bar,9,63,5,0,9,1063.758585,1065.154225,1.395639,0.466667,0.438754,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,nick-heidfeld,Nick Heidfeld,sauber,10,63,14,0,10,1055.624335,1054.054857,-1.569478,0.4,0.43139,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,justin-wilson,Justin Wilson,minardi,11,63,18,0,11,965.730271,964.811569,-0.918702,0.333333,0.351707,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,jos-verstappen,Jos Verstappen,minardi,12,62,19,0,12,961.313306,957.251285,-4.062021,0.266667,0.347907,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,david-coulthard,David Coulthard,mclaren,DNF,17,8,1,13,1448.431846,1420.401654,-28.030192,0.2,0.760604,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,antonio-pizzonia,Antônio Pizzonia,jaguar,DNF,0,16,1,14,967.292491,952.973089,-14.319402,0.066667,0.353055,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,jarno-trulli,Jarno Trulli,renault,DNF,0,4,1,15,1101.260895,1080.952021,-20.308874,0.066667,0.472844,50.0,16
-2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,kimi-raikkonen,Kimi Räikkönen,mclaren,DNF,0,20,1,16,1218.566774,1192.974816,-25.591957,0.066667,0.578506,50.0,16
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,michael-schumacher,Michael Schumacher,ferrari,1,65,1,0,1,1614.150699,1621.164303,7.013604,1.0,0.859728,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,fernando-alonso,Fernando Alonso,renault,2,65,3,0,2,1196.086295,1253.461524,57.375229,0.9375,0.554998,150.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,rubens-barrichello,Rubens Barrichello,ferrari,3,65,2,0,3,1357.851831,1366.935643,9.083811,0.875,0.693324,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,juan-pablo-montoya,Juan Pablo Montoya,williams,4,65,9,0,4,1208.287781,1220.612416,12.324635,0.8125,0.566007,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,ralf-schumacher,Ralf Schumacher,williams,5,64,7,0,5,1277.271444,1283.432725,6.161281,0.75,0.626774,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,cristiano-da-matta,Cristiano da Matta,toyota,6,64,13,0,6,987.143684,1003.264245,16.12056,0.6875,0.365089,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,mark-webber,Mark Webber,jaguar,7,64,12,0,7,962.562098,976.623847,14.061749,0.625,0.343765,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,ralph-firman,Ralph Firman,jordan,8,63,15,0,8,979.187087,989.405095,10.218008,0.5625,0.35814,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,jenson-button,Jenson Button,bar,9,63,5,0,9,1081.578504,1084.074328,2.495824,0.5,0.450084,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,nick-heidfeld,Nick Heidfeld,sauber,10,63,14,0,10,1073.902863,1073.625174,-0.277689,0.4375,0.443054,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,justin-wilson,Justin Wilson,minardi,11,63,18,0,11,963.29155,964.821979,1.530428,0.375,0.344391,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,jos-verstappen,Jos Verstappen,minardi,12,62,19,0,12,945.348365,942.857612,-2.490753,0.3125,0.329105,150.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,giancarlo-fisichella,Giancarlo Fisichella,jordan,DNF,43,17,1,13,1069.49675,1067.519593,-1.977157,0.283582,0.441755,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,olivier-panis,Olivier Panis,toyota,DNF,41,6,1,14,1036.166339,1034.364288,-1.802051,0.268657,0.412821,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,heinz-harald-frentzen,Heinz-Harald Frentzen,sauber,DNF,38,10,1,15,1092.25225,1089.65297,-2.59928,0.253731,0.461674,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,david-coulthard,David Coulthard,mclaren,DNF,17,8,1,16,1413.184763,1386.567793,-26.61697,0.203125,0.735464,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,jacques-villeneuve,Jacques Villeneuve,bar,DNF,12,11,1,17,1128.056713,1124.131425,-3.925288,0.179104,0.493128,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,antonio-pizzonia,Antônio Pizzonia,jaguar,DNF,0,16,1,18,971.705727,957.248423,-14.457303,0.0625,0.351646,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,jarno-trulli,Jarno Trulli,renault,DNF,0,4,1,19,1101.786903,1081.479958,-20.306945,0.0625,0.468639,50.0,20
+2003,5,2003-05-04,spain,Gran Premio Marlboro de España 2003,702,kimi-raikkonen,Kimi Räikkönen,mclaren,DNF,0,20,1,20,1201.267823,1176.408769,-24.859053,0.0625,0.559681,50.0,20

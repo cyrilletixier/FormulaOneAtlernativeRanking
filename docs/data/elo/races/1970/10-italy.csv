@@ -1,18 +1,28 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,clay-regazzoni,Clay Regazzoni,ferrari,1,68,3,0,1,1057.952495,1083.843975,25.89148,1.0,0.48217,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jackie-stewart,Jackie Stewart,march,2,68,4,0,2,1336.924565,1347.152102,10.227537,0.9375,0.732949,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,3,68,14,0,3,1091.530881,1109.562976,18.032096,0.875,0.514358,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,denny-hulme,Denny Hulme,mclaren,4,68,9,0,4,1279.435701,1285.747114,6.311413,0.8125,0.686272,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,rolf-stommelen,Rolf Stommelen,brabham,5,68,17,0,5,1009.276963,1024.990141,15.713178,0.75,0.435736,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,francois-cevert,François Cevert,march,6,68,11,0,6,1009.248575,1021.838098,12.589523,0.6875,0.43571,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,chris-amon,Chris Amon,march,7,67,18,0,7,1102.844305,1107.835053,4.990748,0.625,0.525185,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,andrea-de-adamich,Andrea de Adamich,mclaren,8,61,12,0,8,902.619845,913.850702,11.230857,0.5625,0.337883,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,peter-gethin,Peter Gethin,mclaren,NC,60,16,1,9,987.507225,991.746705,4.23948,0.5,0.41521,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jack-brabham,Jack Brabham,brabham,DNF,31,8,1,10,1231.896231,1221.516572,-10.379659,0.4375,0.645093,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jo-bonnier,Jo Bonnier,mclaren,DNQ,,,2,11,985.447363,980.408397,-5.038965,0.3125,0.413279,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,nanni-galli,Nanni Galli,mclaren,DNQ,,,2,12,1000.0,994.276758,-5.723242,0.3125,0.426965,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,silvio-moser,Silvio Moser,bellasi,DNQ,,,2,13,873.586972,873.572275,-0.014697,0.3125,0.312794,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,emerson-fittipaldi,Emerson Fittipaldi,lotus,DNS,,,2,14,996.975123,980.457007,-16.518116,0.09375,0.424112,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,graham-hill,Graham Hill,lotus,DNS,,,2,15,1239.88345,1211.963102,-27.920348,0.09375,0.652157,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jochen-rindt,Jochen Rindt,lotus,DNS,,,2,16,1224.886926,1197.631938,-27.254988,0.09375,0.63885,50.0,17
-1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,john-miles,John Miles,lotus,DNS,,,2,17,993.96311,977.586815,-16.376295,0.09375,0.421276,50.0,17
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,clay-regazzoni,Clay Regazzoni,ferrari,1,68,3,0,1,1061.925593,1087.635302,25.70971,1.0,0.485806,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jackie-stewart,Jackie Stewart,march,2,68,4,0,2,1311.766719,1323.596069,11.82935,0.945946,0.709359,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,3,68,14,0,3,1145.308537,1161.709873,16.401337,0.891892,0.563865,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,denny-hulme,Denny Hulme,mclaren,4,68,9,0,4,1316.484763,1322.720342,6.235579,0.837838,0.713126,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,rolf-stommelen,Rolf Stommelen,brabham,5,68,17,0,5,1021.837816,1038.611518,16.773701,0.783784,0.44831,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,francois-cevert,François Cevert,march,6,68,11,0,6,1043.058199,1079.029858,35.97166,0.72973,0.468118,137.5,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,chris-amon,Chris Amon,march,7,67,18,0,7,1176.38918,1180.549035,4.159854,0.675676,0.592479,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,andrea-de-adamich,Andrea de Adamich,mclaren,8,61,12,0,8,807.343378,847.594565,40.251188,0.621622,0.263833,112.5,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,peter-gethin,Peter Gethin,mclaren,NC,60,16,1,9,990.8732,998.267885,7.394685,0.567568,0.419674,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jackie-oliver,Jackie Oliver,brm,DNF,36,6,1,10,956.648128,958.392695,1.744567,0.532468,0.392902,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,ronnie-peterson,Ronnie Peterson,march,DNF,35,13,1,11,1009.082113,1010.08883,1.006717,0.519481,0.438943,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jack-brabham,Jack Brabham,brabham,DNF,31,8,1,12,1233.634502,1225.77197,-7.862532,0.486486,0.643737,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jacky-ickx,Jacky Ickx,ferrari,DNF,25,1,1,13,1235.150917,1232.840094,-2.310823,0.454545,0.639411,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,george-eaton,George Eaton,brm,DNF,21,20,1,14,967.795116,968.28247,0.487354,0.441558,0.40257,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,tim-schenken,Tim Schenken,de-tomaso,DNF,17,19,1,15,996.025067,996.040263,0.015196,0.428571,0.427356,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,henri-pescarolo,Henri Pescarolo,matra,DNF,14,15,1,16,1125.498459,1122.975241,-2.523218,0.409091,0.543663,75.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,ignazio-giunti,Ignazio Giunti,ferrari,DNF,14,5,1,17,1019.263635,1018.776988,-0.486647,0.409091,0.448023,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,pedro-rodriguez,Pedro Rodríguez,brm,DNF,12,2,1,18,1158.515463,1156.22169,-2.293773,0.38961,0.573112,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jo-siffert,Jo Siffert,march,DNF,3,7,1,19,1033.950144,1032.893239,-1.056905,0.376623,0.461176,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,john-surtees,John Surtees,surtees,DNF,0,10,1,20,1167.442723,1164.725629,-2.717095,0.363636,0.581004,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jo-bonnier,Jo Bonnier,mclaren,DNQ,,,2,21,998.400244,967.134574,-31.265669,0.27027,0.426599,200.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,nanni-galli,Nanni Galli,mclaren,DNQ,,,2,22,1000.0,992.109831,-7.890169,0.27027,0.428074,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,silvio-moser,Silvio Moser,bellasi,DNQ,,,2,23,763.838893,769.587128,5.748235,0.27027,0.231949,150.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,emerson-fittipaldi,Emerson Fittipaldi,lotus,DNS,,,2,24,1010.651355,992.809332,-17.842023,0.081081,0.437922,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,graham-hill,Graham Hill,lotus,DNS,,,2,25,1247.589125,1218.849751,-28.739374,0.081081,0.655869,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,jochen-rindt,Jochen Rindt,lotus,DNS,,,2,26,1206.85327,1179.90581,-26.947461,0.081081,0.62003,50.0,27
+1970,10,1970-09-06,italy,Gran Premio d'Italia 1970,194,john-miles,John Miles,lotus,DNS,,,2,27,985.932494,969.229395,-16.703099,0.081081,0.415143,50.0,27

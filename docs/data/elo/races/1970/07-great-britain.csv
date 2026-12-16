@@ -1,16 +1,26 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,jochen-rindt,Jochen Rindt,lotus,1,80,1,0,1,1188.669581,1207.829477,19.159897,1.0,0.616802,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,jack-brabham,Jack Brabham,brabham,2,80,2,0,2,1244.330303,1257.374127,13.043824,0.928571,0.667695,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,denny-hulme,Denny Hulme,mclaren,3,80,5,0,3,1265.00782,1273.572176,8.564356,0.857143,0.685856,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,clay-regazzoni,Clay Regazzoni,ferrari,4,80,6,0,4,1019.666059,1036.328454,16.662394,0.785714,0.452466,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,chris-amon,Chris Amon,march,5,79,17,0,5,1095.23139,1104.608343,9.376953,0.714286,0.526747,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,graham-hill,Graham Hill,lotus,6,79,22,0,6,1240.975983,1239.88345,-1.092533,0.642857,0.664708,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,francois-cevert,François Cevert,march,7,79,14,0,7,1000.658524,1007.533392,6.874868,0.571429,0.433931,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,emerson-fittipaldi,Emerson Fittipaldi,lotus,8,78,21,0,8,1000.0,1003.335429,3.335429,0.5,0.433291,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,ronnie-peterson,Ronnie Peterson,march,9,72,13,0,9,992.697439,992.815572,0.118132,0.428571,0.426209,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,pete-lovely,Pete Lovely,lotus,NC,69,23,1,10,947.22108,945.941516,-1.279564,0.357143,0.382734,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,pedro-rodriguez,Pedro Rodríguez,brm,DNF,58,15,1,11,1103.872625,1091.397246,-12.475379,0.285714,0.535222,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,henri-pescarolo,Henri Pescarolo,matra,DNF,41,12,1,12,1037.310683,1024.536685,-12.773998,0.214286,0.469766,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,andrea-de-adamich,Andrea de Adamich,mclaren,DNS,,18,2,13,935.899028,920.864489,-15.034538,0.071429,0.372119,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,brian-redman,Brian Redman,de-tomaso,DNS,,,2,14,969.730769,953.097119,-16.633651,0.071429,0.404102,50.0,15
-1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,rolf-stommelen,Rolf Stommelen,brabham,DNS,,,2,15,994.910109,977.063919,-17.84619,0.071429,0.428352,50.0,15
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,jochen-rindt,Jochen Rindt,lotus,1,80,1,0,1,1174.090261,1194.844839,20.754578,1.0,0.584908,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,jack-brabham,Jack Brabham,brabham,2,80,2,0,2,1243.259126,1257.829366,14.57024,0.939394,0.647989,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,denny-hulme,Denny Hulme,mclaren,3,80,5,0,3,1308.112142,1316.876197,8.764055,0.878788,0.703507,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,clay-regazzoni,Clay Regazzoni,ferrari,4,80,6,0,4,1020.997053,1039.938334,18.941281,0.818182,0.439356,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,chris-amon,Chris Amon,march,5,79,17,0,5,1171.249724,1180.015802,8.766077,0.757576,0.582254,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,graham-hill,Graham Hill,lotus,6,79,22,0,6,1248.370035,1250.593112,2.223078,0.69697,0.652508,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,francois-cevert,François Cevert,march,7,79,14,0,7,1006.680394,1043.517975,36.837581,0.636364,0.425863,175.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,emerson-fittipaldi,Emerson Fittipaldi,lotus,8,78,21,0,8,1000.0,1007.808014,7.808014,0.575758,0.419597,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,ronnie-peterson,Ronnie Peterson,march,9,72,13,0,9,1006.151336,1010.640602,4.489266,0.515152,0.425366,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,pete-lovely,Pete Lovely,lotus,NC,69,23,1,10,876.681815,902.091135,25.40932,0.454545,0.309349,175.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,dan-gurney,Dan Gurney,mclaren,DNF,60,11,1,11,1165.129559,1158.439959,-6.689601,0.42029,0.573195,175.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,pedro-rodriguez,Pedro Rodríguez,brm,DNF,58,15,1,12,1159.406073,1149.788178,-9.617895,0.378788,0.571146,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,jackie-oliver,Jackie Oliver,brm,DNF,54,4,1,13,939.034829,938.7635,-0.271329,0.347826,0.369532,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,jackie-stewart,Jackie Stewart,march,DNF,52,8,1,14,1329.713675,1324.98762,-4.726055,0.333333,0.711418,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,john-surtees,John Surtees,surtees,DNF,51,19,1,15,1184.06052,1180.669825,-3.390694,0.318841,0.590096,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,henri-pescarolo,Henri Pescarolo,matra,DNF,41,12,1,16,1184.947821,1148.690461,-36.25736,0.272727,0.595015,112.5,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,DNF,24,10,1,17,1146.390966,1142.516803,-3.874163,0.246377,0.55631,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,mario-andretti,Mario Andretti,march,DNF,21,9,1,18,983.530967,981.324412,-2.206555,0.231884,0.408408,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,jo-siffert,Jo Siffert,march,DNF,19,20,1,19,1030.955148,1028.034875,-2.920273,0.217391,0.451013,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,john-miles,John Miles,lotus,DNF,15,7,1,20,994.662606,991.969847,-2.692758,0.202899,0.418319,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,george-eaton,George Eaton,brm,DNF,10,16,1,21,970.405577,967.800528,-2.605049,0.188406,0.39681,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,jacky-ickx,Jacky Ickx,ferrari,DNF,6,3,1,22,1208.117639,1202.650409,-5.46723,0.173913,0.611291,50.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,andrea-de-adamich,Andrea de Adamich,mclaren,DNS,,18,2,23,856.775152,821.940634,-34.834518,0.060606,0.292836,150.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,brian-redman,Brian Redman,de-tomaso,DNS,,,2,24,984.865519,915.889969,-68.97555,0.060606,0.405484,200.0,25
+1970,7,1970-07-18,great-britain,1970 RAC British Grand Prix,191,rolf-stommelen,Rolf Stommelen,brabham,DNS,,,2,25,1002.820611,984.738896,-18.081715,0.060606,0.42224,50.0,25

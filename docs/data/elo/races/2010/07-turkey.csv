@@ -1,22 +1,25 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,lewis-hamilton,Lewis Hamilton,mclaren,1,58,2,0,1,1323.397603,1340.48545,17.087847,1.0,0.658243,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,jenson-button,Jenson Button,mclaren,2,58,4,0,2,1320.945487,1335.634003,14.688517,0.95,0.65623,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,mark-webber,Mark Webber,red-bull,3,58,1,0,3,1306.753573,1319.529122,12.77555,0.9,0.644489,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,michael-schumacher,Michael Schumacher,mercedes,4,58,5,0,4,1482.954351,1486.581394,3.627044,0.85,0.777459,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,nico-rosberg,Nico Rosberg,mercedes,5,58,6,0,5,1229.577949,1240.657337,11.079388,0.8,0.578412,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,robert-kubica,Robert Kubica,renault,6,58,7,0,6,1270.781273,1277.575623,6.79435,0.75,0.614113,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,felipe-massa,Felipe Massa,ferrari,7,58,8,0,7,1389.06191,1388.546921,-0.514988,0.7,0.7103,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,fernando-alonso,Fernando Alonso,ferrari,8,58,12,0,8,1368.573968,1366.350768,-2.2232,0.65,0.694464,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,adrian-sutil,Adrian Sutil,force-india,9,58,11,0,9,907.459266,922.505937,15.046672,0.6,0.299067,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,kamui-kobayashi,Kamui Kobayashi,sauber,10,58,10,0,10,1001.437613,1010.11746,8.679848,0.55,0.376403,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,pedro-de-la-rosa,Pedro de la Rosa,sauber,11,58,13,0,11,994.104162,1000.597147,6.492985,0.5,0.37014,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,jaime-alguersuari,Jaime Alguersuari,toro-rosso,12,58,16,0,12,977.861391,982.54192,4.680529,0.45,0.356389,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,13,57,18,0,13,938.098757,941.922865,3.824108,0.4,0.323518,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,rubens-barrichello,Rubens Barrichello,williams,14,57,15,0,14,1214.017781,1203.281191,-10.73659,0.35,0.564732,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,vitaly-petrov,Vitaly Petrov,renault,15,57,9,0,15,1011.129432,1006.89303,-4.236402,0.3,0.384728,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,sebastien-buemi,Sébastien Buemi,toro-rosso,16,57,14,0,16,939.79017,936.045614,-3.744555,0.25,0.324891,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,nico-hulkenberg,Nico Hülkenberg,williams,17,57,17,0,17,966.750374,959.396101,-7.354273,0.2,0.347085,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,timo-glock,Timo Glock,virgin,18,55,21,0,18,1085.94375,1070.922267,-15.021484,0.15,0.45043,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,lucas-di-grassi,Lucas di Grassi,virgin,19,55,PL,0,19,987.223593,974.008871,-13.214722,0.1,0.364294,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,karun-chandhok,Karun Chandhok,hrt,20,52,24,0,20,948.792904,934.680928,-14.111976,0.05,0.33224,50.0,21
-2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,sebastian-vettel,Sebastian Vettel,red-bull,DNF,39,3,1,21,1340.770495,1307.151849,-33.618645,0.0,0.672373,50.0,21
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,lewis-hamilton,Lewis Hamilton,mclaren,1,58,2,0,1,1327.429768,1343.83183,16.402063,1.0,0.671959,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,jenson-button,Jenson Button,mclaren,2,58,4,0,2,1320.925882,1335.185962,14.26008,0.951807,0.666606,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,mark-webber,Mark Webber,red-bull,3,58,1,0,3,1307.177514,1319.599511,12.421998,0.903614,0.655175,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,michael-schumacher,Michael Schumacher,mercedes,4,58,5,0,4,1266.473974,1295.839867,29.365893,0.855422,0.620495,125.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,nico-rosberg,Nico Rosberg,mercedes,5,58,6,0,5,1240.276463,1250.757743,10.48128,0.807229,0.597603,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,robert-kubica,Robert Kubica,renault,6,58,7,0,6,1274.903847,1281.467066,6.563219,0.759036,0.627772,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,felipe-massa,Felipe Massa,ferrari,7,58,8,0,7,1389.250949,1388.747782,-0.503167,0.710843,0.720907,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,fernando-alonso,Fernando Alonso,ferrari,8,58,12,0,8,1370.816012,1368.613708,-2.202305,0.662651,0.706697,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,adrian-sutil,Adrian Sutil,force-india,9,58,11,0,9,922.080503,937.014357,14.933855,0.614458,0.315781,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,kamui-kobayashi,Kamui Kobayashi,sauber,10,58,10,0,10,991.978775,1001.563707,9.584932,0.566265,0.374566,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,pedro-de-la-rosa,Pedro de la Rosa,sauber,11,58,13,0,11,954.200308,976.169293,21.968985,0.518072,0.34232,125.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,jaime-alguersuari,Jaime Alguersuari,toro-rosso,12,58,16,0,12,983.424053,988.559186,5.135132,0.46988,0.367177,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,vitantonio-liuzzi,Vitantonio Liuzzi,force-india,13,57,18,0,13,982.909068,986.343642,3.434573,0.421687,0.366734,62.5,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,rubens-barrichello,Rubens Barrichello,williams,14,57,15,0,14,1225.849935,1215.28266,-10.567274,0.373494,0.584839,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,vitaly-petrov,Vitaly Petrov,renault,15,57,9,0,15,1009.171222,1005.958508,-3.212714,0.325301,0.389555,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,sebastien-buemi,Sébastien Buemi,toro-rosso,16,57,14,0,16,946.49257,943.554348,-2.938222,0.277108,0.335873,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,nico-hulkenberg,Nico Hülkenberg,williams,17,57,17,0,17,970.322729,963.970695,-6.352034,0.228916,0.355956,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,timo-glock,Timo Glock,virgin,18,55,21,0,18,1102.435476,1087.813122,-14.622354,0.180723,0.47317,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,lucas-di-grassi,Lucas di Grassi,virgin,19,55,PL,0,19,979.283339,967.728961,-11.554377,0.13253,0.363618,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,karun-chandhok,Karun Chandhok,hrt,20,52,24,0,20,956.522528,943.525785,-12.996743,0.084337,0.344272,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,bruno-senna,Bruno Senna,hrt,DNF,46,22,1,21,965.894835,962.300079,-3.594756,0.069767,0.357348,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,sebastian-vettel,Sebastian Vettel,red-bull,DNF,39,3,1,22,1333.505518,1300.864004,-32.641515,0.024096,0.676927,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,heikki-kovalainen,Heikki Kovalainen,lotus-racing,DNF,33,20,1,23,1106.877577,1101.047856,-5.829721,0.011628,0.478006,50.0,24
+2010,7,2010-05-30,turkey,2010 Formula 1 Turkish Grand Prix,827,jarno-trulli,Jarno Trulli,lotus-racing,DNF,32,19,1,24,1064.264136,1058.754922,-5.509214,0.0,0.440737,50.0,24

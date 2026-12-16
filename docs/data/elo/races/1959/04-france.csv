@@ -1,15 +1,23 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,tony-brooks,Tony Brooks,ferrari,1,50,1,0,1,1073.008498,1096.118172,23.109674,1.0,0.537807,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,phil-hill,Phil Hill,ferrari,2,50,3,0,2,1047.182086,1067.751226,20.56914,0.923077,0.511694,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,jack-brabham,Jack Brabham,cooper,3,50,2,0,3,1033.597992,1051.009397,17.411405,0.846154,0.497926,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,olivier-gendebien,Olivier Gendebien,ferrari,4,50,11,0,4,979.237511,995.548956,16.311444,0.769231,0.443002,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,bruce-mclaren,Bruce McLaren,cooper,5,50,10,0,5,1020.440905,1030.826805,10.3859,0.692308,0.48459,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,ron-flockhart,Ron Flockhart,brm,6,50,13,0,6,978.298131,986.964392,8.666261,0.615385,0.442059,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,harry-schell,Harry Schell,brm,7,47,9,0,7,1042.552619,1044.125546,1.572927,0.538462,0.507003,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,giorgio-scarlatti,Giorgio Scarlatti,maserati,8,41,21,0,8,974.359623,975.530962,1.171339,0.461538,0.438112,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,carel-godin-de-beaufort,Carel Godin de Beaufort,maserati,9,40,20,0,9,942.032582,940.963963,-1.068618,0.384615,0.405988,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,fritz-dorey,Fritz d'Orey,maserati,10,40,18,0,10,1000.0,992.189215,-7.810785,0.307692,0.463908,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,maurice-trintignant,Maurice Trintignant,cooper,11,36,8,0,11,1087.838369,1071.74061,-16.097759,0.230769,0.552724,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,masten-gregory,Masten Gregory,cooper,DNF,8,7,1,12,1072.580158,1053.403735,-19.176424,0.153846,0.537375,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,stirling-moss,Stirling Moss,brm,DSQ,42,4,2,13,1259.107713,1227.258609,-31.849104,0.076923,0.713905,50.0,14
-1959,4,1959-07-05,france,Grand Prix de France 1959,79,asdrubal-fontes-bayardo,Asdrúbal Fontes Bayardo,maserati,DNS,,,2,14,1000.0,976.804599,-23.195401,0.0,0.463908,50.0,14
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,tony-brooks,Tony Brooks,ferrari,1,50,1,0,1,1176.9869,1200.039306,23.052406,1.0,0.631161,62.5,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,phil-hill,Phil Hill,ferrari,2,50,3,0,2,1063.492625,1084.102213,20.609588,0.933333,0.521142,50.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,jack-brabham,Jack Brabham,cooper,3,50,2,0,3,1081.715412,1102.183051,20.46764,0.866667,0.539184,62.5,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,olivier-gendebien,Olivier Gendebien,ferrari,4,50,11,0,4,953.367258,1030.873908,77.50665,0.8,0.412467,200.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,bruce-mclaren,Bruce McLaren,cooper,5,50,10,0,5,1026.655793,1039.094693,12.438901,0.733333,0.484555,50.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,ron-flockhart,Ron Flockhart,brm,6,50,13,0,6,956.588391,997.388483,40.800092,0.666667,0.415589,162.5,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,harry-schell,Harry Schell,brm,7,47,9,0,7,1072.133751,1075.648442,3.514691,0.6,0.529706,50.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,giorgio-scarlatti,Giorgio Scarlatti,maserati,8,41,21,0,8,955.747554,977.977513,22.22996,0.533333,0.414774,187.5,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,carel-godin-de-beaufort,Carel Godin de Beaufort,maserati,9,40,20,0,9,884.868326,907.160515,22.292189,0.466667,0.347775,187.5,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,fritz-dorey,Fritz d'Orey,maserati,10,40,18,0,10,1000.0,997.09296,-2.90704,0.4,0.458141,50.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,maurice-trintignant,Maurice Trintignant,cooper,11,36,8,0,11,1083.473684,1070.499445,-12.97424,0.333333,0.540921,62.5,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,jean-behra,Jean Behra,ferrari,DNF,31,5,1,12,1109.127111,1105.859548,-3.267563,0.301587,0.562992,50.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,roy-salvadori,Roy Salvadori,cooper,DNF,20,16,1,13,1089.287985,1085.245458,-4.042527,0.285714,0.544436,62.5,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,dan-gurney,Dan Gurney,ferrari,DNF,19,12,1,14,1000.0,997.62134,-2.37866,0.269841,0.460134,50.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,innes-ireland,Innes Ireland,lotus,DNF,14,15,1,15,1012.391821,1009.668756,-2.723065,0.253968,0.471813,50.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,ian-burgess,Ian Burgess,cooper,DNF,13,19,1,16,1004.4186,993.108626,-11.309974,0.238095,0.464295,200.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,masten-gregory,Masten Gregory,cooper,DNF,8,7,1,17,1125.385718,1075.554893,-49.830825,0.183333,0.58198,125.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,colin-davis,Colin Davis,cooper,DNF,7,17,1,18,1000.0,996.133244,-3.866756,0.150794,0.460134,50.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,graham-hill,Graham Hill,lotus,DNF,7,14,1,19,968.866046,965.363573,-3.502473,0.150794,0.430991,50.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,jo-bonnier,Jo Bonnier,brm,DNF,6,6,1,20,984.721638,979.740296,-4.981342,0.126984,0.44579,62.5,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,stirling-moss,Stirling Moss,brm,DSQ,42,4,2,21,1261.163305,1229.181141,-31.982164,0.066667,0.70631,50.0,22
+1959,4,1959-07-05,france,Grand Prix de France 1959,79,asdrubal-fontes-bayardo,Asdrúbal Fontes Bayardo,maserati,DNS,,,2,22,1000.0,977.09296,-22.90704,0.0,0.458141,50.0,22

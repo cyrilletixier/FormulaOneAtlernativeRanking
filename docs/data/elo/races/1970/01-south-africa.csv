@@ -1,15 +1,24 @@
 year,round,date,grandPrixId,officialName,careerRaceNumber,driverId,driverName,constructorId,positionRaw,laps,gridPosition,rankKeyTier,rankInRace,eloBefore,eloAfter,eloDelta,actualScore,expectedScore,kUsed,nParticipants
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jack-brabham,Jack Brabham,brabham,1,80,3,0,1,1212.670225,1231.765927,19.095702,1.0,0.618086,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,denny-hulme,Denny Hulme,mclaren,2,80,6,0,2,1238.370438,1252.428876,14.058438,0.923077,0.641908,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jackie-stewart,Jackie Stewart,march,3,80,1,0,3,1316.385853,1323.171436,6.785583,0.846154,0.710442,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,4,80,8,0,4,1055.125643,1070.337955,15.212313,0.769231,0.464985,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,john-miles,John Miles,lotus,5,79,14,0,5,979.908446,994.917614,15.009168,0.692308,0.392124,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,graham-hill,Graham Hill,lotus,6,79,19,0,6,1265.133079,1262.596816,-2.536262,0.615385,0.66611,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,henri-pescarolo,Henri Pescarolo,matra,7,78,18,0,7,987.918027,994.853498,6.935471,0.538462,0.399752,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,john-love,John Love,lotus,8,78,22,0,8,992.911461,995.762022,2.850561,0.461538,0.404527,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,pedro-rodriguez,Pedro Rodríguez,brm,9,76,16,0,9,1085.235606,1079.735868,-5.499738,0.384615,0.49461,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jo-siffert,Jo Siffert,march,10,75,9,0,10,993.956685,989.06487,-4.891815,0.307692,0.405529,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,peter-de-klerk,Peter de Klerk,brabham,11,75,21,0,11,987.737976,979.297427,-8.440549,0.230769,0.39958,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,dave-charlton,Dave Charlton,lotus,12,73,13,0,12,987.087802,974.832129,-12.255673,0.153846,0.39896,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jochen-rindt,Jochen Rindt,lotus,13,72,4,0,13,1148.85891,1124.853628,-24.005281,0.076923,0.557029,50.0,14
-1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,piers-courage,Piers Courage,de-tomaso,DNF,39,20,1,14,1036.112133,1013.794217,-22.317916,0.0,0.446358,50.0,14
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jack-brabham,Jack Brabham,brabham,1,80,3,0,1,1209.532458,1229.704757,20.172299,1.0,0.596554,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,denny-hulme,Denny Hulme,mclaren,2,80,6,0,2,1283.546949,1297.035022,13.488073,0.934426,0.664665,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jackie-stewart,Jackie Stewart,march,3,80,1,0,3,1313.194105,1322.109449,8.915344,0.868852,0.690546,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jean-pierre-beltoise,Jean-Pierre Beltoise,matra,4,80,8,0,4,1118.24348,1132.997971,14.754491,0.803279,0.508189,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,john-miles,John Miles,lotus,5,79,14,0,5,976.770069,995.060799,18.29073,0.737705,0.37189,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,graham-hill,Graham Hill,lotus,6,79,19,0,6,1263.540482,1264.811717,1.271234,0.672131,0.646706,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,henri-pescarolo,Henri Pescarolo,matra,7,78,18,0,7,1059.221595,1088.487849,29.266254,0.606557,0.450471,187.5,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,john-love,John Love,lotus,8,78,22,0,8,1017.571375,1043.707024,26.135649,0.540984,0.410305,200.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,pedro-rodriguez,Pedro Rodríguez,brm,9,76,16,0,9,1142.954328,1140.106788,-2.847541,0.47541,0.532361,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jo-siffert,Jo Siffert,march,10,75,9,0,10,1056.882907,1054.964853,-1.918055,0.409836,0.448197,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,peter-de-klerk,Peter de Klerk,brabham,11,75,21,0,11,983.842674,977.001887,-6.840787,0.344262,0.378466,200.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,dave-charlton,Dave Charlton,lotus,12,73,13,0,12,990.154769,969.019163,-21.135606,0.278689,0.384367,200.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jochen-rindt,Jochen Rindt,lotus,13,72,4,0,13,1125.131939,1110.040917,-15.091023,0.213115,0.514935,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jacky-ickx,Jacky Ickx,ferrari,DNF,60,5,1,14,1230.336994,1224.94948,-5.387515,0.179688,0.610689,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,john-surtees,John Surtees,mclaren,DNF,60,7,1,15,1183.740879,1178.880144,-4.860735,0.179688,0.568546,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,george-eaton,George Eaton,brm,DNF,58,23,1,16,995.315144,992.338212,-2.976933,0.15625,0.394405,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,johnny-servoz-gavin,Johnny Servoz-Gavin,march,DNF,57,17,1,17,1056.178962,1044.578394,-11.600568,0.140625,0.449973,150.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,bruce-mclaren,Bruce McLaren,mclaren,DNF,39,10,1,18,1153.919065,1148.328059,-5.591007,0.09375,0.541031,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,piers-courage,Piers Courage,de-tomaso,DNF,39,20,1,19,1084.385469,1064.322833,-20.062636,0.07377,0.475023,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,mario-andretti,Mario Andretti,march,DNF,26,11,1,20,963.438171,959.446814,-3.991357,0.046875,0.366184,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,rolf-stommelen,Rolf Stommelen,brabham,DNF,23,15,1,21,1011.329626,1006.609724,-4.719902,0.03125,0.408842,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,jackie-oliver,Jackie Oliver,brm,DNF,22,12,1,22,944.168932,939.995337,-4.173595,0.015625,0.349513,50.0,23
+1970,1,1970-03-07,south-africa,South African Grand Prix 1970,185,chris-amon,Chris Amon,march,DNF,14,2,1,23,1146.073306,1139.401501,-6.671805,0.0,0.533744,50.0,23
