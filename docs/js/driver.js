@@ -168,7 +168,8 @@ function addOffLines(svg, points, xScale, yScale) {
             const xCurr = xScale(curr.raceNo);
             const yPrev = yScale(prev.elo);
             const yCurr = yScale(curr.elo);
-            offD += `M ${xPrev} ${yPrev} L ${xCurr} ${yPrev} L ${xCurr} ${yCurr} `;
+            // Absence : interpolation linéaire entre la dernière course et le retour
+            offD += `M ${xPrev} ${yPrev} L ${xCurr} ${yCurr} `;
         }
     }
 

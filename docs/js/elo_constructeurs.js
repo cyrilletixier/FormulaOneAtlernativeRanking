@@ -85,7 +85,8 @@ function renderConstructorChart(container, tooltip, points, titleYears) {
             const prev = points[i - 1];
             const xPrev = xScale(prev.raceNo);
             const yPrev = yScale(prev.elo);
-            offD += `M ${xPrev} ${yPrev} L ${x} ${yPrev} L ${x} ${y} `;
+            // Absence : interpolation linéaire entre la dernière course et le retour
+            offD += `M ${xPrev} ${yPrev} L ${x} ${y} `;
         }
     }
 
