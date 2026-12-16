@@ -29,6 +29,7 @@ step "Génération ELO des constructeurs";      "$PYTHON" generate_elo_construct
 step "Génération ELO par âge";                "$PYTHON" generate_elo_by_age.py
 step "Génération ELO par nombre de courses";  "$PYTHON" generate_elo_by_races.py
 step "Génération Points par moment de course"; "$PYTHON" generate_checkpoints.py
+step "Génération Statistiques âge et expérience"; "$PYTHON" generate_stats_age_experience.py
 
 # Le tableau des champions lit les CSV générés ci-dessus (donc en dernier)
 # et utilise des chemins relatifs à la racine du dépôt.

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistiques — Classements F1</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=20261216f">
+</head>
+<body>
+    <div class="container">
+        <header id="site-header" data-page="age-experience"></header>
+
+        <section class="tab-content active">
+            <div class="page-intro">
+                <h1 class="page-title">Âge et expérience des pilotes</h1>
+                <p class="page-question">Les pilotes sont-ils plus jeunes ou plus expérimentés qu'avant ?</p>
+                <details class="page-how">
+                    <summary>Comment c'est calculé</summary>
+                    <p>Pour chaque départ de Grand Prix (non-qualifiés et non-partants exclus), on prend l'âge du pilote le jour de la course et son expérience, c'est-à-dire le nombre de Grands Prix qu'il avait déjà disputés. Les valeurs de chaque saison sont les moyennes sur tous ses départs. Jusqu'en 1960, les 500 miles d'Indianapolis comptaient au championnat : leurs pilotes, nombreux et rarement présents en Europe, tirent l'expérience moyenne vers le bas.</p>
+                </details>
+            </div>
+
+            <div class="chart-container">
+                <p class="chart-caption">Âge moyen des pilotes au départ, par saison.</p>
+                <div id="stats-age-tooltip" class="chart-tooltip" aria-live="polite"></div>
+                <div id="stats-age-chart" class="elo-chart" aria-label="Graphique de l'âge moyen par saison"></div>
+            </div>
+
+            <div class="chart-container">
+                <p class="chart-caption">Expérience moyenne des pilotes au départ (Grands Prix déjà disputés), par saison.</p>
+                <div id="stats-exp-tooltip" class="chart-tooltip" aria-live="polite"></div>
+                <div id="stats-exp-chart" class="elo-chart" aria-label="Graphique de l'expérience moyenne par saison"></div>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/utils.js?v=20261216f" defer></script>
+    <script src="js/nav.js?v=20261216f" defer></script>
+    <script src="js/stats.js?v=20261216f" defer></script>
+</body>
+</html>

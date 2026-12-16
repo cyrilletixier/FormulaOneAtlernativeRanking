@@ -1,5 +1,5 @@
 /**
- * En-tête commun à toutes les pages : trois familles de classements,
+ * En-tête commun à toutes les pages : familles de classements et statistiques,
  * puis les classements de la famille en cours.
  */
 document.addEventListener('DOMContentLoaded', () => {
@@ -25,6 +25,12 @@ document.addEventListener('DOMContentLoaded', () => {
             items: [
                 ['elo', 'Pilotes', 'index.html#elo'],
                 ['constructeurs', 'Écuries', 'elo_constructeurs.html'],
+            ],
+        },
+        {
+            label: 'Statistiques',
+            items: [
+                ['age-experience', 'Âge et expérience', 'stats.html'],
             ],
         },
     ];
