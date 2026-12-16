@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () => {
     segmented(viewSelector);
 
     function setView(view) {
-        const isRanking = view === 'ranking';
+        const isRanking = view === 'ranking' || view === 'current';
         const isRace = view === 'race';
         const isChart = view === 'age' || view === 'races';
 
@@ -247,16 +247,28 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function loadRanking() {
         const seq = ++loadSeq;
+        const current = viewSelector.value === 'current';
         renderStatusRow(body, 1, 'Chargement du classement…');
         fetchTextCached('data/elo/classement.csv')
             .then(text => {
                 if (seq !== loadSeq) return;
-                const [, ...rows] = parseCsv(text);
+                let [, ...rows] = parseCsv(text);
+                if (current) {
+                    // Pilotes actifs : ont couru pendant la dernière saison disputée,
+                    // classés par leur dernier ELO
+                    const lastSeason = Math.max(...rows.map(r => Number(r[7]) || 0));
+                    rows = rows
+                        .filter(r => Number(r[7]) === lastSeason)
+                        .sort((a, b) => Number(b[4]) - Number(a[4]));
+                }
                 body.closest('table').classList.add('is-ranking');
                 const needle = normalizeSearch(searchInput.value);
 
+                const labels = current
+                    ? ['Pilote', 'ELO actuel', 'Meilleur ELO', 'Atteint en', 'Courses', 'Carrière']
+                    : ['Pilote', 'Meilleur ELO', 'Atteint en', 'Dernier ELO', 'Courses', 'Carrière'];
                 headRow.replaceChildren(
-                    ...['Pilote', 'Meilleur ELO', 'Atteint en', 'Dernier ELO', 'Courses', 'Carrière'].map(label => {
+                    ...labels.map(label => {
                         const th = document.createElement('th');
                         th.textContent = label;
                         return th;
@@ -270,7 +282,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     const tr = document.createElement('tr');
                     tr.appendChild(createNameCell(String(i + 1), name, new Map([[name, id]])));
                     const career = first === end ? first : `${first}–${end}`;
-                    [formatElo(peak), peakYear, formatElo(last), races, career].forEach((value, j) => {
+                    const values = current
+                        ? [formatElo(last), formatElo(peak), peakYear, races, career]
+                        : [formatElo(peak), peakYear, formatElo(last), races, career];
+                    values.forEach((value, j) => {
                         const td = document.createElement('td');
                         if (j === 0) td.className = 'points-cell';
                         td.textContent = value;
@@ -431,7 +446,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     viewSelector.addEventListener('change', () => {
         setView(viewSelector.value);
-        if (viewSelector.value === 'ranking') {
+        if (viewSelector.value === 'ranking' || viewSelector.value === 'current') {
             loadRanking();
         } else if (viewSelector.value === 'age') {
             loadAgeCurve();
