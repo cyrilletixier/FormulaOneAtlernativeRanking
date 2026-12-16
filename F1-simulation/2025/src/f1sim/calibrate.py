@@ -32,7 +32,11 @@ PROC = ROOT / "data" / "processed"
 PARAMS = ROOT / "params"
 
 FUEL_PRIOR = 0.06      # s/lap gagnes quand le reservoir se vide (pente brute des stints ~ -0.048)
-ENGINE_SHARE = 0.35    # part moteur conventionnelle dans la performance voiture
+ENGINE_SHARE = 0.35    # part moteur conventionnelle (mode "share")
+# mode "data": split moteur/chassis identifie par les moteurs PARTAGES entre ecuries:
+# effet moteur e = moyenne des car_eff des ecuries utilisant e, moins la moyenne globale
+# des voitures (contrainte: moyenne des effets moteurs = 0). Somme chassis+moteur inchangee.
+ENGINE_MODE = os.environ.get("F1SIM_ENGINE_MODE", "data")  # "data" ou "share"
 OVERTAKE_CAP = float(os.environ.get("F1SIM_OVERTAKE_CAP", "1.3"))  # plafond de overtake_difficulty
 MECHANICAL_ENGINE = ("engine", "gearbox", "hydraulics", "electronics", "exhaust",
                      "driveshaft", "transmission", "clutch", "fuel", "oil leak", "pneumatics")
@@ -149,8 +153,13 @@ def main():
     ctor_of_eng: dict[str, list] = {}
     for c, e in eng_of_ctor.items():
         ctor_of_eng.setdefault(e, []).append(c)
-    engine_pace = {e: ENGINE_SHARE * float(np.mean([car_eff[c] for c in cs]))
-                   for e, cs in ctor_of_eng.items()}
+    if ENGINE_MODE == "data":
+        mean_car = float(np.mean(list(car_eff.values())))
+        engine_pace = {e: float(np.mean([car_eff[c] for c in cs])) - mean_car
+                       for e, cs in ctor_of_eng.items()}
+    else:
+        engine_pace = {e: ENGINE_SHARE * float(np.mean([car_eff[c] for c in cs]))
+                       for e, cs in ctor_of_eng.items()}
 
     drivers = {}
     for d in sorted(entrants["driver_id"].unique()):
@@ -241,7 +250,7 @@ def main():
     engines = {}
     for e in sorted(set(eng_of_ctor.values())):
         engines[e] = {
-            "pace_s": round(engine_pace.get(e, 0.0) / ENGINE_SHARE, 4),
+            "pace_s": round(engine_pace.get(e, 0.0) / (ENGINE_SHARE if ENGINE_MODE == "share" else 1.0), 4),
             "dnf_rate": round(float(eng_dnf.get(e, 0)) /
                               max(sum(ctor_races.get(c, 0) for c in ctor_of_eng.get(e, [])), 1), 4),
         }
@@ -350,7 +359,7 @@ def main():
     gp = PARAMS / "global.json"
     if gp.exists():
         old_global = json.loads(gp.read_text(encoding="utf-8"))
-    known = ("season", "engine_share_assumption", "fuel_prior_s_per_lap", "points_race",
+    known = ("season", "engine_share_assumption", "engine_split_mode", "fuel_prior_s_per_lap", "points_race",
              "points_fastest_lap", "points_sprint", "drs_window_s", "drs_gain_s",
              "dirty_air_window_s", "dirty_air_penalty_s", "sc_delta_s", "sc_gap_compression",
              "sc_laps_min", "sc_laps_max", "overtake_base_prob", "overtake_pace_gain",
@@ -371,6 +380,7 @@ def main():
         "season_mean_round": season_mean_round,
         "overtake_diff_cap": OVERTAKE_CAP,
         "engine_share_assumption": ENGINE_SHARE,
+        "engine_split_mode": ENGINE_MODE,
         "fuel_prior_s_per_lap": FUEL_PRIOR,
         "points_race": points_race,
         "points_fastest_lap": points_fl,
