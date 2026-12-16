@@ -33,7 +33,7 @@ function addGridAndAxes(svg, pad, width, height, minY, maxY, yScale) {
     svg.appendChild(axis);
 }
 
-function renderConstructorChart(container, tooltip, points) {
+function renderConstructorChart(container, tooltip, points, titleYears) {
     container.replaceChildren();
     if (tooltip) {
         tooltip.classList.remove('visible');
@@ -69,6 +69,7 @@ function renderConstructorChart(container, tooltip, points) {
     svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
 
     addGridAndAxes(svg, pad, width, height, minY, maxY, yScale);
+    globalThis.F1Utils.addSeasonLines(svg, points, xScale, pad, height);
 
     // Courbe principale + pointillés pour les pauses (> 5 courses)
     let mainD = '';
@@ -99,6 +100,10 @@ function renderConstructorChart(container, tooltip, points) {
         offLine.setAttribute('class', 'elo-off-line');
         svg.appendChild(offLine);
     }
+
+    const titleRaces = globalThis.F1Utils.addTitleStars(
+        svg, points, titleYears, xScale, yScale, 'Champion du monde constructeurs',
+    );
 
     const firstYear = String(points[0]?.year || '');
     const lastYear = String(points[points.length - 1]?.year || '');
@@ -161,7 +166,8 @@ function renderConstructorChart(container, tooltip, points) {
         hoverDot.style.display = '';
 
         if (tooltip) {
-            tooltip.innerHTML = `${closest.year} R${closest.round} (${globalThis.F1Utils.gpName(closest.gp)}) · Arrivées : ${closest.positions} · ELO <strong>${Math.round(closest.elo)}</strong>`;
+            const titlePart = titleRaces.has(closest) ? ` · ★ Champion du monde ${closest.year}` : '';
+            tooltip.innerHTML = `${closest.year} R${closest.round} (${globalThis.F1Utils.gpName(closest.gp)}) · Arrivées : ${closest.positions} · ELO <strong>${Math.round(closest.elo)}</strong>${titlePart}`;
             tooltip.classList.add('visible');
         }
     });
@@ -189,6 +195,7 @@ document.addEventListener('DOMContentLoaded', () => {
         renderStatusRow,
         normalizeSearch,
         debounce,
+        getChampionTitles,
     } = globalThis.F1Utils;
 
     const viewSelector = document.getElementById('c-elo-view');
@@ -352,8 +359,11 @@ document.addEventListener('DOMContentLoaded', () => {
     function loadConstructor(constructorId) {
         const seq = ++loadSeq;
         renderStatusRow(body, headRow.children.length || 1, 'Chargement du constructeur…');
-        fetchTextCached(`data/elo_constructeurs/constructors/${constructorId}.csv`)
-            .then(csvText => {
+        Promise.all([
+            fetchTextCached(`data/elo_constructeurs/constructors/${constructorId}.csv`),
+            getChampionTitles().catch(() => null),
+        ])
+            .then(([csvText, titles]) => {
                 if (seq !== loadSeq) return;
                 const rows = renderCsvTable(csvText, []);
                 const header = rows[0] || [];
@@ -381,7 +391,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
                 points.sort((a, b) => a.raceNo - b.raceNo);
                 renderKpis(points);
-                renderConstructorChart(chartEl, chartTooltip, points);
+                const name = (indexData?.constructors || []).find(c => c.id === constructorId)?.name;
+                renderConstructorChart(chartEl, chartTooltip, points, titles?.constructors.get(name));
                 countMeta.textContent = `${points.length} Grands Prix`;
             })
             .catch(err => {
