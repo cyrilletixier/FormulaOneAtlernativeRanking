@@ -33,38 +33,49 @@ function addGridAndAxes(svg, pad, width, height, minY, maxY, yScale) {
     svg.appendChild(axis);
 }
 
-function parseMeanEloCurve(csvText, xColumnName) {
+const ERA_SERIES = [
+    { era: 'moderne', label: 'Ère moderne (depuis 1961)', cls: 'elo-line' },
+    { era: 'pionniers', label: 'Pionniers (1950-1960)', cls: 'elo-line elo-line-alt' },
+];
+
+/** Courbes ELO moyennes par époque : [{ era, label, cls, points: [{ x, mean, nDrivers }] }]. */
+function parseMeanEloCurves(csvText, xColumnName) {
     const rows = globalThis.F1Utils.parseCsv(csvText);
     if (!rows.length) return [];
 
     const header = rows[0];
+    const idxEra = header.indexOf('era');
     const idxX = header.indexOf(xColumnName);
     const idxMean = header.indexOf('meanElo');
-    const idxEntries = header.indexOf('nEntries');
+    const idxDrivers = header.indexOf('nDrivers');
     if (idxX < 0 || idxMean < 0) return [];
 
-    const points = [];
+    const byEra = new Map();
     for (let i = 1; i < rows.length; i++) {
         const r = rows[i];
+        const era = idxEra >= 0 ? r[idxEra] : 'moderne';
         const x = Number.parseInt(r[idxX] || '', 10);
         const mean = Number.parseFloat(r[idxMean] || '');
-        const nEntries = idxEntries >= 0 ? Number.parseInt(r[idxEntries] || '', 10) : Number.NaN;
+        const n = idxDrivers >= 0 ? Number.parseInt(r[idxDrivers] || '', 10) : Number.NaN;
         if (!Number.isFinite(x) || !Number.isFinite(mean)) continue;
-        points.push({ x, mean, nEntries: Number.isFinite(nEntries) ? nEntries : null });
+        if (!byEra.has(era)) byEra.set(era, []);
+        byEra.get(era).push({ x, mean, nDrivers: Number.isFinite(n) ? n : null });
     }
 
-    points.sort((a, b) => a.x - b.x);
-    return points;
+    return ERA_SERIES
+        .filter(s => byEra.has(s.era))
+        .map(s => ({ ...s, points: byEra.get(s.era).sort((a, b) => a.x - b.x) }));
 }
 
-function renderMeanEloChart(container, tooltip, points, { formatAxisX, formatTooltipX }) {
+function renderMeanEloChart(container, tooltip, series, { formatAxisX, formatTooltipX }) {
     container.replaceChildren();
     if (tooltip) {
         tooltip.classList.remove('visible');
         tooltip.textContent = '';
     }
 
-    if (!points.length) {
+    const all = series.flatMap(s => s.points);
+    if (!all.length) {
         container.textContent = 'Aucune donnée.';
         return;
     }
@@ -73,8 +84,8 @@ function renderMeanEloChart(container, tooltip, points, { formatAxisX, formatToo
     const height = 320;
     const pad = 48;
 
-    const xs = points.map(p => p.x);
-    const ys = points.map(p => p.mean);
+    const xs = all.map(p => p.x);
+    const ys = all.map(p => p.mean);
     const minX = Math.min(...xs);
     const maxX = Math.max(...xs);
     const minY = Math.min(...ys);
@@ -95,20 +106,17 @@ function renderMeanEloChart(container, tooltip, points, { formatAxisX, formatToo
 
     addGridAndAxes(svg, pad, width, height, minY, maxY, yScale);
 
-    let d = '';
-    for (let i = 0; i < points.length; i++) {
-        const p = points[i];
-        const x = xScale(p.x);
-        const y = yScale(p.mean);
-        const first = i === 0;
-        const gap = first ? 1 : (p.x - points[i - 1].x);
-        d += `${(first || gap > 1) ? 'M' : 'L'} ${x} ${y} `;
+    for (const s of series) {
+        let d = '';
+        s.points.forEach((p, i) => {
+            const gap = i === 0 ? 1 : (p.x - s.points[i - 1].x);
+            d += `${(i === 0 || gap > 1) ? 'M' : 'L'} ${xScale(p.x)} ${yScale(p.mean)} `;
+        });
+        const line = createSvgEl('path');
+        line.setAttribute('d', d);
+        line.setAttribute('class', s.cls);
+        svg.appendChild(line);
     }
-
-    const line = createSvgEl('path');
-    line.setAttribute('d', d);
-    line.setAttribute('class', 'elo-line');
-    svg.appendChild(line);
 
     const labelMinX = createSvgEl('text');
     labelMinX.setAttribute('x', pad);
@@ -125,7 +133,7 @@ function renderMeanEloChart(container, tooltip, points, { formatAxisX, formatToo
     labelMaxX.textContent = formatAxisX(maxX);
     svg.appendChild(labelMaxX);
 
-    // Curseur interactif au survol
+    // Curseur interactif au survol : une pastille par courbe
     const hoverLine = createSvgEl('line');
     hoverLine.setAttribute('y1', pad);
     hoverLine.setAttribute('y2', height - pad);
@@ -133,45 +141,43 @@ function renderMeanEloChart(container, tooltip, points, { formatAxisX, formatToo
     hoverLine.style.display = 'none';
     svg.appendChild(hoverLine);
 
-    const hoverDot = createSvgEl('circle');
-    hoverDot.setAttribute('r', '4.5');
-    hoverDot.setAttribute('class', 'elo-hover-dot');
-    hoverDot.style.display = 'none';
-    svg.appendChild(hoverDot);
+    const dots = series.map(s => {
+        const dot = createSvgEl('circle');
+        dot.setAttribute('r', '4.5');
+        dot.setAttribute('class', s.cls.includes('alt') ? 'elo-hover-dot elo-hover-dot-alt' : 'elo-hover-dot');
+        dot.style.display = 'none';
+        svg.appendChild(dot);
+        return dot;
+    });
 
     globalThis.F1Utils.onPointer(svg, (evt) => {
         const rect = svg.getBoundingClientRect();
         if (!rect.width) return;
         const svgX = ((evt.clientX - rect.left) / rect.width) * width;
-        const targetX = minX + ((svgX - pad) / (width - 2 * pad)) * spanX;
+        const targetX = Math.round(minX + ((svgX - pad) / (width - 2 * pad)) * spanX);
+        const x = Math.min(maxX, Math.max(minX, targetX));
 
-        // Recherche binaire du point le plus proche
-        let lo = 0;
-        let hi = points.length - 1;
-        while (lo < hi) {
-            const mid = (lo + hi) >> 1;
-            if (points[mid].x < targetX) lo = mid + 1;
-            else hi = mid;
-        }
-        let closest = points[lo];
-        if (lo > 0 && Math.abs(points[lo - 1].x - targetX) < Math.abs(closest.x - targetX)) {
-            closest = points[lo - 1];
-        }
-
-        const cx = xScale(closest.x);
-        const cy = yScale(closest.mean);
+        const cx = xScale(x);
         hoverLine.setAttribute('x1', cx);
         hoverLine.setAttribute('x2', cx);
         hoverLine.style.display = '';
-        hoverDot.setAttribute('cx', cx);
-        hoverDot.setAttribute('cy', cy);
-        hoverDot.style.display = '';
+
+        const parts = [];
+        series.forEach((s, i) => {
+            const p = s.points.find(pt => pt.x === x);
+            if (!p) {
+                dots[i].style.display = 'none';
+                return;
+            }
+            dots[i].setAttribute('cx', cx);
+            dots[i].setAttribute('cy', yScale(p.mean));
+            dots[i].style.display = '';
+            const n = p.nDrivers !== null ? ` (${p.nDrivers} pilotes)` : '';
+            parts.push(`${s.label} : <strong>${Math.round(p.mean)}</strong>${n}`);
+        });
 
         if (tooltip) {
-            const entriesPart = closest.nEntries !== null
-                ? ` (${closest.nEntries} pilote${closest.nEntries > 1 ? 's' : ''})`
-                : '';
-            tooltip.innerHTML = `${formatTooltipX(closest.x)}${entriesPart} · ELO moyen <strong>${Math.round(closest.mean)}</strong>`;
+            tooltip.innerHTML = `${formatTooltipX(x)} · ${parts.length ? parts.join(' · ') : 'moins de 5 pilotes'}`;
             tooltip.classList.add('visible');
         }
     });
@@ -179,11 +185,20 @@ function renderMeanEloChart(container, tooltip, points, { formatAxisX, formatToo
     svg.addEventListener('pointerleave', (evt) => {
         if (evt.pointerType !== 'mouse') return;
         hoverLine.style.display = 'none';
-        hoverDot.style.display = 'none';
+        dots.forEach(d => { d.style.display = 'none'; });
         if (tooltip) tooltip.classList.remove('visible');
     });
 
-    container.appendChild(svg);
+    const legend = document.createElement('div');
+    legend.className = 'chart-legend';
+    for (const s of series) {
+        const item = document.createElement('span');
+        item.className = `chart-legend-item${s.cls.includes('alt') ? ' is-alt' : ''}`;
+        item.textContent = s.label;
+        legend.appendChild(item);
+    }
+
+    container.append(legend, svg);
 }
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -241,8 +256,8 @@ document.addEventListener('DOMContentLoaded', () => {
         chartContainer.style.display = isChart ? '' : 'none';
         tableContainer.style.display = isChart ? 'none' : '';
         chartCaption.textContent = view === 'age'
-            ? 'Niveau ELO moyen des pilotes selon leur âge.'
-            : 'Niveau ELO moyen des pilotes selon le nombre de courses disputées.';
+            ? 'Niveau ELO moyen des pilotes selon leur âge, par époque (au moins 5 pilotes par point).'
+            : 'Niveau ELO moyen des pilotes selon le nombre de courses disputées, par époque (au moins 5 pilotes par point).';
     }
 
     function loadRanking() {
@@ -339,8 +354,8 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchTextCached('data/elo/elo_by_age.csv')
             .then((t) => {
                 if (seq !== loadSeq) return;
-                const points = parseMeanEloCurve(t, 'age');
-                renderMeanEloChart(chartEl, chartTooltip, points, {
+                const series = parseMeanEloCurves(t, 'age');
+                renderMeanEloChart(chartEl, chartTooltip, series, {
                     formatAxisX: (v) => `${v} ans`,
                     formatTooltipX: (v) => `${v} ans`,
                 });
@@ -360,8 +375,8 @@ document.addEventListener('DOMContentLoaded', () => {
         fetchTextCached('data/elo/elo_by_races.csv')
             .then((t) => {
                 if (seq !== loadSeq) return;
-                const points = parseMeanEloCurve(t, 'raceCount');
-                renderMeanEloChart(chartEl, chartTooltip, points, {
+                const series = parseMeanEloCurves(t, 'raceCount');
+                renderMeanEloChart(chartEl, chartTooltip, series, {
                     formatAxisX: (v) => `${v} GP`,
                     formatTooltipX: (v) => `${v}${v === 1 ? 'ère' : 'e'} course`,
                 });
