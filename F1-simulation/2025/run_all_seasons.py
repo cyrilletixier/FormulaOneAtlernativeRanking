@@ -6,6 +6,8 @@ Depuis la racine de F1-simulation/2025:
     python run_all_seasons.py --seasons 1982-2026 --racedata --runs 2000
     python run_all_seasons.py --seasons 1996-2026 --fetch --runs 2000
     python run_all_seasons.py --seasons 1996-2026 --fetch --runs 2000 --tune --tune-runs 200
+    python run_all_seasons.py --seasons 1996-2026 --fetch --runs 2000 --prior 0.7
+                                             # shrink du pace pilote vers la saison precedente
 
 Pour chaque saison S:
   - F1SIM_SEASON=S python -m f1sim.fetch_data --season S   (uniquement avec --fetch)
@@ -64,12 +66,17 @@ def main():
                     help="re-tuner les 8 knobs globaux par saison (depuis valeurs neutres) contre le reel de la saison")
     ap.add_argument("--tune-runs", type=int, default=200, help="runs Monte Carlo par evaluation du tuning")
     ap.add_argument("--tune-maxiter", type=int, default=250, help="iterations max du Nelder-Mead par saison")
+    ap.add_argument("--prior", type=float, default=0.0,
+                    help="poids de la saison courante dans le shrinkage du pace pilote vers la saison "
+                         "precedente (0=off, ex 0.7 = 70%% saison courante + 30%% saison precedente). "
+                         "Necesite params/seasons/<y-1>/drivers.json (lance les saisons dans l'ordre).")
     args = ap.parse_args()
     seasons = sorted(rounds_of(args.seasons))
     py = sys.executable
     summary = {}
     for y in seasons:
         env = {**os.environ, "F1SIM_SEASON": str(y)}
+        env["PYTHONPATH"] = str(ROOT / "src") + os.pathsep + env.get("PYTHONPATH", "")
         print(f"\n########## SAISON {y} ##########")
         if args.fetch:
             run([py, "-m", "f1sim.fetch_data", "--season", str(y)], env)
@@ -85,6 +92,24 @@ def main():
             continue
         run([py, "-m", "f1sim.prepare_data"], env)
         run([py, "-m", "f1sim.calibrate"], env)
+        if args.prior > 0:
+            prev = ROOT / "params" / "seasons" / str(y - 1) / "drivers.json"
+            curp = ROOT / "params" / "drivers.json"
+            if prev.exists() and curp.exists():
+                cd = json.loads(curp.read_text(encoding="utf-8"))
+                pv = json.loads(prev.read_text(encoding="utf-8"))
+                w = float(args.prior)
+                n = 0
+                for d, v in cd.items():
+                    if d in pv:
+                        for k in ("pace_race_s", "pace_quali_s"):
+                            if k in pv[d] and k in v:
+                                v[k] = round((1.0 - w) * pv[d][k] + w * v[k], 4)
+                                n += 1
+                curp.write_text(json.dumps(cd, indent=2, ensure_ascii=False), encoding="utf-8")
+                print(f"  prior pilotes: {n} coefs shrinkes vers {y-1} (poids courant={w})")
+            else:
+                print(f"  prior: pas de snapshot {y-1}, pilote non shrink")
         if args.tune:
             gp = ROOT / "params" / "global.json"
             g = json.loads(gp.read_text(encoding="utf-8"))
@@ -105,7 +130,7 @@ def main():
         summary[y] = {"validation": sim["validation"],
                       "n_runs": sim["simulation"]["n_runs"],
                       "seconds": sim["simulation"].get("seconds"),
-                      "tuned": bool(args.tune)}
+                      "tuned": bool(args.tune), "prior": args.prior}
     agg = ROOT / "results" / "all_seasons_sim.json"
     agg.write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
     print("\nsaison   MAE pts   spearman   top10   MAE ctor   runs   secondes")
