@@ -1,0 +1,271 @@
+{
+  "simulation": {
+    "n_runs": 2000,
+    "seed": 42,
+    "backend": "numpy",
+    "seconds": 8.09,
+    "driver_points_mean": {
+      "andrea-montermini": 4.508,
+      "damon-hill": 66.0955,
+      "david-coulthard": 30.1195,
+      "eddie-irvine": 28.7215,
+      "gerhard-berger": 47.6295,
+      "giancarlo-fisichella": 4.4595,
+      "giovanni-lavaggi": 3.4555,
+      "heinz-harald-frentzen": 16.7005,
+      "jacques-villeneuve": 56.6335,
+      "jean-alesi": 43.2775,
+      "johnny-herbert": 12.2635,
+      "jos-verstappen": 17.007,
+      "luca-badoer": 5.7755,
+      "martin-brundle": 20.447,
+      "michael-schumacher": 43.4305,
+      "mika-hakkinen": 26.0665,
+      "mika-salo": 14.6375,
+      "olivier-panis": 16.4825,
+      "pedro-diniz": 11.8475,
+      "pedro-lamy": 10.4165,
+      "ricardo-rosset": 10.046,
+      "rubens-barrichello": 20.2915,
+      "tarso-marques": 1.52,
+      "ukyo-katayama": 11.772
+    },
+    "driver_points_std": {
+      "andrea-montermini": 4.1576358666915505,
+      "damon-hill": 16.62027014672144,
+      "david-coulthard": 11.259006161735591,
+      "eddie-irvine": 10.992312666131728,
+      "gerhard-berger": 14.509246353618785,
+      "giancarlo-fisichella": 4.378168538327414,
+      "giovanni-lavaggi": 3.990115255227598,
+      "heinz-harald-frentzen": 8.398559385394616,
+      "jacques-villeneuve": 15.427902571315391,
+      "jean-alesi": 13.779894547854857,
+      "johnny-herbert": 7.309450577847832,
+      "jos-verstappen": 8.618813781489887,
+      "luca-badoer": 5.050158388605253,
+      "martin-brundle": 9.332266123509337,
+      "michael-schumacher": 13.839839946690136,
+      "mika-hakkinen": 10.26981391019331,
+      "mika-salo": 7.9572667260812615,
+      "olivier-panis": 8.150073235867271,
+      "pedro-diniz": 7.365748010215935,
+      "pedro-lamy": 6.676827671132451,
+      "ricardo-rosset": 6.657843795103638,
+      "rubens-barrichello": 9.18643172020562,
+      "tarso-marques": 2.5790695996812496,
+      "ukyo-katayama": 6.81124188382706
+    },
+    "champion_prob": {
+      "andrea-montermini": 0.0,
+      "damon-hill": 0.531,
+      "david-coulthard": 0.007,
+      "eddie-irvine": 0.004,
+      "gerhard-berger": 0.094,
+      "giancarlo-fisichella": 0.0,
+      "giovanni-lavaggi": 0.0,
+      "heinz-harald-frentzen": 0.0005,
+      "jacques-villeneuve": 0.235,
+      "jean-alesi": 0.063,
+      "johnny-herbert": 0.0,
+      "jos-verstappen": 0.0,
+      "luca-badoer": 0.0,
+      "martin-brundle": 0.0005,
+      "michael-schumacher": 0.0615,
+      "mika-hakkinen": 0.003,
+      "mika-salo": 0.0,
+      "olivier-panis": 0.0,
+      "pedro-diniz": 0.0,
+      "pedro-lamy": 0.0,
+      "ricardo-rosset": 0.0,
+      "rubens-barrichello": 0.0005,
+      "tarso-marques": 0.0,
+      "ukyo-katayama": 0.0
+    },
+    "constructor_points_mean": {
+      "benetton": 90.907,
+      "ferrari": 72.152,
+      "footwork": 27.053,
+      "forti": 10.2835,
+      "jordan": 40.7385,
+      "ligier": 28.33,
+      "mclaren": 56.186,
+      "minardi": 19.8515,
+      "sauber": 28.964,
+      "tyrrell": 26.4095,
+      "williams": 122.729
+    },
+    "sim_standings": [
+      [
+        "damon-hill",
+        66.0955
+      ],
+      [
+        "jacques-villeneuve",
+        56.6335
+      ],
+      [
+        "gerhard-berger",
+        47.6295
+      ],
+      [
+        "michael-schumacher",
+        43.4305
+      ],
+      [
+        "jean-alesi",
+        43.2775
+      ],
+      [
+        "david-coulthard",
+        30.1195
+      ],
+      [
+        "eddie-irvine",
+        28.7215
+      ],
+      [
+        "mika-hakkinen",
+        26.0665
+      ],
+      [
+        "martin-brundle",
+        20.447
+      ],
+      [
+        "rubens-barrichello",
+        20.2915
+      ],
+      [
+        "jos-verstappen",
+        17.007
+      ],
+      [
+        "heinz-harald-frentzen",
+        16.7005
+      ],
+      [
+        "olivier-panis",
+        16.4825
+      ],
+      [
+        "mika-salo",
+        14.6375
+      ],
+      [
+        "johnny-herbert",
+        12.2635
+      ],
+      [
+        "pedro-diniz",
+        11.8475
+      ],
+      [
+        "ukyo-katayama",
+        11.772
+      ],
+      [
+        "pedro-lamy",
+        10.4165
+      ],
+      [
+        "ricardo-rosset",
+        10.046
+      ],
+      [
+        "luca-badoer",
+        5.7755
+      ],
+      [
+        "andrea-montermini",
+        4.508
+      ],
+      [
+        "giancarlo-fisichella",
+        4.4595
+      ],
+      [
+        "giovanni-lavaggi",
+        3.4555
+      ],
+      [
+        "tarso-marques",
+        1.52
+      ]
+    ],
+    "scenario": null
+  },
+  "validation": {
+    "points_mae": 13.04,
+    "spearman": 0.8794,
+    "top3_exact": false,
+    "top10_overlap": "9/10",
+    "ctor_points_mae": 20.22,
+    "real_vs_sim": {
+      "damon-hill": {
+        "reel": 97,
+        "sim": 66.1
+      },
+      "jacques-villeneuve": {
+        "reel": 78,
+        "sim": 56.6
+      },
+      "michael-schumacher": {
+        "reel": 59,
+        "sim": 43.4
+      },
+      "jean-alesi": {
+        "reel": 47,
+        "sim": 43.3
+      },
+      "mika-hakkinen": {
+        "reel": 31,
+        "sim": 26.1
+      },
+      "gerhard-berger": {
+        "reel": 21,
+        "sim": 47.6
+      },
+      "david-coulthard": {
+        "reel": 18,
+        "sim": 30.1
+      },
+      "rubens-barrichello": {
+        "reel": 14,
+        "sim": 20.3
+      },
+      "olivier-panis": {
+        "reel": 13,
+        "sim": 16.5
+      },
+      "eddie-irvine": {
+        "reel": 11,
+        "sim": 28.7
+      },
+      "martin-brundle": {
+        "reel": 8,
+        "sim": 20.4
+      },
+      "heinz-harald-frentzen": {
+        "reel": 7,
+        "sim": 16.7
+      },
+      "mika-salo": {
+        "reel": 5,
+        "sim": 14.6
+      },
+      "johnny-herbert": {
+        "reel": 4,
+        "sim": 12.3
+      },
+      "pedro-diniz": {
+        "reel": 2,
+        "sim": 11.8
+      },
+      "jos-verstappen": {
+        "reel": 1,
+        "sim": 17.0
+      }
+    }
+  }
+}

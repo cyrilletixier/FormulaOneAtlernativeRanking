@@ -1,0 +1,26 @@
+{
+  "ferrari": {
+    "pace_s": 0.2203,
+    "dnf_rate": 0.0833
+  },
+  "honda": {
+    "pace_s": 0.6902,
+    "dnf_rate": 0.3
+  },
+  "mercedes": {
+    "pace_s": -0.3963,
+    "dnf_rate": 0.0333
+  },
+  "renault": {
+    "pace_s": 0.3714,
+    "dnf_rate": 0.3
+  },
+  "tag-heuer": {
+    "pace_s": -1.1859,
+    "dnf_rate": 0.2
+  },
+  "toro-rosso": {
+    "pace_s": 0.6523,
+    "dnf_rate": 0.25
+  }
+}

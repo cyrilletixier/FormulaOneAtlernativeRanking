@@ -38,6 +38,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+# une simulation par saison : simulations/<annee>/ (racine du depot)
+SIM_ROOT = ROOT.parent.parent / "simulations"
 sys.path.insert(0, str(ROOT / "src"))
 from f1sim.prepare_data import rounds_of  # noqa: E402
 
@@ -93,7 +95,7 @@ def main():
         run([py, "-m", "f1sim.prepare_data"], env)
         run([py, "-m", "f1sim.calibrate"], env)
         if args.prior > 0:
-            prev = ROOT / "params" / "seasons" / str(y - 1) / "drivers.json"
+            prev = SIM_ROOT / str(y - 1) / "params" / "drivers.json"
             curp = ROOT / "params" / "drivers.json"
             if prev.exists() and curp.exists():
                 cd = json.loads(curp.read_text(encoding="utf-8"))
@@ -118,11 +120,11 @@ def main():
             gp.write_text(json.dumps(g, indent=2, ensure_ascii=False), encoding="utf-8")
             run([py, "-m", "f1sim.tune", "--runs", str(args.tune_runs),
                  "--maxiter", str(args.tune_maxiter), "--seed", "7"], env)
-        out_dir = ROOT / "results" / "seasons" / str(y)
+        out_dir = SIM_ROOT / str(y)
         out_dir.mkdir(parents=True, exist_ok=True)
         run([py, "-m", "f1sim.season", "--runs", str(args.runs), "--seed", str(args.seed),
              "--out", str(out_dir / "season_sim.json")], env)
-        pdir = ROOT / "params" / "seasons" / str(y)
+        pdir = SIM_ROOT / str(y) / "params"
         pdir.mkdir(parents=True, exist_ok=True)
         for f in (ROOT / "params").glob("*.json"):
             shutil.copy2(f, pdir / f.name)

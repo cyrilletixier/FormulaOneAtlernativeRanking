@@ -1,0 +1,123 @@
+{
+  "bmw-sauber": {
+    "chassis_pace_s": 2.4443,
+    "engine_pace_s": -0.1098,
+    "quali_pace_s": 1.8932,
+    "dev_per_round_s": -0.01774,
+    "dev2_per_round2_s": 0.027613,
+    "quali_dev_per_round_s": 0.0091,
+    "dnf_rate_mechanical": 0.1667,
+    "pit_crew_factor": 0.998,
+    "strategy_skill": -0.224
+  },
+  "ferrari": {
+    "chassis_pace_s": 1.5428,
+    "engine_pace_s": -0.5137,
+    "quali_pace_s": 1.2769,
+    "dev_per_round_s": -0.0227,
+    "dev2_per_round2_s": 0.026363,
+    "quali_dev_per_round_s": -0.04403,
+    "dnf_rate_mechanical": 0.1111,
+    "pit_crew_factor": 0.985,
+    "strategy_skill": -1.362
+  },
+  "honda": {
+    "chassis_pace_s": 0.3435,
+    "engine_pace_s": 1.2264,
+    "quali_pace_s": 1.7823,
+    "dev_per_round_s": -0.04941,
+    "dev2_per_round2_s": 0.031521,
+    "quali_dev_per_round_s": -0.0055,
+    "dnf_rate_mechanical": 0.0278,
+    "pit_crew_factor": 0.996,
+    "strategy_skill": -0.444
+  },
+  "mclaren": {
+    "chassis_pace_s": 2.4443,
+    "engine_pace_s": -1.5149,
+    "quali_pace_s": 1.5409,
+    "dev_per_round_s": 0.02218,
+    "dev2_per_round2_s": 0.038994,
+    "quali_dev_per_round_s": 0.02569,
+    "dnf_rate_mechanical": 0.2778,
+    "pit_crew_factor": 1.022,
+    "strategy_skill": 0.0
+  },
+  "midland": {
+    "chassis_pace_s": 3.5143,
+    "engine_pace_s": 0.5586,
+    "quali_pace_s": 4.0579,
+    "dev_per_round_s": -0.02909,
+    "dev2_per_round2_s": 0.037546,
+    "quali_dev_per_round_s": -0.07271,
+    "dnf_rate_mechanical": 0.3056,
+    "pit_crew_factor": 1.055,
+    "strategy_skill": 0.545
+  },
+  "red-bull": {
+    "chassis_pace_s": 3.3458,
+    "engine_pace_s": -0.5137,
+    "quali_pace_s": 2.4448,
+    "dev_per_round_s": -0.00597,
+    "dev2_per_round2_s": 0.027024,
+    "quali_dev_per_round_s": 0.04995,
+    "dnf_rate_mechanical": 0.1111,
+    "pit_crew_factor": 0.973,
+    "strategy_skill": 0.074
+  },
+  "renault": {
+    "chassis_pace_s": 2.4443,
+    "engine_pace_s": -1.6312,
+    "quali_pace_s": 1.3197,
+    "dev_per_round_s": -0.01407,
+    "dev2_per_round2_s": 0.030043,
+    "quali_dev_per_round_s": 0.02121,
+    "dnf_rate_mechanical": 0.0556,
+    "pit_crew_factor": 0.964,
+    "strategy_skill": -1.282
+  },
+  "super-aguri": {
+    "chassis_pace_s": 4.5451,
+    "engine_pace_s": 1.2264,
+    "quali_pace_s": 6.3419,
+    "dev_per_round_s": -0.11297,
+    "dev2_per_round2_s": 0.018996,
+    "quali_dev_per_round_s": -0.2045,
+    "dnf_rate_mechanical": 0.25,
+    "pit_crew_factor": 1.028,
+    "strategy_skill": 2.076
+  },
+  "toro-rosso": {
+    "chassis_pace_s": 2.6666,
+    "engine_pace_s": 0.3566,
+    "quali_pace_s": 3.1687,
+    "dev_per_round_s": 0.03224,
+    "dev2_per_round2_s": 0.029882,
+    "quali_dev_per_round_s": -0.02651,
+    "dnf_rate_mechanical": 0.1944,
+    "pit_crew_factor": 1.028,
+    "strategy_skill": -0.593
+  },
+  "toyota": {
+    "chassis_pace_s": 1.3743,
+    "engine_pace_s": 0.5586,
+    "quali_pace_s": 2.0527,
+    "dev_per_round_s": 0.00675,
+    "dev2_per_round2_s": 0.03982,
+    "quali_dev_per_round_s": 0.01359,
+    "dnf_rate_mechanical": 0.2778,
+    "pit_crew_factor": 0.964,
+    "strategy_skill": 0.074
+  },
+  "williams": {
+    "chassis_pace_s": 2.222,
+    "engine_pace_s": 0.3566,
+    "quali_pace_s": 2.2174,
+    "dev_per_round_s": 0.05237,
+    "dev2_per_round2_s": 0.018227,
+    "quali_dev_per_round_s": 0.03161,
+    "dnf_rate_mechanical": 0.3611,
+    "pit_crew_factor": 1.004,
+    "strategy_skill": 1.135
+  }
+}

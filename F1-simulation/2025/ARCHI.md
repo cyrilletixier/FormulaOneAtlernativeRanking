@@ -16,7 +16,7 @@ f1db (data/f1db, sous-module)          Jolpica / RaceData (data/raw/jolpica)
                             │
                   season.py (Monte Carlo, simulate.py) -> results/seasons/S/season_sim.json
                             │
-          snapshot params/seasons/S/  +  agrégat results/all_seasons_sim.json
+          simulations/S/ (season_sim.json + params/)  +  agrégat results/all_seasons_sim.json
 ```
 
 ## Fichiers clés
@@ -24,7 +24,7 @@ f1db (data/f1db, sous-module)          Jolpica / RaceData (data/raw/jolpica)
 | Chemin | Rôle |
 |---|---|
 | `run_all.py` | Pipeline complet pour une saison (défaut 2025) : prepare, calibrate, season, report, tests |
-| `run_all_seasons.py` | Boucle sur une liste/plage de saisons (`--seasons 1985,2024-2026`), écrit les snapshots et fusionne `results/all_seasons_sim.json` |
+| `run_all_seasons.py` | Boucle sur une liste/plage de saisons (`--seasons 1985,2024-2026`), écrit `simulations/<S>/` et fusionne `results/all_seasons_sim.json` |
 | `src/f1sim/fetch_data.py` | Télécharge les temps au tour Jolpica (réseau) |
 | `src/f1sim/import_racedata.py` | Alternative hors-réseau : export RaceData (1982-2026) |
 | `src/f1sim/prepare_data.py` | f1db + Jolpica -> CSV plats |
@@ -33,8 +33,8 @@ f1db (data/f1db, sous-module)          Jolpica / RaceData (data/raw/jolpica)
 | `src/f1sim/whatif.py` | Scénarios (swap pilotes, deltas) |
 | `src/f1sim/multiseason.py` | Backtest 1950-2026 sur résultats f1db seuls |
 | `params/` | Paramètres de la **dernière saison traitée** à la racine ; référence versionnée = saison 2025 |
-| `params/seasons/S/` | Snapshot des paramètres de la saison S (créé par `run_all_seasons.py`) |
-| `results/seasons/S/season_sim.json` | Sortie de simulation de la saison S |
+| `../../simulations/S/params/` | Snapshot des paramètres de la saison S (créé par `run_all_seasons.py`) |
+| `../../simulations/S/season_sim.json` | Sortie de simulation de la saison S |
 | `results/all_seasons_sim.json` | Validation agrégée (MAE points, Spearman, top 10, MAE constructeurs) par saison |
 
 ## Contraintes

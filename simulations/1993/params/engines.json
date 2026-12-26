@@ -1,0 +1,34 @@
+{
+  "ferrari": {
+    "pace_s": 1.1566,
+    "dnf_rate": 0.4
+  },
+  "ford": {
+    "pace_s": -0.4653,
+    "dnf_rate": 0.25
+  },
+  "hart": {
+    "pace_s": 0.2467,
+    "dnf_rate": 0.375
+  },
+  "lamborghini": {
+    "pace_s": 0.7745,
+    "dnf_rate": 0.625
+  },
+  "mugen-honda": {
+    "pace_s": 0.3993,
+    "dnf_rate": 0.3125
+  },
+  "renault": {
+    "pace_s": -1.7764,
+    "dnf_rate": 0.125
+  },
+  "sauber": {
+    "pace_s": -0.0067,
+    "dnf_rate": 0.6875
+  },
+  "yamaha": {
+    "pace_s": 1.6868,
+    "dnf_rate": 0.75
+  }
+}

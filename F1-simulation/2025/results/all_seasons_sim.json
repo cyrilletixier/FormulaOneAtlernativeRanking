@@ -1,11 +1,4492 @@
 {
+  "1982": {
+    "validation": {
+      "points_mae": 7.42,
+      "spearman": 0.7753,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 15.27,
+      "real_vs_sim": {
+        "keke-rosberg": {
+          "reel": 44,
+          "sim": 24.8
+        },
+        "didier-pironi": {
+          "reel": 39,
+          "sim": 24.9
+        },
+        "john-watson": {
+          "reel": 39,
+          "sim": 21.1
+        },
+        "alain-prost": {
+          "reel": 34,
+          "sim": 38.1
+        },
+        "niki-lauda": {
+          "reel": 30,
+          "sim": 19.0
+        },
+        "rene-arnoux": {
+          "reel": 28,
+          "sim": 36.9
+        },
+        "patrick-tambay": {
+          "reel": 25,
+          "sim": 21.7
+        },
+        "michele-alboreto": {
+          "reel": 25,
+          "sim": 20.6
+        },
+        "elio-de-angelis": {
+          "reel": 23,
+          "sim": 12.7
+        },
+        "riccardo-patrese": {
+          "reel": 21,
+          "sim": 25.6
+        },
+        "nelson-piquet": {
+          "reel": 20,
+          "sim": 24.5
+        },
+        "eddie-cheever": {
+          "reel": 15,
+          "sim": 11.3
+        },
+        "derek-daly": {
+          "reel": 8,
+          "sim": 15.8
+        },
+        "nigel-mansell": {
+          "reel": 7,
+          "sim": 8.9
+        },
+        "carlos-reutemann": {
+          "reel": 6,
+          "sim": 3.7
+        },
+        "gilles-villeneuve": {
+          "reel": 6,
+          "sim": 10.6
+        },
+        "andrea-de-cesaris": {
+          "reel": 5,
+          "sim": 17.7
+        },
+        "jacques-laffite": {
+          "reel": 5,
+          "sim": 9.7
+        },
+        "mario-andretti": {
+          "reel": 4,
+          "sim": 4.0
+        },
+        "jean-pierre-jarier": {
+          "reel": 3,
+          "sim": 11.7
+        },
+        "marc-surer": {
+          "reel": 3,
+          "sim": 7.2
+        },
+        "manfred-winkelhock": {
+          "reel": 2,
+          "sim": 9.9
+        },
+        "eliseo-salazar": {
+          "reel": 2,
+          "sim": 9.5
+        },
+        "bruno-giacomelli": {
+          "reel": 2,
+          "sim": 12.7
+        },
+        "mauro-baldi": {
+          "reel": 2,
+          "sim": 8.9
+        },
+        "chico-serra": {
+          "reel": 1,
+          "sim": 8.1
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 10.19,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1983": {
+    "validation": {
+      "points_mae": 7.39,
+      "spearman": 0.9127,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 14.18,
+      "real_vs_sim": {
+        "nelson-piquet": {
+          "reel": 59,
+          "sim": 44.5
+        },
+        "alain-prost": {
+          "reel": 57,
+          "sim": 34.9
+        },
+        "rene-arnoux": {
+          "reel": 49,
+          "sim": 35.5
+        },
+        "patrick-tambay": {
+          "reel": 40,
+          "sim": 38.3
+        },
+        "keke-rosberg": {
+          "reel": 27,
+          "sim": 21.8
+        },
+        "john-watson": {
+          "reel": 22,
+          "sim": 20.7
+        },
+        "eddie-cheever": {
+          "reel": 22,
+          "sim": 32.3
+        },
+        "andrea-de-cesaris": {
+          "reel": 15,
+          "sim": 22.3
+        },
+        "riccardo-patrese": {
+          "reel": 13,
+          "sim": 26.6
+        },
+        "niki-lauda": {
+          "reel": 12,
+          "sim": 12.6
+        },
+        "jacques-laffite": {
+          "reel": 11,
+          "sim": 14.1
+        },
+        "michele-alboreto": {
+          "reel": 10,
+          "sim": 10.7
+        },
+        "nigel-mansell": {
+          "reel": 10,
+          "sim": 10.5
+        },
+        "derek-warwick": {
+          "reel": 9,
+          "sim": 15.8
+        },
+        "marc-surer": {
+          "reel": 4,
+          "sim": 11.2
+        },
+        "mauro-baldi": {
+          "reel": 3,
+          "sim": 9.3
+        },
+        "danny-sullivan": {
+          "reel": 2,
+          "sim": 8.7
+        },
+        "elio-de-angelis": {
+          "reel": 2,
+          "sim": 13.0
+        },
+        "johnny-cecotto": {
+          "reel": 1,
+          "sim": 8.9
+        },
+        "bruno-giacomelli": {
+          "reel": 1,
+          "sim": 8.7
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 8.3,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1984": {
+    "validation": {
+      "points_mae": 8.1,
+      "spearman": 0.8968,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 15.71,
+      "real_vs_sim": {
+        "niki-lauda": {
+          "reel": 72.0,
+          "sim": 46.8
+        },
+        "alain-prost": {
+          "reel": 71.5,
+          "sim": 57.9
+        },
+        "elio-de-angelis": {
+          "reel": 34.0,
+          "sim": 25.8
+        },
+        "michele-alboreto": {
+          "reel": 30.5,
+          "sim": 24.0
+        },
+        "nelson-piquet": {
+          "reel": 29.0,
+          "sim": 32.0
+        },
+        "rene-arnoux": {
+          "reel": 27.0,
+          "sim": 19.7
+        },
+        "derek-warwick": {
+          "reel": 23.0,
+          "sim": 30.1
+        },
+        "keke-rosberg": {
+          "reel": 20.5,
+          "sim": 20.4
+        },
+        "ayrton-senna": {
+          "reel": 13.0,
+          "sim": 19.2
+        },
+        "nigel-mansell": {
+          "reel": 13.0,
+          "sim": 23.6
+        },
+        "patrick-tambay": {
+          "reel": 11.0,
+          "sim": 26.3
+        },
+        "teo-fabi": {
+          "reel": 9.0,
+          "sim": 16.2
+        },
+        "riccardo-patrese": {
+          "reel": 8.0,
+          "sim": 10.5
+        },
+        "jacques-laffite": {
+          "reel": 5.0,
+          "sim": 12.1
+        },
+        "thierry-boutsen": {
+          "reel": 5.0,
+          "sim": 11.3
+        },
+        "eddie-cheever": {
+          "reel": 3.0,
+          "sim": 12.4
+        },
+        "stefan-johansson": {
+          "reel": 3.0,
+          "sim": 4.1
+        },
+        "andrea-de-cesaris": {
+          "reel": 3.0,
+          "sim": 11.2
+        },
+        "piercarlo-ghinzani": {
+          "reel": 2.0,
+          "sim": 9.8
+        },
+        "marc-surer": {
+          "reel": 1.0,
+          "sim": 10.0
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 8.21,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1985": {
+    "validation": {
+      "points_mae": 6.03,
+      "spearman": 0.9528,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 11.97,
+      "real_vs_sim": {
+        "alain-prost": {
+          "reel": 73,
+          "sim": 53.9
+        },
+        "michele-alboreto": {
+          "reel": 53,
+          "sim": 34.6
+        },
+        "keke-rosberg": {
+          "reel": 40,
+          "sim": 42.2
+        },
+        "ayrton-senna": {
+          "reel": 38,
+          "sim": 45.5
+        },
+        "elio-de-angelis": {
+          "reel": 33,
+          "sim": 36.3
+        },
+        "nigel-mansell": {
+          "reel": 31,
+          "sim": 28.9
+        },
+        "stefan-johansson": {
+          "reel": 26,
+          "sim": 20.6
+        },
+        "nelson-piquet": {
+          "reel": 21,
+          "sim": 22.0
+        },
+        "jacques-laffite": {
+          "reel": 16,
+          "sim": 14.6
+        },
+        "niki-lauda": {
+          "reel": 14,
+          "sim": 28.8
+        },
+        "thierry-boutsen": {
+          "reel": 11,
+          "sim": 14.7
+        },
+        "patrick-tambay": {
+          "reel": 11,
+          "sim": 15.4
+        },
+        "marc-surer": {
+          "reel": 5,
+          "sim": 14.5
+        },
+        "derek-warwick": {
+          "reel": 5,
+          "sim": 14.0
+        },
+        "philippe-streiff": {
+          "reel": 4,
+          "sim": 4.2
+        },
+        "stefan-bellof": {
+          "reel": 4,
+          "sim": 7.4
+        },
+        "rene-arnoux": {
+          "reel": 3,
+          "sim": 1.7
+        },
+        "andrea-de-cesaris": {
+          "reel": 3,
+          "sim": 6.0
+        },
+        "ivan-capelli": {
+          "reel": 3,
+          "sim": 1.3
+        },
+        "gerhard-berger": {
+          "reel": 3,
+          "sim": 12.0
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 8.17,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1986": {
+    "validation": {
+      "points_mae": 10.64,
+      "spearman": 0.9013,
+      "top3_exact": false,
+      "top10_overlap": "10/10",
+      "ctor_points_mae": 17.67,
+      "real_vs_sim": {
+        "alain-prost": {
+          "reel": 72,
+          "sim": 52.7
+        },
+        "nigel-mansell": {
+          "reel": 70,
+          "sim": 44.3
+        },
+        "nelson-piquet": {
+          "reel": 69,
+          "sim": 47.2
+        },
+        "ayrton-senna": {
+          "reel": 55,
+          "sim": 40.1
+        },
+        "stefan-johansson": {
+          "reel": 23,
+          "sim": 20.3
+        },
+        "keke-rosberg": {
+          "reel": 22,
+          "sim": 35.9
+        },
+        "gerhard-berger": {
+          "reel": 17,
+          "sim": 21.4
+        },
+        "jacques-laffite": {
+          "reel": 14,
+          "sim": 14.3
+        },
+        "michele-alboreto": {
+          "reel": 14,
+          "sim": 25.0
+        },
+        "rene-arnoux": {
+          "reel": 14,
+          "sim": 23.8
+        },
+        "martin-brundle": {
+          "reel": 8,
+          "sim": 13.5
+        },
+        "alan-jones": {
+          "reel": 4,
+          "sim": 10.7
+        },
+        "johnny-dumfries": {
+          "reel": 3,
+          "sim": 13.5
+        },
+        "philippe-streiff": {
+          "reel": 3,
+          "sim": 11.6
+        },
+        "teo-fabi": {
+          "reel": 2,
+          "sim": 14.0
+        },
+        "patrick-tambay": {
+          "reel": 2,
+          "sim": 11.5
+        },
+        "riccardo-patrese": {
+          "reel": 2,
+          "sim": 14.2
+        },
+        "christian-danner": {
+          "reel": 1,
+          "sim": 9.4
+        },
+        "philippe-alliot": {
+          "reel": 1,
+          "sim": 6.1
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 8.75,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1987": {
+    "validation": {
+      "points_mae": 9.42,
+      "spearman": 0.9281,
+      "top3_exact": false,
+      "top10_overlap": "10/10",
+      "ctor_points_mae": 15.54,
+      "real_vs_sim": {
+        "nelson-piquet": {
+          "reel": 73,
+          "sim": 45.7
+        },
+        "nigel-mansell": {
+          "reel": 61,
+          "sim": 44.1
+        },
+        "ayrton-senna": {
+          "reel": 57,
+          "sim": 38.1
+        },
+        "alain-prost": {
+          "reel": 46,
+          "sim": 45.4
+        },
+        "gerhard-berger": {
+          "reel": 36,
+          "sim": 26.3
+        },
+        "stefan-johansson": {
+          "reel": 30,
+          "sim": 28.6
+        },
+        "michele-alboreto": {
+          "reel": 17,
+          "sim": 25.4
+        },
+        "thierry-boutsen": {
+          "reel": 16,
+          "sim": 28.2
+        },
+        "teo-fabi": {
+          "reel": 12,
+          "sim": 21.9
+        },
+        "eddie-cheever": {
+          "reel": 8,
+          "sim": 15.9
+        },
+        "jonathan-palmer": {
+          "reel": 7,
+          "sim": 12.5
+        },
+        "satoru-nakajima": {
+          "reel": 7,
+          "sim": 13.7
+        },
+        "riccardo-patrese": {
+          "reel": 6,
+          "sim": 11.1
+        },
+        "andrea-de-cesaris": {
+          "reel": 4,
+          "sim": 14.0
+        },
+        "philippe-streiff": {
+          "reel": 4,
+          "sim": 11.9
+        },
+        "derek-warwick": {
+          "reel": 3,
+          "sim": 14.7
+        },
+        "philippe-alliot": {
+          "reel": 3,
+          "sim": 10.8
+        },
+        "martin-brundle": {
+          "reel": 2,
+          "sim": 11.5
+        },
+        "rene-arnoux": {
+          "reel": 1,
+          "sim": 10.3
+        },
+        "ivan-capelli": {
+          "reel": 1,
+          "sim": 11.6
+        },
+        "roberto-moreno": {
+          "reel": 1,
+          "sim": 1.3
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 9.87,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1988": {
+    "validation": {
+      "points_mae": 9.11,
+      "spearman": 0.8329,
+      "top3_exact": true,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 18.18,
+      "real_vs_sim": {
+        "ayrton-senna": {
+          "reel": 90,
+          "sim": 67.9
+        },
+        "alain-prost": {
+          "reel": 87,
+          "sim": 67.4
+        },
+        "gerhard-berger": {
+          "reel": 41,
+          "sim": 47.3
+        },
+        "thierry-boutsen": {
+          "reel": 27,
+          "sim": 33.5
+        },
+        "michele-alboreto": {
+          "reel": 24,
+          "sim": 28.7
+        },
+        "nelson-piquet": {
+          "reel": 22,
+          "sim": 26.4
+        },
+        "ivan-capelli": {
+          "reel": 17,
+          "sim": 11.5
+        },
+        "derek-warwick": {
+          "reel": 17,
+          "sim": 17.7
+        },
+        "nigel-mansell": {
+          "reel": 12,
+          "sim": 21.5
+        },
+        "alessandro-nannini": {
+          "reel": 12,
+          "sim": 34.6
+        },
+        "riccardo-patrese": {
+          "reel": 8,
+          "sim": 17.7
+        },
+        "eddie-cheever": {
+          "reel": 6,
+          "sim": 12.1
+        },
+        "mauricio-gugelmin": {
+          "reel": 5,
+          "sim": 12.9
+        },
+        "jonathan-palmer": {
+          "reel": 5,
+          "sim": 7.6
+        },
+        "andrea-de-cesaris": {
+          "reel": 3,
+          "sim": 14.4
+        },
+        "satoru-nakajima": {
+          "reel": 1,
+          "sim": 12.2
+        },
+        "pierluigi-martini": {
+          "reel": 1,
+          "sim": 5.3
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 10.64,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1989": {
+    "validation": {
+      "points_mae": 7.21,
+      "spearman": 0.6832,
+      "top3_exact": false,
+      "top10_overlap": "8/10",
+      "ctor_points_mae": 19.71,
+      "real_vs_sim": {
+        "alain-prost": {
+          "reel": 76,
+          "sim": 32.7
+        },
+        "ayrton-senna": {
+          "reel": 60,
+          "sim": 33.9
+        },
+        "riccardo-patrese": {
+          "reel": 40,
+          "sim": 19.6
+        },
+        "nigel-mansell": {
+          "reel": 38,
+          "sim": 23.9
+        },
+        "thierry-boutsen": {
+          "reel": 37,
+          "sim": 18.5
+        },
+        "alessandro-nannini": {
+          "reel": 32,
+          "sim": 18.5
+        },
+        "gerhard-berger": {
+          "reel": 21,
+          "sim": 18.2
+        },
+        "nelson-piquet": {
+          "reel": 12,
+          "sim": 9.5
+        },
+        "jean-alesi": {
+          "reel": 8,
+          "sim": 5.9
+        },
+        "derek-warwick": {
+          "reel": 7,
+          "sim": 9.9
+        },
+        "michele-alboreto": {
+          "reel": 6,
+          "sim": 4.6
+        },
+        "eddie-cheever": {
+          "reel": 6,
+          "sim": 7.9
+        },
+        "stefan-johansson": {
+          "reel": 6,
+          "sim": 13.2
+        },
+        "johnny-herbert": {
+          "reel": 5,
+          "sim": 2.8
+        },
+        "pierluigi-martini": {
+          "reel": 5,
+          "sim": 4.8
+        },
+        "mauricio-gugelmin": {
+          "reel": 4,
+          "sim": 6.2
+        },
+        "stefano-modena": {
+          "reel": 4,
+          "sim": 4.3
+        },
+        "andrea-de-cesaris": {
+          "reel": 4,
+          "sim": 7.4
+        },
+        "alex-caffi": {
+          "reel": 4,
+          "sim": 5.5
+        },
+        "martin-brundle": {
+          "reel": 4,
+          "sim": 10.2
+        },
+        "christian-danner": {
+          "reel": 3,
+          "sim": 3.6
+        },
+        "satoru-nakajima": {
+          "reel": 3,
+          "sim": 8.3
+        },
+        "rene-arnoux": {
+          "reel": 2,
+          "sim": 4.5
+        },
+        "emanuele-pirro": {
+          "reel": 2,
+          "sim": 5.8
+        },
+        "jonathan-palmer": {
+          "reel": 2,
+          "sim": 6.6
+        },
+        "gabriele-tarquini": {
+          "reel": 1,
+          "sim": 4.6
+        },
+        "olivier-grouillard": {
+          "reel": 1,
+          "sim": 6.3
+        },
+        "luis-perez-sala": {
+          "reel": 1,
+          "sim": 4.3
+        },
+        "philippe-alliot": {
+          "reel": 1,
+          "sim": 8.2
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 15.93,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1990": {
+    "validation": {
+      "points_mae": 9.99,
+      "spearman": 0.9166,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 19.94,
+      "real_vs_sim": {
+        "ayrton-senna": {
+          "reel": 78,
+          "sim": 40.6
+        },
+        "alain-prost": {
+          "reel": 71,
+          "sim": 36.1
+        },
+        "nelson-piquet": {
+          "reel": 43,
+          "sim": 23.7
+        },
+        "gerhard-berger": {
+          "reel": 43,
+          "sim": 33.2
+        },
+        "nigel-mansell": {
+          "reel": 37,
+          "sim": 24.5
+        },
+        "thierry-boutsen": {
+          "reel": 34,
+          "sim": 23.9
+        },
+        "riccardo-patrese": {
+          "reel": 23,
+          "sim": 23.6
+        },
+        "alessandro-nannini": {
+          "reel": 21,
+          "sim": 18.1
+        },
+        "jean-alesi": {
+          "reel": 13,
+          "sim": 14.7
+        },
+        "ivan-capelli": {
+          "reel": 6,
+          "sim": 9.9
+        },
+        "roberto-moreno": {
+          "reel": 6,
+          "sim": 15.2
+        },
+        "aguri-suzuki": {
+          "reel": 6,
+          "sim": 7.8
+        },
+        "eric-bernard": {
+          "reel": 5,
+          "sim": 9.2
+        },
+        "derek-warwick": {
+          "reel": 3,
+          "sim": 9.5
+        },
+        "satoru-nakajima": {
+          "reel": 3,
+          "sim": 8.5
+        },
+        "stefano-modena": {
+          "reel": 2,
+          "sim": 7.1
+        },
+        "alex-caffi": {
+          "reel": 2,
+          "sim": 7.4
+        },
+        "mauricio-gugelmin": {
+          "reel": 1,
+          "sim": 9.9
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 12.87,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1991": {
+    "validation": {
+      "points_mae": 8.74,
+      "spearman": 0.7817,
+      "top3_exact": false,
+      "top10_overlap": "8/10",
+      "ctor_points_mae": 18.82,
+      "real_vs_sim": {
+        "ayrton-senna": {
+          "reel": 96.0,
+          "sim": 58.2
+        },
+        "nigel-mansell": {
+          "reel": 72.0,
+          "sim": 40.5
+        },
+        "riccardo-patrese": {
+          "reel": 53.0,
+          "sim": 47.3
+        },
+        "gerhard-berger": {
+          "reel": 43.0,
+          "sim": 19.8
+        },
+        "alain-prost": {
+          "reel": 34.0,
+          "sim": 18.2
+        },
+        "nelson-piquet": {
+          "reel": 26.5,
+          "sim": 15.6
+        },
+        "jean-alesi": {
+          "reel": 21.0,
+          "sim": 21.3
+        },
+        "stefano-modena": {
+          "reel": 10.0,
+          "sim": 10.3
+        },
+        "andrea-de-cesaris": {
+          "reel": 9.0,
+          "sim": 16.2
+        },
+        "roberto-moreno": {
+          "reel": 8.0,
+          "sim": 10.3
+        },
+        "pierluigi-martini": {
+          "reel": 6.0,
+          "sim": 7.1
+        },
+        "jj-lehto": {
+          "reel": 4.0,
+          "sim": 6.4
+        },
+        "bertrand-gachot": {
+          "reel": 4.0,
+          "sim": 11.7
+        },
+        "michael-schumacher": {
+          "reel": 4.0,
+          "sim": 6.0
+        },
+        "satoru-nakajima": {
+          "reel": 2.0,
+          "sim": 11.6
+        },
+        "mika-hakkinen": {
+          "reel": 2.0,
+          "sim": 6.1
+        },
+        "martin-brundle": {
+          "reel": 2.0,
+          "sim": 8.4
+        },
+        "aguri-suzuki": {
+          "reel": 1.0,
+          "sim": 4.9
+        },
+        "julian-bailey": {
+          "reel": 1.0,
+          "sim": 1.8
+        },
+        "emanuele-pirro": {
+          "reel": 1.0,
+          "sim": 11.7
+        },
+        "eric-bernard": {
+          "reel": 1.0,
+          "sim": 5.6
+        },
+        "ivan-capelli": {
+          "reel": 1.0,
+          "sim": 8.1
+        },
+        "mark-blundell": {
+          "reel": 1.0,
+          "sim": 6.1
+        },
+        "gianni-morbidelli": {
+          "reel": 0.5,
+          "sim": 9.6
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 11.96,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1992": {
+    "validation": {
+      "points_mae": 11.75,
+      "spearman": 0.8631,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 22.84,
+      "real_vs_sim": {
+        "nigel-mansell": {
+          "reel": 108,
+          "sim": 45.4
+        },
+        "riccardo-patrese": {
+          "reel": 56,
+          "sim": 34.9
+        },
+        "michael-schumacher": {
+          "reel": 53,
+          "sim": 39.0
+        },
+        "ayrton-senna": {
+          "reel": 50,
+          "sim": 42.6
+        },
+        "gerhard-berger": {
+          "reel": 49,
+          "sim": 34.1
+        },
+        "martin-brundle": {
+          "reel": 38,
+          "sim": 24.9
+        },
+        "jean-alesi": {
+          "reel": 18,
+          "sim": 16.9
+        },
+        "mika-hakkinen": {
+          "reel": 11,
+          "sim": 15.2
+        },
+        "andrea-de-cesaris": {
+          "reel": 8,
+          "sim": 14.5
+        },
+        "michele-alboreto": {
+          "reel": 6,
+          "sim": 11.0
+        },
+        "erik-comas": {
+          "reel": 4,
+          "sim": 11.3
+        },
+        "karl-wendlinger": {
+          "reel": 3,
+          "sim": 6.3
+        },
+        "ivan-capelli": {
+          "reel": 3,
+          "sim": 9.5
+        },
+        "thierry-boutsen": {
+          "reel": 2,
+          "sim": 10.1
+        },
+        "pierluigi-martini": {
+          "reel": 2,
+          "sim": 8.3
+        },
+        "johnny-herbert": {
+          "reel": 2,
+          "sim": 20.0
+        },
+        "bertrand-gachot": {
+          "reel": 1,
+          "sim": 10.1
+        },
+        "christian-fittipaldi": {
+          "reel": 1,
+          "sim": 7.8
+        },
+        "stefano-modena": {
+          "reel": 1,
+          "sim": 9.0
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 9.78,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1993": {
+    "validation": {
+      "points_mae": 8.91,
+      "spearman": 0.9391,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 17.8,
+      "real_vs_sim": {
+        "alain-prost": {
+          "reel": 99,
+          "sim": 64.8
+        },
+        "ayrton-senna": {
+          "reel": 73,
+          "sim": 47.0
+        },
+        "damon-hill": {
+          "reel": 69,
+          "sim": 51.2
+        },
+        "michael-schumacher": {
+          "reel": 52,
+          "sim": 51.3
+        },
+        "riccardo-patrese": {
+          "reel": 20,
+          "sim": 20.5
+        },
+        "jean-alesi": {
+          "reel": 16,
+          "sim": 22.7
+        },
+        "martin-brundle": {
+          "reel": 13,
+          "sim": 22.0
+        },
+        "gerhard-berger": {
+          "reel": 12,
+          "sim": 17.8
+        },
+        "johnny-herbert": {
+          "reel": 11,
+          "sim": 14.6
+        },
+        "mark-blundell": {
+          "reel": 10,
+          "sim": 16.9
+        },
+        "michael-andretti": {
+          "reel": 7,
+          "sim": 17.1
+        },
+        "karl-wendlinger": {
+          "reel": 7,
+          "sim": 14.2
+        },
+        "jj-lehto": {
+          "reel": 5,
+          "sim": 13.4
+        },
+        "christian-fittipaldi": {
+          "reel": 5,
+          "sim": 9.8
+        },
+        "mika-hakkinen": {
+          "reel": 4,
+          "sim": 10.2
+        },
+        "derek-warwick": {
+          "reel": 4,
+          "sim": 10.9
+        },
+        "philippe-alliot": {
+          "reel": 2,
+          "sim": 10.0
+        },
+        "rubens-barrichello": {
+          "reel": 2,
+          "sim": 14.1
+        },
+        "fabrizio-barbazza": {
+          "reel": 2,
+          "sim": 4.8
+        },
+        "alex-zanardi": {
+          "reel": 1,
+          "sim": 6.8
+        },
+        "erik-comas": {
+          "reel": 1,
+          "sim": 10.1
+        },
+        "eddie-irvine": {
+          "reel": 1,
+          "sim": 4.3
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 8.53,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1994": {
+    "validation": {
+      "points_mae": 9.71,
+      "spearman": 0.724,
+      "top3_exact": false,
+      "top10_overlap": "7/10",
+      "ctor_points_mae": 19.72,
+      "real_vs_sim": {
+        "michael-schumacher": {
+          "reel": 92,
+          "sim": 36.8
+        },
+        "damon-hill": {
+          "reel": 91,
+          "sim": 39.6
+        },
+        "gerhard-berger": {
+          "reel": 41,
+          "sim": 24.0
+        },
+        "mika-hakkinen": {
+          "reel": 26,
+          "sim": 24.7
+        },
+        "jean-alesi": {
+          "reel": 24,
+          "sim": 22.7
+        },
+        "rubens-barrichello": {
+          "reel": 19,
+          "sim": 20.5
+        },
+        "martin-brundle": {
+          "reel": 16,
+          "sim": 20.7
+        },
+        "david-coulthard": {
+          "reel": 14,
+          "sim": 14.8
+        },
+        "nigel-mansell": {
+          "reel": 13,
+          "sim": 6.2
+        },
+        "jos-verstappen": {
+          "reel": 10,
+          "sim": 12.6
+        },
+        "olivier-panis": {
+          "reel": 9,
+          "sim": 11.7
+        },
+        "mark-blundell": {
+          "reel": 8,
+          "sim": 13.1
+        },
+        "heinz-harald-frentzen": {
+          "reel": 7,
+          "sim": 18.3
+        },
+        "nicola-larini": {
+          "reel": 6,
+          "sim": 3.1
+        },
+        "christian-fittipaldi": {
+          "reel": 6,
+          "sim": 12.1
+        },
+        "eddie-irvine": {
+          "reel": 6,
+          "sim": 14.2
+        },
+        "ukyo-katayama": {
+          "reel": 5,
+          "sim": 16.4
+        },
+        "eric-bernard": {
+          "reel": 4,
+          "sim": 9.0
+        },
+        "karl-wendlinger": {
+          "reel": 4,
+          "sim": 3.9
+        },
+        "andrea-de-cesaris": {
+          "reel": 4,
+          "sim": 6.6
+        },
+        "pierluigi-martini": {
+          "reel": 4,
+          "sim": 10.3
+        },
+        "gianni-morbidelli": {
+          "reel": 3,
+          "sim": 16.5
+        },
+        "erik-comas": {
+          "reel": 2,
+          "sim": 10.1
+        },
+        "michele-alboreto": {
+          "reel": 1,
+          "sim": 9.8
+        },
+        "jj-lehto": {
+          "reel": 1,
+          "sim": 9.0
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 9.86,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1995": {
+    "validation": {
+      "points_mae": 9.88,
+      "spearman": 0.9504,
+      "top3_exact": false,
+      "top10_overlap": "8/10",
+      "ctor_points_mae": 20.5,
+      "real_vs_sim": {
+        "michael-schumacher": {
+          "reel": 102,
+          "sim": 58.0
+        },
+        "damon-hill": {
+          "reel": 69,
+          "sim": 47.0
+        },
+        "david-coulthard": {
+          "reel": 49,
+          "sim": 55.9
+        },
+        "johnny-herbert": {
+          "reel": 45,
+          "sim": 26.2
+        },
+        "jean-alesi": {
+          "reel": 42,
+          "sim": 40.3
+        },
+        "gerhard-berger": {
+          "reel": 31,
+          "sim": 31.7
+        },
+        "mika-hakkinen": {
+          "reel": 17,
+          "sim": 29.7
+        },
+        "olivier-panis": {
+          "reel": 16,
+          "sim": 18.3
+        },
+        "heinz-harald-frentzen": {
+          "reel": 15,
+          "sim": 21.9
+        },
+        "mark-blundell": {
+          "reel": 13,
+          "sim": 15.7
+        },
+        "rubens-barrichello": {
+          "reel": 11,
+          "sim": 21.0
+        },
+        "eddie-irvine": {
+          "reel": 10,
+          "sim": 25.1
+        },
+        "martin-brundle": {
+          "reel": 7,
+          "sim": 13.8
+        },
+        "gianni-morbidelli": {
+          "reel": 5,
+          "sim": 8.0
+        },
+        "mika-salo": {
+          "reel": 5,
+          "sim": 13.6
+        },
+        "jean-christophe-boullion": {
+          "reel": 3,
+          "sim": 8.7
+        },
+        "aguri-suzuki": {
+          "reel": 1,
+          "sim": 5.7
+        },
+        "pedro-lamy": {
+          "reel": 1,
+          "sim": 6.3
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 9.25,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1996": {
+    "validation": {
+      "points_mae": 13.04,
+      "spearman": 0.8794,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 20.22,
+      "real_vs_sim": {
+        "damon-hill": {
+          "reel": 97,
+          "sim": 66.1
+        },
+        "jacques-villeneuve": {
+          "reel": 78,
+          "sim": 56.6
+        },
+        "michael-schumacher": {
+          "reel": 59,
+          "sim": 43.4
+        },
+        "jean-alesi": {
+          "reel": 47,
+          "sim": 43.3
+        },
+        "mika-hakkinen": {
+          "reel": 31,
+          "sim": 26.1
+        },
+        "gerhard-berger": {
+          "reel": 21,
+          "sim": 47.6
+        },
+        "david-coulthard": {
+          "reel": 18,
+          "sim": 30.1
+        },
+        "rubens-barrichello": {
+          "reel": 14,
+          "sim": 20.3
+        },
+        "olivier-panis": {
+          "reel": 13,
+          "sim": 16.5
+        },
+        "eddie-irvine": {
+          "reel": 11,
+          "sim": 28.7
+        },
+        "martin-brundle": {
+          "reel": 8,
+          "sim": 20.4
+        },
+        "heinz-harald-frentzen": {
+          "reel": 7,
+          "sim": 16.7
+        },
+        "mika-salo": {
+          "reel": 5,
+          "sim": 14.6
+        },
+        "johnny-herbert": {
+          "reel": 4,
+          "sim": 12.3
+        },
+        "pedro-diniz": {
+          "reel": 2,
+          "sim": 11.8
+        },
+        "jos-verstappen": {
+          "reel": 1,
+          "sim": 17.0
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 8.09,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1997": {
+    "validation": {
+      "points_mae": 10.18,
+      "spearman": 0.8862,
+      "top3_exact": false,
+      "top10_overlap": "8/10",
+      "ctor_points_mae": 19.14,
+      "real_vs_sim": {
+        "jacques-villeneuve": {
+          "reel": 81,
+          "sim": 43.6
+        },
+        "michael-schumacher": {
+          "reel": 78,
+          "sim": 59.4
+        },
+        "heinz-harald-frentzen": {
+          "reel": 42,
+          "sim": 50.4
+        },
+        "david-coulthard": {
+          "reel": 36,
+          "sim": 37.5
+        },
+        "jean-alesi": {
+          "reel": 36,
+          "sim": 28.9
+        },
+        "gerhard-berger": {
+          "reel": 27,
+          "sim": 19.5
+        },
+        "mika-hakkinen": {
+          "reel": 27,
+          "sim": 41.9
+        },
+        "eddie-irvine": {
+          "reel": 24,
+          "sim": 33.6
+        },
+        "giancarlo-fisichella": {
+          "reel": 20,
+          "sim": 27.8
+        },
+        "olivier-panis": {
+          "reel": 16,
+          "sim": 15.3
+        },
+        "johnny-herbert": {
+          "reel": 15,
+          "sim": 21.9
+        },
+        "ralf-schumacher": {
+          "reel": 13,
+          "sim": 25.6
+        },
+        "damon-hill": {
+          "reel": 7,
+          "sim": 13.2
+        },
+        "rubens-barrichello": {
+          "reel": 6,
+          "sim": 15.8
+        },
+        "alexander-wurz": {
+          "reel": 4,
+          "sim": 5.4
+        },
+        "jarno-trulli": {
+          "reel": 3,
+          "sim": 19.8
+        },
+        "mika-salo": {
+          "reel": 2,
+          "sim": 11.4
+        },
+        "pedro-diniz": {
+          "reel": 2,
+          "sim": 11.4
+        },
+        "shinji-nakano": {
+          "reel": 2,
+          "sim": 14.4
+        },
+        "nicola-larini": {
+          "reel": 1,
+          "sim": 6.1
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 8.94,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1998": {
+    "validation": {
+      "points_mae": 11.52,
+      "spearman": 0.9201,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 20.8,
+      "real_vs_sim": {
+        "mika-hakkinen": {
+          "reel": 100,
+          "sim": 61.8
+        },
+        "michael-schumacher": {
+          "reel": 86,
+          "sim": 70.1
+        },
+        "david-coulthard": {
+          "reel": 56,
+          "sim": 68.5
+        },
+        "eddie-irvine": {
+          "reel": 47,
+          "sim": 44.0
+        },
+        "jacques-villeneuve": {
+          "reel": 21,
+          "sim": 29.4
+        },
+        "damon-hill": {
+          "reel": 20,
+          "sim": 25.4
+        },
+        "heinz-harald-frentzen": {
+          "reel": 17,
+          "sim": 30.3
+        },
+        "alexander-wurz": {
+          "reel": 17,
+          "sim": 29.1
+        },
+        "giancarlo-fisichella": {
+          "reel": 16,
+          "sim": 33.8
+        },
+        "ralf-schumacher": {
+          "reel": 14,
+          "sim": 18.5
+        },
+        "jean-alesi": {
+          "reel": 9,
+          "sim": 24.7
+        },
+        "rubens-barrichello": {
+          "reel": 4,
+          "sim": 11.8
+        },
+        "mika-salo": {
+          "reel": 3,
+          "sim": 10.1
+        },
+        "pedro-diniz": {
+          "reel": 3,
+          "sim": 9.1
+        },
+        "johnny-herbert": {
+          "reel": 1,
+          "sim": 17.2
+        },
+        "jan-magnussen": {
+          "reel": 1,
+          "sim": 4.7
+        },
+        "jarno-trulli": {
+          "reel": 1,
+          "sim": 9.2
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 7.0,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "1999": {
+    "validation": {
+      "points_mae": 14.59,
+      "spearman": 0.7301,
+      "top3_exact": false,
+      "top10_overlap": "7/10",
+      "ctor_points_mae": 22.66,
+      "real_vs_sim": {
+        "mika-hakkinen": {
+          "reel": 76,
+          "sim": 50.2
+        },
+        "eddie-irvine": {
+          "reel": 74,
+          "sim": 39.8
+        },
+        "heinz-harald-frentzen": {
+          "reel": 54,
+          "sim": 34.9
+        },
+        "david-coulthard": {
+          "reel": 48,
+          "sim": 52.4
+        },
+        "michael-schumacher": {
+          "reel": 44,
+          "sim": 25.3
+        },
+        "ralf-schumacher": {
+          "reel": 35,
+          "sim": 20.3
+        },
+        "rubens-barrichello": {
+          "reel": 21,
+          "sim": 25.3
+        },
+        "johnny-herbert": {
+          "reel": 15,
+          "sim": 16.8
+        },
+        "giancarlo-fisichella": {
+          "reel": 13,
+          "sim": 21.0
+        },
+        "mika-salo": {
+          "reel": 10,
+          "sim": 10.8
+        },
+        "jarno-trulli": {
+          "reel": 7,
+          "sim": 19.9
+        },
+        "damon-hill": {
+          "reel": 7,
+          "sim": 24.8
+        },
+        "alexander-wurz": {
+          "reel": 3,
+          "sim": 19.2
+        },
+        "pedro-diniz": {
+          "reel": 3,
+          "sim": 20.9
+        },
+        "olivier-panis": {
+          "reel": 2,
+          "sim": 18.4
+        },
+        "jean-alesi": {
+          "reel": 2,
+          "sim": 32.8
+        },
+        "pedro-de-la-rosa": {
+          "reel": 1,
+          "sim": 10.2
+        },
+        "marc-gene": {
+          "reel": 1,
+          "sim": 10.7
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.89,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2000": {
+    "validation": {
+      "points_mae": 23.33,
+      "spearman": 0.1203,
+      "top3_exact": false,
+      "top10_overlap": "6/10",
+      "ctor_points_mae": 46.83,
+      "real_vs_sim": {
+        "michael-schumacher": {
+          "reel": 108,
+          "sim": 56.9
+        },
+        "mika-hakkinen": {
+          "reel": 89,
+          "sim": 13.8
+        },
+        "david-coulthard": {
+          "reel": 73,
+          "sim": 30.8
+        },
+        "rubens-barrichello": {
+          "reel": 62,
+          "sim": 28.2
+        },
+        "ralf-schumacher": {
+          "reel": 24,
+          "sim": 19.2
+        },
+        "giancarlo-fisichella": {
+          "reel": 18,
+          "sim": 20.6
+        },
+        "jacques-villeneuve": {
+          "reel": 17,
+          "sim": 16.0
+        },
+        "jenson-button": {
+          "reel": 12,
+          "sim": 23.4
+        },
+        "heinz-harald-frentzen": {
+          "reel": 11,
+          "sim": 29.1
+        },
+        "jarno-trulli": {
+          "reel": 6,
+          "sim": 40.3
+        },
+        "mika-salo": {
+          "reel": 6,
+          "sim": 10.5
+        },
+        "jos-verstappen": {
+          "reel": 5,
+          "sim": 9.6
+        },
+        "eddie-irvine": {
+          "reel": 4,
+          "sim": 16.0
+        },
+        "ricardo-zonta": {
+          "reel": 3,
+          "sim": 13.2
+        },
+        "alexander-wurz": {
+          "reel": 2,
+          "sim": 12.2
+        },
+        "pedro-de-la-rosa": {
+          "reel": 2,
+          "sim": 8.3
+        },
+        "johnny-herbert": {
+          "reel": 0,
+          "sim": 9.1
+        },
+        "pedro-diniz": {
+          "reel": 0,
+          "sim": 33.7
+        },
+        "marc-gene": {
+          "reel": 0,
+          "sim": 64.4
+        },
+        "nick-heidfeld": {
+          "reel": 0,
+          "sim": 40.9
+        },
+        "gaston-mazzacane": {
+          "reel": 0,
+          "sim": 46.7
+        },
+        "jean-alesi": {
+          "reel": 0,
+          "sim": 18.2
+        },
+        "luciano-burti": {
+          "reel": 0,
+          "sim": 1.5
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 7.11,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2001": {
+    "validation": {
+      "points_mae": 11.83,
+      "spearman": 0.9095,
+      "top3_exact": false,
+      "top10_overlap": "6/10",
+      "ctor_points_mae": 25.73,
+      "real_vs_sim": {
+        "michael-schumacher": {
+          "reel": 123,
+          "sim": 57.7
+        },
+        "david-coulthard": {
+          "reel": 65,
+          "sim": 42.6
+        },
+        "rubens-barrichello": {
+          "reel": 56,
+          "sim": 56.3
+        },
+        "ralf-schumacher": {
+          "reel": 49,
+          "sim": 45.1
+        },
+        "mika-hakkinen": {
+          "reel": 37,
+          "sim": 45.1
+        },
+        "juan-pablo-montoya": {
+          "reel": 31,
+          "sim": 50.3
+        },
+        "jacques-villeneuve": {
+          "reel": 12,
+          "sim": 18.0
+        },
+        "nick-heidfeld": {
+          "reel": 12,
+          "sim": 17.6
+        },
+        "jarno-trulli": {
+          "reel": 12,
+          "sim": 16.2
+        },
+        "kimi-raikkonen": {
+          "reel": 9,
+          "sim": 16.4
+        },
+        "giancarlo-fisichella": {
+          "reel": 8,
+          "sim": 18.1
+        },
+        "eddie-irvine": {
+          "reel": 6,
+          "sim": 28.2
+        },
+        "heinz-harald-frentzen": {
+          "reel": 6,
+          "sim": 18.1
+        },
+        "olivier-panis": {
+          "reel": 5,
+          "sim": 27.9
+        },
+        "jean-alesi": {
+          "reel": 5,
+          "sim": 16.5
+        },
+        "pedro-de-la-rosa": {
+          "reel": 3,
+          "sim": 16.3
+        },
+        "jenson-button": {
+          "reel": 2,
+          "sim": 13.9
+        },
+        "jos-verstappen": {
+          "reel": 1,
+          "sim": 14.2
+        },
+        "ricardo-zonta": {
+          "reel": 0,
+          "sim": 1.3
+        },
+        "luciano-burti": {
+          "reel": 0,
+          "sim": 10.3
+        },
+        "enrique-bernoldi": {
+          "reel": 0,
+          "sim": 10.3
+        },
+        "tarso-marques": {
+          "reel": 0,
+          "sim": 7.7
+        },
+        "fernando-alonso": {
+          "reel": 0,
+          "sim": 11.9
+        },
+        "tomas-enge": {
+          "reel": 0,
+          "sim": 2.5
+        },
+        "gaston-mazzacane": {
+          "reel": 0,
+          "sim": 2.6
+        },
+        "alex-yoong": {
+          "reel": 0,
+          "sim": 1.3
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 7.01,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2002": {
+    "validation": {
+      "points_mae": 16.94,
+      "spearman": 0.7625,
+      "top3_exact": false,
+      "top10_overlap": "7/10",
+      "ctor_points_mae": 31.14,
+      "real_vs_sim": {
+        "michael-schumacher": {
+          "reel": 144,
+          "sim": 53.8
+        },
+        "rubens-barrichello": {
+          "reel": 77,
+          "sim": 56.6
+        },
+        "juan-pablo-montoya": {
+          "reel": 50,
+          "sim": 49.1
+        },
+        "ralf-schumacher": {
+          "reel": 42,
+          "sim": 44.8
+        },
+        "david-coulthard": {
+          "reel": 41,
+          "sim": 26.3
+        },
+        "kimi-raikkonen": {
+          "reel": 24,
+          "sim": 65.3
+        },
+        "jenson-button": {
+          "reel": 14,
+          "sim": 16.4
+        },
+        "jarno-trulli": {
+          "reel": 9,
+          "sim": 19.4
+        },
+        "eddie-irvine": {
+          "reel": 8,
+          "sim": 22.6
+        },
+        "nick-heidfeld": {
+          "reel": 7,
+          "sim": 17.3
+        },
+        "giancarlo-fisichella": {
+          "reel": 7,
+          "sim": 22.9
+        },
+        "jacques-villeneuve": {
+          "reel": 4,
+          "sim": 15.3
+        },
+        "felipe-massa": {
+          "reel": 4,
+          "sim": 12.6
+        },
+        "olivier-panis": {
+          "reel": 3,
+          "sim": 12.2
+        },
+        "takuma-sato": {
+          "reel": 2,
+          "sim": 13.6
+        },
+        "mark-webber": {
+          "reel": 2,
+          "sim": 16.5
+        },
+        "mika-salo": {
+          "reel": 2,
+          "sim": 13.3
+        },
+        "heinz-harald-frentzen": {
+          "reel": 2,
+          "sim": 26.1
+        },
+        "allan-mcnish": {
+          "reel": 0,
+          "sim": 11.7
+        },
+        "alex-yoong": {
+          "reel": 0,
+          "sim": 12.4
+        },
+        "pedro-de-la-rosa": {
+          "reel": 0,
+          "sim": 13.1
+        },
+        "enrique-bernoldi": {
+          "reel": 0,
+          "sim": 21.1
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.64,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2003": {
+    "validation": {
+      "points_mae": 9.25,
+      "spearman": 0.9402,
+      "top3_exact": true,
+      "top10_overlap": "10/10",
+      "ctor_points_mae": 21.68,
+      "real_vs_sim": {
+        "michael-schumacher": {
+          "reel": 93,
+          "sim": 58.0
+        },
+        "kimi-raikkonen": {
+          "reel": 91,
+          "sim": 57.7
+        },
+        "juan-pablo-montoya": {
+          "reel": 82,
+          "sim": 57.2
+        },
+        "rubens-barrichello": {
+          "reel": 65,
+          "sim": 50.1
+        },
+        "ralf-schumacher": {
+          "reel": 58,
+          "sim": 45.2
+        },
+        "fernando-alonso": {
+          "reel": 55,
+          "sim": 42.9
+        },
+        "david-coulthard": {
+          "reel": 51,
+          "sim": 46.5
+        },
+        "jarno-trulli": {
+          "reel": 33,
+          "sim": 26.1
+        },
+        "jenson-button": {
+          "reel": 17,
+          "sim": 18.4
+        },
+        "mark-webber": {
+          "reel": 17,
+          "sim": 19.1
+        },
+        "heinz-harald-frentzen": {
+          "reel": 13,
+          "sim": 13.2
+        },
+        "giancarlo-fisichella": {
+          "reel": 12,
+          "sim": 11.1
+        },
+        "cristiano-da-matta": {
+          "reel": 10,
+          "sim": 14.0
+        },
+        "nick-heidfeld": {
+          "reel": 6,
+          "sim": 13.6
+        },
+        "olivier-panis": {
+          "reel": 6,
+          "sim": 13.9
+        },
+        "jacques-villeneuve": {
+          "reel": 6,
+          "sim": 18.4
+        },
+        "marc-gene": {
+          "reel": 4,
+          "sim": 3.3
+        },
+        "takuma-sato": {
+          "reel": 3,
+          "sim": 1.4
+        },
+        "ralph-firman": {
+          "reel": 1,
+          "sim": 10.6
+        },
+        "justin-wilson": {
+          "reel": 1,
+          "sim": 9.8
+        },
+        "antonio-pizzonia": {
+          "reel": 0,
+          "sim": 6.5
+        },
+        "jos-verstappen": {
+          "reel": 0,
+          "sim": 10.3
+        },
+        "nicolas-kiesa": {
+          "reel": 0,
+          "sim": 2.7
+        },
+        "zsolt-baumgartner": {
+          "reel": 0,
+          "sim": 1.1
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.51,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2004": {
+    "validation": {
+      "points_mae": 9.65,
+      "spearman": 0.9675,
+      "top3_exact": true,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 21.49,
+      "real_vs_sim": {
+        "michael-schumacher": {
+          "reel": 148,
+          "sim": 87.1
+        },
+        "rubens-barrichello": {
+          "reel": 114,
+          "sim": 70.4
+        },
+        "jenson-button": {
+          "reel": 85,
+          "sim": 61.2
+        },
+        "fernando-alonso": {
+          "reel": 59,
+          "sim": 60.0
+        },
+        "juan-pablo-montoya": {
+          "reel": 58,
+          "sim": 45.4
+        },
+        "jarno-trulli": {
+          "reel": 46,
+          "sim": 32.0
+        },
+        "kimi-raikkonen": {
+          "reel": 45,
+          "sim": 51.5
+        },
+        "takuma-sato": {
+          "reel": 34,
+          "sim": 37.7
+        },
+        "ralf-schumacher": {
+          "reel": 24,
+          "sim": 24.4
+        },
+        "david-coulthard": {
+          "reel": 24,
+          "sim": 24.1
+        },
+        "giancarlo-fisichella": {
+          "reel": 22,
+          "sim": 24.5
+        },
+        "felipe-massa": {
+          "reel": 12,
+          "sim": 17.1
+        },
+        "mark-webber": {
+          "reel": 7,
+          "sim": 17.2
+        },
+        "olivier-panis": {
+          "reel": 6,
+          "sim": 10.7
+        },
+        "antonio-pizzonia": {
+          "reel": 6,
+          "sim": 9.7
+        },
+        "christian-klien": {
+          "reel": 3,
+          "sim": 9.1
+        },
+        "cristiano-da-matta": {
+          "reel": 3,
+          "sim": 7.4
+        },
+        "nick-heidfeld": {
+          "reel": 3,
+          "sim": 10.3
+        },
+        "timo-glock": {
+          "reel": 2,
+          "sim": 2.1
+        },
+        "zsolt-baumgartner": {
+          "reel": 1,
+          "sim": 7.6
+        },
+        "jacques-villeneuve": {
+          "reel": 0,
+          "sim": 2.8
+        },
+        "ricardo-zonta": {
+          "reel": 0,
+          "sim": 4.4
+        },
+        "marc-gene": {
+          "reel": 0,
+          "sim": 2.5
+        },
+        "giorgio-pantano": {
+          "reel": 0,
+          "sim": 7.1
+        },
+        "gianmaria-bruni": {
+          "reel": 0,
+          "sim": 7.0
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.58,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2005": {
+    "validation": {
+      "points_mae": 10.97,
+      "spearman": 0.8774,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 21.09,
+      "real_vs_sim": {
+        "fernando-alonso": {
+          "reel": 133,
+          "sim": 107.7
+        },
+        "kimi-raikkonen": {
+          "reel": 112,
+          "sim": 73.1
+        },
+        "michael-schumacher": {
+          "reel": 62,
+          "sim": 31.1
+        },
+        "juan-pablo-montoya": {
+          "reel": 60,
+          "sim": 49.2
+        },
+        "giancarlo-fisichella": {
+          "reel": 58,
+          "sim": 95.5
+        },
+        "ralf-schumacher": {
+          "reel": 45,
+          "sim": 44.1
+        },
+        "jarno-trulli": {
+          "reel": 43,
+          "sim": 28.0
+        },
+        "rubens-barrichello": {
+          "reel": 38,
+          "sim": 17.5
+        },
+        "jenson-button": {
+          "reel": 37,
+          "sim": 33.4
+        },
+        "mark-webber": {
+          "reel": 36,
+          "sim": 21.9
+        },
+        "nick-heidfeld": {
+          "reel": 28,
+          "sim": 17.6
+        },
+        "david-coulthard": {
+          "reel": 24,
+          "sim": 21.9
+        },
+        "felipe-massa": {
+          "reel": 11,
+          "sim": 21.1
+        },
+        "jacques-villeneuve": {
+          "reel": 9,
+          "sim": 11.3
+        },
+        "christian-klien": {
+          "reel": 9,
+          "sim": 15.4
+        },
+        "tiago-monteiro": {
+          "reel": 7,
+          "sim": 11.5
+        },
+        "alexander-wurz": {
+          "reel": 6,
+          "sim": 1.3
+        },
+        "narain-karthikeyan": {
+          "reel": 5,
+          "sim": 10.6
+        },
+        "christijan-albers": {
+          "reel": 4,
+          "sim": 7.9
+        },
+        "pedro-de-la-rosa": {
+          "reel": 4,
+          "sim": 2.2
+        },
+        "patrick-friesacher": {
+          "reel": 3,
+          "sim": 5.1
+        },
+        "antonio-pizzonia": {
+          "reel": 2,
+          "sim": 2.7
+        },
+        "takuma-sato": {
+          "reel": 1,
+          "sim": 18.2
+        },
+        "vitantonio-liuzzi": {
+          "reel": 1,
+          "sim": 2.0
+        },
+        "robert-doornbos": {
+          "reel": 0,
+          "sim": 4.2
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.4,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2006": {
+    "validation": {
+      "points_mae": 8.02,
+      "spearman": 0.9056,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 17.05,
+      "real_vs_sim": {
+        "fernando-alonso": {
+          "reel": 134,
+          "sim": 123.9
+        },
+        "michael-schumacher": {
+          "reel": 121,
+          "sim": 63.1
+        },
+        "felipe-massa": {
+          "reel": 80,
+          "sim": 82.7
+        },
+        "giancarlo-fisichella": {
+          "reel": 72,
+          "sim": 65.0
+        },
+        "kimi-raikkonen": {
+          "reel": 65,
+          "sim": 47.3
+        },
+        "jenson-button": {
+          "reel": 56,
+          "sim": 63.8
+        },
+        "rubens-barrichello": {
+          "reel": 30,
+          "sim": 13.4
+        },
+        "juan-pablo-montoya": {
+          "reel": 26,
+          "sim": 17.1
+        },
+        "nick-heidfeld": {
+          "reel": 23,
+          "sim": 12.8
+        },
+        "ralf-schumacher": {
+          "reel": 20,
+          "sim": 18.6
+        },
+        "pedro-de-la-rosa": {
+          "reel": 19,
+          "sim": 16.6
+        },
+        "jarno-trulli": {
+          "reel": 15,
+          "sim": 10.1
+        },
+        "david-coulthard": {
+          "reel": 14,
+          "sim": 10.0
+        },
+        "mark-webber": {
+          "reel": 7,
+          "sim": 11.7
+        },
+        "jacques-villeneuve": {
+          "reel": 7,
+          "sim": 6.7
+        },
+        "robert-kubica": {
+          "reel": 6,
+          "sim": 4.5
+        },
+        "nico-rosberg": {
+          "reel": 4,
+          "sim": 11.4
+        },
+        "christian-klien": {
+          "reel": 2,
+          "sim": 5.6
+        },
+        "vitantonio-liuzzi": {
+          "reel": 1,
+          "sim": 9.7
+        },
+        "scott-speed": {
+          "reel": 0,
+          "sim": 9.7
+        },
+        "tiago-monteiro": {
+          "reel": 0,
+          "sim": 7.8
+        },
+        "christijan-albers": {
+          "reel": 0,
+          "sim": 6.1
+        },
+        "takuma-sato": {
+          "reel": 0,
+          "sim": 7.0
+        },
+        "robert-doornbos": {
+          "reel": 0,
+          "sim": 1.4
+        },
+        "yuji-ide": {
+          "reel": 0,
+          "sim": 1.6
+        },
+        "sakon-yamamoto": {
+          "reel": 0,
+          "sim": 2.8
+        },
+        "franck-montagny": {
+          "reel": 0,
+          "sim": 2.1
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.76,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2007": {
+    "validation": {
+      "points_mae": 7.63,
+      "spearman": 0.8902,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 26.49,
+      "real_vs_sim": {
+        "kimi-raikkonen": {
+          "reel": 110,
+          "sim": 109.6
+        },
+        "lewis-hamilton": {
+          "reel": 109,
+          "sim": 68.2
+        },
+        "fernando-alonso": {
+          "reel": 109,
+          "sim": 98.4
+        },
+        "felipe-massa": {
+          "reel": 94,
+          "sim": 69.2
+        },
+        "nick-heidfeld": {
+          "reel": 61,
+          "sim": 53.7
+        },
+        "robert-kubica": {
+          "reel": 39,
+          "sim": 29.2
+        },
+        "heikki-kovalainen": {
+          "reel": 30,
+          "sim": 12.7
+        },
+        "giancarlo-fisichella": {
+          "reel": 21,
+          "sim": 18.7
+        },
+        "nico-rosberg": {
+          "reel": 20,
+          "sim": 26.1
+        },
+        "david-coulthard": {
+          "reel": 14,
+          "sim": 10.1
+        },
+        "alexander-wurz": {
+          "reel": 13,
+          "sim": 8.6
+        },
+        "mark-webber": {
+          "reel": 10,
+          "sim": 13.1
+        },
+        "jarno-trulli": {
+          "reel": 8,
+          "sim": 11.1
+        },
+        "sebastian-vettel": {
+          "reel": 6,
+          "sim": 4.1
+        },
+        "jenson-button": {
+          "reel": 6,
+          "sim": 10.2
+        },
+        "ralf-schumacher": {
+          "reel": 5,
+          "sim": 9.5
+        },
+        "takuma-sato": {
+          "reel": 4,
+          "sim": 9.5
+        },
+        "vitantonio-liuzzi": {
+          "reel": 3,
+          "sim": 8.6
+        },
+        "adrian-sutil": {
+          "reel": 1,
+          "sim": 5.0
+        },
+        "rubens-barrichello": {
+          "reel": 0,
+          "sim": 10.8
+        },
+        "scott-speed": {
+          "reel": 0,
+          "sim": 5.3
+        },
+        "kazuki-nakajima": {
+          "reel": 0,
+          "sim": 0.6
+        },
+        "anthony-davidson": {
+          "reel": 0,
+          "sim": 7.1
+        },
+        "sakon-yamamoto": {
+          "reel": 0,
+          "sim": 3.4
+        },
+        "christijan-albers": {
+          "reel": 0,
+          "sim": 3.8
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.41,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2008": {
+    "validation": {
+      "points_mae": 9.65,
+      "spearman": 0.9578,
+      "top3_exact": false,
+      "top10_overlap": "8/10",
+      "ctor_points_mae": 15.18,
+      "real_vs_sim": {
+        "lewis-hamilton": {
+          "reel": 98,
+          "sim": 61.2
+        },
+        "felipe-massa": {
+          "reel": 97,
+          "sim": 96.4
+        },
+        "kimi-raikkonen": {
+          "reel": 75,
+          "sim": 96.3
+        },
+        "robert-kubica": {
+          "reel": 75,
+          "sim": 61.7
+        },
+        "fernando-alonso": {
+          "reel": 61,
+          "sim": 67.6
+        },
+        "nick-heidfeld": {
+          "reel": 60,
+          "sim": 25.1
+        },
+        "heikki-kovalainen": {
+          "reel": 53,
+          "sim": 60.4
+        },
+        "sebastian-vettel": {
+          "reel": 35,
+          "sim": 17.7
+        },
+        "jarno-trulli": {
+          "reel": 31,
+          "sim": 17.1
+        },
+        "timo-glock": {
+          "reel": 25,
+          "sim": 14.5
+        },
+        "mark-webber": {
+          "reel": 21,
+          "sim": 17.5
+        },
+        "nelson-piquet-jr": {
+          "reel": 19,
+          "sim": 17.3
+        },
+        "nico-rosberg": {
+          "reel": 17,
+          "sim": 14.8
+        },
+        "rubens-barrichello": {
+          "reel": 11,
+          "sim": 10.6
+        },
+        "kazuki-nakajima": {
+          "reel": 9,
+          "sim": 12.7
+        },
+        "david-coulthard": {
+          "reel": 8,
+          "sim": 9.9
+        },
+        "sebastien-bourdais": {
+          "reel": 4,
+          "sim": 12.4
+        },
+        "jenson-button": {
+          "reel": 3,
+          "sim": 12.1
+        },
+        "giancarlo-fisichella": {
+          "reel": 0,
+          "sim": 8.9
+        },
+        "adrian-sutil": {
+          "reel": 0,
+          "sim": 5.7
+        },
+        "takuma-sato": {
+          "reel": 0,
+          "sim": 2.6
+        },
+        "anthony-davidson": {
+          "reel": 0,
+          "sim": 1.5
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.16,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2009": {
+    "validation": {
+      "points_mae": 6.05,
+      "spearman": 0.9311,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 6.85,
+      "real_vs_sim": {
+        "jenson-button": {
+          "reel": 95.0,
+          "sim": 99.7
+        },
+        "sebastian-vettel": {
+          "reel": 84.0,
+          "sim": 67.2
+        },
+        "rubens-barrichello": {
+          "reel": 77.0,
+          "sim": 66.5
+        },
+        "mark-webber": {
+          "reel": 69.5,
+          "sim": 84.7
+        },
+        "lewis-hamilton": {
+          "reel": 49.0,
+          "sim": 48.3
+        },
+        "kimi-raikkonen": {
+          "reel": 48.0,
+          "sim": 34.6
+        },
+        "nico-rosberg": {
+          "reel": 34.5,
+          "sim": 27.6
+        },
+        "jarno-trulli": {
+          "reel": 32.5,
+          "sim": 20.7
+        },
+        "fernando-alonso": {
+          "reel": 26.0,
+          "sim": 21.2
+        },
+        "timo-glock": {
+          "reel": 24.0,
+          "sim": 20.1
+        },
+        "felipe-massa": {
+          "reel": 22.0,
+          "sim": 24.7
+        },
+        "heikki-kovalainen": {
+          "reel": 22.0,
+          "sim": 8.3
+        },
+        "nick-heidfeld": {
+          "reel": 19.0,
+          "sim": 16.3
+        },
+        "robert-kubica": {
+          "reel": 17.0,
+          "sim": 14.8
+        },
+        "giancarlo-fisichella": {
+          "reel": 8.0,
+          "sim": 15.8
+        },
+        "sebastien-buemi": {
+          "reel": 6.0,
+          "sim": 8.2
+        },
+        "adrian-sutil": {
+          "reel": 5.0,
+          "sim": 8.5
+        },
+        "kamui-kobayashi": {
+          "reel": 3.0,
+          "sim": 1.4
+        },
+        "sebastien-bourdais": {
+          "reel": 2.0,
+          "sim": 4.1
+        },
+        "kazuki-nakajima": {
+          "reel": 0.0,
+          "sim": 9.9
+        },
+        "nelson-piquet-jr": {
+          "reel": 0.0,
+          "sim": 4.7
+        },
+        "vitantonio-liuzzi": {
+          "reel": 0.0,
+          "sim": 2.4
+        },
+        "romain-grosjean": {
+          "reel": 0.0,
+          "sim": 2.9
+        },
+        "jaime-alguersuari": {
+          "reel": 0.0,
+          "sim": 3.1
+        },
+        "luca-badoer": {
+          "reel": 0.0,
+          "sim": 0.8
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 5.51,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2010": {
+    "validation": {
+      "points_mae": 19.1,
+      "spearman": 0.9478,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 41.08,
+      "real_vs_sim": {
+        "sebastian-vettel": {
+          "reel": 256,
+          "sim": 234.2
+        },
+        "fernando-alonso": {
+          "reel": 252,
+          "sim": 219.2
+        },
+        "mark-webber": {
+          "reel": 242,
+          "sim": 209.9
+        },
+        "lewis-hamilton": {
+          "reel": 240,
+          "sim": 217.2
+        },
+        "jenson-button": {
+          "reel": 214,
+          "sim": 145.2
+        },
+        "felipe-massa": {
+          "reel": 144,
+          "sim": 100.8
+        },
+        "nico-rosberg": {
+          "reel": 142,
+          "sim": 85.9
+        },
+        "robert-kubica": {
+          "reel": 136,
+          "sim": 98.9
+        },
+        "michael-schumacher": {
+          "reel": 72,
+          "sim": 64.9
+        },
+        "rubens-barrichello": {
+          "reel": 47,
+          "sim": 41.4
+        },
+        "adrian-sutil": {
+          "reel": 47,
+          "sim": 43.5
+        },
+        "kamui-kobayashi": {
+          "reel": 32,
+          "sim": 33.8
+        },
+        "vitaly-petrov": {
+          "reel": 27,
+          "sim": 29.2
+        },
+        "nico-hulkenberg": {
+          "reel": 22,
+          "sim": 29.3
+        },
+        "vitantonio-liuzzi": {
+          "reel": 21,
+          "sim": 30.7
+        },
+        "sebastien-buemi": {
+          "reel": 8,
+          "sim": 29.0
+        },
+        "pedro-de-la-rosa": {
+          "reel": 6,
+          "sim": 19.9
+        },
+        "nick-heidfeld": {
+          "reel": 6,
+          "sim": 7.5
+        },
+        "jaime-alguersuari": {
+          "reel": 5,
+          "sim": 31.4
+        },
+        "heikki-kovalainen": {
+          "reel": 0,
+          "sim": 18.3
+        },
+        "jarno-trulli": {
+          "reel": 0,
+          "sim": 17.6
+        },
+        "karun-chandhok": {
+          "reel": 0,
+          "sim": 8.6
+        },
+        "bruno-senna": {
+          "reel": 0,
+          "sim": 11.1
+        },
+        "lucas-di-grassi": {
+          "reel": 0,
+          "sim": 18.2
+        },
+        "timo-glock": {
+          "reel": 0,
+          "sim": 19.3
+        },
+        "sakon-yamamoto": {
+          "reel": 0,
+          "sim": 5.5
+        },
+        "christian-klien": {
+          "reel": 0,
+          "sim": 2.4
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 7.69,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2011": {
+    "validation": {
+      "points_mae": 15.71,
+      "spearman": 0.9322,
+      "top3_exact": false,
+      "top10_overlap": "8/10",
+      "ctor_points_mae": 32.58,
+      "real_vs_sim": {
+        "sebastian-vettel": {
+          "reel": 392,
+          "sim": 366.1
+        },
+        "jenson-button": {
+          "reel": 270,
+          "sim": 235.3
+        },
+        "mark-webber": {
+          "reel": 258,
+          "sim": 204.3
+        },
+        "fernando-alonso": {
+          "reel": 257,
+          "sim": 246.4
+        },
+        "lewis-hamilton": {
+          "reel": 227,
+          "sim": 167.2
+        },
+        "felipe-massa": {
+          "reel": 118,
+          "sim": 107.2
+        },
+        "nico-rosberg": {
+          "reel": 89,
+          "sim": 53.2
+        },
+        "michael-schumacher": {
+          "reel": 76,
+          "sim": 88.5
+        },
+        "adrian-sutil": {
+          "reel": 42,
+          "sim": 33.2
+        },
+        "vitaly-petrov": {
+          "reel": 37,
+          "sim": 30.8
+        },
+        "nick-heidfeld": {
+          "reel": 34,
+          "sim": 20.8
+        },
+        "kamui-kobayashi": {
+          "reel": 30,
+          "sim": 34.5
+        },
+        "paul-di-resta": {
+          "reel": 27,
+          "sim": 25.5
+        },
+        "jaime-alguersuari": {
+          "reel": 26,
+          "sim": 18.0
+        },
+        "sebastien-buemi": {
+          "reel": 15,
+          "sim": 34.1
+        },
+        "sergio-perez": {
+          "reel": 14,
+          "sim": 38.7
+        },
+        "rubens-barrichello": {
+          "reel": 4,
+          "sim": 18.1
+        },
+        "bruno-senna": {
+          "reel": 2,
+          "sim": 6.0
+        },
+        "pastor-maldonado": {
+          "reel": 1,
+          "sim": 17.4
+        },
+        "pedro-de-la-rosa": {
+          "reel": 0,
+          "sim": 1.1
+        },
+        "jarno-trulli": {
+          "reel": 0,
+          "sim": 12.6
+        },
+        "heikki-kovalainen": {
+          "reel": 0,
+          "sim": 14.6
+        },
+        "vitantonio-liuzzi": {
+          "reel": 0,
+          "sim": 11.5
+        },
+        "jerome-dambrosio": {
+          "reel": 0,
+          "sim": 12.7
+        },
+        "timo-glock": {
+          "reel": 0,
+          "sim": 12.9
+        },
+        "narain-karthikeyan": {
+          "reel": 0,
+          "sim": 4.7
+        },
+        "daniel-ricciardo": {
+          "reel": 0,
+          "sim": 5.0
+        },
+        "karun-chandhok": {
+          "reel": 0,
+          "sim": 0.6
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 7.78,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2012": {
+    "validation": {
+      "points_mae": 21.48,
+      "spearman": 0.9744,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 33.14,
+      "real_vs_sim": {
+        "sebastian-vettel": {
+          "reel": 281,
+          "sim": 299.8
+        },
+        "fernando-alonso": {
+          "reel": 278,
+          "sim": 216.0
+        },
+        "kimi-raikkonen": {
+          "reel": 207,
+          "sim": 142.0
+        },
+        "lewis-hamilton": {
+          "reel": 190,
+          "sim": 241.8
+        },
+        "jenson-button": {
+          "reel": 188,
+          "sim": 140.4
+        },
+        "mark-webber": {
+          "reel": 179,
+          "sim": 136.6
+        },
+        "felipe-massa": {
+          "reel": 122,
+          "sim": 82.8
+        },
+        "romain-grosjean": {
+          "reel": 96,
+          "sim": 95.1
+        },
+        "nico-rosberg": {
+          "reel": 93,
+          "sim": 60.3
+        },
+        "sergio-perez": {
+          "reel": 66,
+          "sim": 57.4
+        },
+        "nico-hulkenberg": {
+          "reel": 63,
+          "sim": 60.5
+        },
+        "kamui-kobayashi": {
+          "reel": 60,
+          "sim": 36.2
+        },
+        "michael-schumacher": {
+          "reel": 49,
+          "sim": 43.0
+        },
+        "paul-di-resta": {
+          "reel": 46,
+          "sim": 41.4
+        },
+        "pastor-maldonado": {
+          "reel": 45,
+          "sim": 47.2
+        },
+        "bruno-senna": {
+          "reel": 31,
+          "sim": 22.0
+        },
+        "jean-eric-vergne": {
+          "reel": 16,
+          "sim": 21.3
+        },
+        "daniel-ricciardo": {
+          "reel": 10,
+          "sim": 33.6
+        },
+        "vitaly-petrov": {
+          "reel": 0,
+          "sim": 17.3
+        },
+        "timo-glock": {
+          "reel": 0,
+          "sim": 16.4
+        },
+        "charles-pic": {
+          "reel": 0,
+          "sim": 12.2
+        },
+        "heikki-kovalainen": {
+          "reel": 0,
+          "sim": 17.5
+        },
+        "jerome-dambrosio": {
+          "reel": 0,
+          "sim": 1.1
+        },
+        "narain-karthikeyan": {
+          "reel": 0,
+          "sim": 12.5
+        },
+        "pedro-de-la-rosa": {
+          "reel": 0,
+          "sim": 14.0
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 8.56,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2013": {
+    "validation": {
+      "points_mae": 19.93,
+      "spearman": 0.9802,
+      "top3_exact": true,
+      "top10_overlap": "10/10",
+      "ctor_points_mae": 40.4,
+      "real_vs_sim": {
+        "sebastian-vettel": {
+          "reel": 397,
+          "sim": 311.1
+        },
+        "fernando-alonso": {
+          "reel": 242,
+          "sim": 221.0
+        },
+        "mark-webber": {
+          "reel": 199,
+          "sim": 189.7
+        },
+        "lewis-hamilton": {
+          "reel": 189,
+          "sim": 143.3
+        },
+        "kimi-raikkonen": {
+          "reel": 183,
+          "sim": 142.9
+        },
+        "nico-rosberg": {
+          "reel": 171,
+          "sim": 124.5
+        },
+        "romain-grosjean": {
+          "reel": 132,
+          "sim": 119.2
+        },
+        "felipe-massa": {
+          "reel": 112,
+          "sim": 94.2
+        },
+        "jenson-button": {
+          "reel": 73,
+          "sim": 72.8
+        },
+        "nico-hulkenberg": {
+          "reel": 51,
+          "sim": 56.1
+        },
+        "sergio-perez": {
+          "reel": 49,
+          "sim": 48.1
+        },
+        "paul-di-resta": {
+          "reel": 48,
+          "sim": 41.6
+        },
+        "adrian-sutil": {
+          "reel": 29,
+          "sim": 32.1
+        },
+        "daniel-ricciardo": {
+          "reel": 20,
+          "sim": 22.3
+        },
+        "jean-eric-vergne": {
+          "reel": 13,
+          "sim": 25.5
+        },
+        "esteban-gutierrez": {
+          "reel": 6,
+          "sim": 28.1
+        },
+        "valtteri-bottas": {
+          "reel": 4,
+          "sim": 25.0
+        },
+        "pastor-maldonado": {
+          "reel": 1,
+          "sim": 25.9
+        },
+        "jules-bianchi": {
+          "reel": 0,
+          "sim": 20.7
+        },
+        "charles-pic": {
+          "reel": 0,
+          "sim": 17.0
+        },
+        "heikki-kovalainen": {
+          "reel": 0,
+          "sim": 3.8
+        },
+        "giedo-van-der-garde": {
+          "reel": 0,
+          "sim": 19.5
+        },
+        "max-chilton": {
+          "reel": 0,
+          "sim": 19.6
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 7.22,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2014": {
+    "validation": {
+      "points_mae": 28.95,
+      "spearman": 0.9806,
+      "top3_exact": true,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 64.82,
+      "real_vs_sim": {
+        "lewis-hamilton": {
+          "reel": 384,
+          "sim": 324.9
+        },
+        "nico-rosberg": {
+          "reel": 317,
+          "sim": 241.4
+        },
+        "daniel-ricciardo": {
+          "reel": 238,
+          "sim": 185.4
+        },
+        "valtteri-bottas": {
+          "reel": 186,
+          "sim": 129.2
+        },
+        "sebastian-vettel": {
+          "reel": 167,
+          "sim": 116.3
+        },
+        "fernando-alonso": {
+          "reel": 161,
+          "sim": 118.9
+        },
+        "felipe-massa": {
+          "reel": 134,
+          "sim": 92.9
+        },
+        "jenson-button": {
+          "reel": 126,
+          "sim": 72.7
+        },
+        "nico-hulkenberg": {
+          "reel": 96,
+          "sim": 69.1
+        },
+        "sergio-perez": {
+          "reel": 59,
+          "sim": 49.9
+        },
+        "kevin-magnussen": {
+          "reel": 55,
+          "sim": 53.0
+        },
+        "kimi-raikkonen": {
+          "reel": 55,
+          "sim": 54.7
+        },
+        "jean-eric-vergne": {
+          "reel": 22,
+          "sim": 33.9
+        },
+        "romain-grosjean": {
+          "reel": 8,
+          "sim": 27.1
+        },
+        "daniil-kvyat": {
+          "reel": 8,
+          "sim": 31.6
+        },
+        "pastor-maldonado": {
+          "reel": 2,
+          "sim": 29.0
+        },
+        "jules-bianchi": {
+          "reel": 2,
+          "sim": 19.3
+        },
+        "adrian-sutil": {
+          "reel": 0,
+          "sim": 17.6
+        },
+        "marcus-ericsson": {
+          "reel": 0,
+          "sim": 18.4
+        },
+        "esteban-gutierrez": {
+          "reel": 0,
+          "sim": 23.1
+        },
+        "max-chilton": {
+          "reel": 0,
+          "sim": 18.8
+        },
+        "kamui-kobayashi": {
+          "reel": 0,
+          "sim": 18.5
+        },
+        "will-stevens": {
+          "reel": 0,
+          "sim": 1.2
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 7.88,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2015": {
+    "validation": {
+      "points_mae": 19.83,
+      "spearman": 0.9717,
+      "top3_exact": true,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 33.82,
+      "real_vs_sim": {
+        "lewis-hamilton": {
+          "reel": 381,
+          "sim": 340.2
+        },
+        "nico-rosberg": {
+          "reel": 322,
+          "sim": 278.9
+        },
+        "sebastian-vettel": {
+          "reel": 278,
+          "sim": 241.3
+        },
+        "kimi-raikkonen": {
+          "reel": 150,
+          "sim": 172.6
+        },
+        "valtteri-bottas": {
+          "reel": 136,
+          "sim": 107.3
+        },
+        "felipe-massa": {
+          "reel": 121,
+          "sim": 79.9
+        },
+        "daniil-kvyat": {
+          "reel": 95,
+          "sim": 60.1
+        },
+        "daniel-ricciardo": {
+          "reel": 92,
+          "sim": 83.6
+        },
+        "sergio-perez": {
+          "reel": 78,
+          "sim": 44.0
+        },
+        "nico-hulkenberg": {
+          "reel": 58,
+          "sim": 70.7
+        },
+        "romain-grosjean": {
+          "reel": 51,
+          "sim": 45.9
+        },
+        "max-verstappen": {
+          "reel": 49,
+          "sim": 40.2
+        },
+        "felipe-nasr": {
+          "reel": 27,
+          "sim": 28.3
+        },
+        "pastor-maldonado": {
+          "reel": 27,
+          "sim": 39.3
+        },
+        "carlos-sainz-jr": {
+          "reel": 18,
+          "sim": 23.1
+        },
+        "jenson-button": {
+          "reel": 16,
+          "sim": 23.6
+        },
+        "fernando-alonso": {
+          "reel": 11,
+          "sim": 22.2
+        },
+        "marcus-ericsson": {
+          "reel": 9,
+          "sim": 29.2
+        },
+        "roberto-merhi": {
+          "reel": 0,
+          "sim": 16.3
+        },
+        "alexander-rossi": {
+          "reel": 0,
+          "sim": 4.6
+        },
+        "will-stevens": {
+          "reel": 0,
+          "sim": 21.1
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.25,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2016": {
+    "validation": {
+      "points_mae": 19.38,
+      "spearman": 0.932,
+      "top3_exact": false,
+      "top10_overlap": "10/10",
+      "ctor_points_mae": 41.2,
+      "real_vs_sim": {
+        "nico-rosberg": {
+          "reel": 385,
+          "sim": 363.5
+        },
+        "lewis-hamilton": {
+          "reel": 380,
+          "sim": 329.8
+        },
+        "daniel-ricciardo": {
+          "reel": 256,
+          "sim": 189.7
+        },
+        "sebastian-vettel": {
+          "reel": 212,
+          "sim": 225.1
+        },
+        "max-verstappen": {
+          "reel": 204,
+          "sim": 146.5
+        },
+        "kimi-raikkonen": {
+          "reel": 186,
+          "sim": 188.6
+        },
+        "sergio-perez": {
+          "reel": 101,
+          "sim": 66.5
+        },
+        "valtteri-bottas": {
+          "reel": 85,
+          "sim": 56.0
+        },
+        "nico-hulkenberg": {
+          "reel": 72,
+          "sim": 67.0
+        },
+        "fernando-alonso": {
+          "reel": 54,
+          "sim": 50.0
+        },
+        "felipe-massa": {
+          "reel": 53,
+          "sim": 47.4
+        },
+        "carlos-sainz-jr": {
+          "reel": 46,
+          "sim": 36.3
+        },
+        "romain-grosjean": {
+          "reel": 29,
+          "sim": 27.1
+        },
+        "daniil-kvyat": {
+          "reel": 25,
+          "sim": 18.2
+        },
+        "jenson-button": {
+          "reel": 21,
+          "sim": 35.4
+        },
+        "kevin-magnussen": {
+          "reel": 7,
+          "sim": 21.9
+        },
+        "felipe-nasr": {
+          "reel": 2,
+          "sim": 21.8
+        },
+        "jolyon-palmer": {
+          "reel": 1,
+          "sim": 24.0
+        },
+        "pascal-wehrlein": {
+          "reel": 1,
+          "sim": 21.7
+        },
+        "stoffel-vandoorne": {
+          "reel": 1,
+          "sim": 3.3
+        },
+        "esteban-gutierrez": {
+          "reel": 0,
+          "sim": 20.2
+        },
+        "marcus-ericsson": {
+          "reel": 0,
+          "sim": 22.5
+        },
+        "esteban-ocon": {
+          "reel": 0,
+          "sim": 8.3
+        },
+        "rio-haryanto": {
+          "reel": 0,
+          "sim": 11.3
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 8.27,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2017": {
+    "validation": {
+      "points_mae": 26.53,
+      "spearman": 0.95,
+      "top3_exact": true,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 51.54,
+      "real_vs_sim": {
+        "lewis-hamilton": {
+          "reel": 363,
+          "sim": 277.3
+        },
+        "sebastian-vettel": {
+          "reel": 317,
+          "sim": 277.2
+        },
+        "valtteri-bottas": {
+          "reel": 305,
+          "sim": 231.2
+        },
+        "kimi-raikkonen": {
+          "reel": 205,
+          "sim": 154.3
+        },
+        "daniel-ricciardo": {
+          "reel": 200,
+          "sim": 142.5
+        },
+        "max-verstappen": {
+          "reel": 168,
+          "sim": 193.1
+        },
+        "sergio-perez": {
+          "reel": 100,
+          "sim": 74.9
+        },
+        "esteban-ocon": {
+          "reel": 87,
+          "sim": 63.3
+        },
+        "carlos-sainz-jr": {
+          "reel": 54,
+          "sim": 30.5
+        },
+        "nico-hulkenberg": {
+          "reel": 43,
+          "sim": 50.8
+        },
+        "felipe-massa": {
+          "reel": 43,
+          "sim": 57.0
+        },
+        "lance-stroll": {
+          "reel": 40,
+          "sim": 39.9
+        },
+        "romain-grosjean": {
+          "reel": 28,
+          "sim": 39.1
+        },
+        "kevin-magnussen": {
+          "reel": 19,
+          "sim": 37.5
+        },
+        "fernando-alonso": {
+          "reel": 17,
+          "sim": 31.9
+        },
+        "stoffel-vandoorne": {
+          "reel": 13,
+          "sim": 37.9
+        },
+        "jolyon-palmer": {
+          "reel": 8,
+          "sim": 27.2
+        },
+        "pascal-wehrlein": {
+          "reel": 5,
+          "sim": 30.0
+        },
+        "daniil-kvyat": {
+          "reel": 5,
+          "sim": 28.2
+        },
+        "marcus-ericsson": {
+          "reel": 0,
+          "sim": 30.2
+        },
+        "pierre-gasly": {
+          "reel": 0,
+          "sim": 9.0
+        },
+        "antonio-giovinazzi": {
+          "reel": 0,
+          "sim": 2.2
+        },
+        "brendon-hartley": {
+          "reel": 0,
+          "sim": 5.1
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.6,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2018": {
+    "validation": {
+      "points_mae": 22.46,
+      "spearman": 0.9489,
+      "top3_exact": false,
+      "top10_overlap": "8/10",
+      "ctor_points_mae": 47.83,
+      "real_vs_sim": {
+        "lewis-hamilton": {
+          "reel": 408,
+          "sim": 342.8
+        },
+        "sebastian-vettel": {
+          "reel": 320,
+          "sim": 259.3
+        },
+        "kimi-raikkonen": {
+          "reel": 251,
+          "sim": 208.5
+        },
+        "max-verstappen": {
+          "reel": 249,
+          "sim": 238.7
+        },
+        "valtteri-bottas": {
+          "reel": 247,
+          "sim": 178.5
+        },
+        "daniel-ricciardo": {
+          "reel": 170,
+          "sim": 184.2
+        },
+        "nico-hulkenberg": {
+          "reel": 69,
+          "sim": 61.6
+        },
+        "sergio-perez": {
+          "reel": 62,
+          "sim": 56.5
+        },
+        "kevin-magnussen": {
+          "reel": 56,
+          "sim": 45.0
+        },
+        "carlos-sainz-jr": {
+          "reel": 53,
+          "sim": 44.5
+        },
+        "fernando-alonso": {
+          "reel": 50,
+          "sim": 34.0
+        },
+        "esteban-ocon": {
+          "reel": 49,
+          "sim": 52.8
+        },
+        "charles-leclerc": {
+          "reel": 39,
+          "sim": 41.5
+        },
+        "romain-grosjean": {
+          "reel": 37,
+          "sim": 46.2
+        },
+        "pierre-gasly": {
+          "reel": 29,
+          "sim": 34.2
+        },
+        "stoffel-vandoorne": {
+          "reel": 12,
+          "sim": 34.9
+        },
+        "marcus-ericsson": {
+          "reel": 9,
+          "sim": 33.5
+        },
+        "lance-stroll": {
+          "reel": 6,
+          "sim": 29.8
+        },
+        "brendon-hartley": {
+          "reel": 4,
+          "sim": 24.1
+        },
+        "sergey-sirotkin": {
+          "reel": 1,
+          "sim": 28.3
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.94,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2019": {
+    "validation": {
+      "points_mae": 13.1,
+      "spearman": 0.9808,
+      "top3_exact": true,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 21.81,
+      "real_vs_sim": {
+        "lewis-hamilton": {
+          "reel": 413,
+          "sim": 412.2
+        },
+        "valtteri-bottas": {
+          "reel": 326,
+          "sim": 304.1
+        },
+        "max-verstappen": {
+          "reel": 278,
+          "sim": 273.0
+        },
+        "charles-leclerc": {
+          "reel": 264,
+          "sim": 222.6
+        },
+        "sebastian-vettel": {
+          "reel": 240,
+          "sim": 231.2
+        },
+        "carlos-sainz-jr": {
+          "reel": 96,
+          "sim": 72.7
+        },
+        "pierre-gasly": {
+          "reel": 95,
+          "sim": 70.7
+        },
+        "alexander-albon": {
+          "reel": 92,
+          "sim": 58.6
+        },
+        "daniel-ricciardo": {
+          "reel": 54,
+          "sim": 54.6
+        },
+        "sergio-perez": {
+          "reel": 52,
+          "sim": 43.4
+        },
+        "lando-norris": {
+          "reel": 49,
+          "sim": 56.6
+        },
+        "kimi-raikkonen": {
+          "reel": 43,
+          "sim": 32.2
+        },
+        "daniil-kvyat": {
+          "reel": 37,
+          "sim": 38.4
+        },
+        "nico-hulkenberg": {
+          "reel": 37,
+          "sim": 47.0
+        },
+        "lance-stroll": {
+          "reel": 21,
+          "sim": 28.3
+        },
+        "kevin-magnussen": {
+          "reel": 20,
+          "sim": 23.4
+        },
+        "antonio-giovinazzi": {
+          "reel": 14,
+          "sim": 19.7
+        },
+        "romain-grosjean": {
+          "reel": 8,
+          "sim": 21.6
+        },
+        "robert-kubica": {
+          "reel": 1,
+          "sim": 16.9
+        },
+        "george-russell": {
+          "reel": 0,
+          "sim": 18.2
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 6.98,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2020": {
+    "validation": {
+      "points_mae": 44.08,
+      "spearman": 0.8231,
+      "top3_exact": false,
+      "top10_overlap": "7/10",
+      "ctor_points_mae": 79.95,
+      "real_vs_sim": {
+        "lewis-hamilton": {
+          "reel": 347,
+          "sim": 177.3
+        },
+        "valtteri-bottas": {
+          "reel": 223,
+          "sim": 118.9
+        },
+        "max-verstappen": {
+          "reel": 214,
+          "sim": 94.0
+        },
+        "sergio-perez": {
+          "reel": 125,
+          "sim": 116.0
+        },
+        "daniel-ricciardo": {
+          "reel": 119,
+          "sim": 214.9
+        },
+        "carlos-sainz-jr": {
+          "reel": 105,
+          "sim": 143.2
+        },
+        "alexander-albon": {
+          "reel": 105,
+          "sim": 61.7
+        },
+        "charles-leclerc": {
+          "reel": 98,
+          "sim": 24.2
+        },
+        "lando-norris": {
+          "reel": 97,
+          "sim": 149.6
+        },
+        "pierre-gasly": {
+          "reel": 75,
+          "sim": 36.3
+        },
+        "lance-stroll": {
+          "reel": 75,
+          "sim": 78.3
+        },
+        "esteban-ocon": {
+          "reel": 62,
+          "sim": 100.1
+        },
+        "sebastian-vettel": {
+          "reel": 33,
+          "sim": 100.1
+        },
+        "daniil-kvyat": {
+          "reel": 32,
+          "sim": 62.0
+        },
+        "nico-hulkenberg": {
+          "reel": 10,
+          "sim": 11.0
+        },
+        "kimi-raikkonen": {
+          "reel": 4,
+          "sim": 32.3
+        },
+        "antonio-giovinazzi": {
+          "reel": 4,
+          "sim": 15.6
+        },
+        "george-russell": {
+          "reel": 3,
+          "sim": 28.1
+        },
+        "romain-grosjean": {
+          "reel": 2,
+          "sim": 18.4
+        },
+        "kevin-magnussen": {
+          "reel": 1,
+          "sim": 19.6
+        },
+        "nicholas-latifi": {
+          "reel": 0,
+          "sim": 19.4
+        },
+        "jack-aitken": {
+          "reel": 0,
+          "sim": 1.3
+        },
+        "pietro-fittipaldi": {
+          "reel": 0,
+          "sim": 8.3
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 5.58,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2021": {
+    "validation": {
+      "points_mae": 22.01,
+      "spearman": 0.9766,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 35.72,
+      "real_vs_sim": {
+        "max-verstappen": {
+          "reel": 395.5,
+          "sim": 427.2
+        },
+        "lewis-hamilton": {
+          "reel": 387.5,
+          "sim": 424.3
+        },
+        "valtteri-bottas": {
+          "reel": 226.0,
+          "sim": 257.8
+        },
+        "sergio-perez": {
+          "reel": 190.0,
+          "sim": 261.9
+        },
+        "carlos-sainz-jr": {
+          "reel": 164.5,
+          "sim": 156.7
+        },
+        "lando-norris": {
+          "reel": 160.0,
+          "sim": 172.5
+        },
+        "charles-leclerc": {
+          "reel": 159.0,
+          "sim": 175.3
+        },
+        "daniel-ricciardo": {
+          "reel": 115.0,
+          "sim": 67.9
+        },
+        "pierre-gasly": {
+          "reel": 110.0,
+          "sim": 60.8
+        },
+        "fernando-alonso": {
+          "reel": 81.0,
+          "sim": 36.1
+        },
+        "esteban-ocon": {
+          "reel": 74.0,
+          "sim": 37.0
+        },
+        "sebastian-vettel": {
+          "reel": 43.0,
+          "sim": 32.2
+        },
+        "lance-stroll": {
+          "reel": 34.0,
+          "sim": 39.6
+        },
+        "yuki-tsunoda": {
+          "reel": 32.0,
+          "sim": 19.4
+        },
+        "george-russell": {
+          "reel": 16.0,
+          "sim": 12.9
+        },
+        "kimi-raikkonen": {
+          "reel": 10.0,
+          "sim": 17.2
+        },
+        "nicholas-latifi": {
+          "reel": 7.0,
+          "sim": 10.8
+        },
+        "antonio-giovinazzi": {
+          "reel": 3.0,
+          "sim": 14.7
+        },
+        "mick-schumacher": {
+          "reel": 0.0,
+          "sim": 10.3
+        },
+        "robert-kubica": {
+          "reel": 0.0,
+          "sim": 1.1
+        },
+        "nikita-mazepin": {
+          "reel": 0.0,
+          "sim": 8.9
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 7.9,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2022": {
+    "validation": {
+      "points_mae": 23.69,
+      "spearman": 0.9675,
+      "top3_exact": false,
+      "top10_overlap": "10/10",
+      "ctor_points_mae": 52.1,
+      "real_vs_sim": {
+        "max-verstappen": {
+          "reel": 454,
+          "sim": 388.5
+        },
+        "charles-leclerc": {
+          "reel": 308,
+          "sim": 314.4
+        },
+        "sergio-perez": {
+          "reel": 305,
+          "sim": 240.7
+        },
+        "george-russell": {
+          "reel": 275,
+          "sim": 203.7
+        },
+        "carlos-sainz-jr": {
+          "reel": 246,
+          "sim": 264.1
+        },
+        "lewis-hamilton": {
+          "reel": 240,
+          "sim": 216.3
+        },
+        "lando-norris": {
+          "reel": 122,
+          "sim": 68.0
+        },
+        "esteban-ocon": {
+          "reel": 92,
+          "sim": 56.5
+        },
+        "fernando-alonso": {
+          "reel": 81,
+          "sim": 88.8
+        },
+        "valtteri-bottas": {
+          "reel": 49,
+          "sim": 44.6
+        },
+        "daniel-ricciardo": {
+          "reel": 37,
+          "sim": 34.9
+        },
+        "sebastian-vettel": {
+          "reel": 37,
+          "sim": 43.5
+        },
+        "kevin-magnussen": {
+          "reel": 25,
+          "sim": 38.0
+        },
+        "pierre-gasly": {
+          "reel": 23,
+          "sim": 36.5
+        },
+        "lance-stroll": {
+          "reel": 18,
+          "sim": 40.2
+        },
+        "mick-schumacher": {
+          "reel": 12,
+          "sim": 35.6
+        },
+        "yuki-tsunoda": {
+          "reel": 12,
+          "sim": 32.0
+        },
+        "guanyu-zhou": {
+          "reel": 6,
+          "sim": 32.8
+        },
+        "alexander-albon": {
+          "reel": 4,
+          "sim": 21.5
+        },
+        "nicholas-latifi": {
+          "reel": 2,
+          "sim": 23.9
+        },
+        "nyck-de-vries": {
+          "reel": 2,
+          "sim": 1.4
+        },
+        "nico-hulkenberg": {
+          "reel": 0,
+          "sim": 2.3
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 7.37,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2023": {
+    "validation": {
+      "points_mae": 21.83,
+      "spearman": 0.9571,
+      "top3_exact": false,
+      "top10_overlap": "10/10",
+      "ctor_points_mae": 59.4,
+      "real_vs_sim": {
+        "max-verstappen": {
+          "reel": 575,
+          "sim": 511.2
+        },
+        "sergio-perez": {
+          "reel": 285,
+          "sim": 254.5
+        },
+        "lewis-hamilton": {
+          "reel": 234,
+          "sim": 225.9
+        },
+        "fernando-alonso": {
+          "reel": 206,
+          "sim": 141.7
+        },
+        "charles-leclerc": {
+          "reel": 206,
+          "sim": 227.9
+        },
+        "lando-norris": {
+          "reel": 205,
+          "sim": 186.8
+        },
+        "carlos-sainz-jr": {
+          "reel": 200,
+          "sim": 150.4
+        },
+        "george-russell": {
+          "reel": 175,
+          "sim": 176.6
+        },
+        "oscar-piastri": {
+          "reel": 97,
+          "sim": 89.5
+        },
+        "lance-stroll": {
+          "reel": 74,
+          "sim": 56.3
+        },
+        "pierre-gasly": {
+          "reel": 62,
+          "sim": 51.7
+        },
+        "esteban-ocon": {
+          "reel": 58,
+          "sim": 31.3
+        },
+        "alexander-albon": {
+          "reel": 27,
+          "sim": 32.6
+        },
+        "yuki-tsunoda": {
+          "reel": 17,
+          "sim": 36.2
+        },
+        "valtteri-bottas": {
+          "reel": 10,
+          "sim": 27.2
+        },
+        "nico-hulkenberg": {
+          "reel": 9,
+          "sim": 32.3
+        },
+        "daniel-ricciardo": {
+          "reel": 6,
+          "sim": 14.1
+        },
+        "guanyu-zhou": {
+          "reel": 6,
+          "sim": 27.4
+        },
+        "kevin-magnussen": {
+          "reel": 3,
+          "sim": 25.0
+        },
+        "liam-lawson": {
+          "reel": 2,
+          "sim": 6.4
+        },
+        "logan-sargeant": {
+          "reel": 1,
+          "sim": 27.3
+        },
+        "nyck-de-vries": {
+          "reel": 0,
+          "sim": 12.5
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 7.97,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2024": {
+    "validation": {
+      "points_mae": 15.73,
+      "spearman": 0.9499,
+      "top3_exact": true,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 47.33,
+      "real_vs_sim": {
+        "max-verstappen": {
+          "reel": 437,
+          "sim": 417.2
+        },
+        "lando-norris": {
+          "reel": 374,
+          "sim": 394.5
+        },
+        "charles-leclerc": {
+          "reel": 356,
+          "sim": 330.4
+        },
+        "oscar-piastri": {
+          "reel": 292,
+          "sim": 274.9
+        },
+        "carlos-sainz-jr": {
+          "reel": 290,
+          "sim": 265.7
+        },
+        "george-russell": {
+          "reel": 245,
+          "sim": 203.5
+        },
+        "lewis-hamilton": {
+          "reel": 223,
+          "sim": 171.2
+        },
+        "sergio-perez": {
+          "reel": 152,
+          "sim": 111.7
+        },
+        "fernando-alonso": {
+          "reel": 70,
+          "sim": 61.6
+        },
+        "pierre-gasly": {
+          "reel": 42,
+          "sim": 42.8
+        },
+        "nico-hulkenberg": {
+          "reel": 41,
+          "sim": 48.8
+        },
+        "yuki-tsunoda": {
+          "reel": 30,
+          "sim": 27.7
+        },
+        "lance-stroll": {
+          "reel": 24,
+          "sim": 36.6
+        },
+        "esteban-ocon": {
+          "reel": 23,
+          "sim": 26.8
+        },
+        "kevin-magnussen": {
+          "reel": 16,
+          "sim": 26.2
+        },
+        "alexander-albon": {
+          "reel": 12,
+          "sim": 19.4
+        },
+        "daniel-ricciardo": {
+          "reel": 12,
+          "sim": 20.9
+        },
+        "oliver-bearman": {
+          "reel": 7,
+          "sim": 3.2
+        },
+        "franco-colapinto": {
+          "reel": 5,
+          "sim": 11.5
+        },
+        "guanyu-zhou": {
+          "reel": 4,
+          "sim": 24.2
+        },
+        "liam-lawson": {
+          "reel": 4,
+          "sim": 7.6
+        },
+        "valtteri-bottas": {
+          "reel": 0,
+          "sim": 24.8
+        },
+        "logan-sargeant": {
+          "reel": 0,
+          "sim": 14.2
+        },
+        "jack-doohan": {
+          "reel": 0,
+          "sim": 1.2
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 8.52,
+    "tuned": false,
+    "prior": 0.0
+  },
   "2025": {
     "validation": {
-      "points_mae": 16.81,
+      "points_mae": 16.79,
       "spearman": 0.9402,
       "top3_exact": false,
       "top10_overlap": "9/10",
-      "ctor_points_mae": 40.07,
+      "ctor_points_mae": 40.05,
       "real_vs_sim": {
         "lando-norris": {
           "reel": 423,
@@ -17,7 +4498,7 @@
         },
         "oscar-piastri": {
           "reel": 410,
-          "sim": 438.6
+          "sim": 438.5
         },
         "george-russell": {
           "reel": 319,
@@ -25,7 +4506,7 @@
         },
         "charles-leclerc": {
           "reel": 242,
-          "sim": 234.5
+          "sim": 234.6
         },
         "lewis-hamilton": {
           "reel": 156,
@@ -37,7 +4518,7 @@
         },
         "alexander-albon": {
           "reel": 73,
-          "sim": 55.0
+          "sim": 54.9
         },
         "carlos-sainz-jr": {
           "reel": 64,
@@ -65,7 +4546,7 @@
         },
         "esteban-ocon": {
           "reel": 38,
-          "sim": 31.6
+          "sim": 31.7
         },
         "lance-stroll": {
           "reel": 33,
@@ -73,7 +4554,7 @@
         },
         "yuki-tsunoda": {
           "reel": 33,
-          "sim": 39.2
+          "sim": 39.3
         },
         "pierre-gasly": {
           "reel": 22,
@@ -89,11 +4570,128 @@
         },
         "jack-doohan": {
           "reel": 0,
-          "sim": 8.8
+          "sim": 8.7
         }
       }
     },
     "n_runs": 2000,
-    "seconds": 10.53
+    "seconds": 9.1,
+    "tuned": false,
+    "prior": 0.0
+  },
+  "2026": {
+    "validation": {
+      "points_mae": 22.12,
+      "spearman": 0.9368,
+      "top3_exact": false,
+      "top10_overlap": "9/10",
+      "ctor_points_mae": 63.18,
+      "real_vs_sim": {
+        "kimi-antonelli": {
+          "reel": 442,
+          "sim": 388.7
+        },
+        "max-verstappen": {
+          "reel": 341,
+          "sim": 332.3
+        },
+        "george-russell": {
+          "reel": 294,
+          "sim": 215.6
+        },
+        "lando-norris": {
+          "reel": 284,
+          "sim": 266.7
+        },
+        "lewis-hamilton": {
+          "reel": 283,
+          "sim": 242.9
+        },
+        "charles-leclerc": {
+          "reel": 262,
+          "sim": 254.5
+        },
+        "oscar-piastri": {
+          "reel": 200,
+          "sim": 138.9
+        },
+        "isack-hadjar": {
+          "reel": 130,
+          "sim": 102.3
+        },
+        "liam-lawson": {
+          "reel": 91,
+          "sim": 35.0
+        },
+        "pierre-gasly": {
+          "reel": 54,
+          "sim": 51.6
+        },
+        "arvid-lindblad": {
+          "reel": 38,
+          "sim": 41.3
+        },
+        "franco-colapinto": {
+          "reel": 35,
+          "sim": 38.8
+        },
+        "oliver-bearman": {
+          "reel": 24,
+          "sim": 33.2
+        },
+        "gabriel-bortoleto": {
+          "reel": 15,
+          "sim": 35.0
+        },
+        "nico-hulkenberg": {
+          "reel": 14,
+          "sim": 38.3
+        },
+        "carlos-sainz-jr": {
+          "reel": 11,
+          "sim": 26.4
+        },
+        "esteban-ocon": {
+          "reel": 7,
+          "sim": 26.9
+        },
+        "fernando-alonso": {
+          "reel": 7,
+          "sim": 21.6
+        },
+        "alexander-albon": {
+          "reel": 5,
+          "sim": 19.2
+        },
+        "yuki-tsunoda": {
+          "reel": 1,
+          "sim": 5.0
+        },
+        "ryo-hirakawa": {
+          "reel": 1,
+          "sim": 1.2
+        },
+        "lance-stroll": {
+          "reel": 0,
+          "sim": 21.7
+        },
+        "valtteri-bottas": {
+          "reel": 0,
+          "sim": 20.8
+        },
+        "sergio-perez": {
+          "reel": 0,
+          "sim": 24.1
+        },
+        "rafael-camara": {
+          "reel": 0,
+          "sim": 5.1
+        }
+      }
+    },
+    "n_runs": 2000,
+    "seconds": 9.46,
+    "tuned": false,
+    "prior": 0.0
   }
 }

@@ -1,0 +1,38 @@
+{
+  "ferrari": {
+    "pace_s": -0.5011,
+    "dnf_rate": 0.0588
+  },
+  "ford": {
+    "pace_s": -0.3492,
+    "dnf_rate": 0.8
+  },
+  "hart": {
+    "pace_s": 1.2772,
+    "dnf_rate": 0.5882
+  },
+  "mercedes": {
+    "pace_s": -0.4298,
+    "dnf_rate": 0.5882
+  },
+  "mugen-honda": {
+    "pace_s": 0.3526,
+    "dnf_rate": 0.4118
+  },
+  "petronas": {
+    "pace_s": 0.5411,
+    "dnf_rate": 0.0588
+  },
+  "peugeot": {
+    "pace_s": -0.0859,
+    "dnf_rate": 0.1765
+  },
+  "renault": {
+    "pace_s": -0.4344,
+    "dnf_rate": 0.1471
+  },
+  "yamaha": {
+    "pace_s": 0.7622,
+    "dnf_rate": 0.5294
+  }
+}

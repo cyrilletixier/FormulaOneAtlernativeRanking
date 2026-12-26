@@ -1,0 +1,281 @@
+{
+  "simulation": {
+    "n_runs": 2000,
+    "seed": 42,
+    "backend": "numpy",
+    "seconds": 6.16,
+    "driver_points_mean": {
+      "adrian-sutil": 5.72,
+      "anthony-davidson": 1.484,
+      "david-coulthard": 9.9125,
+      "felipe-massa": 96.4085,
+      "fernando-alonso": 67.5565,
+      "giancarlo-fisichella": 8.931,
+      "heikki-kovalainen": 60.398,
+      "jarno-trulli": 17.0725,
+      "jenson-button": 12.139,
+      "kazuki-nakajima": 12.684,
+      "kimi-raikkonen": 96.2765,
+      "lewis-hamilton": 61.211,
+      "mark-webber": 17.4515,
+      "nelson-piquet-jr": 17.2585,
+      "nick-heidfeld": 25.098,
+      "nico-rosberg": 14.7915,
+      "robert-kubica": 61.7135,
+      "rubens-barrichello": 10.6195,
+      "sebastian-vettel": 17.732,
+      "sebastien-bourdais": 12.438,
+      "takuma-sato": 2.6235,
+      "timo-glock": 14.5255
+    },
+    "driver_points_std": {
+      "adrian-sutil": 4.795164230764156,
+      "anthony-davidson": 2.747315780903244,
+      "david-coulthard": 7.097312431477143,
+      "felipe-massa": 16.15610187359562,
+      "fernando-alonso": 13.778381898829775,
+      "giancarlo-fisichella": 6.718276490291241,
+      "heikki-kovalainen": 12.314771455451377,
+      "jarno-trulli": 8.177361661929844,
+      "jenson-button": 7.390648077130989,
+      "kazuki-nakajima": 7.580972496982165,
+      "kimi-raikkonen": 17.280828908070355,
+      "lewis-hamilton": 12.628280920220297,
+      "mark-webber": 8.22524454043769,
+      "nelson-piquet-jr": 8.20479602123051,
+      "nick-heidfeld": 8.749422609521156,
+      "nico-rosberg": 8.045745941179103,
+      "robert-kubica": 12.065919681068658,
+      "rubens-barrichello": 6.948001133419597,
+      "sebastian-vettel": 7.928945453211291,
+      "sebastien-bourdais": 7.699165928852293,
+      "takuma-sato": 3.656876775337118,
+      "timo-glock": 7.9434469690431
+    },
+    "champion_prob": {
+      "adrian-sutil": 0.0,
+      "anthony-davidson": 0.0,
+      "david-coulthard": 0.0,
+      "felipe-massa": 0.4875,
+      "fernando-alonso": 0.0265,
+      "giancarlo-fisichella": 0.0,
+      "heikki-kovalainen": 0.0045,
+      "jarno-trulli": 0.0,
+      "jenson-button": 0.0,
+      "kazuki-nakajima": 0.0,
+      "kimi-raikkonen": 0.466,
+      "lewis-hamilton": 0.0095,
+      "mark-webber": 0.0,
+      "nelson-piquet-jr": 0.0,
+      "nick-heidfeld": 0.0,
+      "nico-rosberg": 0.0,
+      "robert-kubica": 0.006,
+      "rubens-barrichello": 0.0,
+      "sebastian-vettel": 0.0,
+      "sebastien-bourdais": 0.0,
+      "takuma-sato": 0.0,
+      "timo-glock": 0.0
+    },
+    "constructor_points_mean": {
+      "bmw-sauber": 86.8115,
+      "ferrari": 192.685,
+      "force-india": 14.651,
+      "honda": 22.7585,
+      "mclaren": 121.609,
+      "red-bull": 27.364,
+      "renault": 84.815,
+      "super-aguri": 4.1075,
+      "toro-rosso": 30.17,
+      "toyota": 31.598,
+      "williams": 27.4755
+    },
+    "sim_standings": [
+      [
+        "felipe-massa",
+        96.4085
+      ],
+      [
+        "kimi-raikkonen",
+        96.2765
+      ],
+      [
+        "fernando-alonso",
+        67.5565
+      ],
+      [
+        "robert-kubica",
+        61.7135
+      ],
+      [
+        "lewis-hamilton",
+        61.211
+      ],
+      [
+        "heikki-kovalainen",
+        60.398
+      ],
+      [
+        "nick-heidfeld",
+        25.098
+      ],
+      [
+        "sebastian-vettel",
+        17.732
+      ],
+      [
+        "mark-webber",
+        17.4515
+      ],
+      [
+        "nelson-piquet-jr",
+        17.2585
+      ],
+      [
+        "jarno-trulli",
+        17.0725
+      ],
+      [
+        "nico-rosberg",
+        14.7915
+      ],
+      [
+        "timo-glock",
+        14.5255
+      ],
+      [
+        "kazuki-nakajima",
+        12.684
+      ],
+      [
+        "sebastien-bourdais",
+        12.438
+      ],
+      [
+        "jenson-button",
+        12.139
+      ],
+      [
+        "rubens-barrichello",
+        10.6195
+      ],
+      [
+        "david-coulthard",
+        9.9125
+      ],
+      [
+        "giancarlo-fisichella",
+        8.931
+      ],
+      [
+        "adrian-sutil",
+        5.72
+      ],
+      [
+        "takuma-sato",
+        2.6235
+      ],
+      [
+        "anthony-davidson",
+        1.484
+      ]
+    ],
+    "scenario": null
+  },
+  "validation": {
+    "points_mae": 9.65,
+    "spearman": 0.9578,
+    "top3_exact": false,
+    "top10_overlap": "8/10",
+    "ctor_points_mae": 15.18,
+    "real_vs_sim": {
+      "lewis-hamilton": {
+        "reel": 98,
+        "sim": 61.2
+      },
+      "felipe-massa": {
+        "reel": 97,
+        "sim": 96.4
+      },
+      "kimi-raikkonen": {
+        "reel": 75,
+        "sim": 96.3
+      },
+      "robert-kubica": {
+        "reel": 75,
+        "sim": 61.7
+      },
+      "fernando-alonso": {
+        "reel": 61,
+        "sim": 67.6
+      },
+      "nick-heidfeld": {
+        "reel": 60,
+        "sim": 25.1
+      },
+      "heikki-kovalainen": {
+        "reel": 53,
+        "sim": 60.4
+      },
+      "sebastian-vettel": {
+        "reel": 35,
+        "sim": 17.7
+      },
+      "jarno-trulli": {
+        "reel": 31,
+        "sim": 17.1
+      },
+      "timo-glock": {
+        "reel": 25,
+        "sim": 14.5
+      },
+      "mark-webber": {
+        "reel": 21,
+        "sim": 17.5
+      },
+      "nelson-piquet-jr": {
+        "reel": 19,
+        "sim": 17.3
+      },
+      "nico-rosberg": {
+        "reel": 17,
+        "sim": 14.8
+      },
+      "rubens-barrichello": {
+        "reel": 11,
+        "sim": 10.6
+      },
+      "kazuki-nakajima": {
+        "reel": 9,
+        "sim": 12.7
+      },
+      "david-coulthard": {
+        "reel": 8,
+        "sim": 9.9
+      },
+      "sebastien-bourdais": {
+        "reel": 4,
+        "sim": 12.4
+      },
+      "jenson-button": {
+        "reel": 3,
+        "sim": 12.1
+      },
+      "giancarlo-fisichella": {
+        "reel": 0,
+        "sim": 8.9
+      },
+      "adrian-sutil": {
+        "reel": 0,
+        "sim": 5.7
+      },
+      "takuma-sato": {
+        "reel": 0,
+        "sim": 2.6
+      },
+      "anthony-davidson": {
+        "reel": 0,
+        "sim": 1.5
+      }
+    }
+  }
+}

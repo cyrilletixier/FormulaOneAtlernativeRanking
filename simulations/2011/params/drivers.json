@@ -1,0 +1,282 @@
+{
+  "adrian-sutil": {
+    "pace_race_s": -0.1442,
+    "consistency_s": 1.0518,
+    "tyre_mgmt": 1.0791,
+    "dnf_rate": 0.1053,
+    "pace_quali_s": -0.1131,
+    "consistency_quali_s": 1.5689,
+    "start_skill": -0.1775,
+    "overtake_skill": -0.0505
+  },
+  "bruno-senna": {
+    "pace_race_s": 0.3374,
+    "consistency_s": 1.378,
+    "tyre_mgmt": 1.7732,
+    "dnf_rate": 0.0,
+    "pace_quali_s": -0.7955,
+    "consistency_quali_s": 2.9613,
+    "start_skill": -3.1513,
+    "overtake_skill": -2.0648
+  },
+  "daniel-ricciardo": {
+    "pace_race_s": -0.3605,
+    "consistency_s": 1.6698,
+    "tyre_mgmt": 2.1695,
+    "dnf_rate": 0.1818,
+    "pace_quali_s": 0.4881,
+    "consistency_quali_s": 2.9196,
+    "start_skill": 0.8088,
+    "overtake_skill": 0.9997
+  },
+  "felipe-massa": {
+    "pace_race_s": 0.229,
+    "consistency_s": 1.1127,
+    "tyre_mgmt": 1.7157,
+    "dnf_rate": 0.1579,
+    "pace_quali_s": 0.1497,
+    "consistency_quali_s": 1.8749,
+    "start_skill": 0.3577,
+    "overtake_skill": -1.2653
+  },
+  "fernando-alonso": {
+    "pace_race_s": -0.2127,
+    "consistency_s": 1.0474,
+    "tyre_mgmt": 0.8111,
+    "dnf_rate": 0.0526,
+    "pace_quali_s": -0.1497,
+    "consistency_quali_s": 1.5815,
+    "start_skill": 0.5523,
+    "overtake_skill": -0.1846
+  },
+  "heikki-kovalainen": {
+    "pace_race_s": -0.1317,
+    "consistency_s": 1.3009,
+    "tyre_mgmt": 0.1079,
+    "dnf_rate": 0.2632,
+    "pace_quali_s": -0.2476,
+    "consistency_quali_s": 1.2441,
+    "start_skill": 0.9901,
+    "overtake_skill": 0.4287
+  },
+  "jaime-alguersuari": {
+    "pace_race_s": -0.1316,
+    "consistency_s": 1.3125,
+    "tyre_mgmt": 1.845,
+    "dnf_rate": 0.2105,
+    "pace_quali_s": -0.2473,
+    "consistency_quali_s": 2.3297,
+    "start_skill": -0.0315,
+    "overtake_skill": -0.8656
+  },
+  "jarno-trulli": {
+    "pace_race_s": 0.0343,
+    "consistency_s": 1.6025,
+    "tyre_mgmt": 2.1518,
+    "dnf_rate": 0.2222,
+    "pace_quali_s": 0.1955,
+    "consistency_quali_s": 1.6488,
+    "start_skill": 0.3279,
+    "overtake_skill": 0.2764
+  },
+  "jenson-button": {
+    "pace_race_s": 0.118,
+    "consistency_s": 1.1821,
+    "tyre_mgmt": 0.4759,
+    "dnf_rate": 0.1053,
+    "pace_quali_s": 0.4166,
+    "consistency_quali_s": 1.0361,
+    "start_skill": -0.5667,
+    "overtake_skill": -0.2073
+  },
+  "jerome-dambrosio": {
+    "pace_race_s": 0.049,
+    "consistency_s": 1.2899,
+    "tyre_mgmt": 1.3664,
+    "dnf_rate": 0.1579,
+    "pace_quali_s": 0.1694,
+    "consistency_quali_s": 1.9108,
+    "start_skill": 0.5523,
+    "overtake_skill": 1.1663
+  },
+  "kamui-kobayashi": {
+    "pace_race_s": 0.025,
+    "consistency_s": 1.1837,
+    "tyre_mgmt": 0.8937,
+    "dnf_rate": 0.2105,
+    "pace_quali_s": 0.3199,
+    "consistency_quali_s": 1.2644,
+    "start_skill": 0.636,
+    "overtake_skill": 1.053
+  },
+  "karun-chandhok": {
+    "pace_race_s": 1.5742,
+    "consistency_s": 1.4198,
+    "tyre_mgmt": 3.0744,
+    "dnf_rate": 0.0,
+    "pace_quali_s": 1.185,
+    "consistency_quali_s": 0.5,
+    "start_skill": -1.8803,
+    "overtake_skill": -0.8656
+  },
+  "lewis-hamilton": {
+    "pace_race_s": -0.1237,
+    "consistency_s": 1.0349,
+    "tyre_mgmt": 2.1698,
+    "dnf_rate": 0.1579,
+    "pace_quali_s": -0.4166,
+    "consistency_quali_s": 2.1211,
+    "start_skill": -0.4694,
+    "overtake_skill": -0.9655
+  },
+  "mark-webber": {
+    "pace_race_s": 0.058,
+    "consistency_s": 1.2948,
+    "tyre_mgmt": 1.8868,
+    "dnf_rate": 0.0526,
+    "pace_quali_s": 0.2577,
+    "consistency_quali_s": 2.0345,
+    "start_skill": -1.1019,
+    "overtake_skill": -0.6584
+  },
+  "michael-schumacher": {
+    "pace_race_s": 0.0233,
+    "consistency_s": 0.9831,
+    "tyre_mgmt": 0.6549,
+    "dnf_rate": 0.2632,
+    "pace_quali_s": 0.4753,
+    "consistency_quali_s": 0.4433,
+    "start_skill": 1.282,
+    "overtake_skill": 0.4668
+  },
+  "narain-karthikeyan": {
+    "pace_race_s": 0.0241,
+    "consistency_s": 1.7661,
+    "tyre_mgmt": 2.4558,
+    "dnf_rate": 0.125,
+    "pace_quali_s": -0.3576,
+    "consistency_quali_s": 1.1315,
+    "start_skill": 0.8928,
+    "overtake_skill": 0.6571
+  },
+  "nick-heidfeld": {
+    "pace_race_s": 0.0357,
+    "consistency_s": 1.3071,
+    "tyre_mgmt": 1.3785,
+    "dnf_rate": 0.2727,
+    "pace_quali_s": 0.8245,
+    "consistency_quali_s": 0.6416,
+    "start_skill": 0.3886,
+    "overtake_skill": 2.1323
+  },
+  "nico-rosberg": {
+    "pace_race_s": -0.0208,
+    "consistency_s": 1.2297,
+    "tyre_mgmt": 1.6399,
+    "dnf_rate": 0.1053,
+    "pace_quali_s": -0.4753,
+    "consistency_quali_s": 1.8818,
+    "start_skill": 0.3793,
+    "overtake_skill": -0.9597
+  },
+  "pastor-maldonado": {
+    "pace_race_s": 0.1875,
+    "consistency_s": 1.289,
+    "tyre_mgmt": 0.8361,
+    "dnf_rate": 0.3684,
+    "pace_quali_s": -0.0899,
+    "consistency_quali_s": 1.4232,
+    "start_skill": -0.1775,
+    "overtake_skill": -1.0706
+  },
+  "paul-di-resta": {
+    "pace_race_s": 0.1389,
+    "consistency_s": 1.1559,
+    "tyre_mgmt": 0.9201,
+    "dnf_rate": 0.1053,
+    "pace_quali_s": 0.1131,
+    "consistency_quali_s": 1.914,
+    "start_skill": 0.4063,
+    "overtake_skill": -0.5695
+  },
+  "pedro-de-la-rosa": {
+    "pace_race_s": 3.137,
+    "consistency_s": 1.9431,
+    "tyre_mgmt": -7.9157,
+    "dnf_rate": 0.0,
+    "pace_quali_s": 0.7904,
+    "consistency_quali_s": 0.5,
+    "start_skill": -0.0315,
+    "overtake_skill": 1.7992
+  },
+  "rubens-barrichello": {
+    "pace_race_s": -0.1558,
+    "consistency_s": 1.2627,
+    "tyre_mgmt": 1.6647,
+    "dnf_rate": 0.1579,
+    "pace_quali_s": 0.0949,
+    "consistency_quali_s": 1.5241,
+    "start_skill": -0.9073,
+    "overtake_skill": -0.0662
+  },
+  "sebastian-vettel": {
+    "pace_race_s": -0.0569,
+    "consistency_s": 1.1313,
+    "tyre_mgmt": 0.5787,
+    "dnf_rate": 0.0526,
+    "pace_quali_s": -0.2577,
+    "consistency_quali_s": 2.0882,
+    "start_skill": -1.2965,
+    "overtake_skill": -1.0137
+  },
+  "sebastien-buemi": {
+    "pace_race_s": 0.1446,
+    "consistency_s": 1.323,
+    "tyre_mgmt": 0.2297,
+    "dnf_rate": 0.2632,
+    "pace_quali_s": 0.2473,
+    "consistency_quali_s": 1.3385,
+    "start_skill": 0.9415,
+    "overtake_skill": 1.152
+  },
+  "sergio-perez": {
+    "pace_race_s": -0.0671,
+    "consistency_s": 1.2804,
+    "tyre_mgmt": 0.998,
+    "dnf_rate": 0.2632,
+    "pace_quali_s": -0.3638,
+    "consistency_quali_s": 2.0803,
+    "start_skill": -0.7928,
+    "overtake_skill": 0.4873
+  },
+  "timo-glock": {
+    "pace_race_s": -0.0597,
+    "consistency_s": 1.4878,
+    "tyre_mgmt": 0.8017,
+    "dnf_rate": 0.2632,
+    "pace_quali_s": -0.1694,
+    "consistency_quali_s": 1.6677,
+    "start_skill": 0.9955,
+    "overtake_skill": 0.4873
+  },
+  "vitaly-petrov": {
+    "pace_race_s": -0.1741,
+    "consistency_s": 1.4144,
+    "tyre_mgmt": 1.6816,
+    "dnf_rate": 0.2105,
+    "pace_quali_s": -0.099,
+    "consistency_quali_s": 1.7504,
+    "start_skill": 0.1225,
+    "overtake_skill": -0.7657
+  },
+  "vitantonio-liuzzi": {
+    "pace_race_s": 0.2385,
+    "consistency_s": 1.7345,
+    "tyre_mgmt": 0.5559,
+    "dnf_rate": 0.2778,
+    "pace_quali_s": -0.1263,
+    "consistency_quali_s": 2.1015,
+    "start_skill": 0.9506,
+    "overtake_skill": 0.4668
+  }
+}

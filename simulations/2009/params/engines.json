@@ -1,0 +1,22 @@
+{
+  "bmw": {
+    "pace_s": 0.1586,
+    "dnf_rate": 0.1765
+  },
+  "ferrari": {
+    "pace_s": 0.3572,
+    "dnf_rate": 0.1765
+  },
+  "mercedes": {
+    "pace_s": -0.0928,
+    "dnf_rate": 0.0588
+  },
+  "renault": {
+    "pace_s": -0.3648,
+    "dnf_rate": 0.0294
+  },
+  "toyota": {
+    "pace_s": 0.0676,
+    "dnf_rate": 0.0588
+  }
+}
