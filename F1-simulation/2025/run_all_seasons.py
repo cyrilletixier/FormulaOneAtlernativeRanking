@@ -131,8 +131,12 @@ def main():
                       "n_runs": sim["simulation"]["n_runs"],
                       "seconds": sim["simulation"].get("seconds"),
                       "tuned": bool(args.tune), "prior": args.prior}
+    # fusionne avec l'agregat existant : lancer une seule saison ne doit pas effacer les autres
     agg = ROOT / "results" / "all_seasons_sim.json"
-    agg.write_text(json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8")
+    merged = json.loads(agg.read_text(encoding="utf-8")) if agg.exists() else {}
+    merged.update({str(k): v for k, v in summary.items()})
+    merged = dict(sorted(merged.items(), key=lambda kv: int(kv[0])))
+    agg.write_text(json.dumps(merged, indent=2, ensure_ascii=False), encoding="utf-8")
     print("\nsaison   MAE pts   spearman   top10   MAE ctor   runs   secondes")
     for y in seasons:
         if "skipped" in summary[y]:
@@ -141,7 +145,9 @@ def main():
         v = summary[y]["validation"]
         print(f"{y}   {v['points_mae']:8.2f}   {v['spearman']:8.3f}   {v['top10_overlap']:>5}   "
               f"{v['ctor_points_mae']:8.2f}   {summary[y]['n_runs']:5d}   {summary[y]['seconds']:7.1f}")
-    print(f"\nAgrege dans {agg}")
+    print(f"\nAgrege dans {agg} ({len(merged)} saisons au total)")
+    print("Attention: params/ a la racine contient les parametres de la DERNIERE saison traitee "
+          f"({seasons[-1]}). Pour revenir a la saison 2025 de reference: python run_all.py")
 
 
 if __name__ == "__main__":
