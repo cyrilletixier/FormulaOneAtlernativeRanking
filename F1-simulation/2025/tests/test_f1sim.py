@@ -17,7 +17,18 @@ def check(cond, msg):
     print(f"  ok {msg}")
 
 
+def ensure_processed_2025():
+    """data/processed est réécrit par la dernière saison préparée (run_all_seasons):
+    on le reconstruit pour la saison de référence 2025 avant de tester."""
+    import os
+    import subprocess
+    env = {**os.environ, "F1SIM_SEASON": "2025", "PYTHONPATH": str(ROOT / "src")}
+    subprocess.run([sys.executable, "-m", "f1sim.prepare_data"], cwd=ROOT, env=env, check=True,
+                   stdout=subprocess.DEVNULL)
+
+
 def main():
+    ensure_processed_2025()
     for f in ["drivers.json", "cars.json", "engines.json", "circuits.json", "global.json"]:
         check((PARAMS / f).exists(), f"params/{f} present")
     drivers = json.loads((PARAMS / "drivers.json").read_text(encoding="utf-8"))
