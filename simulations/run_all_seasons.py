@@ -1,6 +1,6 @@
 """Pipeline complet (fetch + prepare + calibrate + sim tour par tour) boucle par saison.
 
-Depuis la racine de F1-simulation/2025:
+Depuis le dossier simulations/ :
     python run_all_seasons.py --seasons 2023-2025 --runs 2000
     python run_all_seasons.py --seasons 1982-2026 --runs 2000
     python run_all_seasons.py --seasons 1982-2026 --racedata --runs 2000
@@ -15,8 +15,8 @@ Pour chaque saison S:
   - F1SIM_SEASON=S python -m f1sim.calibrate
   - si --tune: les 8 knobs globaux sont remis aux valeurs neutres puis re-tunes
     par Nelder-Mead contre le championnat reel de S (python -m f1sim.tune)
-  - F1SIM_SEASON=S python -m f1sim.season --runs R --out results/seasons/S/season_sim.json
-  - les params calibres sont snapshotes dans params/seasons/S/
+  - F1SIM_SEASON=S python -m f1sim.season --runs R --out S/season_sim.json
+  - les params calibres sont snapshotes dans S/params/
 
 La validation vs championnat reel de chaque saison est agreegee dans
 results/all_seasons_sim.json et affichee en tableau.
@@ -27,7 +27,7 @@ Notes:
   - f1db (resultats, qualifs, grilles, stands) est lu en local depuis le sous-module
     voisin, toutes saisons 1950-2026.
   - data/processed/ et params/ sont reecrits a chaque saison (c'est le snapshot
-    params/seasons/S/ + results/seasons/S/ qui fait foi).
+    S/params/ + results/seasons/S/ qui fait foi).
 """
 import argparse
 import json
@@ -38,8 +38,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-# une simulation par saison : simulations/<annee>/ (racine du depot)
-SIM_ROOT = ROOT.parent.parent / "simulations"
+# une simulation par saison : simulations/<annee>/ (a cote de src/)
+SIM_ROOT = ROOT
 sys.path.insert(0, str(ROOT / "src"))
 from f1sim.prepare_data import rounds_of  # noqa: E402
 
@@ -71,7 +71,7 @@ def main():
     ap.add_argument("--prior", type=float, default=0.0,
                     help="poids de la saison courante dans le shrinkage du pace pilote vers la saison "
                          "precedente (0=off, ex 0.7 = 70%% saison courante + 30%% saison precedente). "
-                         "Necesite params/seasons/<y-1>/drivers.json (lance les saisons dans l'ordre).")
+                         "Necesite <y-1>/params/drivers.json (lance les saisons dans l'ordre).")
     args = ap.parse_args()
     seasons = sorted(rounds_of(args.seasons))
     py = sys.executable

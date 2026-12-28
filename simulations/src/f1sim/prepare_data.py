@@ -31,12 +31,12 @@ def f1db_data_dir() -> Path:
     if sibling.exists():
         return sibling
     gp_sibling = ROOT.parent.parent / "FormulaOneAtlernativeRanking" / "data" / "f1db" / "src" / "data"
-    if gp_sibling.exists():  # layout ~/github/F1-simulation/2025 a cote du clone
+    if gp_sibling.exists():  # layout ~/github/<clone>/simulations a cote du clone
         return gp_sibling
     inrepo = ROOT.parent / "data" / "f1db" / "src" / "data"  # simulateur dans le depot FormulaOneAtlernativeRanking
     if inrepo.exists():
         return inrepo
-    gp_inrepo = ROOT.parent.parent / "data" / "f1db" / "src" / "data"  # F1-simulation/2025 dans le depot
+    gp_inrepo = ROOT.parent.parent / "data" / "f1db" / "src" / "data"  # simulations/ dans le depot
     if gp_inrepo.exists():
         return gp_inrepo
     local = RAW / "f1db" / "src" / "data"

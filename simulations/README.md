@@ -1,4 +1,4 @@
-# f1-simulation-2025
+# Simulations F1
 
 Simulateur de saison F1 2025, tour par tour, calibre sur les donnees reelles de la saison.
 Il rejoue les 24 Grands Prix (et les 6 sprints) en Monte Carlo vectorisee, et permet des
@@ -36,7 +36,7 @@ python run_all_seasons.py --seasons 2023-2026 --fetch --runs 2000
 Pour chaque saison S, le lanceur enchaîne: `fetch_data --season S` (si --fetch,
 réseau requis, à lancer sur ta machine), `prepare_data`, `calibrate`, puis
 `season --runs R` tour par tour, avec `F1SIM_SEASON=S`. Les paramètres calibrés
-sont snapshots dans `params/seasons/S/` et la sim dans `results/seasons/S/season_sim.json`;
+sont snapshots dans `S/params/` et la sim dans `S/season_sim.json`;
 la validation vs championnat réel est agrégée dans `results/all_seasons_sim.json` et
 affichée en tableau (MAE points, Spearman, top 10, MAE constructeurs).
 

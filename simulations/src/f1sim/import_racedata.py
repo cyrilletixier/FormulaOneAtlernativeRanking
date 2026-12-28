@@ -10,7 +10,7 @@ absent du résultat et qu'un seul pilote classé n'a aucun tour, les tours lui s
 réattribués (cas de Rafael Câmara, saisi comme Pietro Fittipaldi au Brésil, au
 Qatar et à Abu Dhabi 2026).
 
-Usage (depuis F1-simulation/2025) :
+Usage (depuis simulations/) :
     python -m f1sim.import_racedata --seasons 1982-2026
     python -m f1sim.import_racedata --seasons 2010-2012 --zip chemin/vers/data.zip
     python -m f1sim.import_racedata --seasons 1982-2026 --force   # réécrit l'existant

@@ -1,6 +1,6 @@
 """Pipeline complet: preparation des donnees, calibration, saison simulee, docs, tests.
 
-Depuis la racine de f1-simulation-2025:
+Depuis le dossier simulations/:
     python run_all.py                 # runs=2000 par defaut
     python run_all.py --runs 20000    # plus de precision Monte Carlo
     python run_all.py --fetch         # telecharge d'abord les temps au tour (reseau requis)

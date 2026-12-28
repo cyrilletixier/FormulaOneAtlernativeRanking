@@ -4,7 +4,7 @@ f1db n'a PAS besoin d'etre telecharge ici: prepare_data lit directement le
 sous-module du repo voisin ../FormulaOneAtlernativeRanking/data/f1db
 (ou F1DB_DATA, ou data/raw/f1db si présent).
 
-Usage (depuis la racine d'une annee, ex F1-simulation/2025):
+Usage (depuis simulations/):
     python -m f1sim.fetch_data --season 2025            # tous les temps au tour + pilotes
     python -m f1sim.fetch_data --season 2024 --rounds 1 2 3
 Les temps au tour existent dans l'API Jolpica depuis 1982. Sans accès à l'API,
