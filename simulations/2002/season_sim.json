@@ -3,56 +3,56 @@
     "n_runs": 2000,
     "seed": 42,
     "backend": "numpy",
-    "seconds": 6.64,
+    "seconds": 7.92,
     "driver_points_mean": {
-      "alex-yoong": 12.376,
-      "allan-mcnish": 11.6625,
-      "anthony-davidson": 1.03,
-      "david-coulthard": 26.2675,
-      "eddie-irvine": 22.584,
-      "enrique-bernoldi": 21.083,
-      "felipe-massa": 12.574,
-      "giancarlo-fisichella": 22.8765,
-      "heinz-harald-frentzen": 26.063,
-      "jacques-villeneuve": 15.2655,
-      "jarno-trulli": 19.444,
-      "jenson-button": 16.403,
-      "juan-pablo-montoya": 49.1455,
-      "kimi-raikkonen": 65.3215,
-      "mark-webber": 16.4815,
-      "michael-schumacher": 53.7995,
-      "mika-salo": 13.277,
-      "nick-heidfeld": 17.259,
-      "olivier-panis": 12.2485,
-      "pedro-de-la-rosa": 13.111,
-      "ralf-schumacher": 44.7915,
-      "rubens-barrichello": 56.6215,
-      "takuma-sato": 13.6455
+      "alex-yoong": 12.193,
+      "allan-mcnish": 12.72,
+      "anthony-davidson": 1.149,
+      "david-coulthard": 26.532,
+      "eddie-irvine": 20.6705,
+      "enrique-bernoldi": 18.3495,
+      "felipe-massa": 13.1735,
+      "giancarlo-fisichella": 21.376,
+      "heinz-harald-frentzen": 20.838,
+      "jacques-villeneuve": 15.5875,
+      "jarno-trulli": 19.3645,
+      "jenson-button": 16.996,
+      "juan-pablo-montoya": 52.2235,
+      "kimi-raikkonen": 62.594,
+      "mark-webber": 16.8605,
+      "michael-schumacher": 57.271,
+      "mika-salo": 13.671,
+      "nick-heidfeld": 17.6225,
+      "olivier-panis": 12.8975,
+      "pedro-de-la-rosa": 12.655,
+      "ralf-schumacher": 45.7625,
+      "rubens-barrichello": 58.5535,
+      "takuma-sato": 13.7605
     },
     "driver_points_std": {
-      "alex-yoong": 7.2821441897287364,
-      "allan-mcnish": 7.192259293851968,
-      "anthony-davidson": 2.167971402025405,
-      "david-coulthard": 10.119038677166918,
-      "eddie-irvine": 9.968898835879518,
-      "enrique-bernoldi": 9.611717380364448,
-      "felipe-massa": 7.37038153693552,
-      "giancarlo-fisichella": 9.63769929755022,
-      "heinz-harald-frentzen": 10.74946654490352,
-      "jacques-villeneuve": 8.34499908627916,
-      "jarno-trulli": 9.13279059214652,
-      "jenson-button": 8.412941875467821,
-      "juan-pablo-montoya": 13.870159687256669,
-      "kimi-raikkonen": 17.0657299213951,
-      "mark-webber": 8.636240950205131,
-      "michael-schumacher": 14.454283093602394,
-      "mika-salo": 7.746694198172533,
-      "nick-heidfeld": 8.935766279396523,
-      "olivier-panis": 7.518227700063361,
-      "pedro-de-la-rosa": 7.908835502145686,
-      "ralf-schumacher": 13.367685953447591,
-      "rubens-barrichello": 15.02016104274518,
-      "takuma-sato": 7.993173947187688
+      "alex-yoong": 7.337966407663639,
+      "allan-mcnish": 7.272798636013513,
+      "anthony-davidson": 2.181237951256121,
+      "david-coulthard": 10.570760426762115,
+      "eddie-irvine": 9.545099776848852,
+      "enrique-bernoldi": 8.898390289822087,
+      "felipe-massa": 7.378576946132635,
+      "giancarlo-fisichella": 9.412206117590074,
+      "heinz-harald-frentzen": 9.542366373180187,
+      "jacques-villeneuve": 8.318794609196695,
+      "jarno-trulli": 9.147220329149178,
+      "jenson-button": 8.689820711614251,
+      "juan-pablo-montoya": 14.438716970354395,
+      "kimi-raikkonen": 16.73652186088854,
+      "mark-webber": 8.677213824148854,
+      "michael-schumacher": 14.94314421398656,
+      "mika-salo": 7.976889055264589,
+      "nick-heidfeld": 8.63417591609066,
+      "olivier-panis": 7.667789365260368,
+      "pedro-de-la-rosa": 7.583401281746865,
+      "ralf-schumacher": 13.37711081474621,
+      "rubens-barrichello": 15.581082688632392,
+      "takuma-sato": 8.00194599769331
     },
     "champion_prob": {
       "alex-yoong": 0.0,
@@ -60,168 +60,168 @@
       "anthony-davidson": 0.0,
       "david-coulthard": 0.001,
       "eddie-irvine": 0.0005,
-      "enrique-bernoldi": 0.0005,
+      "enrique-bernoldi": 0.0,
       "felipe-massa": 0.0,
-      "giancarlo-fisichella": 0.0005,
-      "heinz-harald-frentzen": 0.001,
-      "jacques-villeneuve": 0.0005,
+      "giancarlo-fisichella": 0.0,
+      "heinz-harald-frentzen": 0.0,
+      "jacques-villeneuve": 0.0,
       "jarno-trulli": 0.0,
       "jenson-button": 0.0,
-      "juan-pablo-montoya": 0.083,
-      "kimi-raikkonen": 0.4725,
-      "mark-webber": 0.0005,
-      "michael-schumacher": 0.17,
+      "juan-pablo-montoya": 0.128,
+      "kimi-raikkonen": 0.372,
+      "mark-webber": 0.0,
+      "michael-schumacher": 0.2135,
       "mika-salo": 0.0,
       "nick-heidfeld": 0.0,
       "olivier-panis": 0.0,
       "pedro-de-la-rosa": 0.0,
-      "ralf-schumacher": 0.054,
-      "rubens-barrichello": 0.2155,
-      "takuma-sato": 0.0005
+      "ralf-schumacher": 0.0525,
+      "rubens-barrichello": 0.2325,
+      "takuma-sato": 0.0
     },
     "constructor_points_mean": {
-      "arrows": 44.222,
-      "bar": 27.514,
-      "ferrari": 110.421,
-      "jaguar": 35.695,
-      "jordan": 36.522,
-      "mclaren": 91.589,
-      "minardi": 29.8875,
-      "renault": 35.847,
-      "sauber": 32.757,
-      "toyota": 24.9395,
-      "williams": 93.937
+      "arrows": 36.9125,
+      "bar": 28.485,
+      "ferrari": 115.8245,
+      "jaguar": 33.3255,
+      "jordan": 35.1365,
+      "mclaren": 89.126,
+      "minardi": 30.2025,
+      "renault": 36.3605,
+      "sauber": 33.071,
+      "toyota": 26.391,
+      "williams": 97.986
     },
     "sim_standings": [
       [
         "kimi-raikkonen",
-        65.3215
+        62.594
       ],
       [
         "rubens-barrichello",
-        56.6215
+        58.5535
       ],
       [
         "michael-schumacher",
-        53.7995
+        57.271
       ],
       [
         "juan-pablo-montoya",
-        49.1455
+        52.2235
       ],
       [
         "ralf-schumacher",
-        44.7915
+        45.7625
       ],
       [
         "david-coulthard",
-        26.2675
-      ],
-      [
-        "heinz-harald-frentzen",
-        26.063
+        26.532
       ],
       [
         "giancarlo-fisichella",
-        22.8765
+        21.376
+      ],
+      [
+        "heinz-harald-frentzen",
+        20.838
       ],
       [
         "eddie-irvine",
-        22.584
-      ],
-      [
-        "enrique-bernoldi",
-        21.083
+        20.6705
       ],
       [
         "jarno-trulli",
-        19.444
+        19.3645
+      ],
+      [
+        "enrique-bernoldi",
+        18.3495
       ],
       [
         "nick-heidfeld",
-        17.259
-      ],
-      [
-        "mark-webber",
-        16.4815
+        17.6225
       ],
       [
         "jenson-button",
-        16.403
+        16.996
+      ],
+      [
+        "mark-webber",
+        16.8605
       ],
       [
         "jacques-villeneuve",
-        15.2655
+        15.5875
       ],
       [
         "takuma-sato",
-        13.6455
+        13.7605
       ],
       [
         "mika-salo",
-        13.277
-      ],
-      [
-        "pedro-de-la-rosa",
-        13.111
+        13.671
       ],
       [
         "felipe-massa",
-        12.574
-      ],
-      [
-        "alex-yoong",
-        12.376
+        13.1735
       ],
       [
         "olivier-panis",
-        12.2485
+        12.8975
       ],
       [
         "allan-mcnish",
-        11.6625
+        12.72
+      ],
+      [
+        "pedro-de-la-rosa",
+        12.655
+      ],
+      [
+        "alex-yoong",
+        12.193
       ],
       [
         "anthony-davidson",
-        1.03
+        1.149
       ]
     ],
     "scenario": null
   },
   "validation": {
-    "points_mae": 16.94,
-    "spearman": 0.7625,
+    "points_mae": 16.32,
+    "spearman": 0.8182,
     "top3_exact": false,
-    "top10_overlap": "7/10",
-    "ctor_points_mae": 31.14,
+    "top10_overlap": "8/10",
+    "ctor_points_mae": 30.11,
     "real_vs_sim": {
       "michael-schumacher": {
         "reel": 144,
-        "sim": 53.8
+        "sim": 57.3
       },
       "rubens-barrichello": {
         "reel": 77,
-        "sim": 56.6
+        "sim": 58.6
       },
       "juan-pablo-montoya": {
         "reel": 50,
-        "sim": 49.1
+        "sim": 52.2
       },
       "ralf-schumacher": {
         "reel": 42,
-        "sim": 44.8
+        "sim": 45.8
       },
       "david-coulthard": {
         "reel": 41,
-        "sim": 26.3
+        "sim": 26.5
       },
       "kimi-raikkonen": {
         "reel": 24,
-        "sim": 65.3
+        "sim": 62.6
       },
       "jenson-button": {
         "reel": 14,
-        "sim": 16.4
+        "sim": 17.0
       },
       "jarno-trulli": {
         "reel": 9,
@@ -229,59 +229,59 @@
       },
       "eddie-irvine": {
         "reel": 8,
-        "sim": 22.6
+        "sim": 20.7
       },
       "nick-heidfeld": {
         "reel": 7,
-        "sim": 17.3
+        "sim": 17.6
       },
       "giancarlo-fisichella": {
         "reel": 7,
-        "sim": 22.9
+        "sim": 21.4
       },
       "jacques-villeneuve": {
         "reel": 4,
-        "sim": 15.3
+        "sim": 15.6
       },
       "felipe-massa": {
         "reel": 4,
-        "sim": 12.6
+        "sim": 13.2
       },
       "olivier-panis": {
         "reel": 3,
-        "sim": 12.2
+        "sim": 12.9
       },
       "takuma-sato": {
         "reel": 2,
-        "sim": 13.6
+        "sim": 13.8
       },
       "mark-webber": {
         "reel": 2,
-        "sim": 16.5
+        "sim": 16.9
       },
       "mika-salo": {
         "reel": 2,
-        "sim": 13.3
+        "sim": 13.7
       },
       "heinz-harald-frentzen": {
         "reel": 2,
-        "sim": 26.1
+        "sim": 20.8
       },
       "allan-mcnish": {
         "reel": 0,
-        "sim": 11.7
+        "sim": 12.7
       },
       "alex-yoong": {
         "reel": 0,
-        "sim": 12.4
+        "sim": 12.2
       },
       "pedro-de-la-rosa": {
         "reel": 0,
-        "sim": 13.1
+        "sim": 12.7
       },
       "enrique-bernoldi": {
         "reel": 0,
-        "sim": 21.1
+        "sim": 18.3
       }
     }
   }

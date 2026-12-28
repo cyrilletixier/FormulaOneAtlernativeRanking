@@ -1,0 +1,1191 @@
+{
+  "season": 2024,
+  "applied": true,
+  "train_seasons": [
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "curves": {
+    "pace_race_s": {
+      "coef": {
+        "constante": 0.159795,
+        "age-27": 0.012965,
+        "(age-27)^2": -0.000399,
+        "log(1+GP avant saison)": -0.044799
+      },
+      "tau": 0.10635,
+      "s": 0.93994,
+      "n_rows": 591,
+      "r2": 0.0497
+    },
+    "pace_quali_s": {
+      "coef": {
+        "constante": 0.171436,
+        "age-27": 0.006207,
+        "(age-27)^2": 0.000429,
+        "log(1+GP avant saison)": -0.047122
+      },
+      "tau": 0.08739,
+      "s": 1.48056,
+      "n_rows": 379,
+      "r2": 0.0382
+    },
+    "consistency_s": {
+      "coef": {
+        "constante": 1.596058,
+        "age-27": 0.034813,
+        "(age-27)^2": -0.002449,
+        "log(1+GP avant saison)": -0.086111
+      },
+      "tau": 0.20096,
+      "s": 0.89654,
+      "n_rows": 591,
+      "r2": 0.1355
+    },
+    "tyre_mgmt": {
+      "coef": {
+        "constante": 0.846846,
+        "age-27": 0.02402,
+        "(age-27)^2": -0.00028,
+        "log(1+GP avant saison)": 0.034036
+      },
+      "tau": 0.35801,
+      "s": 7.25973,
+      "n_rows": 591,
+      "r2": 0.0074
+    },
+    "overtake_skill": {
+      "coef": {
+        "constante": 0.388388,
+        "age-27": 0.004438,
+        "(age-27)^2": 0.001035,
+        "log(1+GP avant saison)": -0.134004
+      },
+      "tau": 0.4722,
+      "s": 3.20832,
+      "n_rows": 591,
+      "r2": 0.0554
+    },
+    "dnf_rate": {
+      "coef": {
+        "constante": 0.420829,
+        "age-27": 0.012113,
+        "(age-27)^2": -0.000707,
+        "log(1+GP avant saison)": -0.041143
+      },
+      "tau": 0.11152,
+      "s": 0.50507,
+      "n_rows": 591,
+      "r2": 0.0937
+    }
+  },
+  "features": [
+    "constante",
+    "age-27",
+    "(age-27)^2",
+    "log(1+GP avant saison)"
+  ],
+  "n_train_rows": 591,
+  "car_adjust": {
+    "alpine": {
+      "chassis_pace_s": 0.0174,
+      "quali_pace_s": 0.0115
+    },
+    "aston-martin": {
+      "chassis_pace_s": 0.0083,
+      "quali_pace_s": -0.0024
+    },
+    "ferrari": {
+      "chassis_pace_s": 0.0454,
+      "quali_pace_s": 0.0742
+    },
+    "haas": {
+      "chassis_pace_s": -0.0017,
+      "quali_pace_s": -0.0063
+    },
+    "kick-sauber": {
+      "chassis_pace_s": 0.0037,
+      "quali_pace_s": 0.0034
+    },
+    "mclaren": {
+      "chassis_pace_s": 0.0101,
+      "quali_pace_s": 0.0046
+    },
+    "mercedes": {
+      "chassis_pace_s": 0.0046,
+      "quali_pace_s": 0.0008
+    },
+    "rb": {
+      "chassis_pace_s": 0.005,
+      "quali_pace_s": 0.0014
+    },
+    "red-bull": {
+      "chassis_pace_s": 0.0111,
+      "quali_pace_s": 0.0083
+    },
+    "williams": {
+      "chassis_pace_s": -0.0051,
+      "quali_pace_s": 0.018
+    }
+  },
+  "drivers": {
+    "alexander-albon": {
+      "n_races": 24,
+      "age": 28.27,
+      "gp_before": 81,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.0142,
+          "prior": -0.0218,
+          "retenu": -0.0155,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": -0.3385,
+          "prior": -0.0276,
+          "retenu": -0.2849,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.888,
+          "prior": 1.2569,
+          "retenu": 0.9516,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 1.0521,
+          "prior": 1.027,
+          "retenu": 1.0478,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.1948,
+          "retenu": -0.3013,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.2917,
+          "prior": 0.2538,
+          "retenu": 0.2852,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "carlos-sainz-jr": {
+      "n_races": 24,
+      "age": 29.83,
+      "gp_before": 185,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.0089,
+          "prior": -0.0408,
+          "retenu": -0.0144,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": 0.065,
+          "prior": -0.0538,
+          "retenu": 0.0445,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.7088,
+          "prior": 1.225,
+          "retenu": 0.7978,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 0.7849,
+          "prior": 1.0905,
+          "retenu": 0.8376,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.291,
+          "retenu": -0.3179,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.125,
+          "prior": 0.2345,
+          "retenu": 0.1439,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "charles-leclerc": {
+      "n_races": 24,
+      "age": 26.71,
+      "gp_before": 125,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.0342,
+          "prior": -0.0607,
+          "retenu": -0.0388,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": -0.1501,
+          "prior": -0.0582,
+          "retenu": -0.1343,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.7124,
+          "prior": 1.1693,
+          "retenu": 0.7912,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 0.7931,
+          "prior": 1.0044,
+          "retenu": 0.8295,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": 1.2378,
+          "prior": -0.2609,
+          "retenu": 0.9794,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.0417,
+          "prior": 0.2183,
+          "retenu": 0.0721,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "daniel-ricciardo": {
+      "n_races": 18,
+      "age": 35.0,
+      "gp_before": 239,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.0391,
+          "prior": -0.0076,
+          "retenu": -0.0322,
+          "poids_observe": 0.783
+        },
+        "pace_quali_s": {
+          "observe": 0.1576,
+          "prior": -0.0097,
+          "retenu": 0.1212,
+          "poids_observe": 0.783
+        },
+        "consistency_s": {
+          "observe": 1.0011,
+          "prior": 1.2459,
+          "retenu": 1.0543,
+          "poids_observe": 0.783
+        },
+        "tyre_mgmt": {
+          "observe": 1.0747,
+          "prior": 1.2076,
+          "retenu": 1.1036,
+          "poids_observe": 0.783
+        },
+        "overtake_skill": {
+          "observe": 0.373,
+          "prior": -0.2443,
+          "retenu": 0.2388,
+          "poids_observe": 0.783
+        },
+        "dnf_rate": {
+          "observe": 0.1111,
+          "prior": 0.247,
+          "retenu": 0.1406,
+          "poids_observe": 0.783
+        }
+      }
+    },
+    "esteban-ocon": {
+      "n_races": 23,
+      "age": 27.79,
+      "gp_before": 133,
+      "fields": {
+        "pace_race_s": {
+          "observe": 0.0214,
+          "prior": -0.0496,
+          "retenu": 0.0087,
+          "poids_observe": 0.821
+        },
+        "pace_quali_s": {
+          "observe": -0.1055,
+          "prior": -0.0542,
+          "retenu": -0.0963,
+          "poids_observe": 0.821
+        },
+        "consistency_s": {
+          "observe": 0.9845,
+          "prior": 1.2003,
+          "retenu": 1.023,
+          "poids_observe": 0.821
+        },
+        "tyre_mgmt": {
+          "observe": 1.2769,
+          "prior": 1.0323,
+          "retenu": 1.2332,
+          "poids_observe": 0.821
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.2638,
+          "retenu": -0.3128,
+          "poids_observe": 0.821
+        },
+        "dnf_rate": {
+          "observe": 0.087,
+          "prior": 0.2284,
+          "retenu": 0.1123,
+          "poids_observe": 0.821
+        }
+      }
+    },
+    "fernando-alonso": {
+      "n_races": 24,
+      "age": 42.92,
+      "gp_before": 380,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.1542,
+          "prior": -0.0012,
+          "retenu": -0.1278,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": -0.1944,
+          "prior": 0.099,
+          "retenu": -0.1438,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.8488,
+          "prior": 1.0176,
+          "retenu": 0.8779,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 1.2105,
+          "prior": 1.3605,
+          "retenu": 1.2364,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.0749,
+          "retenu": -0.2806,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.0417,
+          "prior": 0.1899,
+          "retenu": 0.0672,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "franco-colapinto": {
+      "n_races": 9,
+      "age": 21.1,
+      "gp_before": 0,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.2054,
+          "prior": 0.0693,
+          "retenu": -0.1073,
+          "poids_observe": 0.643
+        },
+        "pace_quali_s": {
+          "observe": 0.5604,
+          "prior": 0.1497,
+          "retenu": 0.4137,
+          "poids_observe": 0.643
+        },
+        "consistency_s": {
+          "observe": 0.7794,
+          "prior": 1.3051,
+          "retenu": 0.9672,
+          "poids_observe": 0.643
+        },
+        "tyre_mgmt": {
+          "observe": 0.9379,
+          "prior": 0.6952,
+          "retenu": 0.8512,
+          "poids_observe": 0.643
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": 0.3983,
+          "retenu": -0.0657,
+          "poids_observe": 0.643
+        },
+        "dnf_rate": {
+          "observe": 0.3333,
+          "prior": 0.3246,
+          "retenu": 0.3302,
+          "poids_observe": 0.643
+        }
+      }
+    },
+    "george-russell": {
+      "n_races": 24,
+      "age": 26.38,
+      "gp_before": 104,
+      "fields": {
+        "pace_race_s": {
+          "observe": 0.0701,
+          "prior": -0.0569,
+          "retenu": 0.0482,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": -0.2341,
+          "prior": -0.0516,
+          "retenu": -0.2026,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.7135,
+          "prior": 1.1727,
+          "retenu": 0.7927,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 0.7079,
+          "prior": 0.9902,
+          "retenu": 0.7566,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.2376,
+          "retenu": -0.3087,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.125,
+          "prior": 0.2215,
+          "retenu": 0.1416,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "guanyu-zhou": {
+      "n_races": 24,
+      "age": 25.09,
+      "gp_before": 44,
+      "fields": {
+        "pace_race_s": {
+          "observe": 0.0196,
+          "prior": -0.037,
+          "retenu": 0.0098,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": 0.3024,
+          "prior": -0.0182,
+          "retenu": 0.2471,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.9938,
+          "prior": 1.1927,
+          "retenu": 1.0281,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 1.2401,
+          "prior": 0.9294,
+          "retenu": 1.1865,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.1264,
+          "retenu": -0.2895,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.0833,
+          "prior": 0.2385,
+          "retenu": 0.1101,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "jack-doohan": {
+      "n_races": 1,
+      "age": 21.45,
+      "gp_before": 0,
+      "fields": {
+        "pace_race_s": {
+          "observe": 0.8251,
+          "prior": 0.0755,
+          "retenu": 0.2004,
+          "poids_observe": 0.167
+        },
+        "pace_quali_s": {
+          "observe": 0.3822,
+          "prior": 0.1502,
+          "retenu": 0.1889,
+          "poids_observe": 0.167
+        },
+        "consistency_s": {
+          "observe": 0.5774,
+          "prior": 1.3273,
+          "retenu": 1.2023,
+          "poids_observe": 0.167
+        },
+        "tyre_mgmt": {
+          "observe": 0.8902,
+          "prior": 0.7048,
+          "retenu": 0.7357,
+          "poids_observe": 0.167
+        },
+        "overtake_skill": {
+          "observe": 2.153,
+          "prior": 0.3957,
+          "retenu": 0.6885,
+          "poids_observe": 0.167
+        },
+        "dnf_rate": {
+          "observe": 0.0,
+          "prior": 0.3318,
+          "retenu": 0.2765,
+          "poids_observe": 0.167
+        }
+      }
+    },
+    "kevin-magnussen": {
+      "n_races": 22,
+      "age": 31.74,
+      "gp_before": 164,
+      "fields": {
+        "pace_race_s": {
+          "observe": 0.1977,
+          "prior": -0.0165,
+          "retenu": 0.158,
+          "poids_observe": 0.815
+        },
+        "pace_quali_s": {
+          "observe": 0.118,
+          "prior": -0.0301,
+          "retenu": 0.0906,
+          "poids_observe": 0.815
+        },
+        "consistency_s": {
+          "observe": 0.9152,
+          "prior": 1.2664,
+          "retenu": 0.9802,
+          "poids_observe": 0.815
+        },
+        "tyre_mgmt": {
+          "observe": 0.9017,
+          "prior": 1.1282,
+          "retenu": 0.9436,
+          "poids_observe": 0.815
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.2516,
+          "retenu": -0.3102,
+          "poids_observe": 0.815
+        },
+        "dnf_rate": {
+          "observe": 0.0909,
+          "prior": 0.2523,
+          "retenu": 0.1208,
+          "poids_observe": 0.815
+        }
+      }
+    },
+    "lance-stroll": {
+      "n_races": 24,
+      "age": 25.67,
+      "gp_before": 144,
+      "fields": {
+        "pace_race_s": {
+          "observe": 0.1689,
+          "prior": -0.0811,
+          "retenu": 0.1258,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": 0.1944,
+          "prior": -0.0706,
+          "retenu": 0.1487,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.7899,
+          "prior": 1.117,
+          "retenu": 0.8463,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 1.0265,
+          "prior": 0.9839,
+          "retenu": 1.0192,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -0.0876,
+          "prior": -0.2826,
+          "retenu": -0.1212,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.1667,
+          "prior": 0.1988,
+          "retenu": 0.1722,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "lando-norris": {
+      "n_races": 24,
+      "age": 24.63,
+      "gp_before": 104,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.1346,
+          "prior": -0.0816,
+          "retenu": -0.1255,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": -0.0884,
+          "prior": -0.0601,
+          "retenu": -0.0835,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.7195,
+          "prior": 1.0992,
+          "retenu": 0.785,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 0.8925,
+          "prior": 0.9468,
+          "retenu": 0.9019,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -1.4586,
+          "prior": -0.24,
+          "retenu": -1.2485,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.0417,
+          "prior": 0.1967,
+          "retenu": 0.0684,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "lewis-hamilton": {
+      "n_races": 24,
+      "age": 39.48,
+      "gp_before": 332,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.0749,
+          "prior": -0.0008,
+          "retenu": -0.0621,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": 0.2341,
+          "prior": 0.0421,
+          "retenu": 0.201,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.8611,
+          "prior": 1.1488,
+          "retenu": 0.9107,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 1.0043,
+          "prior": 1.3007,
+          "retenu": 1.0554,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.1732,
+          "retenu": -0.2976,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.0833,
+          "prior": 0.2229,
+          "retenu": 0.1074,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "liam-lawson": {
+      "n_races": 6,
+      "age": 22.39,
+      "gp_before": 5,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.0114,
+          "prior": 0.0113,
+          "retenu": -0.0011,
+          "poids_observe": 0.545
+        },
+        "pace_quali_s": {
+          "observe": -0.05,
+          "prior": 0.0675,
+          "retenu": 0.0034,
+          "poids_observe": 0.545
+        },
+        "consistency_s": {
+          "observe": 0.9914,
+          "prior": 1.2292,
+          "retenu": 1.0995,
+          "poids_observe": 0.545
+        },
+        "tyre_mgmt": {
+          "observe": 0.962,
+          "prior": 0.7911,
+          "retenu": 0.8843,
+          "poids_observe": 0.545
+        },
+        "overtake_skill": {
+          "observe": -0.7363,
+          "prior": 0.1498,
+          "retenu": -0.3335,
+          "poids_observe": 0.545
+        },
+        "dnf_rate": {
+          "observe": 0.1667,
+          "prior": 0.2762,
+          "retenu": 0.2165,
+          "poids_observe": 0.545
+        }
+      }
+    },
+    "logan-sargeant": {
+      "n_races": 15,
+      "age": 23.5,
+      "gp_before": 22,
+      "fields": {
+        "pace_race_s": {
+          "observe": 0.1312,
+          "prior": -0.0309,
+          "retenu": 0.0907,
+          "poids_observe": 0.75
+        },
+        "pace_quali_s": {
+          "observe": 0.2285,
+          "prior": 0.0072,
+          "retenu": 0.1732,
+          "poids_observe": 0.75
+        },
+        "consistency_s": {
+          "observe": 0.9443,
+          "prior": 1.1743,
+          "retenu": 1.0018,
+          "poids_observe": 0.75
+        },
+        "tyre_mgmt": {
+          "observe": 1.4706,
+          "prior": 0.8661,
+          "retenu": 1.3195,
+          "poids_observe": 0.75
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.0346,
+          "retenu": -0.2513,
+          "poids_observe": 0.75
+        },
+        "dnf_rate": {
+          "observe": 0.1333,
+          "prior": 0.2408,
+          "retenu": 0.1602,
+          "poids_observe": 0.75
+        }
+      }
+    },
+    "max-verstappen": {
+      "n_races": 24,
+      "age": 26.75,
+      "gp_before": 185,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.3629,
+          "prior": -0.0775,
+          "retenu": -0.3137,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": -0.6006,
+          "prior": -0.0763,
+          "retenu": -0.5102,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.733,
+          "prior": 1.1373,
+          "retenu": 0.8027,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 1.1511,
+          "prior": 1.0188,
+          "retenu": 1.1283,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": 0.5379,
+          "prior": -0.3129,
+          "retenu": 0.3912,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.0417,
+          "prior": 0.2028,
+          "retenu": 0.0695,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "nico-hulkenberg": {
+      "n_races": 24,
+      "age": 36.87,
+      "gp_before": 206,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.2205,
+          "prior": 0.01,
+          "retenu": -0.1808,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": -0.1928,
+          "prior": 0.0232,
+          "retenu": -0.1556,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.8843,
+          "prior": 1.2419,
+          "retenu": 0.946,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 1.097,
+          "prior": 1.2381,
+          "retenu": 1.1213,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": 0.0303,
+          "prior": -0.1817,
+          "retenu": -0.0062,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.125,
+          "prior": 0.2521,
+          "retenu": 0.1469,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "oliver-bearman": {
+      "n_races": 3,
+      "age": 19.15,
+      "gp_before": 0,
+      "fields": {
+        "pace_race_s": {
+          "observe": 1.1403,
+          "prior": 0.0334,
+          "retenu": 0.4485,
+          "poids_observe": 0.375
+        },
+        "pace_quali_s": {
+          "observe": 2.1075,
+          "prior": 0.1492,
+          "retenu": 0.8835,
+          "poids_observe": 0.375
+        },
+        "consistency_s": {
+          "observe": 1.0515,
+          "prior": 1.1717,
+          "retenu": 1.1266,
+          "poids_observe": 0.375
+        },
+        "tyre_mgmt": {
+          "observe": 0.3859,
+          "prior": 0.6409,
+          "retenu": 0.5453,
+          "poids_observe": 0.375
+        },
+        "overtake_skill": {
+          "observe": 2.5657,
+          "prior": 0.4174,
+          "retenu": 1.223,
+          "poids_observe": 0.375
+        },
+        "dnf_rate": {
+          "observe": 0.0,
+          "prior": 0.2821,
+          "retenu": 0.1763,
+          "poids_observe": 0.375
+        }
+      }
+    },
+    "oscar-piastri": {
+      "n_races": 24,
+      "age": 23.24,
+      "gp_before": 22,
+      "fields": {
+        "pace_race_s": {
+          "observe": 0.134,
+          "prior": -0.0351,
+          "retenu": 0.1048,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": 0.0884,
+          "prior": 0.0064,
+          "retenu": 0.0743,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.7267,
+          "prior": 1.1603,
+          "retenu": 0.8015,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 0.9136,
+          "prior": 0.8592,
+          "retenu": 0.9042,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": 0.0377,
+          "prior": -0.0338,
+          "retenu": 0.0254,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.0,
+          "prior": 0.2362,
+          "retenu": 0.0407,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "pierre-gasly": {
+      "n_races": 24,
+      "age": 28.4,
+      "gp_before": 130,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.0605,
+          "prior": -0.0412,
+          "retenu": -0.0572,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": 0.0889,
+          "prior": -0.0488,
+          "retenu": 0.0652,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.8885,
+          "prior": 1.2202,
+          "retenu": 0.9457,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 1.039,
+          "prior": 1.0459,
+          "retenu": 1.0402,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": 1.2862,
+          "prior": -0.2567,
+          "retenu": 1.0202,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.1667,
+          "prior": 0.2358,
+          "retenu": 0.1786,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "sergio-perez": {
+      "n_races": 24,
+      "age": 34.43,
+      "gp_before": 259,
+      "fields": {
+        "pace_race_s": {
+          "observe": 0.3997,
+          "prior": -0.015,
+          "retenu": 0.3282,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": 0.6006,
+          "prior": -0.0208,
+          "retenu": 0.4935,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.9376,
+          "prior": 1.2407,
+          "retenu": 0.9899,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 1.0055,
+          "prior": 1.1991,
+          "retenu": 1.0389,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.2666,
+          "retenu": -0.3137,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.2083,
+          "prior": 0.243,
+          "retenu": 0.2143,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "valtteri-bottas": {
+      "n_races": 24,
+      "age": 34.84,
+      "gp_before": 223,
+      "fields": {
+        "pace_race_s": {
+          "observe": -0.019,
+          "prior": -0.0055,
+          "retenu": -0.0167,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": -0.2898,
+          "prior": -0.0085,
+          "retenu": -0.2413,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 1.0369,
+          "prior": 1.2524,
+          "retenu": 1.0741,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 1.2357,
+          "prior": 1.2022,
+          "retenu": 1.2299,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -0.3235,
+          "prior": -0.2383,
+          "retenu": -0.3088,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.0833,
+          "prior": 0.2497,
+          "retenu": 0.112,
+          "poids_observe": 0.828
+        }
+      }
+    },
+    "yuki-tsunoda": {
+      "n_races": 24,
+      "age": 24.14,
+      "gp_before": 66,
+      "fields": {
+        "pace_race_s": {
+          "observe": 0.0346,
+          "prior": -0.0689,
+          "retenu": 0.0168,
+          "poids_observe": 0.828
+        },
+        "pace_quali_s": {
+          "observe": -0.1057,
+          "prior": -0.0409,
+          "retenu": -0.0945,
+          "poids_observe": 0.828
+        },
+        "consistency_s": {
+          "observe": 0.9929,
+          "prior": 1.1144,
+          "retenu": 1.0138,
+          "poids_observe": 0.828
+        },
+        "tyre_mgmt": {
+          "observe": 0.9462,
+          "prior": 0.9189,
+          "retenu": 0.9415,
+          "poids_observe": 0.828
+        },
+        "overtake_skill": {
+          "observe": -2.057,
+          "prior": -0.1793,
+          "retenu": -1.7333,
+          "poids_observe": 0.828
+        },
+        "dnf_rate": {
+          "observe": 0.1667,
+          "prior": 0.2074,
+          "retenu": 0.1737,
+          "poids_observe": 0.828
+        }
+      }
+    }
+  }
+}

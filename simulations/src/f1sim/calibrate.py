@@ -407,6 +407,20 @@ def main():
     }
     global_params.update(extra)
 
+    # valeur probable des pilotes (courbes de carrière sur les saisons passées) : les écarts
+    # observé - retenu sont reportés sur la voiture. Les valeurs observées restent dans
+    # drivers_observed.json (source de l'ajustement des saisons suivantes).
+    from . import careers
+    from .prepare_data import f1db_data_dir
+    (PARAMS / "drivers_observed.json").write_text(json.dumps(drivers, indent=2, ensure_ascii=False), encoding="utf-8")
+    careers_info = {"applied": False, "reason": "désactivé (F1SIM_CAREER_PRIOR=0)"}
+    if careers.enabled():
+        n_map = entrants.groupby("driver_id")["round"].nunique().to_dict()
+        careers_info = careers.apply_career_prior(season_year, drivers, cars, ctor_of_drv, n_map,
+                                                  str(f1db_data_dir()))
+    (PARAMS / "careers.json").write_text(json.dumps(careers_info, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"valeur probable pilotes: {'appliquée' if careers_info['applied'] else careers_info.get('reason')}")
+
     (PARAMS / "drivers.json").write_text(json.dumps(drivers, indent=2, ensure_ascii=False), encoding="utf-8")
     (PARAMS / "cars.json").write_text(json.dumps(cars, indent=2, ensure_ascii=False), encoding="utf-8")
     (PARAMS / "engines.json").write_text(json.dumps(engines, indent=2, ensure_ascii=False), encoding="utf-8")

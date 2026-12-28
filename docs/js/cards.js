@@ -112,6 +112,13 @@ document.addEventListener('DOMContentLoaded', () => {
         team.className = 'card-team';
         team.textContent = kind === 'drivers' ? prettyTeam(card.team) : 'Écurie';
         titles.append(name, team);
+        if (card.small_sample) {
+            const flag = document.createElement('p');
+            flag.className = 'card-sample';
+            flag.title = 'Moins de 10 courses : la note est tirée vers la valeur probable du pilote.';
+            flag.textContent = `Peu de courses (${card.n_races})`;
+            titles.append(flag);
+        }
         head.append(titles);
         article.append(head);
 
