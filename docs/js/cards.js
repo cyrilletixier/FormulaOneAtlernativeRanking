@@ -112,6 +112,13 @@ document.addEventListener('DOMContentLoaded', () => {
         team.className = 'card-team';
         team.textContent = kind === 'drivers' ? prettyTeam(card.team) : 'Écurie';
         titles.append(name, team);
+        if (card.small_sample) {
+            const flag = document.createElement('p');
+            flag.className = 'card-sample';
+            flag.title = 'Moins de 10 courses : la note est tirée vers la valeur probable du pilote.';
+            flag.textContent = `Peu de courses (${card.n_races})`;
+            titles.append(flag);
+        }
         head.append(titles);
         article.append(head);
 
@@ -202,13 +209,84 @@ document.addEventListener('DOMContentLoaded', () => {
             const initial = sorted.includes(fromUrl) ? fromUrl : sorted[0];
             seasonSelect.value = String(initial);
             await showSeason(initial);
+            await initCareers();
         } catch (err) {
             meta.textContent = 'Données des cartes indisponibles.';
             console.error(err);
         }
     }
 
-    seasonSelect.addEventListener('change', () => showSeason(Number(seasonSelect.value)));
+    // ----- courbes de carrière (valeur probable) -----
+    const fieldSelect = document.getElementById('careers-field');
+    const careersSvg = document.getElementById('careers-chart');
+    const careersMeta = document.getElementById('careers-meta');
+    const GP_COLORS = { 0: '#9aa0a6', 50: '#7aa2d6', 150: '#2f6fbf', 300: '#0b3d91' };
+    let careers = null;
+
+    function drawCareers() {
+        const season = String(seasonSelect.value);
+        const block = careers && careers.seasons[season];
+        const f = block && block.fields[fieldSelect.value];
+        if (!f) {
+            careersSvg.replaceChildren();
+            careersMeta.textContent = 'Pas de courbe pour cette saison (historique insuffisant, avant 1997).';
+            return;
+        }
+        const ages = careers.ages;
+        const W = 720, H = 360, P = { l: 56, r: 36, t: 16, b: 40 };
+        const all = Object.values(f.grille).flat();
+        const lo = Math.min(...all, -f.tau) - 0.05, hi = Math.max(...all, f.tau) + 0.05;
+        const x = (a) => P.l + ((a - ages[0]) / (ages[ages.length - 1] - ages[0])) * (W - P.l - P.r);
+        const y = (v) => P.t + (1 - (v - lo) / (hi - lo)) * (H - P.t - P.b);
+        const ns = 'http://www.w3.org/2000/svg';
+        const el = (tag, attrs, text) => {
+            const n = document.createElementNS(ns, tag);
+            Object.entries(attrs).forEach(([k, v]) => n.setAttribute(k, v));
+            if (text != null) n.textContent = text;
+            return n;
+        };
+        const nodes = [];
+        // axes
+        nodes.push(el('line', { x1: P.l, x2: W - P.r, y1: y(0), y2: y(0), stroke: '#bbb', 'stroke-dasharray': '4 4' }));
+        nodes.push(el('line', { x1: P.l, x2: P.l, y1: P.t, y2: H - P.b, stroke: '#888' }));
+        nodes.push(el('line', { x1: P.l, x2: W - P.r, y1: H - P.b, y2: H - P.b, stroke: '#888' }));
+        ages.filter((a) => a % 4 === 0).forEach((a) => nodes.push(el('text', { x: x(a), y: H - P.b + 18, 'text-anchor': 'middle', 'font-size': 12, fill: '#555' }, `${a} ans`)));
+        [lo + 0.05, 0, hi - 0.05].forEach((v) => nodes.push(el('text', { x: P.l - 8, y: y(v) + 4, 'text-anchor': 'end', 'font-size': 12, fill: '#555' }, fmt1(v))));
+        // bande ± tau autour de la courbe 150 GP
+        const mid = f.grille['150'];
+        const top = ages.map((a, i) => `${x(a)},${y(mid[i] + f.tau)}`);
+        const bot = ages.map((a, i) => `${x(a)},${y(mid[i] - f.tau)}`).reverse();
+        nodes.push(el('polygon', { points: [...top, ...bot].join(' '), fill: '#2f6fbf', 'fill-opacity': 0.12 }));
+        // courbes par nombre de GP
+        careers.gp.forEach((g) => {
+            const v = f.grille[String(g)];
+            nodes.push(el('polyline', { points: ages.map((a, i) => `${x(a)},${y(v[i])}`).join(' '), fill: 'none', stroke: GP_COLORS[g] || '#333', 'stroke-width': 2.5 }));
+        });
+        careersSvg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+        careersSvg.replaceChildren(...nodes);
+        const legend = careers.gp.map((g) => `<span style="color:${GP_COLORS[g]}">■</span> ${g} GP`).join(' · ');
+        careersMeta.innerHTML = `${f.label} · saison ${season} · écart-type du talent τ = ${fmt1(f.tau)}, bruit d'une saison s = ${fmt1(f.s)}, R² = ${f.r2 == null ? '—' : Number(f.r2).toLocaleString('fr-FR', { maximumFractionDigits: 3 })}, ${f.n_rows} lignes d'apprentissage. Courbes : ${legend}.`;
+    }
+
+    async function initCareers() {
+        try {
+            careers = await loadJson('data/careers.json');
+            const first = Object.values(careers.seasons)[0];
+            fieldSelect.replaceChildren(...Object.entries(first.fields).map(([k, v]) => {
+                const o = document.createElement('option');
+                o.value = k;
+                o.textContent = v.label;
+                return o;
+            }));
+            drawCareers();
+        } catch (err) {
+            careersMeta.textContent = 'Courbes de carrière indisponibles.';
+            console.error(err);
+        }
+    }
+    fieldSelect.addEventListener('change', drawCareers);
+
+    seasonSelect.addEventListener('change', () => { showSeason(Number(seasonSelect.value)); drawCareers(); });
     kindButtons.forEach((b) => b.addEventListener('click', () => setKind(b.dataset.kind)));
     init();
 });

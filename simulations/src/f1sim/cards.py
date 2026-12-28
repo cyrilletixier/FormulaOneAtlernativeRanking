@@ -112,9 +112,18 @@ def indicator_notes(values: dict[str, float], higher_better: bool) -> dict[str, 
     return out
 
 
+SMALL_SAMPLE_RACES = 10  # en dessous, la carte est marquée « peu de courses »
+
+
 def build_cards(params_drivers: dict, params_cars: dict, sim: dict, validation: dict,
-                lineup: dict[str, str], names: dict[str, str]) -> dict:
-    """Assemble les cartes pilotes et écuries d'une saison (fonction pure, testable)."""
+                lineup: dict[str, str], names: dict[str, str], careers: dict | None = None) -> dict:
+    """Assemble les cartes pilotes et écuries d'une saison (fonction pure, testable).
+
+    `careers` (params/careers.json) donne le nombre de courses de chaque pilote. Les notes
+    pilotes utilisent déjà les valeurs retenues (observé tiré vers la valeur probable quand
+    le pilote a peu couru), et la carte signale l'échantillon réduit.
+    """
+    career_drivers = (careers or {}).get("drivers", {})
     # ----- pilotes -----
     driver_cards = []
     raw_by_ind = {}
@@ -127,10 +136,13 @@ def build_cards(params_drivers: dict, params_cars: dict, sim: dict, validation: 
         notes = {k: notes_by_ind[k].get(d) for k, *_ in DRIVER_INDICATORS}
         overall = round(sum(notes.values()) / len(notes), 1)
         team = lineup.get(d, "")
+        n_races = career_drivers.get(d, {}).get("n_races")
         driver_cards.append({
             "id": d, "name": names.get(d, d), "team": team,
             "team_color": team_color(team) if team else "#888888",
             "overall": overall, "level": level_label(overall), "notes": notes,
+            "n_races": n_races,
+            "small_sample": n_races is not None and n_races < SMALL_SAMPLE_RACES,
             "raw": {k: raw_by_ind[k].get(d) for k, *_ in DRIVER_INDICATORS},
             "sim": {
                 "points_mean": round(sim.get("driver_points_mean", {}).get(d, 0.0), 1),
@@ -253,11 +265,22 @@ def main(argv: list[str] | None = None) -> None:
         lineup = load_lineup(y, f1db)
         names = load_names(list(inp["drivers"]), f1db, "drivers")
         names.update(load_names(list(inp["cars"]), f1db, "constructors"))
-        data = build_cards(inp["drivers"], inp["cars"], sim, validation, lineup, names)
+        careers_path = ROOT / str(y) / "params" / "careers.json"
+        careers = json.loads(careers_path.read_text(encoding="utf-8")) if careers_path.exists() else None
+        data = build_cards(inp["drivers"], inp["cars"], sim, validation, lineup, names, careers)
+        data["valeur_probable"] = bool(careers and careers.get("applied"))
         data["season"] = y
         (OUT_DIR / f"{y}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
         index.append(y)
         print(f"{y}: {len(data['drivers'])} pilotes, {len(data['constructors'])} écuries")
+    # courbes de carrière (valeur probable) pour la page : toutes les saisons disponibles
+    from .careers import export_web
+    infos = {}
+    for y in years:
+        cp = ROOT / str(y) / "params" / "careers.json"
+        if cp.exists():
+            infos[y] = json.loads(cp.read_text(encoding="utf-8"))
+    export_web(infos, REPO / "docs" / "data" / "careers.json")
     existing = sorted(int(p.stem) for p in OUT_DIR.glob("[0-9]*.json"))
     (OUT_DIR / "index.json").write_text(json.dumps({"seasons": existing}), encoding="utf-8")
     print(f"OK: {len(index)} saisons écrites dans {OUT_DIR}")
