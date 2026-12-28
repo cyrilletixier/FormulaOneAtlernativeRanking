@@ -1,0 +1,13 @@
+{
+  "knobs": {
+    "overtake_base_prob": 0.3228991158314216,
+    "overtake_pace_gain": 0.7061035733275709,
+    "drs_gain_s": 0.5738015864257835,
+    "dirty_air_penalty_s": 0.37622603553784756,
+    "deg_scale": 1.1282777257165835
+  },
+  "objective": 9.369,
+  "n_runs": 150,
+  "n_eval": 82,
+  "seconds": 157.8
+}

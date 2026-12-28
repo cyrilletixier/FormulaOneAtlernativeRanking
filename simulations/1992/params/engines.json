@@ -1,0 +1,38 @@
+{
+  "ferrari": {
+    "pace_s": -0.2239,
+    "dnf_rate": 0.5312
+  },
+  "ford": {
+    "pace_s": -0.3264,
+    "dnf_rate": 0.5556
+  },
+  "honda": {
+    "pace_s": -1.6625,
+    "dnf_rate": 0.4375
+  },
+  "ilmor": {
+    "pace_s": 1.0066,
+    "dnf_rate": 0.6875
+  },
+  "judd": {
+    "pace_s": 0.0381,
+    "dnf_rate": 0.0455
+  },
+  "lamborghini": {
+    "pace_s": 1.0731,
+    "dnf_rate": 0.5312
+  },
+  "mugen-honda": {
+    "pace_s": -0.0545,
+    "dnf_rate": 0.1875
+  },
+  "renault": {
+    "pace_s": -1.2985,
+    "dnf_rate": 0.375
+  },
+  "yamaha": {
+    "pace_s": 1.5055,
+    "dnf_rate": 0.75
+  }
+}

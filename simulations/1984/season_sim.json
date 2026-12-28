@@ -1,0 +1,368 @@
+{
+  "simulation": {
+    "n_runs": 2000,
+    "seed": 42,
+    "backend": "numpy",
+    "seconds": 8.21,
+    "driver_points_mean": {
+      "alain-prost": 57.8525,
+      "andrea-de-cesaris": 11.169,
+      "ayrton-senna": 19.203,
+      "corrado-fabi": 1.5795,
+      "derek-warwick": 30.141,
+      "eddie-cheever": 12.378,
+      "elio-de-angelis": 25.8365,
+      "francois-hesnault": 9.1755,
+      "gerhard-berger": 2.1825,
+      "huub-rothengatter": 4.355,
+      "jacques-laffite": 12.085,
+      "jo-gartner": 4.1885,
+      "johnny-cecotto": 6.6515,
+      "jonathan-palmer": 7.7425,
+      "keke-rosberg": 20.355,
+      "manfred-winkelhock": 7.3385,
+      "marc-surer": 10.0225,
+      "martin-brundle": 5.844,
+      "mauro-baldi": 5.1475,
+      "michele-alboreto": 23.992,
+      "mike-thackwell": 1.031,
+      "nelson-piquet": 32.016,
+      "nigel-mansell": 23.623,
+      "niki-lauda": 46.8085,
+      "patrick-tambay": 26.3185,
+      "philippe-alliot": 8.227,
+      "philippe-streiff": 0.555,
+      "piercarlo-ghinzani": 9.8385,
+      "pierluigi-martini": 3.779,
+      "rene-arnoux": 19.666,
+      "riccardo-patrese": 10.5335,
+      "stefan-bellof": 7.25,
+      "stefan-johansson": 4.1365,
+      "teo-fabi": 16.2295,
+      "thierry-boutsen": 11.2755
+    },
+    "driver_points_std": {
+      "alain-prost": 16.783108882146955,
+      "andrea-de-cesaris": 7.273131306390666,
+      "ayrton-senna": 9.717447761629593,
+      "corrado-fabi": 2.7132415576207,
+      "derek-warwick": 12.181835617016016,
+      "eddie-cheever": 7.904752747556371,
+      "elio-de-angelis": 10.799989247679832,
+      "francois-hesnault": 6.446060793228683,
+      "gerhard-berger": 3.058953048021496,
+      "huub-rothengatter": 4.392149246098088,
+      "jacques-laffite": 7.579694914704681,
+      "jo-gartner": 4.426733304593806,
+      "johnny-cecotto": 5.675830137521735,
+      "jonathan-palmer": 5.907384679365312,
+      "keke-rosberg": 10.127930440124478,
+      "manfred-winkelhock": 5.873407677830648,
+      "marc-surer": 6.966562549062486,
+      "martin-brundle": 5.204773193905763,
+      "mauro-baldi": 4.787979088300198,
+      "michele-alboreto": 10.915582256572481,
+      "mike-thackwell": 2.230031165701502,
+      "nelson-piquet": 12.999913230479656,
+      "nigel-mansell": 10.315709912555704,
+      "niki-lauda": 15.39460385167478,
+      "patrick-tambay": 11.630436696444379,
+      "philippe-alliot": 6.2318914464229875,
+      "philippe-streiff": 1.5700238851686303,
+      "piercarlo-ghinzani": 6.868654726363817,
+      "pierluigi-martini": 4.357540476002489,
+      "rene-arnoux": 9.502970272499015,
+      "riccardo-patrese": 6.992558741262028,
+      "stefan-bellof": 5.981178813578474,
+      "stefan-johansson": 4.352914856736805,
+      "teo-fabi": 8.954877427971864,
+      "thierry-boutsen": 7.291611601696842
+    },
+    "champion_prob": {
+      "alain-prost": 0.607,
+      "andrea-de-cesaris": 0.0,
+      "ayrton-senna": 0.003,
+      "corrado-fabi": 0.0,
+      "derek-warwick": 0.031,
+      "eddie-cheever": 0.0,
+      "elio-de-angelis": 0.016,
+      "francois-hesnault": 0.0,
+      "gerhard-berger": 0.0,
+      "huub-rothengatter": 0.0,
+      "jacques-laffite": 0.0005,
+      "jo-gartner": 0.0,
+      "johnny-cecotto": 0.0,
+      "jonathan-palmer": 0.0,
+      "keke-rosberg": 0.007,
+      "manfred-winkelhock": 0.0,
+      "marc-surer": 0.0,
+      "martin-brundle": 0.0,
+      "mauro-baldi": 0.0,
+      "michele-alboreto": 0.0135,
+      "mike-thackwell": 0.0,
+      "nelson-piquet": 0.0465,
+      "nigel-mansell": 0.0085,
+      "niki-lauda": 0.25,
+      "patrick-tambay": 0.014,
+      "philippe-alliot": 0.0,
+      "philippe-streiff": 0.0,
+      "piercarlo-ghinzani": 0.0,
+      "pierluigi-martini": 0.0,
+      "rene-arnoux": 0.0025,
+      "riccardo-patrese": 0.0005,
+      "stefan-bellof": 0.0,
+      "stefan-johansson": 0.0,
+      "teo-fabi": 0.0,
+      "thierry-boutsen": 0.0
+    },
+    "constructor_points_mean": {
+      "alfa-romeo": 22.9115,
+      "arrows": 21.298,
+      "ats-wheels": 8.973,
+      "brabham": 50.373,
+      "ferrari": 43.658,
+      "ligier": 20.3445,
+      "lotus": 49.4595,
+      "mclaren": 104.661,
+      "osella": 14.027,
+      "ram": 16.4275,
+      "renault": 57.0145,
+      "spirit": 9.5025,
+      "toleman": 31.735,
+      "tyrrell": 15.702,
+      "williams": 32.44
+    },
+    "sim_standings": [
+      [
+        "alain-prost",
+        57.8525
+      ],
+      [
+        "niki-lauda",
+        46.8085
+      ],
+      [
+        "nelson-piquet",
+        32.016
+      ],
+      [
+        "derek-warwick",
+        30.141
+      ],
+      [
+        "patrick-tambay",
+        26.3185
+      ],
+      [
+        "elio-de-angelis",
+        25.8365
+      ],
+      [
+        "michele-alboreto",
+        23.992
+      ],
+      [
+        "nigel-mansell",
+        23.623
+      ],
+      [
+        "keke-rosberg",
+        20.355
+      ],
+      [
+        "rene-arnoux",
+        19.666
+      ],
+      [
+        "ayrton-senna",
+        19.203
+      ],
+      [
+        "teo-fabi",
+        16.2295
+      ],
+      [
+        "eddie-cheever",
+        12.378
+      ],
+      [
+        "jacques-laffite",
+        12.085
+      ],
+      [
+        "thierry-boutsen",
+        11.2755
+      ],
+      [
+        "andrea-de-cesaris",
+        11.169
+      ],
+      [
+        "riccardo-patrese",
+        10.5335
+      ],
+      [
+        "marc-surer",
+        10.0225
+      ],
+      [
+        "piercarlo-ghinzani",
+        9.8385
+      ],
+      [
+        "francois-hesnault",
+        9.1755
+      ],
+      [
+        "philippe-alliot",
+        8.227
+      ],
+      [
+        "jonathan-palmer",
+        7.7425
+      ],
+      [
+        "manfred-winkelhock",
+        7.3385
+      ],
+      [
+        "stefan-bellof",
+        7.25
+      ],
+      [
+        "johnny-cecotto",
+        6.6515
+      ],
+      [
+        "martin-brundle",
+        5.844
+      ],
+      [
+        "mauro-baldi",
+        5.1475
+      ],
+      [
+        "huub-rothengatter",
+        4.355
+      ],
+      [
+        "jo-gartner",
+        4.1885
+      ],
+      [
+        "stefan-johansson",
+        4.1365
+      ],
+      [
+        "pierluigi-martini",
+        3.779
+      ],
+      [
+        "gerhard-berger",
+        2.1825
+      ],
+      [
+        "corrado-fabi",
+        1.5795
+      ],
+      [
+        "mike-thackwell",
+        1.031
+      ],
+      [
+        "philippe-streiff",
+        0.555
+      ]
+    ],
+    "scenario": null
+  },
+  "validation": {
+    "points_mae": 8.1,
+    "spearman": 0.8968,
+    "top3_exact": false,
+    "top10_overlap": "9/10",
+    "ctor_points_mae": 15.71,
+    "real_vs_sim": {
+      "niki-lauda": {
+        "reel": 72.0,
+        "sim": 46.8
+      },
+      "alain-prost": {
+        "reel": 71.5,
+        "sim": 57.9
+      },
+      "elio-de-angelis": {
+        "reel": 34.0,
+        "sim": 25.8
+      },
+      "michele-alboreto": {
+        "reel": 30.5,
+        "sim": 24.0
+      },
+      "nelson-piquet": {
+        "reel": 29.0,
+        "sim": 32.0
+      },
+      "rene-arnoux": {
+        "reel": 27.0,
+        "sim": 19.7
+      },
+      "derek-warwick": {
+        "reel": 23.0,
+        "sim": 30.1
+      },
+      "keke-rosberg": {
+        "reel": 20.5,
+        "sim": 20.4
+      },
+      "ayrton-senna": {
+        "reel": 13.0,
+        "sim": 19.2
+      },
+      "nigel-mansell": {
+        "reel": 13.0,
+        "sim": 23.6
+      },
+      "patrick-tambay": {
+        "reel": 11.0,
+        "sim": 26.3
+      },
+      "teo-fabi": {
+        "reel": 9.0,
+        "sim": 16.2
+      },
+      "riccardo-patrese": {
+        "reel": 8.0,
+        "sim": 10.5
+      },
+      "jacques-laffite": {
+        "reel": 5.0,
+        "sim": 12.1
+      },
+      "thierry-boutsen": {
+        "reel": 5.0,
+        "sim": 11.3
+      },
+      "eddie-cheever": {
+        "reel": 3.0,
+        "sim": 12.4
+      },
+      "stefan-johansson": {
+        "reel": 3.0,
+        "sim": 4.1
+      },
+      "andrea-de-cesaris": {
+        "reel": 3.0,
+        "sim": 11.2
+      },
+      "piercarlo-ghinzani": {
+        "reel": 2.0,
+        "sim": 9.8
+      },
+      "marc-surer": {
+        "reel": 1.0,
+        "sim": 10.0
+      }
+    }
+  }
+}

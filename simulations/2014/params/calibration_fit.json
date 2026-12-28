@@ -1,0 +1,13 @@
+{
+  "race_fit": {
+    "n": 17895,
+    "rmse_s": 0.9945,
+    "r2": 0.9942
+  },
+  "quali_fit": {
+    "n": 400,
+    "rmse_s": 1.1348
+  },
+  "deg_coef_s_per_lap": 0.06528,
+  "fuel_prior_s_per_lap": 0.06
+}
