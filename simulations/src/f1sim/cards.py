@@ -273,6 +273,14 @@ def main(argv: list[str] | None = None) -> None:
         (OUT_DIR / f"{y}.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
         index.append(y)
         print(f"{y}: {len(data['drivers'])} pilotes, {len(data['constructors'])} écuries")
+    # courbes de carrière (valeur probable) pour la page : toutes les saisons disponibles
+    from .careers import export_web
+    infos = {}
+    for y in years:
+        cp = ROOT / str(y) / "params" / "careers.json"
+        if cp.exists():
+            infos[y] = json.loads(cp.read_text(encoding="utf-8"))
+    export_web(infos, REPO / "docs" / "data" / "careers.json")
     existing = sorted(int(p.stem) for p in OUT_DIR.glob("[0-9]*.json"))
     (OUT_DIR / "index.json").write_text(json.dumps({"seasons": existing}), encoding="utf-8")
     print(f"OK: {len(index)} saisons écrites dans {OUT_DIR}")

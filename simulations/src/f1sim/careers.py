@@ -270,3 +270,46 @@ def apply_career_prior(season: int, drivers: dict, cars: dict, ctor_of_drv: dict
         "drivers": detail,
     })
     return info
+
+
+# ---------------------------------------------------------------- export pour la page (docs/)
+
+FIELD_LABELS = {
+    "pace_race_s": "Rythme course",
+    "pace_quali_s": "Qualifications",
+    "consistency_s": "Régularité",
+    "tyre_mgmt": "Gestion des pneus",
+    "overtake_skill": "Dépassements",
+    "dnf_rate": "Fiabilité (abandons)",
+}
+WEB_AGES = list(range(18, 41))
+WEB_GP = [0, 50, 150, 300]
+
+
+def curve_grid(coef: dict, age: int, gp: float) -> float:
+    a = age - REF_AGE
+    b = list(coef.values())
+    return b[0] + b[1] * a + b[2] * a * a + b[3] * float(np.log1p(gp))
+
+
+def export_web(seasons_info: dict[int, dict], out: Path) -> None:
+    """Écrit docs/data/careers.json : courbes par saison (écart-type, R², grille âge x GP)."""
+    out_seasons = {}
+    for y, info in sorted(seasons_info.items()):
+        if not info.get("applied"):
+            continue
+        fields = {}
+        for f, c in info["curves"].items():
+            fields[f] = {
+                "label": FIELD_LABELS.get(f, f),
+                "tau": c["tau"], "s": c["s"], "r2": c["r2"], "n_rows": c["n_rows"],
+                "grille": {str(g): [round(curve_grid(c["coef"], a, g), 4) for a in WEB_AGES] for g in WEB_GP},
+            }
+        out_seasons[str(y)] = {"fields": fields, "n_train_rows": info["n_train_rows"],
+                               "train_seasons": info["train_seasons"]}
+    doc = {"ages": WEB_AGES, "gp": WEB_GP,
+           "explication": ("Valeur probable = courbe(âge, GP courus avant la saison). tau : écart-type "
+                           "du talent autour de la courbe ; s : bruit d'une saison (à n courses, s/racine(n))."),
+           "seasons": out_seasons}
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")

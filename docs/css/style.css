@@ -1164,3 +1164,14 @@ td a.driver-link:hover {
   font-weight: 600;
 }
 
+
+.careers-figure {
+  margin: 12px 0 0;
+}
+
+.careers-figure svg {
+  width: 100%;
+  height: auto;
+  max-width: 720px;
+  display: block;
+}
