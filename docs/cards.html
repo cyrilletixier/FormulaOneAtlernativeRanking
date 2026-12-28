@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartes de saison — Classements F1</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=20261228a">
+</head>
+<body>
+    <div class="container">
+        <header id="site-header" data-page="cartes"></header>
+
+        <section class="tab-content active">
+            <div class="page-intro">
+                <h1 class="page-title">Cartes de saison</h1>
+                <p class="page-question">Comment se sont comportés les pilotes et les écuries de chaque saison, vu par la simulation ?</p>
+                <details class="page-how">
+                    <summary>Comment c'est calculé</summary>
+                    <p>Chaque carte résume six indicateurs issus de la simulation saison (paramètres calibrés sur les données réelles). Chaque indicateur est noté sur 20 : 10 correspond à la moyenne de la saison, et chaque écart-type au-dessus ou en dessous vaut 4 points. La note globale est la moyenne des six notes.</p>
+                </details>
+            </div>
+            <div class="controls cards-controls">
+                <div class="search-box">
+                    <label for="cards-season">Saison</label>
+                    <select id="cards-season" class="search-input"></select>
+                </div>
+                <div class="segmented" role="group" aria-label="Type de fiche">
+                    <button type="button" class="segmented-btn" data-kind="drivers" aria-pressed="true">Pilotes</button>
+                    <button type="button" class="segmented-btn" data-kind="constructors" aria-pressed="false">Écuries</button>
+                </div>
+            </div>
+            <p id="cards-meta" class="cards-meta" aria-live="polite"></p>
+            <div id="cards-grid" class="cards-grid"></div>
+        </section>
+        <footer class="site-footer">
+            Simulation saison calibrée sur les temps au tour (Jolpica-F1) et les résultats <a href="https://github.com/f1db/f1db">f1db</a>.
+        </footer>
+    </div>
+
+    <script src="js/utils.js?v=20261208" defer></script>
+    <script src="js/nav.js?v=20261228a" defer></script>
+    <script src="js/cards.js?v=20261228a" defer></script>
+</body>
+</html>

@@ -18,6 +18,7 @@ simulations/
   results/all_seasons_sim.json  validation agrégée (MAE points, Spearman, top 10, MAE constructeurs)
   run_all.py            pipeline complet (défaut 2025)
   run_all_seasons.py    boucle sur une plage de saisons, écrit simulations/<année>/
+  src/f1sim/cards.py    cartes de saison (notes sur 20 par pilote/écurie) -> docs/data/cards/<année>.json
   <année>/              sorties de la saison : season_sim.json, params/ (snapshot)
                         (2025 contient aussi whatif.json, positions_compare.json)
 ```
@@ -33,7 +34,18 @@ f1db (data/f1db, sous-module du dépôt)   Jolpica / RaceData (data/raw/jolpica)
                  season.py (Monte Carlo)           -> <S>/season_sim.json
                             │
           snapshot <S>/params/  +  results/all_seasons_sim.json
+                            │
+          cards.py (f1sim.cards)  -> docs/data/cards/<S>.json + index.json
+                            │ (+ écurie de chaque pilote : f1db seasons/<S>/entrants.yml)
+          docs/cards.html + docs/js/cards.js (page « Cartes de saison »)
 ```
+
+Cartes : six indicateurs par pilote (rythme course, qualifs, régularité, pneus,
+dépassements, fiabilité) et par écurie (rythme, qualifs, développement, fiabilité,
+arrêts, stratégie), notés sur 20 par rapport à la saison (10 = moyenne, 4 points par
+écart-type, inversé quand « bas = mieux »). Régénérer : `python -m f1sim.cards`
+(depuis simulations/, avec PYTHONPATH=src). Les silhouettes sont générées en SVG :
+aucune photo n'est stockée.
 
 ## Contraintes
 

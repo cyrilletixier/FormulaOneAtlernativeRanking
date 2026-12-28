@@ -28,6 +28,12 @@ document.addEventListener('DOMContentLoaded', () => {
             ],
         },
         {
+            label: 'Cartes',
+            items: [
+                ['cartes', 'Cartes de saison', 'cards.html'],
+            ],
+        },
+        {
             label: 'Statistiques',
             items: [
                 ['age-experience', 'Âge et expérience', 'stats.html'],
