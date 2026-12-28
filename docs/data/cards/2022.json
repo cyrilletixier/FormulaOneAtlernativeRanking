@@ -1,0 +1,982 @@
+{
+ "indicators": {
+  "drivers": [
+   {
+    "key": "rythme",
+    "label": "Rythme course",
+    "help": "Écart de rythme en course, hors voiture (plus rapide = meilleure note)."
+   },
+   {
+    "key": "qualif",
+    "label": "Qualifications",
+    "help": "Écart de rythme sur un tour lancé."
+   },
+   {
+    "key": "regularite",
+    "label": "Régularité",
+    "help": "Dispersion des temps en course : plus c'est stable, mieux c'est."
+   },
+   {
+    "key": "pneus",
+    "label": "Gestion des pneus",
+    "help": "Vitesse de dégradation des pneus : plus elle est faible, mieux c'est."
+   },
+   {
+    "key": "depassements",
+    "label": "Dépassements",
+    "help": "Places gagnées entre la grille et l'arrivée, corrigées de la position de départ."
+   },
+   {
+    "key": "fiabilite",
+    "label": "Fiabilité",
+    "help": "Taux d'abandon de la saison."
+   }
+  ],
+  "constructors": [
+   {
+    "key": "rythme",
+    "label": "Rythme course",
+    "help": "Rythme du châssis et du moteur en course."
+   },
+   {
+    "key": "qualif",
+    "label": "Qualifications",
+    "help": "Rythme de la voiture sur un tour lancé."
+   },
+   {
+    "key": "developpement",
+    "label": "Développement",
+    "help": "Progression de la voiture au fil de la saison."
+   },
+   {
+    "key": "fiabilite",
+    "label": "Fiabilité",
+    "help": "Taux d'abandon mécanique (hors accidents liés au pilote)."
+   },
+   {
+    "key": "stands",
+    "label": "Arrêts au stand",
+    "help": "Rapidité de l'équipe lors des arrêts."
+   },
+   {
+    "key": "strategie",
+    "label": "Stratégie",
+    "help": "Qualité des choix de stratégie (longueur des relais)."
+   }
+  ]
+ },
+ "method": "Note sur 20 : 10 = moyenne de la saison, 4 points par écart-type. Note globale = moyenne des six indicateurs.",
+ "drivers": [
+  {
+   "id": "nyck-de-vries",
+   "name": "Nyck de Vries",
+   "team": "aston-martin",
+   "team_color": "#229971",
+   "overall": 13.1,
+   "level": "Très bon",
+   "notes": {
+    "rythme": 20.0,
+    "qualif": 18.1,
+    "regularite": 20.0,
+    "pneus": 0.0,
+    "depassements": 3.4,
+    "fiabilite": 17.2
+   },
+   "raw": {
+    "rythme": -1.1362,
+    "qualif": -0.6873,
+    "regularite": 0.5169,
+    "pneus": 1.9469,
+    "depassements": -1.612,
+    "fiabilite": 0.0
+   },
+   "sim": {
+    "points_mean": 1.4,
+    "champion_prob": 0.0,
+    "real_points": 2
+   }
+  },
+  {
+   "id": "nico-hulkenberg",
+   "name": "Nico Hülkenberg",
+   "team": "aston-martin",
+   "team_color": "#229971",
+   "overall": 12.2,
+   "level": "Bon",
+   "notes": {
+    "rythme": 9.4,
+    "qualif": 16.1,
+    "regularite": 9.9,
+    "pneus": 5.3,
+    "depassements": 15.3,
+    "fiabilite": 17.2
+   },
+   "raw": {
+    "rythme": -0.0057,
+    "qualif": -0.5295,
+    "regularite": 0.885,
+    "pneus": 1.3491,
+    "depassements": 1.3017,
+    "fiabilite": 0.0
+   },
+   "sim": {
+    "points_mean": 2.3,
+    "champion_prob": 0.0,
+    "real_points": 0
+   }
+  },
+  {
+   "id": "sebastian-vettel",
+   "name": "Sebastian Vettel",
+   "team": "aston-martin",
+   "team_color": "#229971",
+   "overall": 11.6,
+   "level": "Bon",
+   "notes": {
+    "rythme": 10.3,
+    "qualif": 10.3,
+    "regularite": 9.2,
+    "pneus": 13.9,
+    "depassements": 15.7,
+    "fiabilite": 10.3
+   },
+   "raw": {
+    "rythme": -0.0655,
+    "qualif": -0.0746,
+    "regularite": 0.9036,
+    "pneus": 0.709,
+    "depassements": 1.3942,
+    "fiabilite": 0.15
+   },
+   "sim": {
+    "points_mean": 43.5,
+    "champion_prob": 0.0,
+    "real_points": 37
+   }
+  },
+  {
+   "id": "lance-stroll",
+   "name": "Lance Stroll",
+   "team": "aston-martin",
+   "team_color": "#229971",
+   "overall": 11.5,
+   "level": "Bon",
+   "notes": {
+    "rythme": 8.4,
+    "qualif": 7.8,
+    "regularite": 9.0,
+    "pneus": 13.3,
+    "depassements": 19.8,
+    "fiabilite": 10.9
+   },
+   "raw": {
+    "rythme": 0.0594,
+    "qualif": 0.1215,
+    "regularite": 0.912,
+    "pneus": 0.7563,
+    "depassements": 2.384,
+    "fiabilite": 0.1364
+   },
+   "sim": {
+    "points_mean": 40.2,
+    "champion_prob": 0.0,
+    "real_points": 18
+   }
+  },
+  {
+   "id": "lando-norris",
+   "name": "Lando Norris",
+   "team": "mclaren",
+   "team_color": "#FF8000",
+   "overall": 11.5,
+   "level": "Bon",
+   "notes": {
+    "rythme": 13.3,
+    "qualif": 11.0,
+    "regularite": 11.8,
+    "pneus": 11.6,
+    "depassements": 8.0,
+    "fiabilite": 13.0
+   },
+   "raw": {
+    "rythme": -0.2671,
+    "qualif": -0.1315,
+    "regularite": 0.8315,
+    "pneus": 0.8793,
+    "depassements": -0.4881,
+    "fiabilite": 0.0909
+   },
+   "sim": {
+    "points_mean": 68.0,
+    "champion_prob": 0.0,
+    "real_points": 122
+   }
+  },
+  {
+   "id": "alexander-albon",
+   "name": "Alexander Albon",
+   "team": "williams",
+   "team_color": "#64C4FF",
+   "overall": 11.2,
+   "level": "Bon",
+   "notes": {
+    "rythme": 10.5,
+    "qualif": 16.5,
+    "regularite": 3.2,
+    "pneus": 14.2,
+    "depassements": 15.8,
+    "fiabilite": 6.7
+   },
+   "raw": {
+    "rythme": -0.0822,
+    "qualif": -0.5645,
+    "regularite": 1.0746,
+    "pneus": 0.6843,
+    "depassements": 1.4242,
+    "fiabilite": 0.2273
+   },
+   "sim": {
+    "points_mean": 21.5,
+    "champion_prob": 0.0,
+    "real_points": 4
+   }
+  },
+  {
+   "id": "max-verstappen",
+   "name": "Max Verstappen",
+   "team": "red-bull",
+   "team_color": "#3671C6",
+   "overall": 11.2,
+   "level": "Bon",
+   "notes": {
+    "rythme": 10.9,
+    "qualif": 14.6,
+    "regularite": 12.1,
+    "pneus": 7.6,
+    "depassements": 9.1,
+    "fiabilite": 13.0
+   },
+   "raw": {
+    "rythme": -0.1051,
+    "qualif": -0.419,
+    "regularite": 0.822,
+    "pneus": 1.1775,
+    "depassements": -0.2245,
+    "fiabilite": 0.0909
+   },
+   "sim": {
+    "points_mean": 388.5,
+    "champion_prob": 0.912,
+    "real_points": 454
+   }
+  },
+  {
+   "id": "george-russell",
+   "name": "George Russell",
+   "team": "mercedes",
+   "team_color": "#27F4D2",
+   "overall": 10.7,
+   "level": "Bon",
+   "notes": {
+    "rythme": 7.5,
+    "qualif": 8.3,
+    "regularite": 8.5,
+    "pneus": 11.2,
+    "depassements": 13.3,
+    "fiabilite": 15.1
+   },
+   "raw": {
+    "rythme": 0.1178,
+    "qualif": 0.0775,
+    "regularite": 0.9242,
+    "pneus": 0.9115,
+    "depassements": 0.8062,
+    "fiabilite": 0.0455
+   },
+   "sim": {
+    "points_mean": 203.7,
+    "champion_prob": 0.0,
+    "real_points": 275
+   }
+  },
+  {
+   "id": "fernando-alonso",
+   "name": "Fernando Alonso",
+   "team": "alpine",
+   "team_color": "#0093CC",
+   "overall": 10.5,
+   "level": "Bon",
+   "notes": {
+    "rythme": 9.4,
+    "qualif": 12.9,
+    "regularite": 11.5,
+    "pneus": 13.5,
+    "depassements": 11.4,
+    "fiabilite": 4.6
+   },
+   "raw": {
+    "rythme": -0.008,
+    "qualif": -0.2809,
+    "regularite": 0.8409,
+    "pneus": 0.7384,
+    "depassements": 0.3468,
+    "fiabilite": 0.2727
+   },
+   "sim": {
+    "points_mean": 88.8,
+    "champion_prob": 0.0,
+    "real_points": 81
+   }
+  },
+  {
+   "id": "pierre-gasly",
+   "name": "Pierre Gasly",
+   "team": "alphatauri",
+   "team_color": "#5E8FAA",
+   "overall": 10.3,
+   "level": "Bon",
+   "notes": {
+    "rythme": 11.2,
+    "qualif": 11.7,
+    "regularite": 10.8,
+    "pneus": 10.7,
+    "depassements": 6.8,
+    "fiabilite": 10.9
+   },
+   "raw": {
+    "rythme": -0.1293,
+    "qualif": -0.1898,
+    "regularite": 0.8607,
+    "pneus": 0.9465,
+    "depassements": -0.7795,
+    "fiabilite": 0.1364
+   },
+   "sim": {
+    "points_mean": 36.5,
+    "champion_prob": 0.0,
+    "real_points": 23
+   }
+  },
+  {
+   "id": "lewis-hamilton",
+   "name": "Lewis Hamilton",
+   "team": "mercedes",
+   "team_color": "#27F4D2",
+   "overall": 10.1,
+   "level": "Bon",
+   "notes": {
+    "rythme": 11.0,
+    "qualif": 10.3,
+    "regularite": 6.8,
+    "pneus": 8.4,
+    "depassements": 11.0,
+    "fiabilite": 13.0
+   },
+   "raw": {
+    "rythme": -0.1159,
+    "qualif": -0.0775,
+    "regularite": 0.9727,
+    "pneus": 1.1207,
+    "depassements": 0.2512,
+    "fiabilite": 0.0909
+   },
+   "sim": {
+    "points_mean": 216.3,
+    "champion_prob": 0.0,
+    "real_points": 240
+   }
+  },
+  {
+   "id": "esteban-ocon",
+   "name": "Esteban Ocon",
+   "team": "alpine",
+   "team_color": "#0093CC",
+   "overall": 10.0,
+   "level": "Bon",
+   "notes": {
+    "rythme": 9.2,
+    "qualif": 5.6,
+    "regularite": 14.8,
+    "pneus": 10.4,
+    "depassements": 6.8,
+    "fiabilite": 13.0
+   },
+   "raw": {
+    "rythme": 0.0072,
+    "qualif": 0.2943,
+    "regularite": 0.7468,
+    "pneus": 0.9736,
+    "depassements": -0.7795,
+    "fiabilite": 0.0909
+   },
+   "sim": {
+    "points_mean": 56.5,
+    "champion_prob": 0.0,
+    "real_points": 92
+   }
+  },
+  {
+   "id": "carlos-sainz-jr",
+   "name": "Carlos Sainz Jr.",
+   "team": "ferrari",
+   "team_color": "#E8002D",
+   "overall": 9.8,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 8.0,
+    "qualif": 11.6,
+    "regularite": 15.5,
+    "pneus": 6.9,
+    "depassements": 11.9,
+    "fiabilite": 4.6
+   },
+   "raw": {
+    "rythme": 0.0844,
+    "qualif": -0.1805,
+    "regularite": 0.7267,
+    "pneus": 1.2353,
+    "depassements": 0.4692,
+    "fiabilite": 0.2727
+   },
+   "sim": {
+    "points_mean": 264.1,
+    "champion_prob": 0.004,
+    "real_points": 246
+   }
+  },
+  {
+   "id": "charles-leclerc",
+   "name": "Charles Leclerc",
+   "team": "ferrari",
+   "team_color": "#E8002D",
+   "overall": 9.5,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 10.4,
+    "qualif": 7.0,
+    "regularite": 11.0,
+    "pneus": 7.0,
+    "depassements": 10.4,
+    "fiabilite": 10.9
+   },
+   "raw": {
+    "rythme": -0.0746,
+    "qualif": 0.1805,
+    "regularite": 0.854,
+    "pneus": 1.2262,
+    "depassements": 0.0968,
+    "fiabilite": 0.1364
+   },
+   "sim": {
+    "points_mean": 314.4,
+    "champion_prob": 0.082,
+    "real_points": 308
+   }
+  },
+  {
+   "id": "daniel-ricciardo",
+   "name": "Daniel Ricciardo",
+   "team": "mclaren",
+   "team_color": "#FF8000",
+   "overall": 9.1,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 5.1,
+    "qualif": 7.7,
+    "regularite": 9.2,
+    "pneus": 14.9,
+    "depassements": 7.0,
+    "fiabilite": 10.9
+   },
+   "raw": {
+    "rythme": 0.2773,
+    "qualif": 0.1315,
+    "regularite": 0.9036,
+    "pneus": 0.634,
+    "depassements": -0.7357,
+    "fiabilite": 0.1364
+   },
+   "sim": {
+    "points_mean": 34.9,
+    "champion_prob": 0.0,
+    "real_points": 37
+   }
+  },
+  {
+   "id": "valtteri-bottas",
+   "name": "Valtteri Bottas",
+   "team": "alfa-romeo",
+   "team_color": "#9A47D1",
+   "overall": 9.1,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 9.3,
+    "qualif": 10.0,
+    "regularite": 8.6,
+    "pneus": 15.4,
+    "depassements": 6.8,
+    "fiabilite": 4.6
+   },
+   "raw": {
+    "rythme": 0.0008,
+    "qualif": -0.053,
+    "regularite": 0.9212,
+    "pneus": 0.596,
+    "depassements": -0.7795,
+    "fiabilite": 0.2727
+   },
+   "sim": {
+    "points_mean": 44.6,
+    "champion_prob": 0.0,
+    "real_points": 49
+   }
+  },
+  {
+   "id": "kevin-magnussen",
+   "name": "Kevin Magnussen",
+   "team": "haas",
+   "team_color": "#B6BABD",
+   "overall": 8.6,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 9.7,
+    "qualif": 12.7,
+    "regularite": 9.5,
+    "pneus": 8.2,
+    "depassements": 4.9,
+    "fiabilite": 6.7
+   },
+   "raw": {
+    "rythme": -0.0286,
+    "qualif": -0.2692,
+    "regularite": 0.8976,
+    "pneus": 1.1329,
+    "depassements": -1.242,
+    "fiabilite": 0.2273
+   },
+   "sim": {
+    "points_mean": 38.0,
+    "champion_prob": 0.0,
+    "real_points": 25
+   }
+  },
+  {
+   "id": "mick-schumacher",
+   "name": "Mick Schumacher",
+   "team": "haas",
+   "team_color": "#B6BABD",
+   "overall": 8.2,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 8.8,
+    "qualif": 5.9,
+    "regularite": 6.1,
+    "pneus": 9.2,
+    "depassements": 8.4,
+    "fiabilite": 10.9
+   },
+   "raw": {
+    "rythme": 0.0289,
+    "qualif": 0.2692,
+    "regularite": 0.9923,
+    "pneus": 1.0605,
+    "depassements": -0.3852,
+    "fiabilite": 0.1364
+   },
+   "sim": {
+    "points_mean": 35.6,
+    "champion_prob": 0.0,
+    "real_points": 12
+   }
+  },
+  {
+   "id": "guanyu-zhou",
+   "name": "Guanyu Zhou",
+   "team": "alfa-romeo",
+   "team_color": "#9A47D1",
+   "overall": 7.9,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 9.3,
+    "qualif": 8.7,
+    "regularite": 7.5,
+    "pneus": 10.3,
+    "depassements": 6.8,
+    "fiabilite": 4.6
+   },
+   "raw": {
+    "rythme": -0.0009,
+    "qualif": 0.053,
+    "regularite": 0.9521,
+    "pneus": 0.9791,
+    "depassements": -0.7795,
+    "fiabilite": 0.2727
+   },
+   "sim": {
+    "points_mean": 32.8,
+    "champion_prob": 0.0,
+    "real_points": 6
+   }
+  },
+  {
+   "id": "sergio-perez",
+   "name": "Sergio Pérez",
+   "team": "red-bull",
+   "team_color": "#3671C6",
+   "overall": 7.9,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 7.6,
+    "qualif": 4.0,
+    "regularite": 9.8,
+    "pneus": 6.9,
+    "depassements": 8.3,
+    "fiabilite": 10.9
+   },
+   "raw": {
+    "rythme": 0.1127,
+    "qualif": 0.419,
+    "regularite": 0.8881,
+    "pneus": 1.2343,
+    "depassements": -0.4049,
+    "fiabilite": 0.1364
+   },
+   "sim": {
+    "points_mean": 240.7,
+    "champion_prob": 0.002,
+    "real_points": 305
+   }
+  },
+  {
+   "id": "yuki-tsunoda",
+   "name": "Yuki Tsunoda",
+   "team": "alphatauri",
+   "team_color": "#5E8FAA",
+   "overall": 7.8,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 7.1,
+    "qualif": 6.8,
+    "regularite": 7.4,
+    "pneus": 14.0,
+    "depassements": 6.8,
+    "fiabilite": 4.6
+   },
+   "raw": {
+    "rythme": 0.1454,
+    "qualif": 0.1989,
+    "regularite": 0.9553,
+    "pneus": 0.7014,
+    "depassements": -0.7795,
+    "fiabilite": 0.2727
+   },
+   "sim": {
+    "points_mean": 32.0,
+    "champion_prob": 0.0,
+    "real_points": 12
+   }
+  },
+  {
+   "id": "nicholas-latifi",
+   "name": "Nicholas Latifi",
+   "team": "williams",
+   "team_color": "#64C4FF",
+   "overall": 7.2,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 7.3,
+    "qualif": 2.4,
+    "regularite": 4.7,
+    "pneus": 9.9,
+    "depassements": 12.1,
+    "fiabilite": 6.7
+   },
+   "raw": {
+    "rythme": 0.1325,
+    "qualif": 0.5444,
+    "regularite": 1.0315,
+    "pneus": 1.0074,
+    "depassements": 0.5155,
+    "fiabilite": 0.2273
+   },
+   "sim": {
+    "points_mean": 23.9,
+    "champion_prob": 0.0,
+    "real_points": 2
+   }
+  }
+ ],
+ "constructors": [
+  {
+   "id": "red-bull",
+   "name": "Red Bull",
+   "team": "red-bull",
+   "team_color": "#3671C6",
+   "overall": 13.2,
+   "level": "Très bon",
+   "notes": {
+    "rythme": 16.6,
+    "qualif": 15.6,
+    "developpement": 9.2,
+    "fiabilite": 15.8,
+    "stands": 13.2,
+    "strategie": 9.1
+   },
+   "raw": {
+    "rythme": 2.5157,
+    "qualif": 2.366,
+    "developpement": 0.02088,
+    "fiabilite": 0.0227,
+    "stands": 0.991,
+    "strategie": -0.225
+   },
+   "sim": {
+    "points_mean": 599.6
+   }
+  },
+  {
+   "id": "alpine",
+   "name": "Alpine",
+   "team": "alpine",
+   "team_color": "#0093CC",
+   "overall": 11.7,
+   "level": "Bon",
+   "notes": {
+    "rythme": 9.4,
+    "qualif": 11.5,
+    "developpement": 11.8,
+    "fiabilite": 11.9,
+    "stands": 11.9,
+    "strategie": 13.8
+   },
+   "raw": {
+    "rythme": 3.8073,
+    "qualif": 3.2516,
+    "developpement": 0.00699,
+    "fiabilite": 0.0909,
+    "stands": 0.997,
+    "strategie": 0.899
+   },
+   "sim": {
+    "points_mean": 139.2
+   }
+  },
+  {
+   "id": "mercedes",
+   "name": "Mercedes",
+   "team": "mercedes",
+   "team_color": "#27F4D2",
+   "overall": 11.4,
+   "level": "Bon",
+   "notes": {
+    "rythme": 14.5,
+    "qualif": 13.7,
+    "developpement": 14.7,
+    "fiabilite": 14.5,
+    "stands": 10.7,
+    "strategie": 0.4
+   },
+   "raw": {
+    "rythme": 2.8995,
+    "qualif": 2.776,
+    "developpement": -0.00831,
+    "fiabilite": 0.0455,
+    "stands": 1.002,
+    "strategie": -2.287
+   },
+   "sim": {
+    "points_mean": 399.5
+   }
+  },
+  {
+   "id": "ferrari",
+   "name": "Ferrari",
+   "team": "ferrari",
+   "team_color": "#E8002D",
+   "overall": 10.8,
+   "level": "Bon",
+   "notes": {
+    "rythme": 16.5,
+    "qualif": 16.3,
+    "developpement": 4.2,
+    "fiabilite": 6.8,
+    "stands": 13.9,
+    "strategie": 7.4
+   },
+   "raw": {
+    "rythme": 2.5423,
+    "qualif": 2.2254,
+    "developpement": 0.04753,
+    "fiabilite": 0.1818,
+    "stands": 0.988,
+    "strategie": -0.618
+   },
+   "sim": {
+    "points_mean": 550.5
+   }
+  },
+  {
+   "id": "mclaren",
+   "name": "McLaren",
+   "team": "mclaren",
+   "team_color": "#FF8000",
+   "overall": 10.8,
+   "level": "Bon",
+   "notes": {
+    "rythme": 8.2,
+    "qualif": 10.0,
+    "developpement": 13.0,
+    "fiabilite": 14.5,
+    "stands": 7.6,
+    "strategie": 11.3
+   },
+   "raw": {
+    "rythme": 4.0203,
+    "qualif": 3.5733,
+    "developpement": 0.00053,
+    "fiabilite": 0.0455,
+    "stands": 1.016,
+    "strategie": 0.3
+   },
+   "sim": {
+    "points_mean": 98.7
+   }
+  },
+  {
+   "id": "aston-martin",
+   "name": "Aston Martin",
+   "team": "aston-martin",
+   "team_color": "#229971",
+   "overall": 10.7,
+   "level": "Bon",
+   "notes": {
+    "rythme": 7.7,
+    "qualif": 5.5,
+    "developpement": 15.2,
+    "fiabilite": 11.9,
+    "stands": 13.2,
+    "strategie": 10.6
+   },
+   "raw": {
+    "rythme": 4.1226,
+    "qualif": 4.5199,
+    "developpement": -0.01137,
+    "fiabilite": 0.0909,
+    "stands": 0.991,
+    "strategie": 0.139
+   },
+   "sim": {
+    "points_mean": 82.8
+   }
+  },
+  {
+   "id": "alphatauri",
+   "name": "AlphaTauri",
+   "team": "alphatauri",
+   "team_color": "#5E8FAA",
+   "overall": 9.8,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 7.0,
+    "qualif": 7.1,
+    "developpement": 9.7,
+    "fiabilite": 5.5,
+    "stands": 13.7,
+    "strategie": 15.5
+   },
+   "raw": {
+    "rythme": 4.233700000000001,
+    "qualif": 4.1815,
+    "developpement": 0.01816,
+    "fiabilite": 0.2045,
+    "stands": 0.989,
+    "strategie": 1.305
+   },
+   "sim": {
+    "points_mean": 65.6
+   }
+  },
+  {
+   "id": "alfa-romeo",
+   "name": "Alfa Romeo",
+   "team": "alfa-romeo",
+   "team_color": "#9A47D1",
+   "overall": 7.6,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 7.1,
+    "qualif": 8.1,
+    "developpement": 5.9,
+    "fiabilite": 6.8,
+    "stands": 4.4,
+    "strategie": 13.1
+   },
+   "raw": {
+    "rythme": 4.2191,
+    "qualif": 3.983,
+    "developpement": 0.03851,
+    "fiabilite": 0.1818,
+    "stands": 1.03,
+    "strategie": 0.733
+   },
+   "sim": {
+    "points_mean": 74.4
+   }
+  },
+  {
+   "id": "williams",
+   "name": "Williams",
+   "team": "williams",
+   "team_color": "#64C4FF",
+   "overall": 7.3,
+   "level": "Moyen",
+   "notes": {
+    "rythme": 5.1,
+    "qualif": 3.8,
+    "developpement": 12.7,
+    "fiabilite": 4.2,
+    "stands": 9.8,
+    "strategie": 8.3
+   },
+   "raw": {
+    "rythme": 4.585699999999999,
+    "qualif": 4.9035,
+    "developpement": 0.00218,
+    "fiabilite": 0.2273,
+    "stands": 1.006,
+    "strategie": -0.395
+   },
+   "sim": {
+    "points_mean": 45.1
+   }
+  },
+  {
+   "id": "haas",
+   "name": "Haas",
+   "team": "haas",
+   "team_color": "#B6BABD",
+   "overall": 6.8,
+   "level": "Fragile",
+   "notes": {
+    "rythme": 7.9,
+    "qualif": 8.5,
+    "developpement": 3.7,
+    "fiabilite": 8.1,
+    "stands": 1.7,
+    "strategie": 10.6
+   },
+   "raw": {
+    "rythme": 4.0761,
+    "qualif": 3.8947,
+    "developpement": 0.05018,
+    "fiabilite": 0.1591,
+    "stands": 1.042,
+    "strategie": 0.149
+   },
+   "sim": {
+    "points_mean": 70.4
+   }
+  }
+ ],
+ "season": 2022
+}
